@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "m251",
+  "title": "M251/M252/M253/M254/M256/M258, CM2052/CM2053 clock tree",
+  "vendor": "Nuvoton",
+  "source": "M251BSP, M253BSP (device headers, clk.c); the PLL is not used: HIRC already gives the 48 MHz maximum",
+  "devices": ["^M25[1-8]", "^CM205"],
+  "fosc": "hclk",
+  "inputs": {
+    "hxt": {"label": "HXT crystal frequency", "default": 12000000, "min": 4000000, "max": 24000000},
+    "lxt": {"label": "LXT crystal frequency", "default": 32768, "min": 32768, "max": 32768}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hxt",
+      "label": "HXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "hxt",
+      "enable": {"field": "CLK_PWRCTL.HXTEN", "on": "00000001", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lxt",
+      "label": "LXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "lxt",
+      "enable": {"field": "CLK_PWRCTL.LXTEN", "on": "00000002", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hirc",
+      "label": "HIRC 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "HIRC 48 MHz", "mul": 48000000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.HIRCEN", "on": "00000004", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "lirc",
+      "label": "LIRC 38.4 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "LIRC 38.4 kHz", "mul": 38400}
+      ],
+      "enable": {"field": "CLK_PWRCTL.LIRCEN", "on": "00000008", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "mirc",
+      "label": "MIRC 4.032 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "MIRC 4.032 MHz", "mul": 4032000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.MIRCEN", "on": "00080000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hclksrc",
+      "label": "HCLK source",
+      "kind": "mux",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_CLKSEL0.HCLKSEL": "00000000"}},
+        {"id": "lxt", "label": "LXT", "from": "lxt", "set": {"CLK_CLKSEL0.HCLKSEL": "00000001"}},
+        {"id": "lirc", "label": "LIRC", "from": "lirc", "set": {"CLK_CLKSEL0.HCLKSEL": "00000003"}},
+        {"id": "mirc", "label": "MIRC", "from": "mirc", "set": {"CLK_CLKSEL0.HCLKSEL": "00000005"}},
+        {"id": "hirc", "label": "HIRC", "from": "hirc", "set": {"CLK_CLKSEL0.HCLKSEL": "00000007"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "range": {"from": "hclksrc", "op": "div", "min": 1, "max": 16, "field": "CLK_CLKDIV0.HCLKDIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

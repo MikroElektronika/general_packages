@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "mini57",
+  "title": "Mini57, NM1120/NM1220/NM1230/NM1240 clock tree",
+  "vendor": "Nuvoton",
+  "source": "Mini57BSP (Mini57Series.h, clk.c); NM112x/NM12[234]x: NuMicroM0_DFP (Mini57 compatible)",
+  "devices": ["^MINI57", "^NM112", "^NM12[234]", "^NM18[34]"],
+  "fosc": "hclk",
+  "inputs": {
+    "hxt": {"label": "HXT crystal frequency", "default": 12000000, "min": 4000000, "max": 24000000},
+    "lxt": {"label": "LXT crystal frequency", "default": 32768, "min": 32768, "max": 32768}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hxt",
+      "label": "HXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "hxt",
+      "tooltip": "4~24 MHz crystal on XT1 (enabled by the crystal select)"
+    },
+    {
+      "id": "lxt",
+      "label": "LXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "lxt",
+      "tooltip": "32.768 kHz crystal on XT1 (enabled by the crystal select)"
+    },
+    {
+      "id": "xtal",
+      "label": "Crystal select",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "off", "label": "Off", "from": "hxt", "set": {"CLK_PWRCTL.XTLEN": "00000000"}, "mul": 0},
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_PWRCTL.XTLEN": "00000001"}},
+        {"id": "lxt", "label": "LXT", "from": "lxt", "set": {"CLK_PWRCTL.XTLEN": "00000002"}}
+      ]
+    },
+    {
+      "id": "hirc",
+      "label": "HIRC 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "HIRC 48 MHz", "mul": 48000000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.HIRCEN", "on": "00000004", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "lirc",
+      "label": "LIRC 10 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "LIRC 10 kHz", "mul": 10000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.LIRCEN", "on": "00000008", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hclksrc",
+      "label": "HCLK source",
+      "kind": "mux",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "xtal", "label": "Crystal", "from": "xtal", "set": {"CLK_CLKSEL0.HCLKSEL": "00000000"}},
+        {"id": "lirc", "label": "LIRC", "from": "lirc", "set": {"CLK_CLKSEL0.HCLKSEL": "00000001"}},
+        {"id": "hirc", "label": "HIRC", "from": "hirc", "set": {"CLK_CLKSEL0.HCLKSEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "range": {"from": "hclksrc", "op": "div", "min": 1, "max": 16, "field": "CLK_CLKDIV.HCLKDIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

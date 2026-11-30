@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "m2003j",
+  "title": "M2003xI/M2003xJ clock tree",
+  "vendor": "Nuvoton",
+  "source": "M2003BSP M2003xI_M2003xJ_Series (M2003J.h, clk.c); the PLL (HXT only) is not used",
+  "devices": ["^M2003[A-Z]1?[IJ]7"],
+  "fosc": "hclk",
+  "inputs": {
+    "lxt": {"label": "LXT crystal frequency", "default": 32768, "min": 32768, "max": 32768},
+    "hxt": {"label": "HXT crystal frequency", "default": 12000000, "min": 4000000, "max": 24000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "lirc",
+      "label": "LIRC 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "LIRC 32 kHz", "mul": 32000}
+      ],
+      "enable": {"field": "CLK_SRCCTL.LIRCEN", "on": "00000001", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lxt",
+      "label": "LXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "lxt",
+      "enable": {"field": "CLK_SRCCTL.LXTEN", "on": "00000002", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hxt",
+      "label": "HXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hxt",
+      "enable": {"field": "CLK_SRCCTL.HXTEN", "on": "00000004", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hirc",
+      "label": "HIRC 40 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "HIRC 40 MHz", "mul": 40000000}
+      ],
+      "enable": {"field": "CLK_SRCCTL.HIRCEN", "on": "00000008", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "hclksrc",
+      "label": "HCLK source",
+      "kind": "mux",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "hirc", "label": "HIRC", "from": "hirc", "set": {"CLK_HCLKSEL.HCLKSEL": "00000000"}},
+        {"id": "lirc", "label": "LIRC", "from": "lirc", "set": {"CLK_HCLKSEL.HCLKSEL": "00000001"}},
+        {"id": "lxt", "label": "LXT", "from": "lxt", "set": {"CLK_HCLKSEL.HCLKSEL": "00000002"}},
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_HCLKSEL.HCLKSEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "range": {"from": "hclksrc", "op": "div", "min": 1, "max": 16, "field": "CLK_HCLKDIV.HCLKDIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 40000000,
+      "consumer": true
+    }
+  ]
+}

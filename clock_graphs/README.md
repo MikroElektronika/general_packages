@@ -47,6 +47,15 @@ do not validate.
   K65/K66, K80/K82, KV4x, KV5x) are written by hand from the reference manuals.
 * **Texas Instruments** graphs (TM4C123, TM4C129, MSPM0, MSPM0C1103/C1104), **Nuvoton** (M2354) and **Analog
   Devices** (MAX32690) graphs are written by hand from the datasheets / reference manuals.
+* **Nuvoton** classic Cortex-M0 graphs (NUC100/120/130/140, NUC122, NUC123, NUC200/220, NUC2201, NUC230/240,
+  NUC131/1311, NUC029xAN/xDE/xEE, M051/M058S, M0518, M0519, NM1330, NM1500, M071M, M071R/S), Mini51/52/54,
+  NUC029FAE, Mini55, Mini57, Mini58 (+ NM1100/NM1120/NM1200/NM12x0/NM1810), Nano100A/B, Nano102/112, Nano103,
+  M0564/NUC126/NUC1261/NUC029xGE/M071Q/V, NUC121/125, M031/M032, M031G, M030G/M029G, M091, M0A21/M0A23,
+  M251/M252/M253/M254/M256/M258, CM2052/CM2053, M261/M262/M263, M2351, NUC1262/NUC1263, M2003, M2003xI/xJ,
+  CM2003, M2A23, M2L31, M2U51/M2U54/CM2U5x, M451/M452/M453/M4TK/M4521/M471M, NUC472/442, M471, M480, M433,
+  M460, NUC505, M3331, CM3031 and M3351 graphs are written from the
+  OpenNuvoton BSPs (device headers, clk.c PLL limits) for the registers the core_packages system library applies
+  (`system/src/nuvoton/<folder>/init_clock.c`); `nuvoton_graphs.py --defs` checks graph HCLK == definition clock.
 * **Microchip SAM** graphs (SAM E70/S70/V70/V71/V71RT, G51/G53/G54/G55, SAM4E/4N/4S/4SA/4SD, SAM4L,
   D09/D10/D11/D20/D21/DA1/R21/HA0/HA1, C20/C21, L21/L22/R30/R34/R35, D51/E51/E53/E54, RH71/RH707) are
   written by hand from the datasheets' clock chapters (PMC, SYSCTRL/GCLK/PM, OSCCTRL/GCLK/MCLK, SCIF/PM/BPM).
