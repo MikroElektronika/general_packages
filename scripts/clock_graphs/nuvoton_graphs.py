@@ -327,7 +327,7 @@ M0NEW = [
            ('hirc', 'HIRC', 'hirc', 4), ('pll2', 'PLL / 2', 'pll2', 5), ('hirc2', 'HIRC / 2', 'hirc2', 7)],
           dict(sources=[('hxt', 'HXT', 'hxt', 0, 1, 1), ('hirc2', 'HIRC / 2', 'hirc', 0x00880000, 1, 2)],
                fref_max=16 * MHZ, fco_min=200 * MHZ, fco_max=500 * MHZ)),
-    # before m031: M031G* are M030G dies
+    # M031G* are M030G dies; m031 excludes them with (?!G) (index.json is sorted by file name, first match wins)
     m0new('m031g', 'M031G clock tree', 'M030GBSP (CLK_SetCoreClock / CLK_EnablePLL, PLL fixed from HIRC / 4)',
           ['^M031G'], 72 * MHZ, 48 * MHZ, 'HIRC 48 MHz', 38400, INT_OSC,
           [('pll', 'PLL', 'pll', 2), ('hirc', 'HIRC', 'hirc', 7)], VCO500_HIRC4),
@@ -337,7 +337,7 @@ M0NEW = [
           ['^M091'], 72 * MHZ, 48 * MHZ, 'HIRC 48 MHz', 38400, INT_OSC,
           [('pll', 'PLL', 'pll', 2), ('hirc', 'HIRC', 'hirc', 7)], VCO500_HIRC4),
     m0new('m031', 'M031/M032 clock tree', 'M031BSP (M031Series.h, clk.c CLK_SetCoreClock / CLK_EnablePLL)',
-          ['^M03[012]'], 48 * MHZ, 48 * MHZ, 'HIRC 48 MHz', 38400, M031_OSC,
+          ['^M03[012](?!G)'], 48 * MHZ, 48 * MHZ, 'HIRC 48 MHz', 38400, M031_OSC,
           [('hxt', 'HXT', 'hxt', 0), ('lxt', 'LXT', 'lxt', 1), ('pll', 'PLL', 'pll', 2), ('lirc', 'LIRC', 'lirc', 3), ('hirc', 'HIRC', 'hirc', 7)],
           dict(sources=[('hxt', 'HXT', 'hxt', 0, 1, 1), ('hirc4', 'HIRC / 4', 'hirc', 1 << 19, 1, 4)],
                fref_max=16 * MHZ, fco_min=200 * MHZ, fco_max=500 * MHZ),
@@ -571,7 +571,48 @@ M33 = [
         ['^M3351'], 144 * MHZ),
 ]
 
-GRAPHS = [M2354] + NUC1XX + MINI + NANO + M0NEW + M23A + M23B + M4 + M33
+# ---------------------------------------------------------------------------------------------
+# NuMicro M55M1 / M5531 (Cortex-M55): CLK_SRCCTL / CLK_APLL0CTL / CLK_APLL0SEL / CLK_SCLKSEL / CLK_SCLKDIV
+# (written from the M55M1BSP / M5531BSP clk.c CLK_SetCoreClock / CLK_EnableAPLL / CLK_SystemClockUpdate;
+#  core_packages system/src/nuvoton/m55m1 and m5531 apply power level, flash cycle and HCLK2/PCLK dividers)
+# ---------------------------------------------------------------------------------------------
+def m55(graph_id, title, source, devices):
+    nodes = [
+        external('hxt', 'HXT crystal', 0, 0, en('CLK_SRCCTL.HXTEN', 1 << 4), tooltip='External 4~24 MHz crystal on XT1_IN/XT1_OUT'),
+        fixed('hirc', 'HIRC 12 MHz', 0, 1, 12 * MHZ, en('CLK_SRCCTL.HIRCEN', 1 << 3, auto='on')),
+        fixed('hirc48', 'HIRC48M 48 MHz', 0, 2, 48 * MHZ, en('CLK_SRCCTL.HIRC48MEN', 1 << 5)),
+        fixed_div('hirc48d4', 'HIRC48M / 4', 1, 2, 'hirc48', 4),
+        mux('pllsrc', 'APLL0 source', 2, 0, 'CLK_APLL0SEL.APLLSRC',
+            [('hxt', 'HXT', 'hxt', 0), ('hirc', 'HIRC', 'hirc', 2), ('hirc48d4', 'HIRC48M / 4', 'hirc48d4', 3)]),
+        span('nr', 'APLL0 /NR (INDIV)', 3, 0, 'pllsrc', 'CLK_APLL0CTL.INDIV', 9, 1, 32, 'div', offset=-1,
+             min=4 * MHZ, max=8 * MHZ, tooltip='FREF = FIN / NR must be 4~8 MHz'),
+        {'id': 'nf', 'label': 'APLL0 x2NF (FBDIV)', 'kind': 'multiplier', 'x': 4, 'y': 0, 'min': 144 * MHZ, 'max': 500 * MHZ,
+         'tooltip': 'FVCO = FREF x 2 x NF must be 144~500 MHz',
+         'options': [{'id': str(n), 'label': f'x2x{n}', 'from': 'nr', 'mul': 2 * n,
+                      'set': {'CLK_APLL0CTL.FBDIV': hexv(n - 2)}} for n in range(12, 256)]},
+        factors('pll', 'APLL0 /NO (OUTDIV)', 5, 0, 'nf', 'CLK_APLL0CTL.OUTDIV', 14, [(1, 0), (2, 1), (4, 3)],
+                min=36 * MHZ, max=500 * MHZ),
+        mux('sclksrc', 'SCLK source', 6, 1, 'CLK_SCLKSEL.SCLKSEL',
+            [('hirc', 'HIRC', 'hirc', 0), ('hirc48', 'HIRC48M', 'hirc48', 2), ('hxt', 'HXT', 'hxt', 3), ('pll', 'APLL0', 'pll', 4)]),
+        span('sclk', 'SCLK / core clock (SCLKDIV)', 7, 1, 'sclksrc', 'CLK_SCLKDIV.SCLKDIV', 0, 1, 16, 'div', offset=-1,
+             max=220 * MHZ, consumer=True),
+    ]
+    item = graph(graph_id, title, source, devices, 'sclk',
+                 {'hxt': {'label': 'HXT crystal frequency', 'default': 24 * MHZ, 'min': 4 * MHZ, 'max': 24 * MHZ}}, nodes,
+                 constraints=[rule('f.nr >= 4e6 && f.nr <= 8e6', 'APLL0 FREF (FIN / NR) must be 4~8 MHz'),
+                              rule('f.nf >= 144e6 && f.nf <= 500e6', 'APLL0 FVCO must be 144~500 MHz'),
+                              rule('f.pll >= 36e6', 'APLL0 output must be at least 36 MHz')])
+    item['vendor'] = 'Nuvoton'
+    return item
+
+
+M55 = [
+    m55('m55m1', 'M55M1 / M5531 clock tree',
+        'M55M1BSP / M5531BSP (clk_reg.h, clk.c CLK_SetCoreClock / CLK_EnableAPLL); the core sets power level, '
+        'flash access cycle and HCLK2/PCLK dividers', ['^M55M1', '^M5531']),
+]
+
+GRAPHS = [M2354] + NUC1XX + MINI + NANO + M0NEW + M23A + M23B + M4 + M33 + M55
 
 
 # ---------------------------------------------------------------------------------------------

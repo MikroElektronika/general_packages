@@ -4,7 +4,7 @@
   "title": "M031/M032 clock tree",
   "vendor": "Nuvoton",
   "source": "M031BSP (M031Series.h, clk.c CLK_SetCoreClock / CLK_EnablePLL)",
-  "devices": ["^M03[012]"],
+  "devices": ["^M03[012](?!G)"],
   "fosc": "hclk",
   "inputs": {
     "hxt": {"label": "HXT crystal frequency", "default": 12000000, "min": 4000000, "max": 24000000},

@@ -3044,7 +3044,7 @@
       "vendor": "Nuvoton",
       "title": "M031/M032 clock tree",
       "devices": [
-        "^M03[012]"
+        "^M03[012](?!G)"
       ]
     },
     {
@@ -3265,6 +3265,16 @@
       "title": "M480 clock tree",
       "devices": [
         "^M48[1-7]"
+      ]
+    },
+    {
+      "id": "m55m1",
+      "file": "nuvoton/m55m1.json",
+      "vendor": "Nuvoton",
+      "title": "M55M1 / M5531 clock tree",
+      "devices": [
+        "^M55M1",
+        "^M5531"
       ]
     },
     {
