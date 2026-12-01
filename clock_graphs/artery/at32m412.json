@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "id": "at32m412",
+  "title": "AT32M412 clock tree",
+  "vendor": "ArteryTek",
+  "source": "AT32M412_416 firmware library (at32m412_416_crm.c, system_at32m412_416.c)",
+  "devices": ["^AT32M412"],
+  "fosc": "hclk",
+  "inputs": {
+    "hext": {"label": "HEXT crystal frequency", "default": 8000000, "min": 4000000, "max": 25000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hick",
+      "label": "HICK 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HICK 8 MHz", "mul": 8000000}
+      ],
+      "tooltip": "8 MHz internal RC (48 MHz / 6)"
+    },
+    {
+      "id": "hext",
+      "label": "HEXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hext",
+      "enable": {"field": "CRM_CTRL.HEXTEN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal 4-25 MHz on HEXT_IN / HEXT_OUT"
+    },
+    {
+      "id": "pllin",
+      "label": "PLL source (PLLRCS)",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "hick", "label": "HICK", "from": "hick", "set": {"CRM_PLLCFG.PLLRCS": "00000000"}},
+        {"id": "hext", "label": "HEXT", "from": "hext", "set": {"CRM_PLLCFG.PLLRCS": "00400000"}}
+      ]
+    },
+    {
+      "id": "ms",
+      "label": "PLL / MS (PLLMS)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "range": {"from": "pllin", "op": "div", "min": 1, "max": 15, "field": "CRM_PLLCFG.PLLMS", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 2000000,
+      "max": 16000000,
+      "tooltip": "PLL input / MS must be 2 to 16 MHz"
+    },
+    {
+      "id": "vco",
+      "label": "PLL VCO x NS (PLLNS)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 1,
+      "range": {"from": "ms", "op": "mul", "min": 31, "max": 500, "field": "CRM_PLLCFG.PLLNS", "lsb": 6, "scale": 1, "offset": 0},
+      "min": 500000000,
+      "max": 1000000000,
+      "tooltip": "VCO = input / MS x NS must be 500 to 1000 MHz"
+    },
+    {
+      "id": "pll",
+      "label": "PLL / FR (PLLFR)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "vco", "set": {"CRM_PLLCFG.PLLFR": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "vco", "set": {"CRM_PLLCFG.PLLFR": "00010000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "vco", "set": {"CRM_PLLCFG.PLLFR": "00020000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "vco", "set": {"CRM_PLLCFG.PLLFR": "00030000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "vco", "set": {"CRM_PLLCFG.PLLFR": "00040000"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "vco", "set": {"CRM_PLLCFG.PLLFR": "00050000"}, "div": 32}
+      ],
+      "max": 180000000
+    },
+    {
+      "id": "sclk",
+      "label": "SCLK (SCLKSEL)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "hick", "label": "HICK", "from": "hick", "set": {"CRM_CFG.SCLKSEL": "00000000"}},
+        {"id": "hext", "label": "HEXT", "from": "hext", "set": {"CRM_CFG.SCLKSEL": "00000001"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CRM_CFG.SCLKSEL": "00000002"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (AHBDIV)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000B0"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000D0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000E0"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000F0"}, "div": 512}
+      ],
+      "max": 180000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk1",
+      "label": "PCLK1 / APB1 (APB1DIV)",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00001000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00001400"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00001800"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00001C00"}, "div": 16}
+      ],
+      "consumer": true
+    },
+    {
+      "id": "pclk2",
+      "label": "PCLK2 / APB2 (APB2DIV)",
+      "kind": "divider",
+      "x": 7,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "00008000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "0000A000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "0000C000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "0000E000"}, "div": 16}
+      ],
+      "consumer": true
+    },
+    {
+      "id": "pclk3",
+      "label": "PCLK3 / APB3 (APB3DIV)",
+      "kind": "divider",
+      "x": 7,
+      "y": 3,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"CRM_MISC2.APB3DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"CRM_MISC2.APB3DIV": "00004000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"CRM_MISC2.APB3DIV": "00005000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"CRM_MISC2.APB3DIV": "00006000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"CRM_MISC2.APB3DIV": "00007000"}, "div": 16}
+      ],
+      "consumer": true
+    }
+  ]
+}

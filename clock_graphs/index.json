@@ -263,6 +263,259 @@
       ]
     },
     {
+      "id": "at32a403a",
+      "file": "artery/at32a403a.json",
+      "vendor": "ArteryTek",
+      "title": "AT32A403A clock tree",
+      "devices": [
+        "^AT32A403A"
+      ]
+    },
+    {
+      "id": "at32a423",
+      "file": "artery/at32a423.json",
+      "vendor": "ArteryTek",
+      "title": "AT32A423 clock tree",
+      "devices": [
+        "^AT32A423"
+      ]
+    },
+    {
+      "id": "at32f011",
+      "file": "artery/at32f011.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F011 clock tree",
+      "devices": [
+        "^AT32F011"
+      ]
+    },
+    {
+      "id": "at32f402",
+      "file": "artery/at32f402.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F402 clock tree",
+      "devices": [
+        "^AT32F402"
+      ]
+    },
+    {
+      "id": "at32f403",
+      "file": "artery/at32f403.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F403 clock tree",
+      "devices": [
+        "^AT32F403(?![AE])"
+      ]
+    },
+    {
+      "id": "at32f403a",
+      "file": "artery/at32f403a.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F403A clock tree",
+      "devices": [
+        "^AT32F403A"
+      ]
+    },
+    {
+      "id": "at32f403e",
+      "file": "artery/at32f403e.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F403E clock tree",
+      "devices": [
+        "^AT32F403E"
+      ]
+    },
+    {
+      "id": "at32f405",
+      "file": "artery/at32f405.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F405 clock tree",
+      "devices": [
+        "^AT32F405"
+      ]
+    },
+    {
+      "id": "at32f406",
+      "file": "artery/at32f406.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F406 clock tree",
+      "devices": [
+        "^AT32F406"
+      ]
+    },
+    {
+      "id": "at32f407",
+      "file": "artery/at32f407.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F407 clock tree",
+      "devices": [
+        "^AT32F407(?!E)"
+      ]
+    },
+    {
+      "id": "at32f407e",
+      "file": "artery/at32f407e.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F407E clock tree",
+      "devices": [
+        "^AT32F407E"
+      ]
+    },
+    {
+      "id": "at32f408",
+      "file": "artery/at32f408.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F408 clock tree",
+      "devices": [
+        "^AT32F408"
+      ]
+    },
+    {
+      "id": "at32f413",
+      "file": "artery/at32f413.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F413 clock tree",
+      "devices": [
+        "^AT32F413",
+        "^AT32FEBK"
+      ]
+    },
+    {
+      "id": "at32f415",
+      "file": "artery/at32f415.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F415 clock tree",
+      "devices": [
+        "^AT32F415"
+      ]
+    },
+    {
+      "id": "at32f421",
+      "file": "artery/at32f421.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F421 clock tree",
+      "devices": [
+        "^AT32F421"
+      ]
+    },
+    {
+      "id": "at32f422",
+      "file": "artery/at32f422.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F422 clock tree",
+      "devices": [
+        "^AT32F422"
+      ]
+    },
+    {
+      "id": "at32f423",
+      "file": "artery/at32f423.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F423 clock tree",
+      "devices": [
+        "^AT32F423"
+      ]
+    },
+    {
+      "id": "at32f425",
+      "file": "artery/at32f425.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F425 clock tree",
+      "devices": [
+        "^AT32F425"
+      ]
+    },
+    {
+      "id": "at32f426",
+      "file": "artery/at32f426.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F426 clock tree",
+      "devices": [
+        "^AT32F426"
+      ]
+    },
+    {
+      "id": "at32f435",
+      "file": "artery/at32f435.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F435 clock tree",
+      "devices": [
+        "^AT32F435"
+      ]
+    },
+    {
+      "id": "at32f437",
+      "file": "artery/at32f437.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F437 clock tree",
+      "devices": [
+        "^AT32F437"
+      ]
+    },
+    {
+      "id": "at32f45x",
+      "file": "artery/at32f45x.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F45x clock tree",
+      "devices": [
+        "^AT32F45[567]"
+      ]
+    },
+    {
+      "id": "at32f490",
+      "file": "artery/at32f490.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F490 clock tree",
+      "devices": [
+        "^AT32F49"
+      ]
+    },
+    {
+      "id": "at32f6221",
+      "file": "artery/at32f6221.json",
+      "vendor": "ArteryTek",
+      "title": "AT32F6221 clock tree",
+      "devices": [
+        "^AT32F6221"
+      ]
+    },
+    {
+      "id": "at32l021",
+      "file": "artery/at32l021.json",
+      "vendor": "ArteryTek",
+      "title": "AT32L021 clock tree",
+      "devices": [
+        "^AT32L021"
+      ]
+    },
+    {
+      "id": "at32m412",
+      "file": "artery/at32m412.json",
+      "vendor": "ArteryTek",
+      "title": "AT32M412 clock tree",
+      "devices": [
+        "^AT32M412"
+      ]
+    },
+    {
+      "id": "at32m416",
+      "file": "artery/at32m416.json",
+      "vendor": "ArteryTek",
+      "title": "AT32M416 clock tree",
+      "devices": [
+        "^AT32M416"
+      ]
+    },
+    {
+      "id": "at32wb415",
+      "file": "artery/at32wb415.json",
+      "vendor": "ArteryTek",
+      "title": "AT32WB415 clock tree",
+      "devices": [
+        "^AT32WB415"
+      ]
+    },
+    {
       "id": "avr_at90can128",
       "file": "avr/avr_at90can128.json",
       "vendor": "Microchip",
