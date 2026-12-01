@@ -32,10 +32,14 @@ jobs:
           python-version: "3.12"
 
       # Hand-written graphs come from scripts/clock_graphs/*_graphs.py: the committed JSON must match.
-      # (renesas_ra/ is converted from the FSP packs locally and is only validated.)
+      # (renesas_ra/ is converted from the FSP packs locally and is only validated; the same goes for
+      # the generators that read core_packages/DFP files, which aren't available here.)
       - name: Check generated graphs
         run: |
           for generator in scripts/clock_graphs/*_graphs.py; do
+            case "$(basename "$generator")" in
+              microchip_dspic_graphs.py|microchip_pic_usb_graphs.py) continue ;;
+            esac
             python "$generator"
           done
           test -z "$(git status --porcelain -- clock_graphs ':!clock_graphs/renesas_ra')" || {
