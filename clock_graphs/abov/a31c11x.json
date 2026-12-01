@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "a31c11x",
+  "title": "A31C11x clock tree",
+  "vendor": "ABOV",
+  "source": "ABOV A31xxxx_DFP 1.0.13 (hal_scu_v4x.h SCUCLK_SetMClk, A31C11x SVD)",
+  "devices": ["^A31C11"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 32 MHz", "mul": 32000000}
+      ],
+      "enable": {"field": "SCU_CSCR.HSIEN", "on": "00000008", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "LSI 32 kHz", "mul": 32000}
+      ],
+      "enable": {"field": "SCU_CSCR.LSIEN", "on": "00000020", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "mclk",
+      "label": "MCLK source",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"SCU_SCCR.MCLKSEL": "00000000"}},
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"SCU_SCCR.MCLKSEL": "00000002"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (HCLKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "01000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "02000000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "03000000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "04000000"}, "div": 16}
+      ],
+      "max": 32000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "PCLK (PCLKDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"SCU_SCCR.PCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"SCU_SCCR.PCLKDIV": "00010000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"SCU_SCCR.PCLKDIV": "00020000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"SCU_SCCR.PCLKDIV": "00030000"}, "div": 8}
+      ],
+      "consumer": true
+    }
+  ]
+}

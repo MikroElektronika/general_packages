@@ -2,6 +2,258 @@
   "schema": 1,
   "graphs": [
     {
+      "id": "a31c11x",
+      "file": "abov/a31c11x.json",
+      "vendor": "ABOV",
+      "title": "A31C11x clock tree",
+      "devices": [
+        "^A31C11"
+      ]
+    },
+    {
+      "id": "a31c12x",
+      "file": "abov/a31c12x.json",
+      "vendor": "ABOV",
+      "title": "A31C12x clock tree",
+      "devices": [
+        "^A31C12"
+      ]
+    },
+    {
+      "id": "a31c14x",
+      "file": "abov/a31c14x.json",
+      "vendor": "ABOV",
+      "title": "A31C14x clock tree",
+      "devices": [
+        "^A31C14"
+      ]
+    },
+    {
+      "id": "a31g11x",
+      "file": "abov/a31g11x.json",
+      "vendor": "ABOV",
+      "title": "A31G11x clock tree",
+      "devices": [
+        "^A31G11"
+      ]
+    },
+    {
+      "id": "a31g12x",
+      "file": "abov/a31g12x.json",
+      "vendor": "ABOV",
+      "title": "A31G12x clock tree",
+      "devices": [
+        "^A31G12"
+      ]
+    },
+    {
+      "id": "a31g21x",
+      "file": "abov/a31g21x.json",
+      "vendor": "ABOV",
+      "title": "A31G21x clock tree",
+      "devices": [
+        "^A31G21"
+      ]
+    },
+    {
+      "id": "a31g22x",
+      "file": "abov/a31g22x.json",
+      "vendor": "ABOV",
+      "title": "A31G22x clock tree",
+      "devices": [
+        "^A31G22"
+      ]
+    },
+    {
+      "id": "a31g31x",
+      "file": "abov/a31g31x.json",
+      "vendor": "ABOV",
+      "title": "A31G31x clock tree",
+      "devices": [
+        "^A31G31"
+      ]
+    },
+    {
+      "id": "a31g32x",
+      "file": "abov/a31g32x.json",
+      "vendor": "ABOV",
+      "title": "A31G32x clock tree",
+      "devices": [
+        "^A31G32"
+      ]
+    },
+    {
+      "id": "a31g33x",
+      "file": "abov/a31g33x.json",
+      "vendor": "ABOV",
+      "title": "A31G33x clock tree",
+      "devices": [
+        "^A31G33"
+      ]
+    },
+    {
+      "id": "a31g34x",
+      "file": "abov/a31g34x.json",
+      "vendor": "ABOV",
+      "title": "A31G34x clock tree",
+      "devices": [
+        "^A31G34"
+      ]
+    },
+    {
+      "id": "a31l12x",
+      "file": "abov/a31l12x.json",
+      "vendor": "ABOV",
+      "title": "A31L12x clock tree",
+      "devices": [
+        "^A31L12"
+      ]
+    },
+    {
+      "id": "a31l21x",
+      "file": "abov/a31l21x.json",
+      "vendor": "ABOV",
+      "title": "A31L21x clock tree",
+      "devices": [
+        "^A31L21"
+      ]
+    },
+    {
+      "id": "a31l22x",
+      "file": "abov/a31l22x.json",
+      "vendor": "ABOV",
+      "title": "A31L22x clock tree",
+      "devices": [
+        "^A31L22"
+      ]
+    },
+    {
+      "id": "a31r71x",
+      "file": "abov/a31r71x.json",
+      "vendor": "ABOV",
+      "title": "A31R71x clock tree",
+      "devices": [
+        "^A31R71"
+      ]
+    },
+    {
+      "id": "a31s13x",
+      "file": "abov/a31s13x.json",
+      "vendor": "ABOV",
+      "title": "A31S13x clock tree",
+      "devices": [
+        "^A31S13"
+      ]
+    },
+    {
+      "id": "a31t21x",
+      "file": "abov/a31t21x.json",
+      "vendor": "ABOV",
+      "title": "A31T21x clock tree",
+      "devices": [
+        "^A31T21"
+      ]
+    },
+    {
+      "id": "a33g52x",
+      "file": "abov/a33g52x.json",
+      "vendor": "ABOV",
+      "title": "A33G52x clock tree",
+      "devices": [
+        "^A33G52"
+      ]
+    },
+    {
+      "id": "a33g53x",
+      "file": "abov/a33g53x.json",
+      "vendor": "ABOV",
+      "title": "A33G53x clock tree",
+      "devices": [
+        "^A33G53"
+      ]
+    },
+    {
+      "id": "a33m11x",
+      "file": "abov/a33m11x.json",
+      "vendor": "ABOV",
+      "title": "A33M11x clock tree",
+      "devices": [
+        "^A33M11"
+      ]
+    },
+    {
+      "id": "a34g43x",
+      "file": "abov/a34g43x.json",
+      "vendor": "ABOV",
+      "title": "A34G43x clock tree",
+      "devices": [
+        "^A34G43"
+      ]
+    },
+    {
+      "id": "a34l71x",
+      "file": "abov/a34l71x.json",
+      "vendor": "ABOV",
+      "title": "A34L71x clock tree",
+      "devices": [
+        "^A34L71"
+      ]
+    },
+    {
+      "id": "a34m41x",
+      "file": "abov/a34m41x.json",
+      "vendor": "ABOV",
+      "title": "A34M41x clock tree",
+      "devices": [
+        "^A34M41"
+      ]
+    },
+    {
+      "id": "a34m42x",
+      "file": "abov/a34m42x.json",
+      "vendor": "ABOV",
+      "title": "A34M42x clock tree",
+      "devices": [
+        "^A34M42"
+      ]
+    },
+    {
+      "id": "a34m456",
+      "file": "abov/a34m456.json",
+      "vendor": "ABOV",
+      "title": "A34M456 clock tree",
+      "devices": [
+        "^A34M456"
+      ]
+    },
+    {
+      "id": "ac30m1x64",
+      "file": "abov/ac30m1x64.json",
+      "vendor": "ABOV",
+      "title": "AC30M1x64 clock tree",
+      "devices": [
+        "^AC30M1"
+      ]
+    },
+    {
+      "id": "ac33mx064",
+      "file": "abov/ac33mx064.json",
+      "vendor": "ABOV",
+      "title": "AC33Mx064 clock tree",
+      "devices": [
+        "^AC33M[34]064"
+      ]
+    },
+    {
+      "id": "ac33mx128",
+      "file": "abov/ac33mx128.json",
+      "vendor": "ABOV",
+      "title": "AC33Mx128 clock tree",
+      "devices": [
+        "^AC33M[68]128"
+      ]
+    },
+    {
       "id": "max32690",
       "file": "adi/max32690.json",
       "vendor": "Analog Devices",

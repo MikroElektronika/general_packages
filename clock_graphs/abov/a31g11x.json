@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "id": "a31g11x",
+  "title": "A31G11x clock tree",
+  "vendor": "ABOV",
+  "source": "ABOV A31xxxx_DFP 1.0.13 (hal_scu_f1x.h SCUCLK_SetMClk, A31G11x SVD)",
+  "devices": ["^A31G11"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE crystal frequency", "default": 8000000, "min": 4000000, "max": 16000000},
+    "lse": {"label": "LSE crystal frequency", "default": 32768, "min": 32768, "max": 32768}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 40 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 40 MHz", "mul": 40000000}
+      ],
+      "enable": {"field": "SCUCG_CLKSRCR.HIRCEN", "on": "00000004", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "hse",
+      "label": "HSE crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "hse",
+      "enable": {"field": "SCUCG_CLKSRCR.XMOSCEN", "on": "00000002", "off": "00000000", "auto": "both"},
+      "tooltip": "External main crystal on XIN/XOUT"
+    },
+    {
+      "id": "lse",
+      "label": "LSE 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "lse",
+      "enable": {"field": "SCUCG_CLKSRCR.XSOSCEN", "on": "00000001", "off": "00000000", "auto": "both"},
+      "tooltip": "External 32.768 kHz crystal on SXIN/SXOUT"
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 40 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "LSI 40 kHz", "mul": 40000}
+      ],
+      "enable": {"field": "SCUCG_CLKSRCR.WDTRCEN", "on": "00000008", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hsidiv",
+      "label": "HSI divider (HSISEL)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hsi", "set": {"SCUCG_CLKSRCR.HIRCSEL": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hsi", "set": {"SCUCG_CLKSRCR.HIRCSEL": "00001000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hsi", "set": {"SCUCG_CLKSRCR.HIRCSEL": "00002000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hsi", "set": {"SCUCG_CLKSRCR.HIRCSEL": "00003000"}, "div": 8}
+      ]
+    },
+    {
+      "id": "mclk",
+      "label": "MCLK source",
+      "kind": "mux",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "hsi", "label": "HSI", "from": "hsidiv", "set": {"SCUCG_SCCR.MCLKSEL": "00000000"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"SCUCG_SCCR.MCLKSEL": "00000001"}},
+        {"id": "lse", "label": "LSE", "from": "lse", "set": {"SCUCG_SCCR.MCLKSEL": "00000002"}},
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"SCUCG_SCCR.MCLKSEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (HDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "mclk", "set": {"SCUCG_SCDIVR1.HDIV": "00000004"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "mclk", "set": {"SCUCG_SCDIVR1.HDIV": "00000003"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "mclk", "set": {"SCUCG_SCDIVR1.HDIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "mclk", "set": {"SCUCG_SCDIVR1.HDIV": "00000001"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "mclk", "set": {"SCUCG_SCDIVR1.HDIV": "00000000"}, "div": 16}
+      ],
+      "max": 40000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "PCLK (PDIV)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"SCUCG_SCDIVR2.PDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"SCUCG_SCDIVR2.PDIV": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"SCUCG_SCDIVR2.PDIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"SCUCG_SCDIVR2.PDIV": "00000003"}, "div": 8}
+      ],
+      "consumer": true
+    }
+  ]
+}

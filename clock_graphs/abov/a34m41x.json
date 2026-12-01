@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "id": "a34m41x",
+  "title": "A34M41x clock tree",
+  "vendor": "ABOV",
+  "source": "ABOV A33xxxx/A34xxxx_DFP 1.0.13 (hal_scu_v2x.h, A34M41x SVD), PLL settings from the ABOV series pack examples",
+  "devices": ["^A34M41"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE crystal frequency", "default": 8000000, "min": 4000000, "max": 16000000},
+    "lse": {"label": "LSE crystal frequency", "default": 32768, "min": 32768, "max": 32768}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 32 MHz", "mul": 32000000}
+      ],
+      "enable": {"field": "SCU_CSCR.HSIEN", "on": "00000008", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "hse",
+      "label": "HSE crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "hse",
+      "enable": {"field": "SCU_CSCR.HSEEN", "on": "00000002", "off": "00000000", "auto": "both"},
+      "tooltip": "External main crystal on XIN/XOUT"
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 500 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "LSI 500 kHz", "mul": 500000}
+      ],
+      "enable": {"field": "SCU_CSCR.LSIEN", "on": "00000020", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lse",
+      "label": "LSE 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "input": "lse",
+      "enable": {"field": "SCU_CSCR.LSEEN", "on": "00000080", "off": "00000000", "auto": "both"},
+      "tooltip": "External 32.768 kHz crystal on SXIN/SXOUT"
+    },
+    {
+      "id": "pllin",
+      "label": "PLL input (PLLCLKSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"SCU_SCCR.PLLCLKSEL": "00000000"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"SCU_SCCR.PLLCLKSEL": "00001000"}}
+      ]
+    },
+    {
+      "id": "fin",
+      "label": "PLL input / n (PLLPREDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pllin", "set": {"SCU_SCCR.PLLPREDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "pllin", "set": {"SCU_SCCR.PLLPREDIV": "00000100"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "pllin", "set": {"SCU_SCCR.PLLPREDIV": "00000200"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "pllin", "set": {"SCU_SCCR.PLLPREDIV": "00000300"}, "div": 8}
+      ]
+    },
+    {
+      "id": "r",
+      "label": "PLL / R (PREDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "range": {"from": "fin", "op": "div", "min": 1, "max": 8, "field": "SCU_PLLCON.PREDIV", "lsb": 16, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "vco",
+      "label": "PLL VCO x N1 (POSTDIV1)",
+      "kind": "multiplier",
+      "x": 4,
+      "y": 0,
+      "range": {"from": "r", "op": "mul", "min": 1, "max": 256, "field": "SCU_PLLCON.POSTDIV1", "lsb": 8, "scale": 1, "offset": -1},
+      "max": 280000000,
+      "tooltip": "VCO = FIN / R x N1"
+    },
+    {
+      "id": "dbl",
+      "label": "PLL x D (PLLMODE)",
+      "kind": "multiplier",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "x1", "from": "vco", "set": {"SCU_PLLCON.PLLMODE": "00000000"}, "mul": 1},
+        {"id": "2", "label": "x2", "from": "vco", "set": {"SCU_PLLCON.PLLMODE": "00100000"}, "mul": 2}
+      ]
+    },
+    {
+      "id": "n2",
+      "label": "PLL / N2 (POSTDIV2)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "range": {"from": "dbl", "op": "div", "min": 1, "max": 16, "field": "SCU_PLLCON.POSTDIV2", "lsb": 4, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "pll",
+      "label": "PLL / P (OUTDIV)",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "range": {"from": "n2", "op": "div", "min": 1, "max": 16, "field": "SCU_PLLCON.OUTDIV", "lsb": 0, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "mclk",
+      "label": "MCLK source",
+      "kind": "mux",
+      "x": 8,
+      "y": 1,
+      "options": [
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"SCU_SCCR.MCLKSEL": "00000000"}},
+        {"id": "lse", "label": "LSE", "from": "lse", "set": {"SCU_SCCR.MCLKSEL": "00000001"}},
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"SCU_SCCR.MCLKSEL": "00000002"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"SCU_SCCR.MCLKSEL": "00000006"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"SCU_SCCR.MCLKSEL": "00000007"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (HCLKDIV)",
+      "kind": "divider",
+      "x": 9,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "01000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "02000000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "03000000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "mclk", "set": {"SCU_SCCR.HCLKDIV": "04000000"}, "div": 16}
+      ],
+      "max": 120000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "PCLK (PCLKDIV)",
+      "kind": "divider",
+      "x": 10,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"SCU_SCCR.PCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"SCU_SCCR.PCLKDIV": "00010000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"SCU_SCCR.PCLKDIV": "00020000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"SCU_SCCR.PCLKDIV": "00030000"}, "div": 8}
+      ],
+      "consumer": true
+    }
+  ]
+}

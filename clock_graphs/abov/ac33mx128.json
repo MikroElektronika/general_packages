@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "ac33mx128",
+  "title": "AC33Mx128 clock tree",
+  "vendor": "ABOV",
+  "source": "ABOV AC33Mx128 series pack (hal_scu.c PLL_ClockConfig, SVD)",
+  "devices": ["^AC33M[68]128"],
+  "fosc": "mclk",
+  "inputs": {
+    "hse": {"label": "HSE crystal frequency", "default": 8000000, "min": 4000000, "max": 16000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 20 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 20 MHz", "mul": 20000000}
+      ],
+      "enable": {"field": "SCU_CSCR.HSIEN", "on": "00000008", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "hse",
+      "label": "HSE crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "hse",
+      "enable": {"field": "SCU_CSCR.HSEEN", "on": "00000002", "off": "00000000", "auto": "both"},
+      "tooltip": "External main crystal on XIN/XOUT"
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 1 MHz (ring oscillator)",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "LSI 1 MHz (ring oscillator)", "mul": 1000000}
+      ],
+      "enable": {"field": "SCU_CSCR.LSIEN", "on": "00000020", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "fin",
+      "label": "FIN (FINSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"SCU_SCCR.FINSEL": "00000000"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"SCU_SCCR.FINSEL": "00000004"}}
+      ]
+    },
+    {
+      "id": "pre",
+      "label": "PLL input / n (PREDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "fin", "set": {"SCU_PLLCON.PREDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "fin", "set": {"SCU_PLLCON.PREDIV": "00000100"}, "div": 2}
+      ]
+    },
+    {
+      "id": "m",
+      "label": "PLL x M (FBCTRL)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "6", "label": "x6", "from": "pre", "mul": 6, "set": {"SCU_PLLCON.FBCTRL": "00000000"}},
+        {"id": "8", "label": "x8", "from": "pre", "mul": 8, "set": {"SCU_PLLCON.FBCTRL": "00000010"}},
+        {"id": "10", "label": "x10", "from": "pre", "mul": 10, "set": {"SCU_PLLCON.FBCTRL": "00000020"}},
+        {"id": "12", "label": "x12", "from": "pre", "mul": 12, "set": {"SCU_PLLCON.FBCTRL": "00000030"}},
+        {"id": "16", "label": "x16", "from": "pre", "mul": 16, "set": {"SCU_PLLCON.FBCTRL": "00000040"}},
+        {"id": "18", "label": "x18", "from": "pre", "mul": 18, "set": {"SCU_PLLCON.FBCTRL": "00000050"}},
+        {"id": "20", "label": "x20", "from": "pre", "mul": 20, "set": {"SCU_PLLCON.FBCTRL": "00000060"}},
+        {"id": "26", "label": "x26", "from": "pre", "mul": 26, "set": {"SCU_PLLCON.FBCTRL": "00000070"}},
+        {"id": "32", "label": "x32", "from": "pre", "mul": 32, "set": {"SCU_PLLCON.FBCTRL": "00000080"}},
+        {"id": "36", "label": "x36", "from": "pre", "mul": 36, "set": {"SCU_PLLCON.FBCTRL": "00000090"}},
+        {"id": "40", "label": "x40", "from": "pre", "mul": 40, "set": {"SCU_PLLCON.FBCTRL": "000000A0"}},
+        {"id": "64", "label": "x64", "from": "pre", "mul": 64, "set": {"SCU_PLLCON.FBCTRL": "000000B0"}}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "PLL / N (POSTDIV)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "m", "div": 1, "set": {"SCU_PLLCON.POSTDIV": "00000000"}},
+        {"id": "2", "label": "/2", "from": "m", "div": 2, "set": {"SCU_PLLCON.POSTDIV": "00000001"}},
+        {"id": "3", "label": "/3", "from": "m", "div": 3, "set": {"SCU_PLLCON.POSTDIV": "00000002"}},
+        {"id": "4", "label": "/4", "from": "m", "div": 4, "set": {"SCU_PLLCON.POSTDIV": "00000003"}}
+      ]
+    },
+    {
+      "id": "mclk",
+      "label": "MCLK / core clock (MCLKSEL)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"SCU_SCCR.MCLKSEL": "00000000"}},
+        {"id": "fin", "label": "FIN", "from": "fin", "set": {"SCU_SCCR.MCLKSEL": "00000002"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"SCU_SCCR.MCLKSEL": "00000003"}}
+      ],
+      "max": 72000000,
+      "consumer": true
+    }
+  ]
+}
