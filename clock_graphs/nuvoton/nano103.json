@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "id": "nano103",
+  "title": "Nano103 clock tree",
+  "vendor": "Nuvoton",
+  "source": "Nano103BSP (Nano103.h, clk.c)",
+  "devices": ["^NANO103"],
+  "fosc": "hclk",
+  "inputs": {
+    "hxt": {"label": "HXT crystal frequency", "default": 12000000, "min": 4000000, "max": 24000000},
+    "lxt": {"label": "LXT crystal frequency", "default": 32768, "min": 32768, "max": 32768}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hxt",
+      "label": "HXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "hxt",
+      "enable": {"field": "CLK_PWRCTL.HXTEN", "on": "00000001", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lxt",
+      "label": "LXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "lxt",
+      "enable": {"field": "CLK_PWRCTL.LXTEN", "on": "00000002", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hirc",
+      "label": "HIRC0 12 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "HIRC0 12 MHz", "mul": 12000000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.HIRC0EN", "on": "00000004", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "lirc",
+      "label": "LIRC 10 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "LIRC 10 kHz", "mul": 10000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.LIRCEN", "on": "00000008", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hirc1",
+      "label": "HIRC1 36 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "HIRC1 36 MHz", "mul": 36000000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.HIRC1EN", "on": "01000000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "mirc",
+      "label": "MIRC 4 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 5,
+      "options": [
+        {"id": "on", "label": "MIRC 4 MHz", "mul": 4000000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.MIRCEN", "on": "02000000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL source",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_PLLCTL.PLLSRC": "00000000"}},
+        {"id": "hirc", "label": "HIRC0", "from": "hirc", "set": {"CLK_PLLCTL.PLLSRC": "00020000"}},
+        {"id": "mirc", "label": "MIRC", "from": "mirc", "set": {"CLK_PLLCTL.PLLSRC": "00040000"}}
+      ]
+    },
+    {
+      "id": "pln",
+      "label": "PLL /N (INDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "pllsrc", "op": "div", "min": 1, "max": 64, "field": "CLK_PLLCTL.INDIV", "lsb": 8, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "pll",
+      "label": "PLL xM (PLLMLP)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 0,
+      "range": {"from": "pln", "op": "mul", "min": 1, "max": 63, "field": "CLK_PLLCTL.PLLMLP", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 16000000,
+      "max": 36000000
+    },
+    {
+      "id": "hclksrc",
+      "label": "HCLK source",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_CLKSEL0.HCLKSEL": "00000000"}},
+        {"id": "lxt", "label": "LXT", "from": "lxt", "set": {"CLK_CLKSEL0.HCLKSEL": "00000001"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CLK_CLKSEL0.HCLKSEL": "00000002"}},
+        {"id": "lirc", "label": "LIRC", "from": "lirc", "set": {"CLK_CLKSEL0.HCLKSEL": "00000003"}},
+        {"id": "hirc", "label": "HIRC0", "from": "hirc", "set": {"CLK_CLKSEL0.HCLKSEL": "00000004"}},
+        {"id": "mirc", "label": "MIRC", "from": "mirc", "set": {"CLK_CLKSEL0.HCLKSEL": "00000005"}},
+        {"id": "hirc1", "label": "HIRC1", "from": "hirc1", "set": {"CLK_CLKSEL0.HCLKSEL": "0000000C"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "range": {"from": "hclksrc", "op": "div", "min": 1, "max": 16, "field": "CLK_CLKDIV0.HCLKDIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 36000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "f.pll >= 16e6 && f.pll <= 36e6", "message": "PLL output must be 16~36 MHz"}
+  ]
+}

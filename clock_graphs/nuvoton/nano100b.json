@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "nano100b",
+  "title": "Nano100/110/120/130 (BN) clock tree",
+  "vendor": "Nuvoton",
+  "source": "Nano100B_BSP (Nano100Series.h, clk.c)",
+  "devices": ["^NANO1[0-3]0[A-Z]+[0-9]BN$"],
+  "fosc": "hclk",
+  "inputs": {
+    "hxt": {"label": "HXT crystal frequency", "default": 12000000, "min": 4000000, "max": 24000000},
+    "lxt": {"label": "LXT crystal frequency", "default": 32768, "min": 32768, "max": 32768}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hxt",
+      "label": "HXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "hxt",
+      "enable": {"field": "CLK_PWRCTL.HXT_EN", "on": "00000001", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lxt",
+      "label": "LXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "lxt",
+      "enable": {"field": "CLK_PWRCTL.LXT_EN", "on": "00000002", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hirc",
+      "label": "HIRC 12 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "HIRC 12 MHz", "mul": 12000000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.HIRC_EN", "on": "00000004", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "lirc",
+      "label": "LIRC 10 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "LIRC 10 kHz", "mul": 10000}
+      ],
+      "enable": {"field": "CLK_PWRCTL.LIRC_EN", "on": "00000008", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL source",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_PLLCTL.PLL_SRC": "00000000"}},
+        {"id": "hirc", "label": "HIRC", "from": "hirc", "set": {"CLK_PLLCTL.PLL_SRC": "00020000"}}
+      ]
+    },
+    {
+      "id": "nr",
+      "label": "PLL /NR (IN_DV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "2", "label": "/2", "from": "pllsrc", "set": {"CLK_PLLCTL.IN_DV": "00000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "pllsrc", "set": {"CLK_PLLCTL.IN_DV": "00000100"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "pllsrc", "set": {"CLK_PLLCTL.IN_DV": "00000200"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "pllsrc", "set": {"CLK_PLLCTL.IN_DV": "00000300"}, "div": 16}
+      ]
+    },
+    {
+      "id": "nf",
+      "label": "PLL xNF (FB_DV)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 0,
+      "range": {"from": "nr", "op": "mul", "min": 32, "max": 95, "field": "CLK_PLLCTL.FB_DV", "lsb": 0, "scale": 1, "offset": -32}
+    },
+    {
+      "id": "pll",
+      "label": "PLL /NO (OUT_DV)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "nf", "set": {"CLK_PLLCTL.OUT_DV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "nf", "set": {"CLK_PLLCTL.OUT_DV": "00001000"}, "div": 2}
+      ],
+      "min": 48000000,
+      "max": 120000000
+    },
+    {
+      "id": "hclksrc",
+      "label": "HCLK source",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_CLKSEL0.HCLK_S": "00000000"}},
+        {"id": "lxt", "label": "LXT", "from": "lxt", "set": {"CLK_CLKSEL0.HCLK_S": "00000001"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CLK_CLKSEL0.HCLK_S": "00000002"}},
+        {"id": "lirc", "label": "LIRC", "from": "lirc", "set": {"CLK_CLKSEL0.HCLK_S": "00000003"}},
+        {"id": "hirc", "label": "HIRC", "from": "hirc", "set": {"CLK_CLKSEL0.HCLK_S": "00000007"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "range": {"from": "hclksrc", "op": "div", "min": 1, "max": 16, "field": "CLK_CLKDIV0.HCLK_N", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 42000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "f.pll >= 48e6 && f.pll <= 120e6", "message": "PLL output must be 48~120 MHz"}
+  ]
+}

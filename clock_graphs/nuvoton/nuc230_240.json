@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "id": "nuc230_240",
+  "title": "NUC230/240 clock tree",
+  "vendor": "Nuvoton",
+  "source": "NUC230_240BSP (NUC230_240.h, clk.c); above 50 MHz the core sets FMC FATCON.FOMSEL0/1 itself",
+  "devices": ["^NUC2[34]0[A-Z]"],
+  "fosc": "hclk",
+  "inputs": {
+    "hxt": {"label": "HXT crystal frequency", "default": 12000000, "min": 4000000, "max": 24000000},
+    "lxt": {"label": "LXT crystal frequency", "default": 32768, "min": 32768, "max": 32768}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hxt",
+      "label": "HXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "hxt",
+      "enable": {"field": "CLK_PWRCON.XTL12M_EN", "on": "00000001", "off": "00000000", "auto": "both"},
+      "tooltip": "External 4~24 MHz crystal on XT1_IN/XT1_OUT"
+    },
+    {
+      "id": "lxt",
+      "label": "LXT 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "lxt",
+      "enable": {"field": "CLK_PWRCON.XTL32K_EN", "on": "00000002", "off": "00000000", "auto": "both"},
+      "tooltip": "External 32.768 kHz crystal on X32I/X32O"
+    },
+    {
+      "id": "hirc",
+      "label": "HIRC 22.1184 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "HIRC 22.1184 MHz", "mul": 22118400}
+      ],
+      "enable": {"field": "CLK_PWRCON.OSC22M_EN", "on": "00000004", "off": "00000000", "auto": "on"}
+    },
+    {
+      "id": "lirc",
+      "label": "LIRC 10 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "LIRC 10 kHz", "mul": 10000}
+      ],
+      "enable": {"field": "CLK_PWRCON.OSC10K_EN", "on": "00000008", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL source",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_PLLCON.PLL_SRC": "00000000"}},
+        {"id": "hirc", "label": "HIRC", "from": "hirc", "set": {"CLK_PLLCON.PLL_SRC": "00080000"}}
+      ]
+    },
+    {
+      "id": "nr",
+      "label": "PLL /NR (IN_DV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "pllsrc", "op": "div", "min": 2, "max": 33, "field": "CLK_PLLCON.IN_DV", "lsb": 9, "scale": 1, "offset": -2},
+      "min": 1600001,
+      "max": 14999999,
+      "tooltip": "FIN / NR must be 1.6~15 MHz"
+    },
+    {
+      "id": "nf",
+      "label": "PLL xNF (FB_DV)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 0,
+      "range": {"from": "nr", "op": "mul", "min": 2, "max": 513, "field": "CLK_PLLCON.FB_DV", "lsb": 0, "scale": 1, "offset": -2},
+      "min": 100000000,
+      "max": 200000000,
+      "tooltip": "FCO = FIN x NF / NR must be 100~200 MHz"
+    },
+    {
+      "id": "pll",
+      "label": "PLL /NO (OUT_DV)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "nf", "set": {"CLK_PLLCON.OUT_DV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "nf", "set": {"CLK_PLLCON.OUT_DV": "00004000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "nf", "set": {"CLK_PLLCON.OUT_DV": "0000C000"}, "div": 4}
+      ]
+    },
+    {
+      "id": "hclksrc",
+      "label": "HCLK source",
+      "kind": "mux",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_CLKSEL0.HCLK_S": "00000000"}},
+        {"id": "lxt", "label": "LXT", "from": "lxt", "set": {"CLK_CLKSEL0.HCLK_S": "00000001"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CLK_CLKSEL0.HCLK_S": "00000002"}},
+        {"id": "lirc", "label": "LIRC", "from": "lirc", "set": {"CLK_CLKSEL0.HCLK_S": "00000003"}},
+        {"id": "hirc", "label": "HIRC", "from": "hirc", "set": {"CLK_CLKSEL0.HCLK_S": "00000007"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK (HCLK_N)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "range": {"from": "hclksrc", "op": "div", "min": 1, "max": 16, "field": "CLK_CLKDIV.HCLK_N", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 72000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "f.nr > 1.6e6 && f.nr < 15e6", "message": "PLL reference FIN / NR must be 1.6~15 MHz"},
+    {"expr": "f.nf >= 100e6 && f.nf <= 200e6", "message": "PLL FCO must be 100~200 MHz"}
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "nuc505",
+  "title": "NUC505 clock tree",
+  "vendor": "Nuvoton",
+  "source": "NUC505BSP (NUC505Series.h, clk.c CLK_SetCoreClock / PLL_calculate)",
+  "devices": ["^NUC505"],
+  "fosc": "hclk",
+  "inputs": {
+    "hxt": {"label": "HXT crystal frequency", "default": 12000000, "min": 12000000, "max": 12000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hxt",
+      "label": "HXT 12 MHz crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "hxt",
+      "tooltip": "The NUC505 always runs from its 12 MHz crystal"
+    },
+    {
+      "id": "pm",
+      "label": "PLL /M (INDIV)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "range": {"from": "hxt", "op": "div", "min": 1, "max": 64, "field": "CLK_PLLCTL.INDIV", "lsb": 7, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "pn",
+      "label": "PLL xN (FBDIV)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "pm", "op": "mul", "min": 1, "max": 128, "field": "CLK_PLLCTL.FBDIV", "lsb": 0, "scale": 1, "offset": -1},
+      "min": 300000000,
+      "max": 1000000000
+    },
+    {
+      "id": "pll",
+      "label": "PLL /P (OUTDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "range": {"from": "pn", "op": "div", "min": 1, "max": 8, "field": "CLK_PLLCTL.OUTDIV", "lsb": 13, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "hclksrc",
+      "label": "HCLK source",
+      "kind": "mux",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"CLK_CLKDIV0.HCLKSEL": "00000000"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CLK_CLKDIV0.HCLKSEL": "00000080"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK (HCLKDIV)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "range": {"from": "hclksrc", "op": "div", "min": 1, "max": 16, "field": "CLK_CLKDIV0.HCLKDIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 100000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "f.pn >= 300e6 && f.pn <= 1000e6", "message": "PLL FVCO must be 300~1000 MHz"}
+  ]
+}

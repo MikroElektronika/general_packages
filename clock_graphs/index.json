@@ -3011,12 +3011,514 @@
       ]
     },
     {
+      "id": "cm2003",
+      "file": "nuvoton/cm2003.json",
+      "vendor": "Nuvoton",
+      "title": "CM2003 clock tree",
+      "devices": [
+        "^CM2003"
+      ]
+    },
+    {
+      "id": "cm3031",
+      "file": "nuvoton/cm3031.json",
+      "vendor": "Nuvoton",
+      "title": "CM3031 (CM3033/CM3034) clock tree",
+      "devices": [
+        "^CM303[34]"
+      ]
+    },
+    {
+      "id": "m030g",
+      "file": "nuvoton/m030g.json",
+      "vendor": "Nuvoton",
+      "title": "M030G/M029G clock tree",
+      "devices": [
+        "^M030G",
+        "^M029G"
+      ]
+    },
+    {
+      "id": "m031",
+      "file": "nuvoton/m031.json",
+      "vendor": "Nuvoton",
+      "title": "M031/M032 clock tree",
+      "devices": [
+        "^M03[012](?!G)"
+      ]
+    },
+    {
+      "id": "m031g",
+      "file": "nuvoton/m031g.json",
+      "vendor": "Nuvoton",
+      "title": "M031G clock tree",
+      "devices": [
+        "^M031G"
+      ]
+    },
+    {
+      "id": "m051",
+      "file": "nuvoton/m051.json",
+      "vendor": "Nuvoton",
+      "title": "M051/M058S clock tree",
+      "devices": [
+        "^M05(1[56]|[248])[A-Z]"
+      ]
+    },
+    {
+      "id": "m0518",
+      "file": "nuvoton/m0518.json",
+      "vendor": "Nuvoton",
+      "title": "M0518 clock tree",
+      "devices": [
+        "^M0518"
+      ]
+    },
+    {
+      "id": "m0519",
+      "file": "nuvoton/m0519.json",
+      "vendor": "Nuvoton",
+      "title": "M0519 clock tree",
+      "devices": [
+        "^M0519"
+      ]
+    },
+    {
+      "id": "m071m",
+      "file": "nuvoton/m071m.json",
+      "vendor": "Nuvoton",
+      "title": "M071M clock tree",
+      "devices": [
+        "^M071M"
+      ]
+    },
+    {
+      "id": "m071rs",
+      "file": "nuvoton/m071rs.json",
+      "vendor": "Nuvoton",
+      "title": "M071R/M071S clock tree",
+      "devices": [
+        "^M071[RS]"
+      ]
+    },
+    {
+      "id": "m091",
+      "file": "nuvoton/m091.json",
+      "vendor": "Nuvoton",
+      "title": "M091 clock tree",
+      "devices": [
+        "^M091"
+      ]
+    },
+    {
+      "id": "m0a21",
+      "file": "nuvoton/m0a21.json",
+      "vendor": "Nuvoton",
+      "title": "M0A21/M0A23 clock tree",
+      "devices": [
+        "^M0A2"
+      ]
+    },
+    {
+      "id": "m2003",
+      "file": "nuvoton/m2003.json",
+      "vendor": "Nuvoton",
+      "title": "M2003 (xC/xD/xE/xG) clock tree",
+      "devices": [
+        "^M2003[A-Z]1?[CDEG]"
+      ]
+    },
+    {
+      "id": "m2003j",
+      "file": "nuvoton/m2003j.json",
+      "vendor": "Nuvoton",
+      "title": "M2003xI/M2003xJ clock tree",
+      "devices": [
+        "^M2003[A-Z]1?[IJ]7"
+      ]
+    },
+    {
+      "id": "m2351",
+      "file": "nuvoton/m2351.json",
+      "vendor": "Nuvoton",
+      "title": "M2351 clock tree",
+      "devices": [
+        "^M2351"
+      ]
+    },
+    {
       "id": "m2354",
       "file": "nuvoton/m2354.json",
       "vendor": "Nuvoton",
       "title": "M2354 clock tree",
       "devices": [
         "^M2354"
+      ]
+    },
+    {
+      "id": "m251",
+      "file": "nuvoton/m251.json",
+      "vendor": "Nuvoton",
+      "title": "M251/M252/M253/M254/M256/M258, CM2052/CM2053 clock tree",
+      "devices": [
+        "^M25[1-8]",
+        "^CM205"
+      ]
+    },
+    {
+      "id": "m261",
+      "file": "nuvoton/m261.json",
+      "vendor": "Nuvoton",
+      "title": "M261/M262/M263 clock tree",
+      "devices": [
+        "^M26[123]"
+      ]
+    },
+    {
+      "id": "m2a23",
+      "file": "nuvoton/m2a23.json",
+      "vendor": "Nuvoton",
+      "title": "M2A23 clock tree",
+      "devices": [
+        "^M2A23"
+      ]
+    },
+    {
+      "id": "m2l31",
+      "file": "nuvoton/m2l31.json",
+      "vendor": "Nuvoton",
+      "title": "M2L31 clock tree",
+      "devices": [
+        "^M2L31"
+      ]
+    },
+    {
+      "id": "m2u5",
+      "file": "nuvoton/m2u5.json",
+      "vendor": "Nuvoton",
+      "title": "M2U51/M2U54, CM2U51/CM2U54 clock tree",
+      "devices": [
+        "^C?M2U5"
+      ]
+    },
+    {
+      "id": "m3331",
+      "file": "nuvoton/m3331.json",
+      "vendor": "Nuvoton",
+      "title": "M3331 (M3333/M3334) clock tree",
+      "devices": [
+        "^M333[34]"
+      ]
+    },
+    {
+      "id": "m3351",
+      "file": "nuvoton/m3351.json",
+      "vendor": "Nuvoton",
+      "title": "M3351 clock tree",
+      "devices": [
+        "^M3351"
+      ]
+    },
+    {
+      "id": "m433",
+      "file": "nuvoton/m433.json",
+      "vendor": "Nuvoton",
+      "title": "M433 clock tree",
+      "devices": [
+        "^M433"
+      ]
+    },
+    {
+      "id": "m451",
+      "file": "nuvoton/m451.json",
+      "vendor": "Nuvoton",
+      "title": "M451/M452/M453/M4TK, M4521, M471M/R1/S clock tree",
+      "devices": [
+        "^M45[123]",
+        "^M4TK",
+        "^M4LED",
+        "^M471(M|R1|S)"
+      ]
+    },
+    {
+      "id": "m460",
+      "file": "nuvoton/m460.json",
+      "vendor": "Nuvoton",
+      "title": "M460 clock tree",
+      "devices": [
+        "^M46[0-7]"
+      ]
+    },
+    {
+      "id": "m471",
+      "file": "nuvoton/m471.json",
+      "vendor": "Nuvoton",
+      "title": "M471 clock tree",
+      "devices": [
+        "^M471[CKV]"
+      ]
+    },
+    {
+      "id": "m480",
+      "file": "nuvoton/m480.json",
+      "vendor": "Nuvoton",
+      "title": "M480 clock tree",
+      "devices": [
+        "^M48[1-7]"
+      ]
+    },
+    {
+      "id": "m55m1",
+      "file": "nuvoton/m55m1.json",
+      "vendor": "Nuvoton",
+      "title": "M55M1 / M5531 clock tree",
+      "devices": [
+        "^M55M1",
+        "^M5531"
+      ]
+    },
+    {
+      "id": "mini51",
+      "file": "nuvoton/mini51.json",
+      "vendor": "Nuvoton",
+      "title": "Mini51/52/54 clock tree",
+      "devices": [
+        "^MINI5[124]"
+      ]
+    },
+    {
+      "id": "mini55",
+      "file": "nuvoton/mini55.json",
+      "vendor": "Nuvoton",
+      "title": "Mini55, NM1100/NM1200, NM1810 clock tree",
+      "devices": [
+        "^MINI55",
+        "^NM1[12]00",
+        "^NM181"
+      ]
+    },
+    {
+      "id": "mini57",
+      "file": "nuvoton/mini57.json",
+      "vendor": "Nuvoton",
+      "title": "Mini57, NM1120/NM1220/NM1230/NM1240 clock tree",
+      "devices": [
+        "^MINI57",
+        "^NM112",
+        "^NM12[234]",
+        "^NM18[34]"
+      ]
+    },
+    {
+      "id": "mini58",
+      "file": "nuvoton/mini58.json",
+      "vendor": "Nuvoton",
+      "title": "Mini58 clock tree",
+      "devices": [
+        "^MINI58[A-PR-Z]"
+      ]
+    },
+    {
+      "id": "nano100a",
+      "file": "nuvoton/nano100a.json",
+      "vendor": "Nuvoton",
+      "title": "Nano100/120 (AN) clock tree",
+      "devices": [
+        "^NANO1[0-3]0[A-Z]+[0-9]AN$"
+      ]
+    },
+    {
+      "id": "nano100b",
+      "file": "nuvoton/nano100b.json",
+      "vendor": "Nuvoton",
+      "title": "Nano100/110/120/130 (BN) clock tree",
+      "devices": [
+        "^NANO1[0-3]0[A-Z]+[0-9]BN$"
+      ]
+    },
+    {
+      "id": "nano103",
+      "file": "nuvoton/nano103.json",
+      "vendor": "Nuvoton",
+      "title": "Nano103 clock tree",
+      "devices": [
+        "^NANO103"
+      ]
+    },
+    {
+      "id": "nano1x2",
+      "file": "nuvoton/nano1x2.json",
+      "vendor": "Nuvoton",
+      "title": "Nano102/112 clock tree",
+      "devices": [
+        "^NANO1[01]2"
+      ]
+    },
+    {
+      "id": "nm1330",
+      "file": "nuvoton/nm1330.json",
+      "vendor": "Nuvoton",
+      "title": "NM1330 clock tree",
+      "devices": [
+        "^NM1330"
+      ]
+    },
+    {
+      "id": "nm1500",
+      "file": "nuvoton/nm1500.json",
+      "vendor": "Nuvoton",
+      "title": "NM1500 clock tree",
+      "devices": [
+        "^NM15"
+      ]
+    },
+    {
+      "id": "nuc029an",
+      "file": "nuvoton/nuc029an.json",
+      "vendor": "Nuvoton",
+      "title": "NUC029xAN clock tree",
+      "devices": [
+        "^NUC029[A-Z]AN$",
+        "^NUC029TAE$"
+      ]
+    },
+    {
+      "id": "nuc029de",
+      "file": "nuvoton/nuc029de.json",
+      "vendor": "Nuvoton",
+      "title": "NUC029xDE clock tree",
+      "devices": [
+        "^NUC029[A-Z]DE$"
+      ]
+    },
+    {
+      "id": "nuc029ee",
+      "file": "nuvoton/nuc029ee.json",
+      "vendor": "Nuvoton",
+      "title": "NUC029xEE clock tree",
+      "devices": [
+        "^NUC029[A-Z]EE$"
+      ]
+    },
+    {
+      "id": "nuc029fae",
+      "file": "nuvoton/nuc029fae.json",
+      "vendor": "Nuvoton",
+      "title": "NUC029FAE clock tree",
+      "devices": [
+        "^NUC029FAE$"
+      ]
+    },
+    {
+      "id": "nuc100",
+      "file": "nuvoton/nuc100.json",
+      "vendor": "Nuvoton",
+      "title": "NUC100/120/130/140 clock tree",
+      "devices": [
+        "^NUC1[0234]0[A-Z]"
+      ]
+    },
+    {
+      "id": "nuc121",
+      "file": "nuvoton/nuc121.json",
+      "vendor": "Nuvoton",
+      "title": "NUC121/NUC125 clock tree",
+      "devices": [
+        "^NUC12[15]"
+      ]
+    },
+    {
+      "id": "nuc122",
+      "file": "nuvoton/nuc122.json",
+      "vendor": "Nuvoton",
+      "title": "NUC122 clock tree",
+      "devices": [
+        "^NUC122"
+      ]
+    },
+    {
+      "id": "nuc123",
+      "file": "nuvoton/nuc123.json",
+      "vendor": "Nuvoton",
+      "title": "NUC123 clock tree",
+      "devices": [
+        "^NUC123"
+      ]
+    },
+    {
+      "id": "nuc126",
+      "file": "nuvoton/nuc126.json",
+      "vendor": "Nuvoton",
+      "title": "M0564/NUC126/NUC1261/NUC029xGE/M071Q/V clock tree",
+      "devices": [
+        "^M0564",
+        "^NUC126[0-1]?[A-Z]",
+        "^NUC029[A-Z]GE$",
+        "^M071[QV]"
+      ]
+    },
+    {
+      "id": "nuc1262",
+      "file": "nuvoton/nuc1262.json",
+      "vendor": "Nuvoton",
+      "title": "NUC1262/NUC1263 clock tree",
+      "devices": [
+        "^NUC126[23]",
+        "^NSPD5"
+      ]
+    },
+    {
+      "id": "nuc131",
+      "file": "nuvoton/nuc131.json",
+      "vendor": "Nuvoton",
+      "title": "NUC131/NUC1311 clock tree",
+      "devices": [
+        "^NUC131"
+      ]
+    },
+    {
+      "id": "nuc200",
+      "file": "nuvoton/nuc200.json",
+      "vendor": "Nuvoton",
+      "title": "NUC200/220 clock tree",
+      "devices": [
+        "^NUC2[02]0[A-Z]"
+      ]
+    },
+    {
+      "id": "nuc2201",
+      "file": "nuvoton/nuc2201.json",
+      "vendor": "Nuvoton",
+      "title": "NUC2201 clock tree",
+      "devices": [
+        "^NUC2201"
+      ]
+    },
+    {
+      "id": "nuc230_240",
+      "file": "nuvoton/nuc230_240.json",
+      "vendor": "Nuvoton",
+      "title": "NUC230/240 clock tree",
+      "devices": [
+        "^NUC2[34]0[A-Z]"
+      ]
+    },
+    {
+      "id": "nuc472",
+      "file": "nuvoton/nuc472.json",
+      "vendor": "Nuvoton",
+      "title": "NUC472/NUC442 clock tree",
+      "devices": [
+        "^NUC4[47]2"
+      ]
+    },
+    {
+      "id": "nuc505",
+      "file": "nuvoton/nuc505.json",
+      "vendor": "Nuvoton",
+      "title": "NUC505 clock tree",
+      "devices": [
+        "^NUC505"
       ]
     },
     {
