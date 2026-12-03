@@ -1,5 +1,6 @@
 {
     "name": "FreeRTOS LVGL designer project",
+    "title": "FreeRTOS LVGL designer",
     "type": "freertos_lvgl_designer",
     "order": 5,
     "language": "C",
@@ -24,5 +25,5 @@
     ],
     "files_included": "**CMakeLists.txt:** Build setup.\n**main.c:** Starts the scheduler.\n**app/app_freertos.c/.h:** LVGL task: tick, touch and rendering.\n**config/FreeRTOSConfig.h:** Kernel configuration.\n**main_screen.mscr/.c:** Blank main screen and its init code.",
     "outputs": "**.hex:** Hexadecimal binary for MCU flashing.\n**.bin:** Raw binary for various deployment options.",
-    "requirements": "mikroSDK\nClock: > 64 MHz\nFlash/ROM: > 200 kB\nRAM: > 48 kB\nFreeRTOS package."
+    "requirements": "mikroSDK\nClock: > 64 MHz\nFlash/ROM: > 200 kB\nRAM: > 48 kB\nFreeRTOS: Add the package via the Library Manager before building."
 }

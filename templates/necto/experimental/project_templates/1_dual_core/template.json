@@ -1,5 +1,6 @@
 {
     "name": "Dual Core MCU project",
+    "title": "Dual-core MCU",
     "type": "dual_core",
     "order": 1,
     "language": "C",

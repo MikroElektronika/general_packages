@@ -37737,6 +37737,34 @@ RAM: &gt; 48 kB</translation>
         <source>mikroSDK 2.0</source>
         <translation>mikroSDK 2.0</translation>
     </message>
+    <message>
+        <source>Dual-core MCU</source>
+        <translation>双核 MCU</translation>
+    </message>
+    <message>
+        <source>LVGL designer</source>
+        <translation>LVGL 设计器</translation>
+    </message>
+    <message>
+        <source>Simple designer</source>
+        <translation>简单设计器</translation>
+    </message>
+    <message>
+        <source>FreeRTOS blinky</source>
+        <translation>FreeRTOS 闪灯</translation>
+    </message>
+    <message>
+        <source>FreeRTOS LVGL designer</source>
+        <translation>FreeRTOS LVGL 设计器</translation>
+    </message>
+    <message>
+        <source>App with library</source>
+        <translation>带库的应用</translation>
+    </message>
+    <message>
+        <source>Static library</source>
+        <translation>静态库</translation>
+    </message>
 </context>
 <context>
     <name>ProjectTypeListDelegate</name>

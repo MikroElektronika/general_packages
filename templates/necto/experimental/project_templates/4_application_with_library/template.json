@@ -1,5 +1,6 @@
 {
     "name": "Project with library",
+    "title": "App with library",
     "type": "application_with_library",
     "order": 6,
     "language": "C",

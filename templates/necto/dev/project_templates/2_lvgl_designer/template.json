@@ -1,5 +1,6 @@
 {
     "name": "Complex designer project",
+    "title": "LVGL designer",
     "type": "lvgl_designer",
     "order": 2,
     "language": "C",

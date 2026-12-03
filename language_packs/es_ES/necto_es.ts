@@ -37359,6 +37359,34 @@ RAM: &gt; 48 kB</translation>
         <source>mikroSDK 2.0</source>
         <translation>mikroSDK 2.0</translation>
     </message>
+    <message>
+        <source>Dual-core MCU</source>
+        <translation>MCU de doble núcleo</translation>
+    </message>
+    <message>
+        <source>LVGL designer</source>
+        <translation>Diseñador LVGL</translation>
+    </message>
+    <message>
+        <source>Simple designer</source>
+        <translation>Diseñador simple</translation>
+    </message>
+    <message>
+        <source>FreeRTOS blinky</source>
+        <translation>FreeRTOS blinky</translation>
+    </message>
+    <message>
+        <source>FreeRTOS LVGL designer</source>
+        <translation>Diseñador LVGL con FreeRTOS</translation>
+    </message>
+    <message>
+        <source>App with library</source>
+        <translation>Aplicación con biblioteca</translation>
+    </message>
+    <message>
+        <source>Static library</source>
+        <translation>Biblioteca estática</translation>
+    </message>
 </context>
 <context>
     <name>ProjectTypeListDelegate</name>

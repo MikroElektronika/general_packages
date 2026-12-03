@@ -1,5 +1,6 @@
 {
     "name": "Library",
+    "title": "Static library",
     "type": "library",
     "order": 7,
     "language": "C",
@@ -14,5 +15,5 @@
     ],
     "files_included": "**CMakeLists.txt:** Build configuration for your static library.\n**lib.c:** Source file with reusable library logic.\n**lib.h:** Header file declaring library functions.",
     "outputs": "**.a:** Static library file with precompiled code.",
-    "requirements": "mikroSDK 2.0"
+    "requirements": "mikroSDK"
 }

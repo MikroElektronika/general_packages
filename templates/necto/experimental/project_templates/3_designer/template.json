@@ -1,5 +1,6 @@
 {
     "name": "Simple designer project",
+    "title": "Simple designer",
     "type": "designer",
     "order": 3,
     "language": "C",
