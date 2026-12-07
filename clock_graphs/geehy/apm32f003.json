@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "apm32f003",
+  "title": "APM32F003 clock tree",
+  "vendor": "Geehy",
+  "source": "Geehy APM32F00x_DFP (system_apm32f00x.c, RCM driver, SVD)",
+  "devices": ["^APM32F003"],
+  "fosc": "hclk",
+  "inputs": {
+    "hxt": {"label": "HXT crystal frequency", "default": 8000000, "min": 1000000, "max": 24000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hirc",
+      "label": "HIRC 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HIRC 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "48 MHz internal RC"
+    },
+    {
+      "id": "hircdiv",
+      "label": "HIRC divider (HIRCDIV)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hirc", "set": {"RCM_CLKDIV.HIRCDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hirc", "set": {"RCM_CLKDIV.HIRCDIV": "00000008"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hirc", "set": {"RCM_CLKDIV.HIRCDIV": "00000010"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hirc", "set": {"RCM_CLKDIV.HIRCDIV": "00000018"}, "div": 8}
+      ]
+    },
+    {
+      "id": "hxt",
+      "label": "HXT",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "hxt",
+      "tooltip": "External crystal 1-24 MHz"
+    },
+    {
+      "id": "lirc",
+      "label": "LIRC 128 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "LIRC 128 kHz", "mul": 128000}
+      ],
+      "tooltip": "128 kHz internal RC"
+    },
+    {
+      "id": "master",
+      "label": "Master clock (MCC)",
+      "kind": "mux",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "hirc", "label": "HIRC", "from": "hircdiv", "set": {"RCM_MCC.MCC": "000000E1"}},
+        {"id": "hxt", "label": "HXT", "from": "hxt", "set": {"RCM_MCC.MCC": "000000B4"}},
+        {"id": "lirc", "label": "LIRC", "from": "lirc", "set": {"RCM_MCC.MCC": "000000D2"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (CPUDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "master", "set": {"RCM_CLKDIV.CPUDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "master", "set": {"RCM_CLKDIV.CPUDIV": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "master", "set": {"RCM_CLKDIV.CPUDIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "master", "set": {"RCM_CLKDIV.CPUDIV": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "master", "set": {"RCM_CLKDIV.CPUDIV": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "master", "set": {"RCM_CLKDIV.CPUDIV": "00000005"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "master", "set": {"RCM_CLKDIV.CPUDIV": "00000006"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "master", "set": {"RCM_CLKDIV.CPUDIV": "00000007"}, "div": 128}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

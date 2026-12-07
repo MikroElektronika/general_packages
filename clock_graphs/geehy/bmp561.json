@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "bmp561",
+  "title": "BMP561 clock tree",
+  "vendor": "Geehy",
+  "source": "Geehy BMP561_DFP (system_bmp561.c, RCM driver, SVD)",
+  "devices": ["^BMP561"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSICLK 4 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSICLK 4 MHz", "mul": 4000000}
+      ],
+      "tooltip": "4 MHz internal clock"
+    },
+    {
+      "id": "hsidiv",
+      "label": "HSICLK divider (HSICLKDIV)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hsi", "set": {"SYSCTRL_HSICLKCR.HSICLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hsi", "set": {"SYSCTRL_HSICLKCR.HSICLKDIV": "00000008"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hsi", "set": {"SYSCTRL_HSICLKCR.HSICLKDIV": "00000010"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hsi", "set": {"SYSCTRL_HSICLKCR.HSICLKDIV": "00000018"}, "div": 8}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (SYSCLKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hsidiv", "set": {"SYSCTRL_SCCR.SYSCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hsidiv", "set": {"SYSCTRL_SCCR.SYSCLKDIV": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hsidiv", "set": {"SYSCTRL_SCCR.SYSCLKDIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hsidiv", "set": {"SYSCTRL_SCCR.SYSCLKDIV": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hsidiv", "set": {"SYSCTRL_SCCR.SYSCLKDIV": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "hsidiv", "set": {"SYSCTRL_SCCR.SYSCLKDIV": "00000005"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "hsidiv", "set": {"SYSCTRL_SCCR.SYSCLKDIV": "00000006"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "hsidiv", "set": {"SYSCTRL_SCCR.SYSCLKDIV": "00000007"}, "div": 128}
+      ],
+      "max": 4000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "PCLK / APB (APBCLKDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"SYSCTRL_SCCR.APBCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"SYSCTRL_SCCR.APBCLKDIV": "00000010"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"SYSCTRL_SCCR.APBCLKDIV": "00000020"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"SYSCTRL_SCCR.APBCLKDIV": "00000030"}, "div": 8}
+      ],
+      "consumer": true
+    }
+  ]
+}
