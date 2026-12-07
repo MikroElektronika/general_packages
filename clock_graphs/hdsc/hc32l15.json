@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "hc32l15",
+  "title": "HC32L15 clock tree",
+  "vendor": "HDSC",
+  "source": "HDSC.HC32L15 1.0.4 pack (device headers, system_*.c), HDSC DDL",
+  "devices": ["^HC32L150F8$", "^HC32L150FA$", "^HC32L150J8$", "^HC32L150JA$", "^HC32L150K8$", "^HC32L150KA$", "^HC32L156J8$", "^HC32L156JA$", "^HC32L156K8$", "^HC32L156KA$"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hcr",
+      "label": "High-speed CR 4 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "High-speed CR 4 MHz", "mul": 4000000}
+      ],
+      "tooltip": "Reset clock; the system library does not change the CRG settings"
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hcr", "div": 1}
+      ],
+      "consumer": true
+    }
+  ]
+}

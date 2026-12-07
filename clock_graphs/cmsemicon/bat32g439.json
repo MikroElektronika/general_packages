@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "bat32g439",
+  "title": "BAT32G439 clock tree",
+  "vendor": "CMSemicon",
+  "source": "CMSemicon BAT32G439 pack 0.23.0 (pdsc), vendor system_BAT32G439.c (option bytes, CLK_GetCoreFreq), BAT32G439.h",
+  "devices": ["^BAT32G439GK100FA$", "^BAT32G439GK64FB$", "^BAT32G439GK80FA$"],
+  "fosc": "fclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "fih",
+      "label": "HOCO fIH (FRQSEL option byte)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "e8", "label": "fHOCO 64 MHz, fIH 64 MHz", "mul": 64000000, "set": {"OPT_HOCO.FRQSEL": "000000E8"}},
+        {"id": "e0", "label": "fHOCO 48 MHz, fIH 48 MHz", "mul": 48000000, "set": {"OPT_HOCO.FRQSEL": "000000E0"}},
+        {"id": "e9", "label": "fHOCO 64 MHz, fIH 32 MHz", "mul": 32000000, "set": {"OPT_HOCO.FRQSEL": "000000E9"}},
+        {"id": "e1", "label": "fHOCO 48 MHz, fIH 24 MHz", "mul": 24000000, "set": {"OPT_HOCO.FRQSEL": "000000E1"}},
+        {"id": "ea", "label": "fHOCO 64 MHz, fIH 16 MHz", "mul": 16000000, "set": {"OPT_HOCO.FRQSEL": "000000EA"}},
+        {"id": "e2", "label": "fHOCO 48 MHz, fIH 12 MHz", "mul": 12000000, "set": {"OPT_HOCO.FRQSEL": "000000E2"}},
+        {"id": "eb", "label": "fHOCO 64 MHz, fIH 8 MHz", "mul": 8000000, "set": {"OPT_HOCO.FRQSEL": "000000EB"}},
+        {"id": "e3", "label": "fHOCO 48 MHz, fIH 6 MHz", "mul": 6000000, "set": {"OPT_HOCO.FRQSEL": "000000E3"}},
+        {"id": "ec", "label": "fHOCO 64 MHz, fIH 4 MHz", "mul": 4000000, "set": {"OPT_HOCO.FRQSEL": "000000EC"}},
+        {"id": "e4", "label": "fHOCO 48 MHz, fIH 3 MHz", "mul": 3000000, "set": {"OPT_HOCO.FRQSEL": "000000E4"}},
+        {"id": "ed", "label": "fHOCO 64 MHz, fIH 2 MHz", "mul": 2000000, "set": {"OPT_HOCO.FRQSEL": "000000ED"}}
+      ],
+      "tooltip": "High-speed on-chip oscillator; the user option byte is programmed with the image"
+    },
+    {
+      "id": "plld",
+      "label": "PLL input / PLLD",
+      "kind": "divider",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "fih", "set": {"CGC_PLLCR.PLLD": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "fih", "set": {"CGC_PLLCR.PLLD": "00000004"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "fih", "set": {"CGC_PLLCR.PLLD": "00000008"}, "div": 4}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "PLL x PLLM",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "12", "label": "x12", "from": "plld", "set": {"CGC_PLLCR.PLLM": "00000000", "CGC_PLLCR.PLLON": "00000001"}, "mul": 12},
+        {"id": "16", "label": "x16", "from": "plld", "set": {"CGC_PLLCR.PLLM": "00000002", "CGC_PLLCR.PLLON": "00000001"}, "mul": 16}
+      ]
+    },
+    {
+      "id": "pdiv",
+      "label": "PLL output / PDIV",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pll", "set": {"CGC_MCKC.PDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "pll", "set": {"CGC_MCKC.PDIV": "00000002"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "pll", "set": {"CGC_MCKC.PDIV": "00000004"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "pll", "set": {"CGC_MCKC.PDIV": "00000006"}, "div": 8}
+      ],
+      "max": 128000000
+    },
+    {
+      "id": "fclk",
+      "label": "fCLK / core clock (CKSELR)",
+      "kind": "mux",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "fih", "label": "fIH", "from": "fih", "set": {"CGC_MCKC.CKSELR": "00000000"}},
+        {"id": "pll", "label": "PLL", "from": "pdiv", "set": {"CGC_MCKC.CKSELR": "00000001"}}
+      ],
+      "max": 128000000,
+      "consumer": true
+    }
+  ]
+}

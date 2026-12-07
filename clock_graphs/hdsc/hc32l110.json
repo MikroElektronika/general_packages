@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "hc32l110",
+  "title": "HC32L110 clock tree",
+  "vendor": "HDSC",
+  "source": "HDSC.HC32L110 1.0.3 pack (device headers, system_*.c), HDSC DDL",
+  "devices": ["^HC32L110B4PA$", "^HC32L110B6PA$", "^HC32L110C4PA$", "^HC32L110C4UA$", "^HC32L110C6PA$", "^HC32L110C6UA$"],
+  "fosc": "hclk",
+  "inputs": {
+    "xth": {"label": "XTH crystal frequency", "default": 8000000, "min": 4000000, "max": 32000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "rch",
+      "label": "RCH (RCH_FREQ)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "24", "label": "RCH 24 MHz", "mul": 24000000, "set": {"RCH_CR.RCH_FREQ": "00000000"}},
+        {"id": "22", "label": "RCH 22.12 MHz", "mul": 22120000, "set": {"RCH_CR.RCH_FREQ": "00000001"}},
+        {"id": "16", "label": "RCH 16 MHz", "mul": 16000000, "set": {"RCH_CR.RCH_FREQ": "00000002"}},
+        {"id": "8", "label": "RCH 8 MHz", "mul": 8000000, "set": {"RCH_CR.RCH_FREQ": "00000003"}},
+        {"id": "4", "label": "RCH 4 MHz", "mul": 4000000, "set": {"RCH_CR.RCH_FREQ": "00000004"}}
+      ],
+      "tooltip": "Internal high-speed RC, factory trimmed (reset: 4 MHz)"
+    },
+    {
+      "id": "xth",
+      "label": "XTH crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "xth",
+      "enable": {"field": "SYSCTRL0.XTH_EN", "on": "00000002", "off": "00000000", "auto": "both"},
+      "tooltip": "External high-speed crystal on P01/P02, 4-32 MHz"
+    },
+    {
+      "id": "rcl",
+      "label": "RCL (RCL_FREQ)",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "38k4", "label": "RCL 38.4 kHz", "mul": 38400, "set": {"RCL_CR.RCL_FREQ": "00000000"}},
+        {"id": "32k768", "label": "RCL 32.768 kHz", "mul": 32768, "set": {"RCL_CR.RCL_FREQ": "00000001"}}
+      ],
+      "enable": {"field": "SYSCTRL0.RCL_EN", "on": "00000004", "off": "00000000", "auto": "both"},
+      "tooltip": "Internal low-speed RC, factory trimmed"
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (CLKSW)",
+      "kind": "mux",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "rch", "label": "RCH", "from": "rch", "set": {"SYSCTRL0.CLKSW": "00000000"}},
+        {"id": "xth", "label": "XTH", "from": "xth", "set": {"SYSCTRL0.CLKSW": "00000010"}},
+        {"id": "rcl", "label": "RCL", "from": "rcl", "set": {"SYSCTRL0.CLKSW": "00000020"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (HCLK_PRS)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000080"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "000000C0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000100"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000140"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000180"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "000001C0"}, "div": 128}
+      ],
+      "max": 32000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "PCLK (PCLK_PRS)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"SYSCTRL0.PCLK_PRS": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"SYSCTRL0.PCLK_PRS": "00000200"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"SYSCTRL0.PCLK_PRS": "00000400"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"SYSCTRL0.PCLK_PRS": "00000600"}, "div": 8}
+      ]
+    }
+  ],
+  "derive": [
+    {"field": "XTH_CR.XTH_FSEL", "cases": [{"when": "in.xth <= 6e6", "value": "00000000"}, {"when": "in.xth <= 12e6", "value": "00000004"}, {"when": "in.xth <= 20e6", "value": "00000008"}], "default": "0000000C"}
+  ]
+}

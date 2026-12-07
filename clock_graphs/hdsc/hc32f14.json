@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "hc32f14",
+  "title": "HC32F14 clock tree",
+  "vendor": "HDSC",
+  "source": "HDSC.HC32F_M14 1.0.0 pack (device headers, system_*.c), HDSC DDL",
+  "devices": ["^HC32F146F8$", "^HC32F146J8$", "^HC32F146KA$"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hcr",
+      "label": "High-speed CR 4 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "High-speed CR 4 MHz", "mul": 4000000}
+      ],
+      "tooltip": "Reset clock; the system library does not change the CRG settings"
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hcr", "div": 1}
+      ],
+      "consumer": true
+    }
+  ]
+}

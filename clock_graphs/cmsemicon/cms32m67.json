@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "cms32m67",
+  "title": "CMS32M67 clock tree",
+  "vendor": "CMSemicon",
+  "source": "CMSemicon pack (pdsc), vendor system_CMS32M67xx.c, device header",
+  "devices": ["^CMS32M6710GH32NB$", "^CMS32M6710GH48FA$", "^CMS32M6734EGH48FA$", "^CMS32M6736EGH48FA$", "^CMS32M6736EGH48NB$"],
+  "fosc": "fclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "fih",
+      "label": "HOCO fIH (FRQSEL option byte)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "f0", "label": "fHOCO 72 MHz, fIH 72 MHz", "mul": 72000000, "set": {"OPT_HOCO.FRQSEL": "000000F0"}},
+        {"id": "f1", "label": "fHOCO 72 MHz, fIH 36 MHz", "mul": 36000000, "set": {"OPT_HOCO.FRQSEL": "000000F1"}},
+        {"id": "f2", "label": "fHOCO 72 MHz, fIH 18 MHz", "mul": 18000000, "set": {"OPT_HOCO.FRQSEL": "000000F2"}},
+        {"id": "f3", "label": "fHOCO 72 MHz, fIH 9 MHz", "mul": 9000000, "set": {"OPT_HOCO.FRQSEL": "000000F3"}},
+        {"id": "e0", "label": "fHOCO 64 MHz, fIH 64 MHz", "mul": 64000000, "set": {"OPT_HOCO.FRQSEL": "000000E0"}},
+        {"id": "e1", "label": "fHOCO 64 MHz, fIH 32 MHz", "mul": 32000000, "set": {"OPT_HOCO.FRQSEL": "000000E1"}},
+        {"id": "e2", "label": "fHOCO 64 MHz, fIH 16 MHz", "mul": 16000000, "set": {"OPT_HOCO.FRQSEL": "000000E2"}},
+        {"id": "e3", "label": "fHOCO 64 MHz, fIH 8 MHz", "mul": 8000000, "set": {"OPT_HOCO.FRQSEL": "000000E3"}},
+        {"id": "e4", "label": "fHOCO 64 MHz, fIH 4 MHz", "mul": 4000000, "set": {"OPT_HOCO.FRQSEL": "000000E4"}},
+        {"id": "e5", "label": "fHOCO 64 MHz, fIH 2 MHz", "mul": 2000000, "set": {"OPT_HOCO.FRQSEL": "000000E5"}}
+      ],
+      "tooltip": "High-speed on-chip oscillator; the user option byte is programmed with the image"
+    },
+    {
+      "id": "fclk",
+      "label": "fCLK / core clock",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "fih", "div": 1}
+      ],
+      "max": 72000000,
+      "consumer": true
+    }
+  ]
+}
