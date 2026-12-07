@@ -144,6 +144,7 @@ def handle_lvgl_package(token, manifest):
 def handle_database_package(manifest):
     # Handle the asset strucure
     queries_folder = 'utils/databases/queries'
+    queries_v2_folder = 'utils/databases/queries_v2'
     database_type = ''
     dest_folder = 'tmp/database'
     if '_dev' in manifest['source_folder']:
@@ -155,6 +156,7 @@ def handle_database_package(manifest):
     os.makedirs(dest_folder, exist_ok=True)
     shutil.copyfile(f'{manifest['source_folder']}/necto_db.db', f'{dest_folder}/necto_db.db')
     shutil.copytree(queries_folder, f'{dest_folder}/queries')
+    shutil.copytree(queries_v2_folder, f'{dest_folder}/queries_v2')
 
     return dest_folder, database_type
 
