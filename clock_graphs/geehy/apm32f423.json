@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "apm32f423",
+  "title": "APM32F423 clock tree",
+  "vendor": "Geehy",
+  "source": "Geehy APM32F4xx_DFP (system_apm32f4xx.c, RCM driver, SVD)",
+  "devices": ["^APM32F423"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE crystal frequency", "default": 8000000, "min": 4000000, "max": 26000000}
+  },
+  "settings": ["RCM_CTRL.HSEBCFG"],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 16 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 16 MHz", "mul": 16000000}
+      ],
+      "tooltip": "16 MHz internal RC"
+    },
+    {
+      "id": "hse",
+      "label": "HSE",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hse",
+      "enable": {"field": "RCM_CTRL.HSEEN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal 4-26 MHz (or an external clock with HSE bypass)"
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL source (PLLCLKS)",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"RCM_PLL1CFG.PLLCLKS": "00000000"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"RCM_PLL1CFG.PLLCLKS": "00400000"}}
+      ]
+    },
+    {
+      "id": "pllb",
+      "label": "PLL input divider (PLLB)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "range": {"from": "pllsrc", "op": "div", "min": 2, "max": 63, "field": "RCM_PLL1CFG.PLLB", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 950000,
+      "max": 2100000,
+      "tooltip": "VCO input: 0.95-2.1 MHz."
+    },
+    {
+      "id": "pll1a",
+      "label": "VCO x n (PLL1A)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 1,
+      "range": {"from": "pllb", "op": "mul", "min": 50, "max": 432, "field": "RCM_PLL1CFG.PLL1A", "lsb": 6, "scale": 1, "offset": 0},
+      "min": 100000000,
+      "max": 480000000,
+      "enable": {"field": "RCM_CTRL.PLL1EN", "on": "01000000", "off": "00000000", "auto": "both"},
+      "tooltip": "VCO output frequency."
+    },
+    {
+      "id": "pll1c",
+      "label": "PLL output divider (PLL1C)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "2", "label": "/2", "from": "pll1a", "set": {"RCM_PLL1CFG.PLL1C": "00000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "pll1a", "set": {"RCM_PLL1CFG.PLL1C": "00010000"}, "div": 4},
+        {"id": "6", "label": "/6", "from": "pll1a", "set": {"RCM_PLL1CFG.PLL1C": "00020000"}, "div": 6},
+        {"id": "8", "label": "/8", "from": "pll1a", "set": {"RCM_PLL1CFG.PLL1C": "00030000"}, "div": 8}
+      ],
+      "max": 192000000
+    },
+    {
+      "id": "plld",
+      "label": "USB / SDIO / RNG divider (PLLD)",
+      "kind": "divider",
+      "x": 4,
+      "y": 3,
+      "range": {"from": "pll1a", "op": "div", "min": 2, "max": 15, "field": "RCM_PLL1CFG.PLLD", "lsb": 24, "scale": 1, "offset": 0},
+      "max": 48000000,
+      "consumer": true,
+      "tooltip": "USB OTG FS, SDIO and RNG need 48 MHz."
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SCLKSEL)",
+      "kind": "mux",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"RCM_CFG.SCLKSEL": "00000000"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"RCM_CFG.SCLKSEL": "00000001"}},
+        {"id": "pll", "label": "PLL", "from": "pll1c", "set": {"RCM_CFG.SCLKSEL": "00000002"}}
+      ],
+      "max": 192000000
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (AHBPSC)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCM_CFG.AHBPSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCM_CFG.AHBPSC": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCM_CFG.AHBPSC": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCM_CFG.AHBPSC": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCM_CFG.AHBPSC": "000000B0"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCM_CFG.AHBPSC": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCM_CFG.AHBPSC": "000000D0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCM_CFG.AHBPSC": "000000E0"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sysclk", "set": {"RCM_CFG.AHBPSC": "000000F0"}, "div": 512}
+      ],
+      "max": 192000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk1",
+      "label": "PCLK1 / APB1 (APB1PSC)",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCM_CFG.APB1PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCM_CFG.APB1PSC": "00001000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCM_CFG.APB1PSC": "00001400"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCM_CFG.APB1PSC": "00001800"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCM_CFG.APB1PSC": "00001C00"}, "div": 16}
+      ],
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk2",
+      "label": "PCLK2 / APB2 (APB2PSC)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCM_CFG.APB2PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCM_CFG.APB2PSC": "00008000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCM_CFG.APB2PSC": "0000A000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCM_CFG.APB2PSC": "0000C000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCM_CFG.APB2PSC": "0000E000"}, "div": 16}
+      ],
+      "max": 96000000,
+      "consumer": true
+    }
+  ]
+}

@@ -34,6 +34,7 @@ clock_graphs/
   sonix/*.json         written by scripts/clock_graphs/sonix_graphs.py (SN32F1/F2/F7/F8)
   hdsc/*.json          written by scripts/clock_graphs/hdsc_graphs.py (HC32 Cortex-M0+ and Cortex-M4)
   cmsemicon/*.json     written by scripts/clock_graphs/cms_graphs.py (BAT32/CMS32 Cortex-M0+, BAT32G439)
+  geehy/*.json         written by scripts/clock_graphs/geehy_graphs.py (APM32 / G32)
 ```
 
 Do not edit the JSON files by hand: change the generator and run it again, then
@@ -114,6 +115,18 @@ do not validate.
   BAT32G439: option byte at flash + 0x402 and fIH / PLLD x PLLM / PDIV (CGC_PLLCR/CGC_MCKC). The Cortex-M0
   CMS32F030/F033/F035/M5xxx/MEBIKE (SYSCON) parts have no graph. `cms_graphs.py --defs` checks graph fCLK ==
   definition clock.
+* **Geehy** APM32 / G32 graphs are written by hand from the Geehy device packs (Keil index: `system_<part>.c`,
+  RCM drivers, SVD files) for the registers the core_packages system library applies
+  (`system/src/geehy/<folder>/init_clock.c`): the STM32F0-style RCM of the APM32F030/F051/F07x/F091/A091/E030/F035/
+  M3514 (HSI 8 MHz, HSE, HSI48 where present, PLL = HSI / 2 or source / PLLDIV x 2..16), the STM32F1-style RCM of the
+  APM32F103/E103/A103/S103/F402/F403 (PLL = HSI / 2 or HSE / 1-2 x 2..16) and of the APM32F105/F107 connectivity
+  line (PLLPSC1 from HSE or PLL2, PLL x 4..9 or 6.5), the STM32F4-style RCM of the APM32F405/F407/F411/F415/F417/
+  F423/F425/F427/F465, APM32A407 and G32F462/F463/F464 (HSI 16 MHz or HSE / PLLB x PLL1A / PLL1C, USB clock VCO /
+  PLLD, APB3 on the G32F46x), the S32K-style SCG of the APM32F445/F446 (RUN mode: HSI 48 MHz or LSI 8 MHz / core,
+  bus and slow dividers), the G32F031/G32M3114/G32M3115/G32M3122 RCC (HSI 64 MHz / HSIDIV, AHB / APB dividers) and
+  G32M3101 SCU (HSI 64 MHz or LSI 32.768 kHz, HDIV / PDIV), the APM32F003 master clock
+  switch (HIRC 48 MHz / HIRCDIV, HXT, LIRC; / CPUDIV) and the BMP561 dividers (HSICLK 4 MHz). `geehy_graphs.py --defs`
+  checks graph HCLK == definition clock.
 * **Renesas RA** graphs are converted from the `<clock>` section of the FSP MCU packs
   (`.module_descriptions/Renesas##BSP##<family>##fsp####<version>.xml`), part of the RA MCU BSP
   released by Renesas under BSD-3-Clause (see https://github.com/renesas/fsp/blob/master/LICENSE.md).

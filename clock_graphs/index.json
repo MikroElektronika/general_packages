@@ -1130,6 +1130,245 @@
       ]
     },
     {
+      "id": "apm32a091",
+      "file": "geehy/apm32a091.json",
+      "vendor": "Geehy",
+      "title": "APM32A091 clock tree",
+      "devices": [
+        "^APM32A091"
+      ]
+    },
+    {
+      "id": "apm32a103",
+      "file": "geehy/apm32a103.json",
+      "vendor": "Geehy",
+      "title": "APM32A103xB clock tree",
+      "devices": [
+        "^APM32A103.B"
+      ]
+    },
+    {
+      "id": "apm32a103e",
+      "file": "geehy/apm32a103e.json",
+      "vendor": "Geehy",
+      "title": "APM32A103xE clock tree",
+      "devices": [
+        "^APM32A103.E"
+      ]
+    },
+    {
+      "id": "apm32e030",
+      "file": "geehy/apm32e030.json",
+      "vendor": "Geehy",
+      "title": "APM32E030 clock tree",
+      "devices": [
+        "^APM32E030"
+      ]
+    },
+    {
+      "id": "apm32e103",
+      "file": "geehy/apm32e103.json",
+      "vendor": "Geehy",
+      "title": "APM32E103 clock tree",
+      "devices": [
+        "^APM32E103"
+      ]
+    },
+    {
+      "id": "apm32f003",
+      "file": "geehy/apm32f003.json",
+      "vendor": "Geehy",
+      "title": "APM32F003 clock tree",
+      "devices": [
+        "^APM32F003"
+      ]
+    },
+    {
+      "id": "apm32f030",
+      "file": "geehy/apm32f030.json",
+      "vendor": "Geehy",
+      "title": "APM32F030 clock tree",
+      "devices": [
+        "^APM32F030"
+      ]
+    },
+    {
+      "id": "apm32f035",
+      "file": "geehy/apm32f035.json",
+      "vendor": "Geehy",
+      "title": "APM32F035 clock tree",
+      "devices": [
+        "^APM32F035"
+      ]
+    },
+    {
+      "id": "apm32f051",
+      "file": "geehy/apm32f051.json",
+      "vendor": "Geehy",
+      "title": "APM32F051 clock tree",
+      "devices": [
+        "^APM32F051"
+      ]
+    },
+    {
+      "id": "apm32f07x",
+      "file": "geehy/apm32f07x.json",
+      "vendor": "Geehy",
+      "title": "APM32F070/F071/F072 clock tree",
+      "devices": [
+        "^APM32F07[012]"
+      ]
+    },
+    {
+      "id": "apm32f091",
+      "file": "geehy/apm32f091.json",
+      "vendor": "Geehy",
+      "title": "APM32F091 clock tree",
+      "devices": [
+        "^APM32F091"
+      ]
+    },
+    {
+      "id": "apm32f103",
+      "file": "geehy/apm32f103.json",
+      "vendor": "Geehy",
+      "title": "APM32F103 clock tree",
+      "devices": [
+        "^APM32F103"
+      ]
+    },
+    {
+      "id": "apm32f105",
+      "file": "geehy/apm32f105.json",
+      "vendor": "Geehy",
+      "title": "APM32F105/F107 clock tree",
+      "devices": [
+        "^APM32F10[57]"
+      ]
+    },
+    {
+      "id": "apm32f402",
+      "file": "geehy/apm32f402.json",
+      "vendor": "Geehy",
+      "title": "APM32F402/F403 clock tree",
+      "devices": [
+        "^APM32F40[23]"
+      ]
+    },
+    {
+      "id": "apm32f40x",
+      "file": "geehy/apm32f40x.json",
+      "vendor": "Geehy",
+      "title": "APM32F405/F407/F415/F417/F465, APM32A407 clock tree",
+      "devices": [
+        "^APM32F40[57]",
+        "^APM32F41[57]",
+        "^APM32F465",
+        "^APM32A407"
+      ]
+    },
+    {
+      "id": "apm32f411",
+      "file": "geehy/apm32f411.json",
+      "vendor": "Geehy",
+      "title": "APM32F411 clock tree",
+      "devices": [
+        "^APM32F411"
+      ]
+    },
+    {
+      "id": "apm32f423",
+      "file": "geehy/apm32f423.json",
+      "vendor": "Geehy",
+      "title": "APM32F423 clock tree",
+      "devices": [
+        "^APM32F423"
+      ]
+    },
+    {
+      "id": "apm32f425",
+      "file": "geehy/apm32f425.json",
+      "vendor": "Geehy",
+      "title": "APM32F425/F427 clock tree",
+      "devices": [
+        "^APM32F42[57]"
+      ]
+    },
+    {
+      "id": "apm32f445",
+      "file": "geehy/apm32f445.json",
+      "vendor": "Geehy",
+      "title": "APM32F445/F446 clock tree (RUN mode)",
+      "devices": [
+        "^APM32F44[56]"
+      ]
+    },
+    {
+      "id": "apm32m3514",
+      "file": "geehy/apm32m3514.json",
+      "vendor": "Geehy",
+      "title": "APM32M3514 clock tree",
+      "devices": [
+        "^APM32M35"
+      ]
+    },
+    {
+      "id": "apm32s103",
+      "file": "geehy/apm32s103.json",
+      "vendor": "Geehy",
+      "title": "APM32S103 clock tree",
+      "devices": [
+        "^APM32S103"
+      ]
+    },
+    {
+      "id": "bmp561",
+      "file": "geehy/bmp561.json",
+      "vendor": "Geehy",
+      "title": "BMP561 clock tree",
+      "devices": [
+        "^BMP561"
+      ]
+    },
+    {
+      "id": "g32f031",
+      "file": "geehy/g32f031.json",
+      "vendor": "Geehy",
+      "title": "G32F031/G32M3114/G32M3115/G32M3122 clock tree",
+      "devices": [
+        "^G32F031",
+        "^G32M311[45]",
+        "^G32M3122"
+      ]
+    },
+    {
+      "id": "g32f462",
+      "file": "geehy/g32f462.json",
+      "vendor": "Geehy",
+      "title": "G32F462 clock tree",
+      "devices": [
+        "^G32F462"
+      ]
+    },
+    {
+      "id": "g32f463",
+      "file": "geehy/g32f463.json",
+      "vendor": "Geehy",
+      "title": "G32F463/F464 clock tree",
+      "devices": [
+        "^G32F46[34]"
+      ]
+    },
+    {
+      "id": "g32m3101",
+      "file": "geehy/g32m3101.json",
+      "vendor": "Geehy",
+      "title": "G32M3101 clock tree",
+      "devices": [
+        "^G32M3101"
+      ]
+    },
+    {
       "id": "gd32vf103",
       "file": "gigadevice/gd32vf103.json",
       "vendor": "GigaDevice",
