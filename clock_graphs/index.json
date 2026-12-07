@@ -787,6 +787,276 @@
       ]
     },
     {
+      "id": "bat32a233",
+      "file": "cmsemicon/bat32a233.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32A233 clock tree",
+      "devices": [
+        "^BAT32A233KC20NB$",
+        "^BAT32A233KC20SA$",
+        "^BAT32A233KC24NA$",
+        "^BAT32A233KC32FP$",
+        "^BAT32A233KC32NA$"
+      ]
+    },
+    {
+      "id": "bat32a237",
+      "file": "cmsemicon/bat32a237.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32A237 clock tree",
+      "devices": [
+        "^BAT32A237KE24NA$",
+        "^BAT32A237KH32FP$",
+        "^BAT32A237KH40NB$",
+        "^BAT32A237KH48FA$",
+        "^BAT32A237KH64FB$"
+      ]
+    },
+    {
+      "id": "bat32a239",
+      "file": "cmsemicon/bat32a239.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32A239 clock tree",
+      "devices": [
+        "^BAT32A239KK48FA$",
+        "^BAT32A239KK64FB$",
+        "^BAT32A239KK80FA$"
+      ]
+    },
+    {
+      "id": "bat32a279",
+      "file": "cmsemicon/bat32a279.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32A279 clock tree",
+      "devices": [
+        "^BAT32A279KM100FA$",
+        "^BAT32A279KM64FB$",
+        "^BAT32A279KM80FA$"
+      ]
+    },
+    {
+      "id": "bat32a6300",
+      "file": "cmsemicon/bat32a6300.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32A6300 clock tree",
+      "devices": [
+        "^BAT32A6300KC32NA$"
+      ]
+    },
+    {
+      "id": "bat32a6700",
+      "file": "cmsemicon/bat32a6700.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32A6700 clock tree",
+      "devices": [
+        "^BAT32A6700KH48NB$"
+      ]
+    },
+    {
+      "id": "bat32g127",
+      "file": "cmsemicon/bat32g127.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32G127 clock tree",
+      "devices": [
+        "^BAT32G127GH32FP$",
+        "^BAT32G127GH40NB$",
+        "^BAT32G127GH48FA$",
+        "^BAT32G127GH64FB$"
+      ]
+    },
+    {
+      "id": "bat32g133",
+      "file": "cmsemicon/bat32g133.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32G133 clock tree",
+      "devices": [
+        "^BAT32G133GC20NB$",
+        "^BAT32G133GC20SA$",
+        "^BAT32G133GC24NA$",
+        "^BAT32G133GC24SS$"
+      ]
+    },
+    {
+      "id": "bat32g135",
+      "file": "cmsemicon/bat32g135.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32G135 clock tree",
+      "devices": [
+        "^BAT32G135_S$",
+        "^BAT32G135GE32FP$",
+        "^BAT32G135GE40NB$",
+        "^BAT32G135GE48FA$"
+      ]
+    },
+    {
+      "id": "bat32g137",
+      "file": "cmsemicon/bat32g137.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32G137 clock tree",
+      "devices": [
+        "^BAT32G137_A$",
+        "^BAT32G137_AE$",
+        "^BAT32G137GH32FP$",
+        "^BAT32G137GH40NB$",
+        "^BAT32G137GH48FA$",
+        "^BAT32G137GH64FB$"
+      ]
+    },
+    {
+      "id": "bat32g139",
+      "file": "cmsemicon/bat32g139.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32G139 clock tree",
+      "devices": [
+        "^BAT32G139GK48FA$",
+        "^BAT32G139GK64FB$",
+        "^BAT32G139GK80FA$"
+      ]
+    },
+    {
+      "id": "bat32g157",
+      "file": "cmsemicon/bat32g157.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32G157 clock tree",
+      "devices": [
+        "^BAT32G157_S$",
+        "^BAT32G157GK48FA$",
+        "^BAT32G157GK48NB$",
+        "^BAT32G157GK64FB$"
+      ]
+    },
+    {
+      "id": "bat32g179",
+      "file": "cmsemicon/bat32g179.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32G179 clock tree",
+      "devices": [
+        "^BAT32G179GM100FA$",
+        "^BAT32G179GM64FB$",
+        "^BAT32G179GM80FA$"
+      ]
+    },
+    {
+      "id": "bat32g439",
+      "file": "cmsemicon/bat32g439.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32G439 clock tree",
+      "devices": [
+        "^BAT32G439GK100FA$",
+        "^BAT32G439GK64FB$",
+        "^BAT32G439GK80FA$"
+      ]
+    },
+    {
+      "id": "bat32wb35",
+      "file": "cmsemicon/bat32wb35.json",
+      "vendor": "CMSemicon",
+      "title": "BAT32WB35 clock tree",
+      "devices": [
+        "^BAT32WB35$"
+      ]
+    },
+    {
+      "id": "cms32c0x0",
+      "file": "cmsemicon/cms32c0x0.json",
+      "vendor": "CMSemicon",
+      "title": "CMS32C0X0 clock tree",
+      "devices": [
+        "^CMS32C020DC20NB$",
+        "^CMS32C020DC24NA$",
+        "^CMS32C020DC24SS$",
+        "^CMS32C030DE32FP$",
+        "^CMS32C030DE32NA$",
+        "^CMS32C030DE32NB$"
+      ]
+    },
+    {
+      "id": "cms32f03x",
+      "file": "cmsemicon/cms32f03x.json",
+      "vendor": "CMSemicon",
+      "title": "CMS32F03X clock tree",
+      "devices": [
+        "^CMS32F0301LQ32$",
+        "^CMS32F0301QN32$",
+        "^CMS32F0301SS24$",
+        "^CMS32F0301TS20$",
+        "^CMS32F0332QN32$"
+      ]
+    },
+    {
+      "id": "cms32f7x",
+      "file": "cmsemicon/cms32f7x.json",
+      "vendor": "CMSemicon",
+      "title": "CMS32F7X clock tree",
+      "devices": [
+        "^CMS32F737GH44FP$",
+        "^CMS32F737GH48FA$",
+        "^CMS32F759GK48FA$",
+        "^CMS32F759GK64FA$"
+      ]
+    },
+    {
+      "id": "cms32l031",
+      "file": "cmsemicon/cms32l031.json",
+      "vendor": "CMSemicon",
+      "title": "CMS32L031 clock tree",
+      "devices": [
+        "^CMS32L031GC20NB$",
+        "^CMS32L031GC20SA$"
+      ]
+    },
+    {
+      "id": "cms32l051",
+      "file": "cmsemicon/cms32l051.json",
+      "vendor": "CMSemicon",
+      "title": "CMS32L051 clock tree",
+      "devices": [
+        "^CMS32L051_S$",
+        "^CMS32L051LQ32$",
+        "^CMS32L051LQ48$",
+        "^CMS32L051QN20$",
+        "^CMS32L051QN32$",
+        "^CMS32L051QN40$",
+        "^CMS32L051SS24$",
+        "^CMS32L051TS20$"
+      ]
+    },
+    {
+      "id": "cms32m65",
+      "file": "cmsemicon/cms32m65.json",
+      "vendor": "CMSemicon",
+      "title": "CMS32M65 clock tree",
+      "devices": [
+        "^CMS32M6510GE16SP$",
+        "^CMS32M6510GE24NA$",
+        "^CMS32M6510GE24SS$",
+        "^CMS32M6512GE24SS$",
+        "^CMS32M6513AGE40NB$",
+        "^CMS32M6513GE40NB$",
+        "^CMS32M6524GE16SB$",
+        "^CMS32M6526CGE24NA$",
+        "^CMS32M6526CGE24SS$",
+        "^CMS32M6526GE16SP$",
+        "^CMS32M6526GE24SS$",
+        "^CMS32M6534EGE40NB$",
+        "^CMS32M6536EGE32FP$",
+        "^CMS32M6536EGE32NA$"
+      ]
+    },
+    {
+      "id": "cms32m67",
+      "file": "cmsemicon/cms32m67.json",
+      "vendor": "CMSemicon",
+      "title": "CMS32M67 clock tree",
+      "devices": [
+        "^CMS32M6710GH32NB$",
+        "^CMS32M6710GH48FA$",
+        "^CMS32M6734EGH48FA$",
+        "^CMS32M6736EGH48FA$",
+        "^CMS32M6736EGH48NB$"
+      ]
+    },
+    {
       "id": "esp32c2",
       "file": "espressif/esp32c2.json",
       "vendor": "Espressif",
@@ -866,6 +1136,391 @@
       "title": "GD32VF103 clock tree",
       "devices": [
         "^GD32VF103"
+      ]
+    },
+    {
+      "id": "hc32f003",
+      "file": "hdsc/hc32f003.json",
+      "vendor": "HDSC",
+      "title": "HC32F003 clock tree",
+      "devices": [
+        "^HC32F003C4PA$",
+        "^HC32F003C4UA$"
+      ]
+    },
+    {
+      "id": "hc32f005",
+      "file": "hdsc/hc32f005.json",
+      "vendor": "HDSC",
+      "title": "HC32F005 clock tree",
+      "devices": [
+        "^HC32F005C6PA$",
+        "^HC32F005C6UA$"
+      ]
+    },
+    {
+      "id": "hc32f030",
+      "file": "hdsc/hc32f030.json",
+      "vendor": "HDSC",
+      "title": "HC32F030 clock tree",
+      "devices": [
+        "^HC32F030E8PA$",
+        "^HC32F030F8TA$",
+        "^HC32F030F8UA$",
+        "^HC32F030J8TA$",
+        "^HC32F030K8TA$"
+      ]
+    },
+    {
+      "id": "hc32f072",
+      "file": "hdsc/hc32f072.json",
+      "vendor": "HDSC",
+      "title": "HC32F072 clock tree",
+      "devices": [
+        "^HC32F072FAUA$",
+        "^HC32F072JATA$",
+        "^HC32F072KATA$",
+        "^HC32F072PATA$"
+      ]
+    },
+    {
+      "id": "hc32f115",
+      "file": "hdsc/hc32f115.json",
+      "vendor": "HDSC",
+      "title": "HC32F115 clock tree",
+      "devices": [
+        "^HC32F115F8TH$",
+        "^HC32F115H8TH$"
+      ]
+    },
+    {
+      "id": "hc32f120",
+      "file": "hdsc/hc32f120.json",
+      "vendor": "HDSC",
+      "title": "HC32F120 clock tree",
+      "devices": [
+        "^HC32F120F6TA$",
+        "^HC32F120F8TA$",
+        "^HC32F120H6TA$",
+        "^HC32F120H8TA$"
+      ]
+    },
+    {
+      "id": "hc32f14",
+      "file": "hdsc/hc32f14.json",
+      "vendor": "HDSC",
+      "title": "HC32F14 clock tree",
+      "devices": [
+        "^HC32F146F8$",
+        "^HC32F146J8$",
+        "^HC32F146KA$"
+      ]
+    },
+    {
+      "id": "hc32f15",
+      "file": "hdsc/hc32f15.json",
+      "vendor": "HDSC",
+      "title": "HC32F15 clock tree",
+      "devices": [
+        "^HC32F150F8$",
+        "^HC32F150J8$",
+        "^HC32F150KA$",
+        "^HC32F156F8$",
+        "^HC32F156J8$",
+        "^HC32F156KA$"
+      ]
+    },
+    {
+      "id": "hc32f170",
+      "file": "hdsc/hc32f170.json",
+      "vendor": "HDSC",
+      "title": "HC32F170 clock tree",
+      "devices": [
+        "^HC32F170FAUA$",
+        "^HC32F170JATA$"
+      ]
+    },
+    {
+      "id": "hc32f176",
+      "file": "hdsc/hc32f176.json",
+      "vendor": "HDSC",
+      "title": "HC32F176 clock tree",
+      "devices": [
+        "^HC32F176JATA$",
+        "^HC32F176KATA$",
+        "^HC32F176MATA$",
+        "^HC32F176PATA$"
+      ]
+    },
+    {
+      "id": "hc32f190",
+      "file": "hdsc/hc32f190.json",
+      "vendor": "HDSC",
+      "title": "HC32F190 clock tree",
+      "devices": [
+        "^HC32F190FCUA$",
+        "^HC32F190JCTA$"
+      ]
+    },
+    {
+      "id": "hc32f196",
+      "file": "hdsc/hc32f196.json",
+      "vendor": "HDSC",
+      "title": "HC32F196 clock tree",
+      "devices": [
+        "^HC32F196JCTA$",
+        "^HC32F196KCTA$",
+        "^HC32F196MCTA$",
+        "^HC32F196PCTA$"
+      ]
+    },
+    {
+      "id": "hc32f334",
+      "file": "hdsc/hc32f334.json",
+      "vendor": "HDSC",
+      "title": "HC32F334 clock tree",
+      "devices": [
+        "^HC32F334F8UI$",
+        "^HC32F334FAUI$",
+        "^HC32F334J8TI$",
+        "^HC32F334J8UI$",
+        "^HC32F334JATI$",
+        "^HC32F334JAUI$",
+        "^HC32F334K8TI$",
+        "^HC32F334KATI$"
+      ]
+    },
+    {
+      "id": "hc32f448",
+      "file": "hdsc/hc32f448.json",
+      "vendor": "HDSC",
+      "title": "HC32F448 clock tree",
+      "devices": [
+        "^HC32F448FAUI$",
+        "^HC32F448FCUI$",
+        "^HC32F448JATI$",
+        "^HC32F448JAUI$",
+        "^HC32F448JCTI$",
+        "^HC32F448JCUI$",
+        "^HC32F448KATI$",
+        "^HC32F448KCTI$",
+        "^HC32F448MATI$",
+        "^HC32F448MCTI$"
+      ]
+    },
+    {
+      "id": "hc32f451",
+      "file": "hdsc/hc32f451.json",
+      "vendor": "HDSC",
+      "title": "HC32F451 clock tree",
+      "devices": [
+        "^HC32F451FEUB$",
+        "^HC32F451JEUB$",
+        "^HC32F451KETB$",
+        "^HC32F451PETB$"
+      ]
+    },
+    {
+      "id": "hc32f452",
+      "file": "hdsc/hc32f452.json",
+      "vendor": "HDSC",
+      "title": "HC32F452 clock tree",
+      "devices": [
+        "^HC32F452FEUB$",
+        "^HC32F452JEUB$",
+        "^HC32F452KETB$",
+        "^HC32F452PETB$"
+      ]
+    },
+    {
+      "id": "hc32f460",
+      "file": "hdsc/hc32f460.json",
+      "vendor": "HDSC",
+      "title": "HC32F460 clock tree",
+      "devices": [
+        "^HC32F460JCTA$",
+        "^HC32F460JETA$",
+        "^HC32F460JEUA$",
+        "^HC32F460KCTA$",
+        "^HC32F460KETA$",
+        "^HC32F460KEUA$",
+        "^HC32F460PCTB$",
+        "^HC32F460PEHB$",
+        "^HC32F460PETB$"
+      ]
+    },
+    {
+      "id": "hc32f472",
+      "file": "hdsc/hc32f472.json",
+      "vendor": "HDSC",
+      "title": "HC32F472 clock tree",
+      "devices": [
+        "^HC32F472JCTI$",
+        "^HC32F472JETI$",
+        "^HC32F472KCHI$",
+        "^HC32F472KEHI$",
+        "^HC32F472PCTI$",
+        "^HC32F472PETI$"
+      ]
+    },
+    {
+      "id": "hc32f4a0",
+      "file": "hdsc/hc32f4a0.json",
+      "vendor": "HDSC",
+      "title": "HC32F4A0 clock tree",
+      "devices": [
+        "^HC32F4A0PGHB$",
+        "^HC32F4A0PGTB$",
+        "^HC32F4A0PIHB$",
+        "^HC32F4A0PITB$",
+        "^HC32F4A0RGTB$",
+        "^HC32F4A0RITB$",
+        "^HC32F4A0SGHB$",
+        "^HC32F4A0SGTB$",
+        "^HC32F4A0SIHB$",
+        "^HC32F4A0SITB$",
+        "^HC32F4A0TIHB$"
+      ]
+    },
+    {
+      "id": "hc32l072",
+      "file": "hdsc/hc32l072.json",
+      "vendor": "HDSC",
+      "title": "HC32L072 clock tree",
+      "devices": [
+        "^HC32L072FAUA$",
+        "^HC32L072JATA$",
+        "^HC32L072KATA$",
+        "^HC32L072PATA$"
+      ]
+    },
+    {
+      "id": "hc32l073",
+      "file": "hdsc/hc32l073.json",
+      "vendor": "HDSC",
+      "title": "HC32L073 clock tree",
+      "devices": [
+        "^HC32L073JATA$",
+        "^HC32L073KATA$",
+        "^HC32L073PATA$"
+      ]
+    },
+    {
+      "id": "hc32l110",
+      "file": "hdsc/hc32l110.json",
+      "vendor": "HDSC",
+      "title": "HC32L110 clock tree",
+      "devices": [
+        "^HC32L110B4PA$",
+        "^HC32L110B6PA$",
+        "^HC32L110C4PA$",
+        "^HC32L110C4UA$",
+        "^HC32L110C6PA$",
+        "^HC32L110C6UA$"
+      ]
+    },
+    {
+      "id": "hc32l130",
+      "file": "hdsc/hc32l130.json",
+      "vendor": "HDSC",
+      "title": "HC32L130 clock tree",
+      "devices": [
+        "^HC32L130E8PA$",
+        "^HC32L130F8UA$",
+        "^HC32L130J8TA$"
+      ]
+    },
+    {
+      "id": "hc32l136",
+      "file": "hdsc/hc32l136.json",
+      "vendor": "HDSC",
+      "title": "HC32L136 clock tree",
+      "devices": [
+        "^HC32L136J8TA$",
+        "^HC32L136K8TA$"
+      ]
+    },
+    {
+      "id": "hc32l15",
+      "file": "hdsc/hc32l15.json",
+      "vendor": "HDSC",
+      "title": "HC32L15 clock tree",
+      "devices": [
+        "^HC32L150F8$",
+        "^HC32L150FA$",
+        "^HC32L150J8$",
+        "^HC32L150JA$",
+        "^HC32L150K8$",
+        "^HC32L150KA$",
+        "^HC32L156J8$",
+        "^HC32L156JA$",
+        "^HC32L156K8$",
+        "^HC32L156KA$"
+      ]
+    },
+    {
+      "id": "hc32l170",
+      "file": "hdsc/hc32l170.json",
+      "vendor": "HDSC",
+      "title": "HC32L170 clock tree",
+      "devices": [
+        "^HC32L170FAUA$",
+        "^HC32L170JATA$"
+      ]
+    },
+    {
+      "id": "hc32l176",
+      "file": "hdsc/hc32l176.json",
+      "vendor": "HDSC",
+      "title": "HC32L176 clock tree",
+      "devices": [
+        "^HC32L176JATA$",
+        "^HC32L176KATA$",
+        "^HC32L176MATA$",
+        "^HC32L176PATA$"
+      ]
+    },
+    {
+      "id": "hc32l190",
+      "file": "hdsc/hc32l190.json",
+      "vendor": "HDSC",
+      "title": "HC32L190 clock tree",
+      "devices": [
+        "^HC32L190FCUA$",
+        "^HC32L190JCTA$"
+      ]
+    },
+    {
+      "id": "hc32l196",
+      "file": "hdsc/hc32l196.json",
+      "vendor": "HDSC",
+      "title": "HC32L196 clock tree",
+      "devices": [
+        "^HC32L196JCTA$",
+        "^HC32L196KCTA$",
+        "^HC32L196MCTA$",
+        "^HC32L196PCTA$"
+      ]
+    },
+    {
+      "id": "hc32m120",
+      "file": "hdsc/hc32m120.json",
+      "vendor": "HDSC",
+      "title": "HC32M120 clock tree",
+      "devices": [
+        "^HC32M120F6TB$",
+        "^HC32M120J6TB$"
+      ]
+    },
+    {
+      "id": "hc32m14",
+      "file": "hdsc/hc32m14.json",
+      "vendor": "HDSC",
+      "title": "HC32M14 clock tree",
+      "devices": [
+        "^HC32M140F8$",
+        "^HC32M140J8$",
+        "^HC32M140KA$"
       ]
     },
     {
@@ -4513,6 +5168,269 @@
       "title": "RX74M/RX74N clock tree",
       "devices": [
         "^R5K574"
+      ]
+    },
+    {
+      "id": "sn32f100",
+      "file": "sonix/sn32f100.json",
+      "vendor": "SONiX",
+      "title": "SN32F100 clock tree",
+      "devices": [
+        "^SN32F107F$",
+        "^SN32F108F$",
+        "^SN32F109F$"
+      ]
+    },
+    {
+      "id": "sn32f230",
+      "file": "sonix/sn32f230.json",
+      "vendor": "SONiX",
+      "title": "SN32F230 clock tree",
+      "devices": [
+        "^SN32F235J$",
+        "^SN32F236J$",
+        "^SN32F237F$",
+        "^SN32F238F$",
+        "^SN32F239F$"
+      ]
+    },
+    {
+      "id": "sn32f240",
+      "file": "sonix/sn32f240.json",
+      "vendor": "SONiX",
+      "title": "SN32F240 clock tree",
+      "devices": [
+        "^SN32F245J$",
+        "^SN32F246J$",
+        "^SN32F247F$",
+        "^SN32F248F$",
+        "^SN32F249F$"
+      ]
+    },
+    {
+      "id": "sn32f240b",
+      "file": "sonix/sn32f240b.json",
+      "vendor": "SONiX",
+      "title": "SN32F240B clock tree",
+      "devices": [
+        "^SN32F2451BJ$",
+        "^SN32F246BJ$",
+        "^SN32F247BF$",
+        "^SN32F248BF$"
+      ]
+    },
+    {
+      "id": "sn32f240c",
+      "file": "sonix/sn32f240c.json",
+      "vendor": "SONiX",
+      "title": "SN32F240C clock tree",
+      "devices": [
+        "^SN32F2451CJ$",
+        "^SN32F246CJ$",
+        "^SN32F247CF$",
+        "^SN32F248CF$"
+      ]
+    },
+    {
+      "id": "sn32f240d",
+      "file": "sonix/sn32f240d.json",
+      "vendor": "SONiX",
+      "title": "SN32F240D clock tree",
+      "devices": [
+        "^SN32F2451DJ$",
+        "^SN32F247DF$",
+        "^SN32F248DF$"
+      ]
+    },
+    {
+      "id": "sn32f250",
+      "file": "sonix/sn32f250.json",
+      "vendor": "SONiX",
+      "title": "SN32F250 clock tree",
+      "devices": [
+        "^SN32F2551J$",
+        "^SN32F257F$",
+        "^SN32F258F$"
+      ]
+    },
+    {
+      "id": "sn32f260",
+      "file": "sonix/sn32f260.json",
+      "vendor": "SONiX",
+      "title": "SN32F260 clock tree",
+      "devices": [
+        "^SN32F263X$",
+        "^SN32F2641J$",
+        "^SN32F264S$",
+        "^SN32F264X$",
+        "^SN32F265J$",
+        "^SN32F267J$",
+        "^SN32F268F$"
+      ]
+    },
+    {
+      "id": "sn32f280",
+      "file": "sonix/sn32f280.json",
+      "vendor": "SONiX",
+      "title": "SN32F280 clock tree",
+      "devices": [
+        "^SN32F287F$",
+        "^SN32F288F$",
+        "^SN32F289F$"
+      ]
+    },
+    {
+      "id": "sn32f290",
+      "file": "sonix/sn32f290.json",
+      "vendor": "SONiX",
+      "title": "SN32F290 clock tree",
+      "devices": [
+        "^SN32F297F$",
+        "^SN32F298F$",
+        "^SN32F299F$"
+      ]
+    },
+    {
+      "id": "sn32f700",
+      "file": "sonix/sn32f700.json",
+      "vendor": "SONiX",
+      "title": "SN32F700 clock tree",
+      "devices": [
+        "^SN32F705J$",
+        "^SN32F706J$",
+        "^SN32F707F$"
+      ]
+    },
+    {
+      "id": "sn32f700b",
+      "file": "sonix/sn32f700b.json",
+      "vendor": "SONiX",
+      "title": "SN32F700B clock tree",
+      "devices": [
+        "^SN32F705BJ$",
+        "^SN32F706BJ$",
+        "^SN32F707BF$"
+      ]
+    },
+    {
+      "id": "sn32f750",
+      "file": "sonix/sn32f750.json",
+      "vendor": "SONiX",
+      "title": "SN32F750 clock tree",
+      "devices": [
+        "^SN32F755J$",
+        "^SN32F756J$",
+        "^SN32F757F$",
+        "^SN32F758F$",
+        "^SN32F759F$"
+      ]
+    },
+    {
+      "id": "sn32f750d",
+      "file": "sonix/sn32f750d.json",
+      "vendor": "SONiX",
+      "title": "SN32F750D clock tree",
+      "devices": [
+        "^SN32F7551DJ$",
+        "^SN32F7552DJ$",
+        "^SN32F757DF$",
+        "^SN32F758DF$"
+      ]
+    },
+    {
+      "id": "sn32f760",
+      "file": "sonix/sn32f760.json",
+      "vendor": "SONiX",
+      "title": "SN32F760 clock tree",
+      "devices": [
+        "^SN32F765J$",
+        "^SN32F766J$",
+        "^SN32F767F$",
+        "^SN32F768F$",
+        "^SN32F769F$"
+      ]
+    },
+    {
+      "id": "sn32f760b",
+      "file": "sonix/sn32f760b.json",
+      "vendor": "SONiX",
+      "title": "SN32F760B clock tree",
+      "devices": [
+        "^SN32F7651BJ$",
+        "^SN32F7652BJ$",
+        "^SN32F7661BF$",
+        "^SN32F766BJ$",
+        "^SN32F767BF$",
+        "^SN32F768BF$"
+      ]
+    },
+    {
+      "id": "sn32f760c",
+      "file": "sonix/sn32f760c.json",
+      "vendor": "SONiX",
+      "title": "SN32F760C clock tree",
+      "devices": [
+        "^SN32F7653CJ$"
+      ]
+    },
+    {
+      "id": "sn32f760d",
+      "file": "sonix/sn32f760d.json",
+      "vendor": "SONiX",
+      "title": "SN32F760D clock tree",
+      "devices": [
+        "^SN32F7655DJ$"
+      ]
+    },
+    {
+      "id": "sn32f770",
+      "file": "sonix/sn32f770.json",
+      "vendor": "SONiX",
+      "title": "SN32F770 clock tree",
+      "devices": [
+        "^SN32F773S$",
+        "^SN32F773T$",
+        "^SN32F7741J$",
+        "^SN32F774S$",
+        "^SN32F774T$"
+      ]
+    },
+    {
+      "id": "sn32f780",
+      "file": "sonix/sn32f780.json",
+      "vendor": "SONiX",
+      "title": "SN32F780 clock tree",
+      "devices": [
+        "^SN32F785F$",
+        "^SN32F785J$",
+        "^SN32F787F$",
+        "^SN32F788F$",
+        "^SN32F789F$"
+      ]
+    },
+    {
+      "id": "sn32f790",
+      "file": "sonix/sn32f790.json",
+      "vendor": "SONiX",
+      "title": "SN32F790 clock tree",
+      "devices": [
+        "^SN32F795F$",
+        "^SN32F795J$",
+        "^SN32F7951F$",
+        "^SN32F7951J$",
+        "^SN32F797F$",
+        "^SN32F798F$",
+        "^SN32F799F$"
+      ]
+    },
+    {
+      "id": "sn32f800",
+      "file": "sonix/sn32f800.json",
+      "vendor": "SONiX",
+      "title": "SN32F800 clock tree",
+      "devices": [
+        "^SN32F805F$",
+        "^SN32F805J$"
       ]
     },
     {

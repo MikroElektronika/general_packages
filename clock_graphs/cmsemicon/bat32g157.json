@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "bat32g157",
+  "title": "BAT32G157 clock tree",
+  "vendor": "CMSemicon",
+  "source": "CMSemicon pack (pdsc), vendor system_BAT32G157.c, device header",
+  "devices": ["^BAT32G157_S$", "^BAT32G157GK48FA$", "^BAT32G157GK48NB$", "^BAT32G157GK64FB$"],
+  "fosc": "fclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "fih",
+      "label": "HOCO fIH (FRQSEL option byte)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "f8", "label": "fHOCO 64 MHz, fIH 64 MHz", "mul": 64000000, "set": {"OPT_HOCO.FRQSEL": "000000F8"}},
+        {"id": "f0", "label": "fHOCO 48 MHz, fIH 48 MHz", "mul": 48000000, "set": {"OPT_HOCO.FRQSEL": "000000F0"}},
+        {"id": "e8", "label": "fHOCO 32 MHz, fIH 32 MHz", "mul": 32000000, "set": {"OPT_HOCO.FRQSEL": "000000E8"}},
+        {"id": "e0", "label": "fHOCO 24 MHz, fIH 24 MHz", "mul": 24000000, "set": {"OPT_HOCO.FRQSEL": "000000E0"}},
+        {"id": "e9", "label": "fHOCO 32 MHz, fIH 16 MHz", "mul": 16000000, "set": {"OPT_HOCO.FRQSEL": "000000E9"}},
+        {"id": "e1", "label": "fHOCO 24 MHz, fIH 12 MHz", "mul": 12000000, "set": {"OPT_HOCO.FRQSEL": "000000E1"}},
+        {"id": "ea", "label": "fHOCO 32 MHz, fIH 8 MHz", "mul": 8000000, "set": {"OPT_HOCO.FRQSEL": "000000EA"}},
+        {"id": "e2", "label": "fHOCO 24 MHz, fIH 6 MHz", "mul": 6000000, "set": {"OPT_HOCO.FRQSEL": "000000E2"}},
+        {"id": "eb", "label": "fHOCO 32 MHz, fIH 4 MHz", "mul": 4000000, "set": {"OPT_HOCO.FRQSEL": "000000EB"}},
+        {"id": "e3", "label": "fHOCO 24 MHz, fIH 3 MHz", "mul": 3000000, "set": {"OPT_HOCO.FRQSEL": "000000E3"}},
+        {"id": "ec", "label": "fHOCO 32 MHz, fIH 2 MHz", "mul": 2000000, "set": {"OPT_HOCO.FRQSEL": "000000EC"}},
+        {"id": "ed", "label": "fHOCO 32 MHz, fIH 1 MHz", "mul": 1000000, "set": {"OPT_HOCO.FRQSEL": "000000ED"}}
+      ],
+      "tooltip": "High-speed on-chip oscillator; the user option byte is programmed with the image"
+    },
+    {
+      "id": "fclk",
+      "label": "fCLK / core clock",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "fih", "div": 1}
+      ],
+      "max": 64000000,
+      "consumer": true
+    }
+  ]
+}

@@ -31,6 +31,9 @@ clock_graphs/
   microchip_pic_usb/*.json written by scripts/clock_graphs/microchip_pic_usb_graphs.py (USB PIC16/PIC18: CPUDIV/PLLDIV)
   microchip_dspic/*.json written by scripts/clock_graphs/microchip_dspic_graphs.py (dsPIC30F/dsPIC33F/E, PIC24F/H/E)
   renesas_ra/*.json    converted from Renesas FSP packs by scripts/clock_graphs/convert_fsp_ra.py
+  sonix/*.json         written by scripts/clock_graphs/sonix_graphs.py (SN32F1/F2/F7/F8)
+  hdsc/*.json          written by scripts/clock_graphs/hdsc_graphs.py (HC32 Cortex-M0+ and Cortex-M4)
+  cmsemicon/*.json     written by scripts/clock_graphs/cms_graphs.py (BAT32/CMS32 Cortex-M0+, BAT32G439)
 ```
 
 Do not edit the JSON files by hand: change the generator and run it again, then
@@ -89,6 +92,28 @@ do not validate.
   folder of the Microchip device family packs, Apache-2.0), run locally with `--edc`. Settings programmed in code
   stay runtime choices: the dsPIC33/PIC24H/E PLL output (CLKDIV/PLLFBD) and the internal oscillator frequency are
   entered, FRC postscalers (FRCDIV/RCDIV) are dropdowns with their reset value.
+* **Sonix** graphs (SN32F100, SN32F230/240/240B/240C/240D, SN32F250, SN32F260, SN32F280/290, SN32F700/700B,
+  SN32F750/750D, SN32F760/760B/760C/760D, SN32F770, SN32F780/790, SN32F800) are written by hand from the Sonix
+  device family packs (SN32F1/F2/F7/F8_DFP: `system_SN32Fxxx.c` configuration-wizard PLL limits and the SVD SYS0
+  registers) for the registers the core_packages system library applies (`system/src/sonix/<sub-series>/init_clock.c`);
+  `sonix_graphs.py --defs` checks graph HCLK == definition clock.
+* **HDSC** HC32 Cortex-M0+ graphs (HC32F003/F005/L110 SYSCTRL, HC32F030/F072/L07x/L13x/F17x/L17x/F19x/L19x
+  SYSCTRL + PLL, HC32F115/F120/M120 CMU, HC32L15/F14x/M14x/F15x reset clock) and Cortex-M4 graphs
+  (HC32F334/F448/F451/F452/F460/F472/F4A0 CMU: HRC/MRC/LRC/XTAL/PLL, bus dividers; PLL sources from the XHSC LL
+  clk driver and the RT-Thread EV board SystemClock_Config) are written by hand from the HDSC
+  device packs (github.com/hdscmcu/pack: device headers, `system_*.c`) and the HDSC DDL sysctrl/flash/clk/efm
+  drivers, for the registers the core_packages system library applies (`system/src/hdsc/<folder>/init_clock.c`).
+  `RCH_CR.RCH_FREQ`/`RCL_CR.RCL_FREQ` are factory-trim slot numbers; PLL/XTH range fields are derived.
+  `hdsc_graphs.py --defs` checks graph HCLK == definition clock.
+* **CMSemicon** BAT32/CMS32 Cortex-M0+ graphs (RL78-style CGC) and the BAT32G439 (Star-MC1) graph are written by
+  hand from the vendor `system_<part>.c` files (user option byte tables, `SystemInit`, `CLK_GetCoreFreq`; the
+  CMSemicon packs themselves could not be downloaded) for the registers the core_packages system library applies
+  (`system/src/cmsemicon/<folder>/init_clock.c`). fCLK = fIH, the HOCO output selected by the user option byte at
+  flash + 0xC2 (`OPT_HOCO.FRQSEL`, programmed with the image); three FRQSEL encodings (BAT32 line, CMS32 line,
+  CMS32M67xx); families without a public vendor file use their product line's encoding (graph `source` says so).
+  BAT32G439: option byte at flash + 0x402 and fIH / PLLD x PLLM / PDIV (CGC_PLLCR/CGC_MCKC). The Cortex-M0
+  CMS32F030/F033/F035/M5xxx/MEBIKE (SYSCON) parts have no graph. `cms_graphs.py --defs` checks graph fCLK ==
+  definition clock.
 * **Renesas RA** graphs are converted from the `<clock>` section of the FSP MCU packs
   (`.module_descriptions/Renesas##BSP##<family>##fsp####<version>.xml`), part of the RA MCU BSP
   released by Renesas under BSD-3-Clause (see https://github.com/renesas/fsp/blob/master/LICENSE.md).

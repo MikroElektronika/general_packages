@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "sn32f250",
+  "title": "SN32F250 clock tree",
+  "vendor": "SONiX",
+  "source": "SONiX SN32F2_DFP 1.3.10 (system_SN32F250.c, SN32F250 SVD)",
+  "devices": ["^SN32F2551J$", "^SN32F257F$", "^SN32F258F$"],
+  "fosc": "hclk",
+  "inputs": {
+    "ehs": {"label": "EHS crystal frequency", "default": 12000000, "min": 12000000, "max": 12000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "ihrc",
+      "label": "IHRC 12 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IHRC 12 MHz", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "ilrc",
+      "label": "ILRC 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "ILRC 32 kHz", "mul": 32000}
+      ]
+    },
+    {
+      "id": "ehs",
+      "label": "EHS crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "ehs",
+      "enable": {"field": "SYS0_ANBCTRL.EHSEN", "on": "00000010", "off": "00000000", "auto": "both"},
+      "tooltip": "External high-speed crystal on XIN/XOUT (12 MHz)"
+    },
+    {
+      "id": "pllin",
+      "label": "PLL input (PLLCLKSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "ihrc", "label": "IHRC", "from": "ihrc", "set": {"SYS0_PLLCTRL.PLLCLKSEL": "00000000"}},
+        {"id": "ehs", "label": "EHS", "from": "ehs", "set": {"SYS0_PLLCTRL.PLLCLKSEL": "00001000"}}
+      ],
+      "min": 12000000,
+      "max": 12000000,
+      "tooltip": "The PLL input must be 12 MHz"
+    },
+    {
+      "id": "vco",
+      "label": "PLL VCO x N (NSEL)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "pllin", "op": "mul", "min": 8, "max": 16, "field": "SYS0_PLLCTRL.NSEL", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 96000000,
+      "max": 192000000,
+      "tooltip": "VCO = 12 MHz x N: 96 to 192 MHz"
+    },
+    {
+      "id": "pll",
+      "label": "PLL / P (PSEL)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "vco", "set": {"SYS0_PLLCTRL.PSEL": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "vco", "set": {"SYS0_PLLCTRL.PSEL": "00000100"}, "div": 2}
+      ],
+      "enable": {"field": "SYS0_ANBCTRL.PLLEN", "on": "00008000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SYSCLKSEL)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "ihrc", "label": "IHRC", "from": "ihrc", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000000"}},
+        {"id": "ilrc", "label": "ILRC", "from": "ilrc", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000001"}},
+        {"id": "ehs", "label": "EHS", "from": "ehs", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000002"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000004"}}
+      ]
+    },
+    {
+      "id": "div15",
+      "label": "SYSCLK / 1.5 (DIV1P5)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"SYS0_AHBCP.DIV1P5": "00000000"}, "div": 1},
+        {"id": "1_5", "label": "/1.5", "from": "sysclk", "set": {"SYS0_AHBCP.DIV1P5": "00000008"}, "mul": 2, "div": 3}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (AHBPRE)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "div15", "set": {"SYS0_AHBCP.AHBPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "div15", "set": {"SYS0_AHBCP.AHBPRE": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "div15", "set": {"SYS0_AHBCP.AHBPRE": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "div15", "set": {"SYS0_AHBCP.AHBPRE": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "div15", "set": {"SYS0_AHBCP.AHBPRE": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "div15", "set": {"SYS0_AHBCP.AHBPRE": "00000005"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "div15", "set": {"SYS0_AHBCP.AHBPRE": "00000006"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "div15", "set": {"SYS0_AHBCP.AHBPRE": "00000007"}, "div": 128}
+      ],
+      "max": 192000000,
+      "consumer": true
+    }
+  ]
+}

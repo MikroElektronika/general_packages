@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "hc32f115",
+  "title": "HC32F115 clock tree",
+  "vendor": "HDSC",
+  "source": "HDSC.HC32F115 1.0.0 pack (device headers, system_*.c), HDSC DDL",
+  "devices": ["^HC32F115F8TH$", "^HC32F115H8TH$"],
+  "fosc": "hclk",
+  "inputs": {
+    "xtal": {"label": "XTAL crystal frequency", "default": 8000000, "min": 4000000, "max": 20000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hrc",
+      "label": "HRC (HRCFREQS)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "48", "label": "HRC 48 MHz", "mul": 48000000, "set": {"EFM_HRCCFGR.HRCFREQS": "00000000"}},
+        {"id": "24", "label": "HRC 24 MHz", "mul": 24000000, "set": {"EFM_HRCCFGR.HRCFREQS": "00000001"}},
+        {"id": "12", "label": "HRC 12 MHz", "mul": 12000000, "set": {"EFM_HRCCFGR.HRCFREQS": "00000002"}},
+        {"id": "6", "label": "HRC 6 MHz", "mul": 6000000, "set": {"EFM_HRCCFGR.HRCFREQS": "00000003"}},
+        {"id": "3", "label": "HRC 3 MHz", "mul": 3000000, "set": {"EFM_HRCCFGR.HRCFREQS": "00000004"}},
+        {"id": "1m5", "label": "HRC 1.5 MHz", "mul": 1500000, "set": {"EFM_HRCCFGR.HRCFREQS": "00000005"}}
+      ],
+      "tooltip": "Internal high-speed RC, 48 MHz group (ICG0.HRCFREQS[3] = 1 in the startup ICG words)"
+    },
+    {
+      "id": "xtal",
+      "label": "XTAL crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "xtal",
+      "enable": {"field": "CMU_XTALCR.XTALSTP", "on": "00000000", "off": "00000001", "auto": "both"},
+      "tooltip": "External high-speed crystal or clock input, 4-20 MHz"
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (CKSW)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hrc", "label": "HRC", "from": "hrc", "set": {"CMU_CKSWR.CKSW": "00000000"}},
+        {"id": "xtal", "label": "XTAL", "from": "xtal", "set": {"CMU_CKSWR.CKSW": "00000001"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (SCKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"CMU_SCKDIVR.SCKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"CMU_SCKDIVR.SCKDIV": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"CMU_SCKDIVR.SCKDIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"CMU_SCKDIVR.SCKDIV": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"CMU_SCKDIVR.SCKDIV": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysclk", "set": {"CMU_SCKDIVR.SCKDIV": "00000005"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"CMU_SCKDIVR.SCKDIV": "00000006"}, "div": 64}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "CMU_XTALCFGR.XTALDRV", "cases": [{"when": "in.xtal <= 4e6", "value": "00000030"}, {"when": "in.xtal < 10e6", "value": "00000020"}, {"when": "in.xtal < 20e6", "value": "00000010"}], "default": "00000000"}
+  ]
+}

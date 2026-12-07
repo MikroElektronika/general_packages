@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "sn32f700b",
+  "title": "SN32F700B clock tree",
+  "vendor": "SONiX",
+  "source": "SONiX SN32F7_DFP 2.1.2 (system_SN32F700B.c, SN32F700B SVD)",
+  "devices": ["^SN32F705BJ$", "^SN32F706BJ$", "^SN32F707BF$"],
+  "fosc": "hclk",
+  "inputs": {
+    "ehs": {"label": "EHS crystal frequency", "default": 12000000, "min": 10000000, "max": 16000000},
+    "els": {"label": "ELS crystal frequency", "default": 32768, "min": 32768, "max": 32768}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "ihrc",
+      "label": "IHRC 12 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IHRC 12 MHz", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "ilrc",
+      "label": "ILRC 16 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "ILRC 16 kHz", "mul": 16000}
+      ]
+    },
+    {
+      "id": "ehs",
+      "label": "EHS crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "ehs",
+      "enable": {"field": "SYS0_ANBCTRL.EHSEN", "on": "00000010", "off": "00000000", "auto": "both"},
+      "tooltip": "External high-speed crystal on XIN/XOUT"
+    },
+    {
+      "id": "els",
+      "label": "ELS 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "input": "els",
+      "enable": {"field": "SYS0_ANBCTRL.ELSEN", "on": "00000004", "off": "00000000", "auto": "both"},
+      "tooltip": "External 32.768 kHz crystal on LXIN/LXOUT"
+    },
+    {
+      "id": "pllin",
+      "label": "PLL input (PLLCLKSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "ihrc", "label": "IHRC", "from": "ihrc", "set": {"SYS0_PLLCTRL.PLLCLKSEL": "00000000"}},
+        {"id": "ehs", "label": "EHS", "from": "ehs", "set": {"SYS0_PLLCTRL.PLLCLKSEL": "00001000"}}
+      ]
+    },
+    {
+      "id": "vco",
+      "label": "PLL VCO x M (MSEL)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "4", "label": "x4", "from": "pllin", "set": {"SYS0_PLLCTRL.MSEL": "00000000"}, "mul": 4},
+        {"id": "6", "label": "x6", "from": "pllin", "set": {"SYS0_PLLCTRL.MSEL": "00000001"}, "mul": 6},
+        {"id": "8", "label": "x8", "from": "pllin", "set": {"SYS0_PLLCTRL.MSEL": "00000002"}, "mul": 8},
+        {"id": "10", "label": "x10", "from": "pllin", "set": {"SYS0_PLLCTRL.MSEL": "00000003"}, "mul": 10},
+        {"id": "12", "label": "x12", "from": "pllin", "set": {"SYS0_PLLCTRL.MSEL": "00000004"}, "mul": 12}
+      ],
+      "min": 72000000,
+      "max": 120000000,
+      "tooltip": "VCO = F_CLKIN x M: 72 to 120 MHz"
+    },
+    {
+      "id": "pll",
+      "label": "PLL / P (PSEL)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "2", "label": "/2", "from": "vco", "set": {"SYS0_PLLCTRL.PSEL": "00000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "vco", "set": {"SYS0_PLLCTRL.PSEL": "00000020"}, "div": 4}
+      ],
+      "enable": {"field": "SYS0_PLLCTRL.PLLEN", "on": "00008000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SYSCLKSEL)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "ihrc", "label": "IHRC", "from": "ihrc", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000000"}},
+        {"id": "ilrc", "label": "ILRC", "from": "ilrc", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000001"}},
+        {"id": "ehs", "label": "EHS", "from": "ehs", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000002"}},
+        {"id": "els", "label": "ELS", "from": "els", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000003"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000004"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (AHBPRE)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000005"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000006"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000007"}, "div": 128}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

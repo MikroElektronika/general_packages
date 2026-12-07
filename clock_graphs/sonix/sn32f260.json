@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "sn32f260",
+  "title": "SN32F260 clock tree",
+  "vendor": "SONiX",
+  "source": "SONiX SN32F2_DFP 1.3.10 (system_SN32F260.c, SN32F260 SVD)",
+  "devices": ["^SN32F263X$", "^SN32F2641J$", "^SN32F264S$", "^SN32F264X$", "^SN32F265J$", "^SN32F267J$", "^SN32F268F$"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "ihrc",
+      "label": "IHRC 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IHRC 48 MHz", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "ilrc",
+      "label": "ILRC 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "ILRC 32 kHz", "mul": 32000}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SYSCLKSEL)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "ihrc", "label": "IHRC", "from": "ihrc", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000000"}},
+        {"id": "ilrc", "label": "ILRC", "from": "ilrc", "set": {"SYS0_CLKCFG.SYSCLKSEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (AHBPRE)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000005"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000006"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"SYS0_AHBCP.AHBPRE": "00000007"}, "div": 128}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

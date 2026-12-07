@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "id": "hc32l073",
+  "title": "HC32L073 clock tree",
+  "vendor": "HDSC",
+  "source": "HDSC.HC32L07X 1.1.0 pack (device headers, system_*.c), HDSC DDL",
+  "devices": ["^HC32L073JATA$", "^HC32L073KATA$", "^HC32L073PATA$"],
+  "fosc": "hclk",
+  "inputs": {
+    "xth": {"label": "XTH crystal frequency", "default": 8000000, "min": 4000000, "max": 32000000},
+    "xtl": {"label": "XTL crystal frequency", "default": 32768, "min": 32768, "max": 32768}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "rch",
+      "label": "RCH (RCH_FREQ)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "24", "label": "RCH 24 MHz", "mul": 24000000, "set": {"RCH_CR.RCH_FREQ": "00000000"}},
+        {"id": "22", "label": "RCH 22.12 MHz", "mul": 22120000, "set": {"RCH_CR.RCH_FREQ": "00000001"}},
+        {"id": "16", "label": "RCH 16 MHz", "mul": 16000000, "set": {"RCH_CR.RCH_FREQ": "00000002"}},
+        {"id": "8", "label": "RCH 8 MHz", "mul": 8000000, "set": {"RCH_CR.RCH_FREQ": "00000003"}},
+        {"id": "4", "label": "RCH 4 MHz", "mul": 4000000, "set": {"RCH_CR.RCH_FREQ": "00000004"}}
+      ],
+      "tooltip": "Internal high-speed RC, factory trimmed (reset: 4 MHz)"
+    },
+    {
+      "id": "xth",
+      "label": "XTH crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "xth",
+      "enable": {"field": "SYSCTRL0.XTH_EN", "on": "00000002", "off": "00000000", "auto": "both"},
+      "tooltip": "External high-speed crystal on PF00/PF01, 4-32 MHz"
+    },
+    {
+      "id": "rcl",
+      "label": "RCL (RCL_FREQ)",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "38k4", "label": "RCL 38.4 kHz", "mul": 38400, "set": {"RCL_CR.RCL_FREQ": "00000000"}},
+        {"id": "32k768", "label": "RCL 32.768 kHz", "mul": 32768, "set": {"RCL_CR.RCL_FREQ": "00000001"}}
+      ],
+      "enable": {"field": "SYSCTRL0.RCL_EN", "on": "00000004", "off": "00000000", "auto": "both"},
+      "tooltip": "Internal low-speed RC, factory trimmed"
+    },
+    {
+      "id": "xtl",
+      "label": "XTL 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "input": "xtl",
+      "enable": {"field": "SYSCTRL0.XTL_EN", "on": "00000008", "off": "00000000", "auto": "both"},
+      "tooltip": "External 32.768 kHz crystal on PC14/PC15"
+    },
+    {
+      "id": "pllin",
+      "label": "PLL input (REFSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "xth", "label": "XTH crystal", "from": "xth", "set": {"PLL_CR.REFSEL": "00000000"}},
+        {"id": "xthin", "label": "XTH clock input (PF00)", "from": "xth", "set": {"PLL_CR.REFSEL": "00000002"}},
+        {"id": "rch", "label": "RCH", "from": "rch", "set": {"PLL_CR.REFSEL": "00000003"}}
+      ],
+      "min": 4000000,
+      "max": 24000000,
+      "tooltip": "PLL input: 4 to 24 MHz"
+    },
+    {
+      "id": "pll",
+      "label": "PLL x DIVN",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "pllin", "op": "mul", "min": 2, "max": 12, "field": "PLL_CR.DIVN", "lsb": 5, "scale": 1, "offset": 0},
+      "max": 48000000,
+      "enable": {"field": "SYSCTRL0.PLL_EN", "on": "00000010", "off": "00000000", "auto": "both"},
+      "tooltip": "PLL output: up to 48 MHz"
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (CLKSW)",
+      "kind": "mux",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "rch", "label": "RCH", "from": "rch", "set": {"SYSCTRL0.CLKSW": "00000000"}},
+        {"id": "xth", "label": "XTH", "from": "xth", "set": {"SYSCTRL0.CLKSW": "00000020"}},
+        {"id": "rcl", "label": "RCL", "from": "rcl", "set": {"SYSCTRL0.CLKSW": "00000040"}},
+        {"id": "xtl", "label": "XTL", "from": "xtl", "set": {"SYSCTRL0.CLKSW": "00000060"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"SYSCTRL0.CLKSW": "00000080"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (HCLK_PRS)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000100"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000200"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000300"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000400"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000500"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000600"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"SYSCTRL0.HCLK_PRS": "00000700"}, "div": 128}
+      ],
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "PCLK (PCLK_PRS)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"SYSCTRL0.PCLK_PRS": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"SYSCTRL0.PCLK_PRS": "00000800"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"SYSCTRL0.PCLK_PRS": "00001000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"SYSCTRL0.PCLK_PRS": "00001800"}, "div": 8}
+      ]
+    }
+  ],
+  "derive": [
+    {"field": "XTH_CR.XTH_FSEL", "cases": [{"when": "in.xth <= 8e6", "value": "00000000"}, {"when": "in.xth <= 16e6", "value": "00000004"}, {"when": "in.xth <= 24e6", "value": "00000008"}], "default": "0000000C"},
+    {"field": "PLL_CR.FRSEL", "cases": [{"when": "f.pllin <= 6e6", "value": "00000000"}, {"when": "f.pllin <= 12e6", "value": "00002000"}, {"when": "f.pllin <= 20e6", "value": "00004000"}], "default": "00006000"},
+    {"field": "PLL_CR.FOSC", "cases": [{"when": "f.pll <= 12e6", "value": "00000000"}, {"when": "f.pll <= 18e6", "value": "00000004"}, {"when": "f.pll <= 24e6", "value": "00000008"}, {"when": "f.pll <= 36e6", "value": "0000000C"}], "default": "00000010"}
+  ]
+}
