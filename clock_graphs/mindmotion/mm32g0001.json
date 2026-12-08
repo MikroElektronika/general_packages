@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "mm32g0001",
+  "title": "MM32G0001 clock tree",
+  "vendor": "MindMotion",
+  "source": "MindMotion SDK github.com/mm32/MM32G0001 (system_mm32g0001.c, mm32g0001.h)",
+  "devices": ["^MM32G0001"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE crystal frequency", "default": 8000000, "min": 2000000, "max": 24000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 48 MHz",
+      "kind": "source",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "48 MHz internal RC"
+    },
+    {
+      "id": "hsi6",
+      "label": "HSI / 6",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "6", "label": "/6", "from": "hsi", "div": 6}
+      ]
+    },
+    {
+      "id": "hse",
+      "label": "HSE",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hse",
+      "enable": {"field": "RCC_CR.HSEON", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal on OSC_IN / OSC_OUT (or an external clock with HSE bypass)"
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 40 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "LSI 40 kHz", "mul": 40000}
+      ],
+      "tooltip": "40 kHz internal RC (started by the system library)"
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SW)",
+      "kind": "mux",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "hsi6", "label": "HSI / 6", "from": "hsi6", "set": {"RCC_CFGR.SW": "00000000"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"RCC_CFGR.SW": "00000001"}},
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"RCC_CFGR.SW": "00000002"}},
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"RCC_CFGR.SW": "00000003"}}
+      ],
+      "max": 48000000
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (HPRE)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000B0"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000D0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000E0"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000F0"}, "div": 512}
+      ],
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk1",
+      "label": "PCLK / APB (PPRE1)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000400"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000500"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000600"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000700"}, "div": 16}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

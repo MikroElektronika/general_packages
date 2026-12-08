@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "mm32spin0230",
+  "title": "MM32SPIN0230 clock tree",
+  "vendor": "MindMotion",
+  "source": "MindMotion SDK github.com/mm32/MM32SPIN0230 (system_mm32spin0230.c, mm32spin0230.h)",
+  "devices": ["^MM32SPIN0230"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 60 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 60 MHz", "mul": 60000000}
+      ],
+      "tooltip": "60 MHz internal RC"
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 40 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "LSI 40 kHz", "mul": 40000}
+      ],
+      "tooltip": "40 kHz internal RC (started by the system library)"
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SW)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"RCC_CFGR.SW": "00000000"}},
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"RCC_CFGR.SW": "00000003"}}
+      ],
+      "max": 60000000
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (HPRE)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000B0"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000D0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000E0"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "000000F0"}, "div": 512}
+      ],
+      "max": 60000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk1",
+      "label": "PCLK / APB (PPRE1)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000400"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000500"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000600"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFGR.PPRE1": "00000700"}, "div": 16}
+      ],
+      "max": 60000000,
+      "consumer": true
+    }
+  ]
+}

@@ -127,6 +127,17 @@ do not validate.
   G32M3101 SCU (HSI 64 MHz or LSI 32.768 kHz, HDIV / PDIV), the APM32F003 master clock
   switch (HIRC 48 MHz / HIRCDIV, HXT, LIRC; / CPUDIV) and the BMP561 dividers (HSICLK 4 MHz). `geehy_graphs.py --defs`
   checks graph HCLK == definition clock.
+* **MindMotion** MM32 graphs are written by hand from the MindMotion device packs (Keil index: `system_<part>.c`,
+  SVD files) and the MindMotion SDKs (github.com/mm32) for the registers the core_packages system library applies
+  (`system/src/mindmotion/<folder>/init_clock.c`): the HSI-only RCC of the MM32F0010/F003/F031 (x4/x6)/L050/L051/
+  W051/SPIN05 (HSI 48 or 72 MHz with RCC_CR.HSI_72M; SYSCLK = HSI / 6, HSE, HSI or LSI), the classic PLL in RCC_CR of
+  the MM32F0130/F031 (x8/xB)/F032/F103/L06x/L07x/L3/W0133/W06/W07/W3/SPIN06/SPIN2x (PLL = HSI / 4 or HSE / 1-2 x
+  (PLLMUL + 1) / (PLLDIV + 1)) and the RCC_PLLCFGR PLL of the MM32F0140/F0270/F3270/SPIN0280 (PLL = HSI 8 MHz or
+  HSE / 1-2 x (PLL_DN + 1) / (PLL_DP + 1)). The MM32F0120 (HSI 144 MHz / 2), MM32F0160/G0020/L0020 (RCC_PLLCFGR PLL
+  = input / (PLLDIV + 1) x (PLLMUL + 1)), MM32G0001 (HSI 48 MHz) and MM32SPIN0230 (HSI 60 MHz) graphs come from the
+  MindMotion SDKs, as do the MM32F5270/F5330/F5370 (Star-MC1) graphs (RCC_PLL1CFGR PLL1 = input
+  [/ (PLL1PDIV + 1)] / (PLL1DIV + 1) x (PLL1MUL + 1)). MM32P021 (OTP) has no graph. `mindmotion_graphs.py --defs` checks graph
+  HCLK == definition clock.
 * **Renesas RA** graphs are converted from the `<clock>` section of the FSP MCU packs
   (`.module_descriptions/Renesas##BSP##<family>##fsp####<version>.xml`), part of the RA MCU BSP
   released by Renesas under BSD-3-Clause (see https://github.com/renesas/fsp/blob/master/LICENSE.md).

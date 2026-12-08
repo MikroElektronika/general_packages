@@ -4365,6 +4365,207 @@
       ]
     },
     {
+      "id": "mm32f0010",
+      "file": "mindmotion/mm32f0010.json",
+      "vendor": "MindMotion",
+      "title": "MM32F0010 clock tree",
+      "devices": [
+        "^MM32F0010"
+      ]
+    },
+    {
+      "id": "mm32f003",
+      "file": "mindmotion/mm32f003.json",
+      "vendor": "MindMotion",
+      "title": "MM32F003 clock tree",
+      "devices": [
+        "^MM32F003"
+      ]
+    },
+    {
+      "id": "mm32f012",
+      "file": "mindmotion/mm32f012.json",
+      "vendor": "MindMotion",
+      "title": "MM32F0120 clock tree",
+      "devices": [
+        "^MM32F012"
+      ]
+    },
+    {
+      "id": "mm32f013",
+      "file": "mindmotion/mm32f013.json",
+      "vendor": "MindMotion",
+      "title": "MM32F013x, MM32F031 (x8 / xB), MM32F032 clock tree",
+      "devices": [
+        "^MM32F013",
+        "^MM32F031[A-Z][8B]",
+        "^MM32F032"
+      ]
+    },
+    {
+      "id": "mm32f014",
+      "file": "mindmotion/mm32f014.json",
+      "vendor": "MindMotion",
+      "title": "MM32F0140 clock tree",
+      "devices": [
+        "^MM32F014"
+      ]
+    },
+    {
+      "id": "mm32f016",
+      "file": "mindmotion/mm32f016.json",
+      "vendor": "MindMotion",
+      "title": "MM32F0160 clock tree",
+      "devices": [
+        "^MM32F016"
+      ]
+    },
+    {
+      "id": "mm32f027",
+      "file": "mindmotion/mm32f027.json",
+      "vendor": "MindMotion",
+      "title": "MM32F0270 clock tree",
+      "devices": [
+        "^MM32F027"
+      ]
+    },
+    {
+      "id": "mm32f031q",
+      "file": "mindmotion/mm32f031q.json",
+      "vendor": "MindMotion",
+      "title": "MM32F031 (x4 / x6) clock tree",
+      "devices": [
+        "^MM32F031[A-Z][46]"
+      ]
+    },
+    {
+      "id": "mm32f103",
+      "file": "mindmotion/mm32f103.json",
+      "vendor": "MindMotion",
+      "title": "MM32F103, MM32L3, MM32W3, MM32SPIN06 / SPIN2x clock tree",
+      "devices": [
+        "^MM32F103",
+        "^MM32L3",
+        "^MM32W3",
+        "^MM32SPIN06",
+        "^MM32SPIN2"
+      ]
+    },
+    {
+      "id": "mm32f327",
+      "file": "mindmotion/mm32f327.json",
+      "vendor": "MindMotion",
+      "title": "MM32F3270 clock tree",
+      "devices": [
+        "^MM32F327"
+      ]
+    },
+    {
+      "id": "mm32f527",
+      "file": "mindmotion/mm32f527.json",
+      "vendor": "MindMotion",
+      "title": "MM32F5270 clock tree",
+      "devices": [
+        "^MM32F527"
+      ]
+    },
+    {
+      "id": "mm32f533",
+      "file": "mindmotion/mm32f533.json",
+      "vendor": "MindMotion",
+      "title": "MM32F5330 clock tree",
+      "devices": [
+        "^MM32F533"
+      ]
+    },
+    {
+      "id": "mm32f537",
+      "file": "mindmotion/mm32f537.json",
+      "vendor": "MindMotion",
+      "title": "MM32F5370 clock tree",
+      "devices": [
+        "^MM32F537"
+      ]
+    },
+    {
+      "id": "mm32g0001",
+      "file": "mindmotion/mm32g0001.json",
+      "vendor": "MindMotion",
+      "title": "MM32G0001 clock tree",
+      "devices": [
+        "^MM32G0001"
+      ]
+    },
+    {
+      "id": "mm32g0020",
+      "file": "mindmotion/mm32g0020.json",
+      "vendor": "MindMotion",
+      "title": "MM32G0020 clock tree",
+      "devices": [
+        "^MM32G0020"
+      ]
+    },
+    {
+      "id": "mm32l0020",
+      "file": "mindmotion/mm32l0020.json",
+      "vendor": "MindMotion",
+      "title": "MM32L0020 clock tree",
+      "devices": [
+        "^MM32L0020"
+      ]
+    },
+    {
+      "id": "mm32l05",
+      "file": "mindmotion/mm32l05.json",
+      "vendor": "MindMotion",
+      "title": "MM32L050 / L051, MM32W051 clock tree",
+      "devices": [
+        "^MM32L05[01]",
+        "^MM32W051"
+      ]
+    },
+    {
+      "id": "mm32l0_pll",
+      "file": "mindmotion/mm32l0_pll.json",
+      "vendor": "MindMotion",
+      "title": "MM32L061 / L062 / L072 / L073, MM32W0133 / W062 / W073 clock tree",
+      "devices": [
+        "^MM32L06[12]",
+        "^MM32L07[23]",
+        "^MM32W0133",
+        "^MM32W06",
+        "^MM32W07"
+      ]
+    },
+    {
+      "id": "mm32spin0230",
+      "file": "mindmotion/mm32spin0230.json",
+      "vendor": "MindMotion",
+      "title": "MM32SPIN0230 clock tree",
+      "devices": [
+        "^MM32SPIN0230"
+      ]
+    },
+    {
+      "id": "mm32spin0280",
+      "file": "mindmotion/mm32spin0280.json",
+      "vendor": "MindMotion",
+      "title": "MM32SPIN0280 clock tree",
+      "devices": [
+        "^MM32SPIN0280",
+        "^MM32SPINEBK"
+      ]
+    },
+    {
+      "id": "mm32spin05",
+      "file": "mindmotion/mm32spin05.json",
+      "vendor": "MindMotion",
+      "title": "MM32SPIN05 clock tree",
+      "devices": [
+        "^MM32SPIN05"
+      ]
+    },
+    {
       "id": "nrf51",
       "file": "nordic/nrf51.json",
       "vendor": "Nordic Semiconductor",
