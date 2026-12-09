@@ -5877,9 +5877,27 @@
       "id": "stm32c0",
       "file": "stm32/stm32c0.json",
       "vendor": "STMicroelectronics",
-      "title": "STM32C0 system clock tree",
+      "title": "STM32C011/C031 system clock tree",
       "devices": [
-        "^STM32C0"
+        "^STM32C0[13]"
+      ]
+    },
+    {
+      "id": "stm32c071",
+      "file": "stm32/stm32c071.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32C071 system clock tree",
+      "devices": [
+        "^STM32C071"
+      ]
+    },
+    {
+      "id": "stm32c0x1",
+      "file": "stm32/stm32c0x1.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32C051/C091/C092 system clock tree",
+      "devices": [
+        "^STM32C0(51|9[12])"
       ]
     },
     {
@@ -5973,12 +5991,39 @@
       ]
     },
     {
+      "id": "stm32h5",
+      "file": "stm32/stm32h5.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32H5 system clock tree",
+      "devices": [
+        "^STM32H5"
+      ]
+    },
+    {
       "id": "stm32h7",
       "file": "stm32/stm32h7.json",
       "vendor": "STMicroelectronics",
-      "title": "STM32H742/H743/H750/H753 system clock tree",
+      "title": "STM32H72x/H73x/H742/H743/H750/H753 system clock tree",
       "devices": [
-        "^STM32H7(4[23]|5[03])"
+        "^STM32H7([23]|4[23]|5[03])"
+      ]
+    },
+    {
+      "id": "stm32h7ab",
+      "file": "stm32/stm32h7ab.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32H7A3/H7B0/H7B3 system clock tree",
+      "devices": [
+        "^STM32H7[AB]"
+      ]
+    },
+    {
+      "id": "stm32h7rs",
+      "file": "stm32/stm32h7rs.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32H7R/H7S system clock tree",
+      "devices": [
+        "^STM32H7[RS]"
       ]
     },
     {
@@ -6006,6 +6051,51 @@
       "title": "STM32L4/L4+ system clock tree",
       "devices": [
         "^STM32L4"
+      ]
+    },
+    {
+      "id": "stm32l5",
+      "file": "stm32/stm32l5.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32L5 system clock tree",
+      "devices": [
+        "^STM32L5"
+      ]
+    },
+    {
+      "id": "stm32u0",
+      "file": "stm32/stm32u0.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32U0 system clock tree",
+      "devices": [
+        "^STM32U0"
+      ]
+    },
+    {
+      "id": "stm32u3",
+      "file": "stm32/stm32u3.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32U3 system clock tree",
+      "devices": [
+        "^STM32U3"
+      ]
+    },
+    {
+      "id": "stm32u5",
+      "file": "stm32/stm32u5.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32U5 system clock tree",
+      "devices": [
+        "^STM32U5"
+      ]
+    },
+    {
+      "id": "stm32wl",
+      "file": "stm32/stm32wl.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32WLE/WL5x system clock tree (CPU1)",
+      "devices": [
+        "^STM32WL[E5]"
       ]
     },
     {

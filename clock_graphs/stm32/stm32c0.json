@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "id": "stm32c0",
-  "title": "STM32C0 system clock tree",
+  "title": "STM32C011/C031 system clock tree",
   "vendor": "STMicroelectronics",
-  "source": "RM0490, DS13866",
-  "devices": ["^STM32C0"],
+  "source": "RM0490, DS13866, DS14593",
+  "devices": ["^STM32C0[13]"],
   "fosc": "hclk",
   "inputs": {
     "hse": {"label": "HSE frequency", "default": 8000000, "min": 4000000, "max": 48000000}
@@ -88,7 +88,7 @@
       "id": "hclk",
       "label": "HCLK (AHB)",
       "kind": "divider",
-      "x": 3,
+      "x": 4,
       "y": 0,
       "options": [
         {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCC_CFGR.HPRE": "00000000"}, "div": 1},
@@ -108,7 +108,7 @@
       "id": "pclk",
       "label": "PCLK (APB)",
       "kind": "divider",
-      "x": 4,
+      "x": 5,
       "y": 0,
       "options": [
         {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFGR.PPRE": "00000000"}, "div": 1},

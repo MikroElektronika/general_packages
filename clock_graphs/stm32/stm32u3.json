@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "id": "stm32u3",
+  "title": "STM32U3 system clock tree",
+  "vendor": "STMicroelectronics",
+  "source": "RM0487",
+  "devices": ["^STM32U3"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE frequency", "default": 16000000, "min": 4000000, "max": 50000000}
+  },
+  "settings": ["RCC_CR.HSEBYP", "PWR_VOSR.R1EN", "RCC_CFGR4.BOOSTSEL", "RCC_CFGR4.BOOSTDIV"],
+  "nodes": [
+    {
+      "id": "msirc0",
+      "label": "MSIRC0 96 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "MSIRC0 96 MHz", "mul": 96000000}
+      ]
+    },
+    {
+      "id": "msirc1",
+      "label": "MSIRC1 24 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "MSIRC1 24 MHz", "mul": 24000000}
+      ]
+    },
+    {
+      "id": "msissel",
+      "label": "MSIS oscillator",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "rc0", "label": "MSIRC0", "from": "msirc0", "set": {"RCC_ICSCR1.MSISSEL": "00000000"}},
+        {"id": "rc1", "label": "MSIRC1", "from": "msirc1", "set": {"RCC_ICSCR1.MSISSEL": "80000000"}}
+      ]
+    },
+    {
+      "id": "msis",
+      "label": "MSIS",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "msissel", "set": {"RCC_ICSCR1.MSISDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "msissel", "set": {"RCC_ICSCR1.MSISDIV": "20000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "msissel", "set": {"RCC_ICSCR1.MSISDIV": "40000000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "msissel", "set": {"RCC_ICSCR1.MSISDIV": "60000000"}, "div": 8}
+      ],
+      "enable": {"field": "RCC_CR.MSISON", "on": "00000001", "off": "00000000", "auto": "both"},
+      "tooltip": "MSIS = MSIRC0 (96 MHz) or MSIRC1 (24 MHz) / MSISDIV."
+    },
+    {
+      "id": "hsi16",
+      "label": "HSI16 16 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "HSI16 16 MHz", "mul": 16000000}
+      ],
+      "enable": {"field": "RCC_CR.HSION", "on": "00000800", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hse",
+      "label": "HSE",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "input": "hse",
+      "enable": {"field": "RCC_CR.HSEON", "on": "00010000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lse",
+      "label": "LSE 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "LSE 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "RCC_BDCR.LSEON", "on": "00000001", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK",
+      "kind": "mux",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "msis", "label": "MSIS", "from": "msis", "set": {"RCC_CFGR1.SW": "00000000"}},
+        {"id": "hsi16", "label": "HSI16", "from": "hsi16", "set": {"RCC_CFGR1.SW": "00000001"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"RCC_CFGR1.SW": "00000002"}}
+      ],
+      "max": 96000000
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK (AHB)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "00000008"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "00000009"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000A"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000B"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000C"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000D"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000E"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000F"}, "div": 512}
+      ],
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk1",
+      "label": "PCLK1 (APB1)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000050"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000060"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000070"}, "div": 16}
+      ],
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk2",
+      "label": "PCLK2 (APB2)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000400"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000500"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000600"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000700"}, "div": 16}
+      ],
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk3",
+      "label": "PCLK3 (APB3)",
+      "kind": "divider",
+      "x": 5,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000050"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000060"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000070"}, "div": 16}
+      ],
+      "max": 96000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "reg(\"PWR_VOSR.R1EN\") == 0x1 || f.sysclk <= 48000000", "message": "Range 2 limits SYSCLK to 48 MHz."},
+    {"expr": "f.sysclk <= 24000000 || reg(\"RCC_CFGR4.BOOSTSEL\") != 0", "message": "Above 24 MHz the EPOD booster needs a clock source (BOOSTSEL)."}
+  ]
+}
