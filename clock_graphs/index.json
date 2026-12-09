@@ -6046,6 +6046,152 @@
       ]
     },
     {
+      "id": "tmpm03",
+      "file": "toshiba/tmpm03.json",
+      "vendor": "Toshiba",
+      "title": "TMPM036 / 037 clock tree",
+      "devices": [
+        "^TMPM03[67]"
+      ]
+    },
+    {
+      "id": "tmpm061",
+      "file": "toshiba/tmpm061.json",
+      "vendor": "Toshiba",
+      "title": "TMPM061 clock tree",
+      "devices": [
+        "^TMPM061"
+      ]
+    },
+    {
+      "id": "tmpm06x",
+      "file": "toshiba/tmpm06x.json",
+      "vendor": "Toshiba",
+      "title": "TMPM066 / 067 / 068 clock tree",
+      "devices": [
+        "^TMPM06[678]"
+      ]
+    },
+    {
+      "id": "tmpm07",
+      "file": "toshiba/tmpm07.json",
+      "vendor": "Toshiba",
+      "title": "TMPM072 / 073 / 074 clock tree",
+      "devices": [
+        "^TMPM07[234]"
+      ]
+    },
+    {
+      "id": "tmpm33",
+      "file": "toshiba/tmpm33.json",
+      "vendor": "Toshiba",
+      "title": "TMPM330 / 332 / 333 clock tree",
+      "devices": [
+        "^TMPM33[023]"
+      ]
+    },
+    {
+      "id": "tmpm341",
+      "file": "toshiba/tmpm341.json",
+      "vendor": "Toshiba",
+      "title": "TMPM341 / 342 clock tree",
+      "devices": [
+        "^TMPM34[12]"
+      ]
+    },
+    {
+      "id": "tmpm344",
+      "file": "toshiba/tmpm344.json",
+      "vendor": "Toshiba",
+      "title": "TMPM343 / 344 clock tree",
+      "devices": [
+        "^TMPM34[34]"
+      ]
+    },
+    {
+      "id": "tmpm361",
+      "file": "toshiba/tmpm361.json",
+      "vendor": "Toshiba",
+      "title": "TMPM361 - 364 clock tree",
+      "devices": [
+        "^TMPM36[1-4]"
+      ]
+    },
+    {
+      "id": "tmpm365",
+      "file": "toshiba/tmpm365.json",
+      "vendor": "Toshiba",
+      "title": "TMPM365 / 366 clock tree",
+      "devices": [
+        "^TMPM36[56]"
+      ]
+    },
+    {
+      "id": "tmpm369",
+      "file": "toshiba/tmpm369.json",
+      "vendor": "Toshiba",
+      "title": "TMPM367 / 368 / 369 clock tree",
+      "devices": [
+        "^TMPM36[789]"
+      ]
+    },
+    {
+      "id": "tmpm36bf10",
+      "file": "toshiba/tmpm36bf10.json",
+      "vendor": "Toshiba",
+      "title": "TMPM36BF10 clock tree",
+      "devices": [
+        "^TMPM36BF10"
+      ]
+    },
+    {
+      "id": "tmpm36bfy",
+      "file": "toshiba/tmpm36bfy.json",
+      "vendor": "Toshiba",
+      "title": "TMPM36BFY clock tree",
+      "devices": [
+        "^TMPM36BFY"
+      ]
+    },
+    {
+      "id": "tmpm370",
+      "file": "toshiba/tmpm370.json",
+      "vendor": "Toshiba",
+      "title": "TMPM370 / 372 / 373 / 374 / 376 clock tree",
+      "devices": [
+        "^TMPM37[0-46]"
+      ]
+    },
+    {
+      "id": "tmpm375",
+      "file": "toshiba/tmpm375.json",
+      "vendor": "Toshiba",
+      "title": "TMPM375 clock tree",
+      "devices": [
+        "^TMPM375"
+      ]
+    },
+    {
+      "id": "tmpm38",
+      "file": "toshiba/tmpm38.json",
+      "vendor": "Toshiba",
+      "title": "TMPM380 / 381 / 383 / 384, TMPM3U6, TMPM3V clock tree",
+      "devices": [
+        "^TMPM38",
+        "^TMPM3U6",
+        "^TMPM3V"
+      ]
+    },
+    {
+      "id": "tmpm39",
+      "file": "toshiba/tmpm39.json",
+      "vendor": "Toshiba",
+      "title": "TMPM390 / 395 clock tree",
+      "devices": [
+        "^TMPM39[05]"
+      ]
+    },
+    {
       "id": "tmpm3h",
       "file": "toshiba/tmpm3h.json",
       "vendor": "Toshiba",
@@ -6055,21 +6201,159 @@
       ]
     },
     {
+      "id": "tmpm3u0",
+      "file": "toshiba/tmpm3u0.json",
+      "vendor": "Toshiba",
+      "title": "TMPM37A, TMPM3U0 clock tree",
+      "devices": [
+        "^TMPM37A",
+        "^TMPM3U0"
+      ]
+    },
+    {
+      "id": "tmpm440",
+      "file": "toshiba/tmpm440.json",
+      "vendor": "Toshiba",
+      "title": "TMPM440 clock tree",
+      "devices": [
+        "^TMPM440"
+      ]
+    },
+    {
+      "id": "tmpm46b",
+      "file": "toshiba/tmpm46b.json",
+      "vendor": "Toshiba",
+      "title": "TMPM46B clock tree",
+      "devices": [
+        "^TMPM46B"
+      ]
+    },
+    {
+      "id": "tmpm46x",
+      "file": "toshiba/tmpm46x.json",
+      "vendor": "Toshiba",
+      "title": "TMPM461 / 462 clock tree",
+      "devices": [
+        "^TMPM46[12]"
+      ]
+    },
+    {
+      "id": "tmpm471",
+      "file": "toshiba/tmpm471.json",
+      "vendor": "Toshiba",
+      "title": "TMPM471 clock tree",
+      "devices": [
+        "^TMPM471"
+      ]
+    },
+    {
+      "id": "tmpm47x",
+      "file": "toshiba/tmpm47x.json",
+      "vendor": "Toshiba",
+      "title": "TMPM470 / 475 clock tree",
+      "devices": [
+        "^TMPM47[05]"
+      ]
+    },
+    {
+      "id": "tmpm4g",
+      "file": "toshiba/tmpm4g.json",
+      "vendor": "Toshiba",
+      "title": "TMPM4G6 / G7 / G8 / G9 clock tree",
+      "devices": [
+        "^TMPM4G[6-9]"
+      ]
+    },
+    {
+      "id": "tmpm4gn",
+      "file": "toshiba/tmpm4gn.json",
+      "vendor": "Toshiba",
+      "title": "TMPM4GN / GQ / GR, TMPM4N clock tree",
+      "devices": [
+        "^TMPM4G[NQR]",
+        "^TMPM4N"
+      ]
+    },
+    {
+      "id": "tmpm4h",
+      "file": "toshiba/tmpm4h.json",
+      "vendor": "Toshiba",
+      "title": "TMPM4H clock tree",
+      "devices": [
+        "^TMPM4H"
+      ]
+    },
+    {
       "id": "tmpm4k",
       "file": "toshiba/tmpm4k.json",
       "vendor": "Toshiba",
-      "title": "TMPM4K clock tree",
+      "title": "TMPM4KL / KM / KN (xA) clock tree",
       "devices": [
-        "^TMPM4K"
+        "^TMPM4K[LMN]F(\\w|10)A"
+      ]
+    },
+    {
+      "id": "tmpm4ka",
+      "file": "toshiba/tmpm4ka.json",
+      "vendor": "Toshiba",
+      "title": "TMPM4K0-K4 (xA) clock tree",
+      "devices": [
+        "^TMPM4K[0-4]F\\wA"
+      ]
+    },
+    {
+      "id": "tmpm4kb",
+      "file": "toshiba/tmpm4kb.json",
+      "vendor": "Toshiba",
+      "title": "TMPM4K0-K4 (xB), TMPM4KH clock tree",
+      "devices": [
+        "^TMPM4K[0-4]F\\wB",
+        "^TMPM4KH"
+      ]
+    },
+    {
+      "id": "tmpm4ky",
+      "file": "toshiba/tmpm4ky.json",
+      "vendor": "Toshiba",
+      "title": "TMPM4KL / KM / KN / KP / KQ clock tree",
+      "devices": [
+        "^TMPM4K[L-Q]F(?!\\wA|\\w\\wA)"
       ]
     },
     {
       "id": "tmpm4l",
       "file": "toshiba/tmpm4l.json",
       "vendor": "Toshiba",
-      "title": "TMPM4L clock tree",
+      "title": "TMPM4L (xA) clock tree",
       "devices": [
-        "^TMPM4L"
+        "^TMPM4L\\dF\\wA"
+      ]
+    },
+    {
+      "id": "tmpm4l1",
+      "file": "toshiba/tmpm4l1.json",
+      "vendor": "Toshiba",
+      "title": "TMPM4L1 / L2 (non-A) clock tree",
+      "devices": [
+        "^TMPM4L\\dF\\w[^A]"
+      ]
+    },
+    {
+      "id": "tmpm4m",
+      "file": "toshiba/tmpm4m.json",
+      "vendor": "Toshiba",
+      "title": "TMPM4ML / MM / MN clock tree",
+      "devices": [
+        "^TMPM4M"
+      ]
+    },
+    {
+      "id": "tmpm4v",
+      "file": "toshiba/tmpm4v.json",
+      "vendor": "Toshiba",
+      "title": "TMPM4V1 / V2 / V4 clock tree",
+      "devices": [
+        "^TMPM4V"
       ]
     }
   ]

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "tmpm06x",
+  "title": "TMPM066 / 067 / 068 clock tree",
+  "vendor": "Toshiba",
+  "source": "Keil TMPM0 DFP (Toshiba system_TMPM0xx.c, SVD) and the TMPM0xx datasheets, CG; fc = fPLL / 4",
+  "devices": ["^TMPM06[678]"],
+  "fosc": "fc",
+  "inputs": {
+    "ehosc": {"label": "EHOSC frequency", "default": 16000000, "min": 8000000, "max": 16000000}
+  },
+  "settings": ["SYSTEM_CGOSCCR.EOSCEN"],
+  "nodes": [
+    {
+      "id": "ihosc",
+      "label": "IHOSC 10 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IHOSC 10 MHz", "mul": 10000000}
+      ]
+    },
+    {
+      "id": "ehosc",
+      "label": "EHOSC",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "ehosc",
+      "tooltip": "Crystal on X1/X2; PLL0SET constants for the MHz listed."
+    },
+    {
+      "id": "fosc",
+      "label": "fosc (OSCSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "ihosc", "label": "IHOSC", "from": "ihosc", "set": {"SYSTEM_CGOSCCR.OSCSEL": "00000000"}},
+        {"id": "ehosc", "label": "EHOSC crystal", "from": "ehosc", "set": {"SYSTEM_CGOSCCR.OSCSEL": "00000100", "SYSTEM_CGOSCCR.EOSCEN": "00000002"}}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "PLL (PLL0SET) / 4",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 1,
+      "enable": {"field": "SYSTEM_CGPLL0SEL.PLL0ON", "on": "00000001", "off": "00000000", "auto": "both"},
+      "options": [
+        {"id": "x6", "label": "x6 / 4 (16 MHz)", "from": "fosc", "mul": 6, "div": 4, "set": {"SYSTEM_CGPLL0SEL.PLL0SET": "C6050000"}},
+        {"id": "x8", "label": "x8 / 4 (10 / 12 MHz)", "from": "fosc", "mul": 8, "div": 4, "set": {"SYSTEM_CGPLL0SEL.PLL0SET": "C6070000"}},
+        {"id": "x12", "label": "x12 / 4 (8 MHz)", "from": "fosc", "mul": 12, "div": 4, "set": {"SYSTEM_CGPLL0SEL.PLL0SET": "C60B0000"}}
+      ]
+    },
+    {
+      "id": "fc",
+      "label": "fc (PLL0SEL)",
+      "kind": "mux",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "fosc", "label": "fosc (no PLL)", "from": "fosc", "set": {"SYSTEM_CGPLL0SEL.PLL0SEL": "00000000"}},
+        {"id": "pll", "label": "fPLL / 4", "from": "pll", "set": {"SYSTEM_CGPLL0SEL.PLL0SEL": "00000002"}}
+      ],
+      "max": 24000000,
+      "consumer": true
+    },
+    {
+      "id": "fsys",
+      "label": "fsys (GEAR)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "fc", "set": {"SYSTEM_CGSYSCR.GEAR": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "fc", "set": {"SYSTEM_CGSYSCR.GEAR": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "fc", "set": {"SYSTEM_CGSYSCR.GEAR": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "fc", "set": {"SYSTEM_CGSYSCR.GEAR": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "fc", "set": {"SYSTEM_CGSYSCR.GEAR": "00000004"}, "div": 16}
+      ],
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "sel.fc != 'pll' || sel.fosc == 'ehosc'", "message": "The PLL runs from the external oscillator (Toshiba system file)."},
+    {"expr": "sel.fc != 'pll' || sel.pll != 'x6' || f.fosc == 16000000", "message": "PLL0SET x6 is the Toshiba constant for a 16 MHz oscillator."},
+    {"expr": "sel.fc != 'pll' || sel.pll != 'x8' || f.fosc == 10000000 || f.fosc == 12000000", "message": "PLL0SET x8 is the Toshiba constant for a 10 / 12 MHz oscillator."},
+    {"expr": "sel.fc != 'pll' || sel.pll != 'x12' || f.fosc == 8000000", "message": "PLL0SET x12 is the Toshiba constant for a 8 MHz oscillator."}
+  ]
+}
