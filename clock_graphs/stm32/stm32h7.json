@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "id": "stm32h7",
-  "title": "STM32H742/H743/H750/H753 system clock tree",
+  "title": "STM32H72x/H73x/H742/H743/H750/H753 system clock tree",
   "vendor": "STMicroelectronics",
-  "source": "RM0433, DS12110",
-  "devices": ["^STM32H7(4[23]|5[03])"],
+  "source": "RM0433, RM0468, DS12110, DS13313",
+  "devices": ["^STM32H7([23]|4[23]|5[03])"],
   "fosc": "sysclk",
   "inputs": {
     "hse": {"label": "HSE frequency", "default": 25000000, "min": 4000000, "max": 48000000}
@@ -293,5 +293,8 @@
     {"expr": "reg(\"PWR_D3CR.VRANGE\") != 0xC000 || (f.cpuclk <= 400000000 && f.hclk <= 200000000 && f.pclk1 <= 100000000 && f.pclk2 <= 100000000 && f.pclk3 <= 100000000 && f.pclk4 <= 100000000)", "message": "VOS1 limits the CPU to 400 MHz, HCLK to 200 MHz and the APB clocks to 100 MHz."},
     {"expr": "reg(\"PWR_D3CR.VRANGE\") != 0x8000 || (f.cpuclk <= 300000000 && f.hclk <= 150000000 && f.pclk1 <= 75000000 && f.pclk2 <= 75000000 && f.pclk3 <= 75000000 && f.pclk4 <= 75000000)", "message": "VOS2 limits the CPU to 300 MHz, HCLK to 150 MHz and the APB clocks to 75 MHz."},
     {"expr": "reg(\"PWR_D3CR.VRANGE\") != 0x4000 || (f.cpuclk <= 200000000 && f.hclk <= 100000000 && f.pclk1 <= 50000000 && f.pclk2 <= 50000000 && f.pclk3 <= 50000000 && f.pclk4 <= 50000000)", "message": "VOS3 limits the CPU to 200 MHz, HCLK to 100 MHz and the APB clocks to 50 MHz."}
+  ],
+  "variants": [
+    {"devices": ["^STM32H7[23]"], "limits": {"divp1": {"max": 520000000}, "sysclk": {"max": 520000000}, "cpuclk": {"max": 520000000}, "hclk": {"max": 275000000}, "pclk3": {"max": 137500000}, "pclk1": {"max": 137500000}, "pclk2": {"max": 137500000}, "pclk4": {"max": 137500000}}}
   ]
 }

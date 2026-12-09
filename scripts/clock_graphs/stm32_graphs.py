@@ -291,20 +291,36 @@ STM32F3 = graph(
 
 HSIDIV = [(1 << n, n) for n in range(8)]
 
-STM32C0 = graph(
-    'stm32c0', 'STM32C0 system clock tree', 'RM0490, DS13866', ['^STM32C0'], 'hclk', hse_input(4 * MHZ, 48 * MHZ),
-    [
+def c0(graph_id, title, devices, sysdiv=False, usb48=False):
+    """C011/C031: SYSCLK straight from the switch. C051/C071/C091/C092 add SYSDIV (and HSIUSB48 on C071)."""
+    sw = [('hsisys', 'HSISYS', 'hsisys', 0), ('hse', 'HSE', 'hse', 1)]
+    if usb48:
+        sw.append(('hsiusb48', 'HSIUSB48', 'hsiusb48', 2))
+    sw += [('lsi', 'LSI', 'lsi', 3), ('lse', 'LSE', 'lse', 4)]
+    nodes = [
         fixed('hsi48', 'HSI48 48 MHz', 0, 0, 48 * MHZ, en('RCC_CR.HSION', 1 << 8, auto='on')),
         factors('hsisys', 'HSIDIV', 1, 0, 'hsi48', 'RCC_CR.HSIDIV', 11, HSIDIV),
         external('hse', 'HSE', 0, 2, en('RCC_CR.HSEON', 1 << 16)),
         fixed('lsi', 'LSI 32 kHz', 0, 3, 32000, en('RCC_CSR2.LSION', 1)),
         fixed('lse', 'LSE 32.768 kHz', 0, 4, 32768, en('RCC_CSR1.LSEON', 1)),
-        mux('sysclk', 'SYSCLK', 2, 0, 'RCC_CFGR.SW', [('hsisys', 'HSISYS', 'hsisys', 0), ('hse', 'HSE', 'hse', 1),
-                                                     ('lsi', 'LSI', 'lsi', 3), ('lse', 'LSE', 'lse', 4)], max=48 * MHZ),
-        ahb('hclk', 'HCLK (AHB)', 3, 0, 'sysclk', 'RCC_CFGR.HPRE', 8, 48 * MHZ),
-        apb('pclk', 'PCLK (APB)', 4, 0, 'hclk', 'RCC_CFGR.PPRE', 12, 48 * MHZ),
-    ],
-    settings=['RCC_CR.HSEBYP'])
+    ]
+    if usb48:
+        nodes.append(fixed('hsiusb48', 'HSIUSB48 48 MHz', 0, 1, 48 * MHZ, en('RCC_CR.HSIUSB48ON', 1 << 22)))
+    if sysdiv:
+        nodes += [mux('sysmux', 'SW', 2, 0, 'RCC_CFGR.SW', sw),
+                  factors('sysclk', 'SYSCLK (SYSDIV)', 3, 0, 'sysmux', 'RCC_CR.SYSDIV', 2, [(n, n - 1) for n in range(1, 9)],
+                          max=48 * MHZ)]
+    else:
+        nodes.append(mux('sysclk', 'SYSCLK', 2, 0, 'RCC_CFGR.SW', sw, max=48 * MHZ))
+    nodes += [ahb('hclk', 'HCLK (AHB)', 4, 0, 'sysclk', 'RCC_CFGR.HPRE', 8, 48 * MHZ),
+              apb('pclk', 'PCLK (APB)', 5, 0, 'hclk', 'RCC_CFGR.PPRE', 12, 48 * MHZ)]
+    return graph(graph_id, title, 'RM0490, DS13866, DS14593', devices, 'hclk', hse_input(4 * MHZ, 48 * MHZ), nodes,
+                 settings=['RCC_CR.HSEBYP'])
+
+
+STM32C0 = c0('stm32c0', 'STM32C011/C031 system clock tree', ['^STM32C0[13]'])
+STM32C0X1 = c0('stm32c0x1', 'STM32C051/C091/C092 system clock tree', ['^STM32C0(51|9[12])'], sysdiv=True)
+STM32C071 = c0('stm32c071', 'STM32C071 system clock tree', ['^STM32C071'], sysdiv=True, usb48=True)
 
 STM32G0 = graph(
     'stm32g0', 'STM32G0 system clock tree', 'RM0444, RM0454', ['^STM32G0'], 'hclk', hse_input(4 * MHZ, 48 * MHZ),
@@ -430,7 +446,7 @@ STM32L1 = l0_l1('stm32l1', 'STM32L1 system clock tree', 'RM0038', ['^STM32L1'],
 DIVP1 = [(n, n - 1) for n in range(2, 129, 2)]
 
 STM32H7 = graph(
-    'stm32h7', 'STM32H742/H743/H750/H753 system clock tree', 'RM0433, DS12110', ['^STM32H7(4[23]|5[03])'], 'sysclk',
+    'stm32h7', 'STM32H72x/H73x/H742/H743/H750/H753 system clock tree', 'RM0433, RM0468, DS12110, DS13313', ['^STM32H7([23]|4[23]|5[03])'], 'sysclk',
     hse_input(4 * MHZ, 48 * MHZ, 25 * MHZ),
     [
         fixed('hsi', 'HSI 64 MHz', 0, 0, 64 * MHZ, en('RCC_CR.HSION', 1, auto='on')),
@@ -471,10 +487,273 @@ STM32H7 = graph(
              'VOS2 limits the CPU to 300 MHz, HCLK to 150 MHz and the APB clocks to 75 MHz.'),
         rule('reg("PWR_D3CR.VRANGE") != 0x4000 || (f.cpuclk <= 200000000 && f.hclk <= 100000000 && f.pclk1 <= 50000000 && f.pclk2 <= 50000000 && f.pclk3 <= 50000000 && f.pclk4 <= 50000000)',
              'VOS3 limits the CPU to 200 MHz, HCLK to 100 MHz and the APB clocks to 50 MHz.'),
+    ],
+    variants=[{'devices': ['^STM32H7[23]'],
+               'limits': limit(('divp1', 520 * MHZ), ('sysclk', 520 * MHZ), ('cpuclk', 520 * MHZ), ('hclk', 275 * MHZ),
+                               ('pclk3', 137500000), ('pclk1', 137500000), ('pclk2', 137500000), ('pclk4', 137500000))}])
+
+# ---------------------------------------------------------------------------------------------
+# MSI/HSI16 families with one PLL: U0, WL, L5 (MSI at its reset range: 4 MHz).
+def lsx(lsi_field, lsi_on, y=4):
+    return [fixed('lsi', 'LSI 32 kHz', 0, y, 32000, en(lsi_field, lsi_on)),
+            fixed('lse', 'LSE 32.768 kHz', 0, y + 1, 32768, en('RCC_BDCR.LSEON', 1))]
+
+
+STM32U0 = graph(
+    'stm32u0', 'STM32U0 system clock tree', 'RM0503, DS14581', ['^STM32U0'], 'hclk', hse_input(4 * MHZ, 48 * MHZ),
+    [
+        fixed('msi', 'MSI 4 MHz', 0, 0, 4 * MHZ, en('RCC_CR.MSION', 1), tooltip='MSI at its reset range (4 MHz).'),
+        fixed('hsi16', 'HSI16 16 MHz', 0, 1, 16 * MHZ, en('RCC_CR.HSION', 1 << 8)),
+        external('hse', 'HSE', 0, 2, en('RCC_CR.HSEON', 1 << 16)),
+        *lsx('RCC_CSR.LSION', 1),
+        mux('pllsrc', 'PLL source', 1, 2, 'RCC_PLLCFGR.PLLSRC', [('msi', 'MSI', 'msi', 1), ('hsi16', 'HSI16', 'hsi16', 2), ('hse', 'HSE', 'hse', 3)]),
+        factors('pllm', '/M', 2, 2, 'pllsrc', 'RCC_PLLCFGR.PLLM', 4, [(n, n - 1) for n in range(1, 9)], min=4 * MHZ, max=16 * MHZ,
+                tooltip='VCO input: 4-16 MHz.'),
+        span('plln', 'xN', 3, 2, 'pllm', 'RCC_PLLCFGR.PLLN', 8, 4, 127, 'mul', min=96 * MHZ, max=344 * MHZ,
+             enable=en('RCC_CR.PLLON', 1 << 24)),
+        factors('pllr', '/R', 4, 2, 'plln', 'RCC_PLLCFGR.PLLR', 29, [(n, n - 1) for n in range(2, 9)], max=56 * MHZ,
+                enable=en('RCC_PLLCFGR.PLLREN', 1 << 28)),
+        mux('sysclk', 'SYSCLK', 5, 0, 'RCC_CFGR.SW', [('msi', 'MSI', 'msi', 0), ('hsi16', 'HSI16', 'hsi16', 1), ('hse', 'HSE', 'hse', 2),
+                                                     ('pll', 'PLLRCLK', 'pllr', 3), ('lsi', 'LSI', 'lsi', 4), ('lse', 'LSE', 'lse', 5)], max=56 * MHZ),
+        ahb('hclk', 'HCLK (AHB)', 6, 0, 'sysclk', 'RCC_CFGR.HPRE', 8, 56 * MHZ),
+        apb('pclk', 'PCLK (APB)', 7, 0, 'hclk', 'RCC_CFGR.PPRE', 12, 56 * MHZ),
+    ],
+    settings=['RCC_CR.HSEBYP', 'PWR_CR1.VOS'],
+    constraints=[rule('reg("PWR_CR1.VOS") != 0x400 || f.sysclk <= 16000000', 'Range 2 limits SYSCLK to 16 MHz.')])
+
+STM32WL = graph(
+    'stm32wl', 'STM32WLE/WL5x system clock tree (CPU1)', 'RM0461, RM0453, DS13105, DS13293', ['^STM32WL[E5]'], 'hclk', {},
+    [
+        fixed('msi', 'MSI 4 MHz', 0, 0, 4 * MHZ, en('RCC_CR.MSION', 1), tooltip='MSI at its reset range (4 MHz).'),
+        fixed('hsi16', 'HSI16 16 MHz', 0, 1, 16 * MHZ, en('RCC_CR.HSION', 1 << 8)),
+        fixed('hse', 'HSE32 32 MHz', 0, 2, 32 * MHZ, en('RCC_CR.HSEON', 1 << 16), tooltip='32 MHz crystal or TCXO (HSEBYPPWR).'),
+        factors('hsesys', 'HSEPRE', 1, 3, 'hse', 'RCC_CR.HSEPRE', 20, [(1, 0), (2, 1)]),
+        *lsx('RCC_CSR.LSION', 1, 5),
+        mux('pllsrc', 'PLL source', 1, 1, 'RCC_PLLCFGR.PLLSRC', [('msi', 'MSI', 'msi', 1), ('hsi16', 'HSI16', 'hsi16', 2), ('hse', 'HSE32', 'hse', 3)]),
+        factors('pllm', '/M', 2, 1, 'pllsrc', 'RCC_PLLCFGR.PLLM', 4, [(n, n - 1) for n in range(1, 9)], min=2660000, max=16 * MHZ,
+                tooltip='VCO input: 2.66-16 MHz.'),
+        span('plln', 'xN', 3, 1, 'pllm', 'RCC_PLLCFGR.PLLN', 8, 6, 127, 'mul', min=96 * MHZ, max=344 * MHZ,
+             enable=en('RCC_CR.PLLON', 1 << 24)),
+        factors('pllr', '/R', 4, 1, 'plln', 'RCC_PLLCFGR.PLLR', 29, [(n, n - 1) for n in range(2, 9)], max=48 * MHZ,
+                enable=en('RCC_PLLCFGR.PLLREN', 1 << 28)),
+        mux('sysclk', 'SYSCLK', 5, 0, 'RCC_CFGR.SW', [('msi', 'MSI', 'msi', 0), ('hsi16', 'HSI16', 'hsi16', 1), ('hse', 'HSE32', 'hsesys', 2),
+                                                     ('pll', 'PLLRCLK', 'pllr', 3)], max=48 * MHZ),
+        ahb('hclk', 'HCLK1 (CPU)', 6, 0, 'sysclk', 'RCC_CFGR.HPRE', 4, 48 * MHZ),
+        ahb('hclk3', 'HCLK3 (shared AHB, flash)', 6, 1, 'sysclk', 'RCC_EXTCFGR.SHDHPRE', 0, 48 * MHZ),
+        apb('pclk1', 'PCLK1 (APB1)', 7, 0, 'hclk', 'RCC_CFGR.PPRE1', 8, 48 * MHZ),
+        apb('pclk2', 'PCLK2 (APB2)', 7, 1, 'hclk', 'RCC_CFGR.PPRE2', 11, 48 * MHZ),
+    ],
+    settings=['RCC_CR.HSEBYPPWR', 'PWR_CR1.VOS'],
+    constraints=[rule('reg("PWR_CR1.VOS") != 0x400 || f.sysclk <= 16000000', 'Range 2 limits SYSCLK to 16 MHz.')])
+
+STM32L5 = graph(
+    'stm32l5', 'STM32L5 system clock tree', 'RM0438, DS12736', ['^STM32L5'], 'hclk', hse_input(4 * MHZ, 48 * MHZ),
+    [
+        fixed('msi', 'MSI 4 MHz', 0, 0, 4 * MHZ, en('RCC_CR.MSION', 1), tooltip='MSI at its reset range (4 MHz).'),
+        fixed('hsi16', 'HSI16 16 MHz', 0, 1, 16 * MHZ, en('RCC_CR.HSION', 1 << 8)),
+        external('hse', 'HSE', 0, 2, en('RCC_CR.HSEON', 1 << 16)),
+        *lsx('RCC_CSR.LSION', 1),
+        mux('pllsrc', 'PLL source', 1, 2, 'RCC_PLLCFGR.PLLSRC', [('msi', 'MSI', 'msi', 1), ('hsi16', 'HSI16', 'hsi16', 2), ('hse', 'HSE', 'hse', 3)]),
+        factors('pllm', '/M', 2, 2, 'pllsrc', 'RCC_PLLCFGR.PLLM', 4, [(n, n - 1) for n in range(1, 17)], min=4 * MHZ, max=16 * MHZ,
+                tooltip='VCO input: 4-16 MHz.'),
+        span('plln', 'xN', 3, 2, 'pllm', 'RCC_PLLCFGR.PLLN', 8, 8, 86, 'mul', min=64 * MHZ, max=344 * MHZ,
+             enable=en('RCC_CR.PLLON', 1 << 24)),
+        factors('pllr', '/R', 4, 2, 'plln', 'RCC_PLLCFGR.PLLR', 25, [(2, 0), (4, 1), (6, 2), (8, 3)], max=110 * MHZ,
+                enable=en('RCC_PLLCFGR.PLLREN', 1 << 24)),
+        mux('sysclk', 'SYSCLK', 5, 0, 'RCC_CFGR.SW', [('msi', 'MSI', 'msi', 0), ('hsi16', 'HSI16', 'hsi16', 1), ('hse', 'HSE', 'hse', 2),
+                                                     ('pll', 'PLL', 'pllr', 3)], max=110 * MHZ),
+        ahb('hclk', 'HCLK (AHB)', 6, 0, 'sysclk', 'RCC_CFGR.HPRE', 4, 110 * MHZ),
+        apb('pclk1', 'PCLK1 (APB1)', 7, 0, 'hclk', 'RCC_CFGR.PPRE1', 8, 110 * MHZ),
+        apb('pclk2', 'PCLK2 (APB2)', 7, 1, 'hclk', 'RCC_CFGR.PPRE2', 11, 110 * MHZ),
+    ],
+    settings=['RCC_CR.HSEBYP', 'PWR_CR1.VOS'],
+    constraints=[rule('reg("PWR_CR1.VOS") != 0x200 || f.sysclk <= 80000000', 'Range 1 limits SYSCLK to 80 MHz.'),
+                 rule('reg("PWR_CR1.VOS") != 0x400 || f.sysclk <= 26000000', 'Range 2 limits SYSCLK to 26 MHz.')])
+
+STM32U5 = graph(
+    'stm32u5', 'STM32U5 system clock tree', 'RM0456', ['^STM32U5'], 'hclk', hse_input(4 * MHZ, 50 * MHZ, 16 * MHZ),
+    [
+        fixed('msis', 'MSIS 4 MHz', 0, 0, 4 * MHZ, en('RCC_CR.MSISON', 1), tooltip='MSIS at its reset range (4 MHz).'),
+        fixed('hsi16', 'HSI16 16 MHz', 0, 1, 16 * MHZ, en('RCC_CR.HSION', 1 << 8)),
+        external('hse', 'HSE', 0, 2, en('RCC_CR.HSEON', 1 << 16)),
+        fixed('lsi', 'LSI 32 kHz', 0, 4, 32000, en('RCC_BDCR.LSION', 1 << 26)),
+        fixed('lse', 'LSE 32.768 kHz', 0, 5, 32768, en('RCC_BDCR.LSEON', 1)),
+        mux('pllsrc', 'PLL1 source', 1, 2, 'RCC_PLL1CFGR.PLL1SRC', [('msis', 'MSIS', 'msis', 1), ('hsi16', 'HSI16', 'hsi16', 2), ('hse', 'HSE', 'hse', 3)]),
+        factors('pllm', '/M', 2, 2, 'pllsrc', 'RCC_PLL1CFGR.PLL1M', 8, [(n, n - 1) for n in range(1, 17)], min=4 * MHZ, max=16 * MHZ,
+                tooltip='PLL1 input: 4-16 MHz. PLL1RGE follows it automatically.'),
+        span('plln', 'xN', 3, 2, 'pllm', 'RCC_PLL1DIVR.PLL1N', 0, 4, 512, 'mul', offset=-1, min=64 * MHZ, max=344 * MHZ,
+             enable=en('RCC_CR.PLL1ON', 1 << 24)),
+        span('pllr', '/R', 4, 2, 'plln', 'RCC_PLL1DIVR.PLL1R', 24, 1, 128, 'div', offset=-1, max=160 * MHZ,
+             enable=en('RCC_PLL1CFGR.PLL1REN', 1 << 18)),
+        mux('sysclk', 'SYSCLK', 5, 0, 'RCC_CFGR1.SW', [('msis', 'MSIS', 'msis', 0), ('hsi16', 'HSI16', 'hsi16', 1), ('hse', 'HSE', 'hse', 2),
+                                                      ('pll', 'PLL1 R', 'pllr', 3)], max=160 * MHZ),
+        ahb('hclk', 'HCLK (AHB)', 6, 0, 'sysclk', 'RCC_CFGR2.HPRE', 0, 160 * MHZ),
+        apb('pclk1', 'PCLK1 (APB1)', 7, 0, 'hclk', 'RCC_CFGR2.PPRE1', 4, 160 * MHZ),
+        apb('pclk2', 'PCLK2 (APB2)', 7, 1, 'hclk', 'RCC_CFGR2.PPRE2', 8, 160 * MHZ),
+        apb('pclk3', 'PCLK3 (APB3)', 7, 2, 'hclk', 'RCC_CFGR3.PPRE3', 4, 160 * MHZ),
+    ],
+    settings=['RCC_CR.HSEBYP', 'PWR_VOSR.VOS', 'PWR_VOSR.BOOSTEN', 'RCC_PLL1CFGR.PLL1MBOOST'],
+    derive=[{'field': 'RCC_PLL1CFGR.PLL1RGE', 'cases': [{'when': 'f.pllm < 8000000', 'value': hexv(0)}], 'default': hexv(3 << 2)}],
+    constraints=[
+        rule('reg("PWR_VOSR.VOS") != 0x20000 || f.sysclk <= 110000000', 'Range 2 limits SYSCLK to 110 MHz.'),
+        rule('reg("PWR_VOSR.VOS") != 0x10000 || f.sysclk <= 55000000', 'Range 3 limits SYSCLK to 55 MHz.'),
+        rule('reg("PWR_VOSR.VOS") != 0 || f.sysclk <= 25000000', 'Range 4 limits SYSCLK to 25 MHz.'),
+        rule('f.sysclk <= 55000000 || reg("PWR_VOSR.BOOSTEN") == 0x40000', 'Above 55 MHz the EPOD booster (BOOSTEN) must be on.'),
     ])
 
-GRAPHS = [STM32C0, STM32F0, STM32F1, STM32F100, STM32F105_107, STM32F2, STM32F3, STM32F4, STM32F7,
-          STM32G0, STM32G4, STM32H7, STM32L0, STM32L1, STM32L4]
+
+STM32U3 = graph(
+    'stm32u3', 'STM32U3 system clock tree', 'RM0487', ['^STM32U3'], 'hclk', hse_input(4 * MHZ, 50 * MHZ, 16 * MHZ),
+    [
+        fixed('msirc0', 'MSIRC0 96 MHz', 0, 0, 96 * MHZ),
+        fixed('msirc1', 'MSIRC1 24 MHz', 0, 1, 24 * MHZ),
+        mux('msissel', 'MSIS oscillator', 1, 0, 'RCC_ICSCR1.MSISSEL', [('rc0', 'MSIRC0', 'msirc0', 0), ('rc1', 'MSIRC1', 'msirc1', 1 << 31)]),
+        factors('msis', 'MSIS', 2, 0, 'msissel', 'RCC_ICSCR1.MSISDIV', 29, [(1, 0), (2, 1), (4, 2), (8, 3)],
+                enable=en('RCC_CR.MSISON', 1), tooltip='MSIS = MSIRC0 (96 MHz) or MSIRC1 (24 MHz) / MSISDIV.'),
+        fixed('hsi16', 'HSI16 16 MHz', 0, 2, 16 * MHZ, en('RCC_CR.HSION', 1 << 11)),
+        external('hse', 'HSE', 0, 3, en('RCC_CR.HSEON', 1 << 16)),
+        fixed('lse', 'LSE 32.768 kHz', 0, 4, 32768, en('RCC_BDCR.LSEON', 1)),
+        mux('sysclk', 'SYSCLK', 3, 0, 'RCC_CFGR1.SW', [('msis', 'MSIS', 'msis', 0), ('hsi16', 'HSI16', 'hsi16', 1), ('hse', 'HSE', 'hse', 2)],
+            max=96 * MHZ),
+        ahb('hclk', 'HCLK (AHB)', 4, 0, 'sysclk', 'RCC_CFGR2.HPRE', 0, 96 * MHZ),
+        apb('pclk1', 'PCLK1 (APB1)', 5, 0, 'hclk', 'RCC_CFGR2.PPRE1', 4, 96 * MHZ),
+        apb('pclk2', 'PCLK2 (APB2)', 5, 1, 'hclk', 'RCC_CFGR2.PPRE2', 8, 96 * MHZ),
+        apb('pclk3', 'PCLK3 (APB3)', 5, 2, 'hclk', 'RCC_CFGR3.PPRE3', 4, 96 * MHZ),
+    ],
+    settings=['RCC_CR.HSEBYP', 'PWR_VOSR.R1EN', 'RCC_CFGR4.BOOSTSEL', 'RCC_CFGR4.BOOSTDIV'],
+    constraints=[
+        rule('reg("PWR_VOSR.R1EN") == 0x1 || f.sysclk <= 48000000', 'Range 2 limits SYSCLK to 48 MHz.'),
+        rule('f.sysclk <= 24000000 || reg("RCC_CFGR4.BOOSTSEL") != 0', 'Above 24 MHz the EPOD booster needs a clock source (BOOSTSEL).'),
+    ])
+
+
+# ---------------------------------------------------------------------------------------------
+# H5 and the H7A3/B, H7R/S variants: HSI 64 MHz + CSI + HSE, PLL1 M/N/P with input range and VCO select.
+def pll_derive(rge_field, rge_lsb, vcosel_field, vcosel_on, node):
+    return [
+        {'field': rge_field, 'cases': [{'when': f'f.{node} < 2000000', 'value': hexv(0)},
+                                       {'when': f'f.{node} < 4000000', 'value': hexv(1 << rge_lsb)},
+                                       {'when': f'f.{node} < 8000000', 'value': hexv(2 << rge_lsb)}],
+         'default': hexv(3 << rge_lsb)},
+        {'field': vcosel_field, 'cases': [{'when': f'f.{node} < 2000000', 'value': hexv(vcosel_on)}], 'default': hexv(0)},
+    ]
+
+
+def vco_rules(node_in, node_vco, wide_min, wide_max):
+    return [
+        rule(f"sel.sysclk != 'pll1' || f.{node_in} < 2000000 || (f.{node_vco} >= {wide_min} && f.{node_vco} <= {wide_max})",
+             f'Wide VCO range (PLL1 input >= 2 MHz) needs {wide_min // MHZ}-{wide_max // MHZ} MHz.'),
+        rule(f"sel.sysclk != 'pll1' || f.{node_in} >= 2000000 || (f.{node_vco} >= 150000000 && f.{node_vco} <= 420000000)",
+             'Medium VCO range (PLL1 input < 2 MHz) needs 150-420 MHz.'),
+    ]
+
+
+def hsi64(field='RCC_CR.HSIDIV'):
+    return [fixed('hsi', 'HSI 64 MHz', 0, 0, 64 * MHZ, en('RCC_CR.HSION', 1, auto='on')),
+            factors('hsidiv', 'HSIDIV', 1, 0, 'hsi', field, 3, [(1, 0), (2, 1), (4, 2), (8, 3)])]
+
+
+STM32H5 = graph(
+    'stm32h5', 'STM32H5 system clock tree', 'RM0492, RM0481', ['^STM32H5'], 'hclk', hse_input(4 * MHZ, 50 * MHZ),
+    [
+        *hsi64(),
+        fixed('csi', 'CSI 4 MHz', 0, 1, 4 * MHZ, en('RCC_CR.CSION', 1 << 8)),
+        external('hse', 'HSE', 0, 2, en('RCC_CR.HSEON', 1 << 16)),
+        fixed('lsi', 'LSI 32 kHz', 0, 4, 32000, en('RCC_BDCR.LSION', 1 << 26)),
+        fixed('lse', 'LSE 32.768 kHz', 0, 5, 32768, en('RCC_BDCR.LSEON', 1)),
+        mux('pllsrc', 'PLL1 source', 2, 1, 'RCC_PLL1CFGR.PLL1SRC', [('hsi', 'HSI', 'hsidiv', 1), ('csi', 'CSI', 'csi', 2), ('hse', 'HSE', 'hse', 3)]),
+        span('pllm', '/M', 3, 1, 'pllsrc', 'RCC_PLL1CFGR.PLL1M', 8, 1, 63, 'div', min=1 * MHZ, max=16 * MHZ,
+             tooltip='PLL1 input: 1-16 MHz. PLL1RGE and PLL1VCOSEL follow it automatically.'),
+        span('plln', 'xN', 4, 1, 'pllm', 'RCC_PLL1DIVR.PLL1N', 0, 4, 512, 'mul', offset=-1, min=150 * MHZ, max=836 * MHZ,
+             enable=en('RCC_CR.PLL1ON', 1 << 24)),
+        factors('pllp', '/P', 5, 1, 'plln', 'RCC_PLL1DIVR.PLL1P', 9, DIVP1, max=250 * MHZ, enable=en('RCC_PLL1CFGR.PLL1PEN', 1 << 16)),
+        mux('sysclk', 'SYSCLK', 6, 0, 'RCC_CFGR1.SW', [('hsi', 'HSI', 'hsidiv', 0), ('csi', 'CSI', 'csi', 1), ('hse', 'HSE', 'hse', 2),
+                                                      ('pll1', 'PLL1 P', 'pllp', 3)], max=250 * MHZ),
+        ahb('hclk', 'HCLK (AHB)', 7, 0, 'sysclk', 'RCC_CFGR2.HPRE', 0, 250 * MHZ),
+        apb('pclk1', 'PCLK1 (APB1)', 8, 0, 'hclk', 'RCC_CFGR2.PPRE1', 4, 250 * MHZ),
+        apb('pclk2', 'PCLK2 (APB2)', 8, 1, 'hclk', 'RCC_CFGR2.PPRE2', 8, 250 * MHZ),
+        apb('pclk3', 'PCLK3 (APB3)', 8, 2, 'hclk', 'RCC_CFGR2.PPRE3', 12, 250 * MHZ),
+    ],
+    settings=['RCC_CR.HSEBYP', 'PWR_VOSCR.VOS'],
+    derive=pll_derive('RCC_PLL1CFGR.PLL1RGE', 2, 'RCC_PLL1CFGR.PLL1VCOSEL', 1 << 5, 'pllm'),
+    constraints=[
+        *vco_rules('pllm', 'plln', 192 * MHZ, 836 * MHZ),
+        rule('reg("PWR_VOSCR.VOS") != 0x20 || f.sysclk <= 200000000', 'VOS1 limits SYSCLK to 200 MHz.'),
+        rule('reg("PWR_VOSCR.VOS") != 0x10 || f.sysclk <= 150000000', 'VOS2 limits SYSCLK to 150 MHz.'),
+        rule('reg("PWR_VOSCR.VOS") != 0 || f.sysclk <= 100000000', 'VOS3 limits SYSCLK to 100 MHz.'),
+    ])
+
+STM32H7AB = graph(
+    'stm32h7ab', 'STM32H7A3/H7B0/H7B3 system clock tree', 'RM0455', ['^STM32H7[AB]'], 'sysclk', hse_input(4 * MHZ, 50 * MHZ, 24 * MHZ),
+    [
+        *hsi64(),
+        fixed('csi', 'CSI 4 MHz', 0, 1, 4 * MHZ, en('RCC_CR.CSION', 1 << 7)),
+        external('hse', 'HSE', 0, 2, en('RCC_CR.HSEON', 1 << 16)),
+        mux('pllsrc', 'PLL source', 2, 1, 'RCC_PLLCKSELR.PLLSRC', [('hsi', 'HSI', 'hsidiv', 0), ('csi', 'CSI', 'csi', 1), ('hse', 'HSE', 'hse', 2)]),
+        span('divm1', '/M1', 3, 1, 'pllsrc', 'RCC_PLLCKSELR.DIVM1', 4, 1, 63, 'div', min=1 * MHZ, max=16 * MHZ,
+             tooltip='PLL1 input: 1-16 MHz. PLL1RGE and PLL1VCOSEL follow it automatically.'),
+        span('divn1', 'xN1', 4, 1, 'divm1', 'RCC_PLL1DIVR.N1', 0, 4, 512, 'mul', offset=-1, min=128 * MHZ, max=560 * MHZ,
+             enable=en('RCC_CR.PLL1ON', 1 << 24)),
+        factors('divp1', '/P1', 5, 1, 'divn1', 'RCC_PLL1DIVR.P1', 9, DIVP1, max=280 * MHZ, enable=en('RCC_PLLCFGR.DIVP1EN', 1 << 16)),
+        mux('sysclk', 'SYSCLK', 6, 0, 'RCC_CFGR.SW', [('hsi', 'HSI', 'hsidiv', 0), ('csi', 'CSI', 'csi', 1), ('hse', 'HSE', 'hse', 2),
+                                                     ('pll1', 'PLL1 P', 'divp1', 3)], max=280 * MHZ),
+        ahb('cpuclk', 'CPU clock (CDCPRE)', 7, 0, 'sysclk', 'RCC_CDCFGR1.CDCPRE', 8, 280 * MHZ),
+        ahb('hclk', 'HCLK (HPRE)', 8, 0, 'cpuclk', 'RCC_CDCFGR1.HPRE', 0, 280 * MHZ),
+        apb('pclk3', 'PCLK3 (CDPPRE)', 9, 0, 'hclk', 'RCC_CDCFGR1.CDPPRE', 4, 140 * MHZ),
+        apb('pclk1', 'PCLK1 (CDPPRE1)', 9, 1, 'hclk', 'RCC_CDCFGR2.CDPPRE1', 4, 140 * MHZ),
+        apb('pclk2', 'PCLK2 (CDPPRE2)', 9, 2, 'hclk', 'RCC_CDCFGR2.CDPPRE2', 8, 140 * MHZ),
+        apb('pclk4', 'PCLK4 (SRDPPRE)', 9, 3, 'hclk', 'RCC_SRDCFGR.SRDPPRE', 4, 140 * MHZ),
+    ],
+    settings=['RCC_CR.HSEBYP', 'PWR_SRDCR.VOS'],
+    derive=pll_derive('RCC_PLLCFGR.PLL1RGE', 2, 'RCC_PLLCFGR.PLL1VCOSEL', 1 << 1, 'divm1'),
+    constraints=[
+        rule("sel.sysclk != 'pll1' || f.divm1 < 2000000 || (f.divn1 >= 128000000 && f.divn1 <= 560000000)",
+             'Wide VCO range (PLL1 input >= 2 MHz) needs 128-560 MHz.'),
+        rule("sel.sysclk != 'pll1' || f.divm1 >= 2000000 || (f.divn1 >= 150000000 && f.divn1 <= 420000000)",
+             'Medium VCO range (PLL1 input < 2 MHz) needs 150-420 MHz.'),
+        rule('reg("PWR_SRDCR.VOS") != 0x8000 || (f.cpuclk <= 225000000 && f.hclk <= 225000000)', 'VOS1 limits the CPU and HCLK to 225 MHz.'),
+        rule('reg("PWR_SRDCR.VOS") != 0x4000 || (f.cpuclk <= 160000000 && f.hclk <= 160000000)', 'VOS2 limits the CPU and HCLK to 160 MHz.'),
+        rule('reg("PWR_SRDCR.VOS") != 0 || (f.cpuclk <= 88000000 && f.hclk <= 88000000)', 'VOS3 limits the CPU and HCLK to 88 MHz.'),
+    ])
+
+STM32H7RS = graph(
+    'stm32h7rs', 'STM32H7R/H7S system clock tree', 'RM0477, DS14359', ['^STM32H7[RS]'], 'sysclk', hse_input(4 * MHZ, 50 * MHZ, 24 * MHZ),
+    [
+        *hsi64(),
+        fixed('csi', 'CSI 4 MHz', 0, 1, 4 * MHZ, en('RCC_CR.CSION', 1 << 7)),
+        external('hse', 'HSE', 0, 2, en('RCC_CR.HSEON', 1 << 16)),
+        mux('pllsrc', 'PLL source', 2, 1, 'RCC_PLLCKSELR.PLLSRC', [('hsi', 'HSI', 'hsidiv', 0), ('csi', 'CSI', 'csi', 1), ('hse', 'HSE', 'hse', 2)]),
+        span('divm1', '/M1', 3, 1, 'pllsrc', 'RCC_PLLCKSELR.DIVM1', 4, 1, 63, 'div', min=1 * MHZ, max=16 * MHZ,
+             tooltip='PLL1 input: 1-16 MHz. PLL1RGE and PLL1VCOSEL follow it automatically.'),
+        span('divn1', 'xN1', 4, 1, 'divm1', 'RCC_PLL1DIVR1.DIVN', 0, 4, 512, 'mul', offset=-1, min=150 * MHZ, max=1600 * MHZ,
+             enable=en('RCC_CR.PLL1ON', 1 << 24)),
+        factors('divp1', '/P1', 5, 1, 'divn1', 'RCC_PLL1DIVR1.DIVP', 9, [(1, 0)] + DIVP1, max=600 * MHZ,
+                enable=en('RCC_PLLCFGR.PLL1PEN', 1 << 5)),
+        mux('sysclk', 'SYSCLK', 6, 0, 'RCC_CFGR.SW', [('hsi', 'HSI', 'hsidiv', 0), ('csi', 'CSI', 'csi', 1), ('hse', 'HSE', 'hse', 2),
+                                                     ('pll1', 'PLL1 P', 'divp1', 3)], max=600 * MHZ),
+        ahb('cpuclk', 'CPU clock (CPRE)', 7, 0, 'sysclk', 'RCC_CDCFGR.CPRE', 0, 600 * MHZ),
+        ahb('hclk', 'HCLK (BMPRE)', 8, 0, 'cpuclk', 'RCC_BMCFGR.BMPRE', 0, 300 * MHZ),
+        apb('pclk1', 'PCLK1 (PPRE1)', 9, 0, 'hclk', 'RCC_APBCFGR.PPRE1', 0, 150 * MHZ),
+        apb('pclk2', 'PCLK2 (PPRE2)', 9, 1, 'hclk', 'RCC_APBCFGR.PPRE2', 4, 150 * MHZ),
+        apb('pclk4', 'PCLK4 (PPRE4)', 9, 2, 'hclk', 'RCC_APBCFGR.PPRE4', 8, 150 * MHZ),
+        apb('pclk5', 'PCLK5 (PPRE5)', 9, 3, 'hclk', 'RCC_APBCFGR.PPRE5', 12, 150 * MHZ),
+    ],
+    settings=['RCC_CR.HSEBYP', 'PWR_CSR4.VOS'],
+    derive=pll_derive('RCC_PLLCFGR.PLL1RGE', 3, 'RCC_PLLCFGR.PLL1VCOSEL', 1 << 1, 'divm1'),
+    constraints=[
+        rule("sel.sysclk != 'pll1' || f.divm1 < 2000000 || (f.divn1 >= 400000000 && f.divn1 <= 1600000000)",
+             'Wide VCO range (PLL1 input >= 2 MHz) needs 400-1600 MHz.'),
+        rule("sel.sysclk != 'pll1' || f.divm1 >= 2000000 || (f.divn1 >= 150000000 && f.divn1 <= 420000000)",
+             'Medium VCO range (PLL1 input < 2 MHz) needs 150-420 MHz.'),
+        rule('reg("PWR_CSR4.VOS") != 0 || (f.cpuclk <= 400000000 && f.hclk <= 200000000 && f.pclk1 <= 100000000 && '
+             'f.pclk2 <= 100000000 && f.pclk4 <= 100000000 && f.pclk5 <= 100000000)',
+             'VOS low limits the CPU to 400 MHz, HCLK to 200 MHz and the APB clocks to 100 MHz.'),
+    ])
+
+
+GRAPHS = [STM32C0, STM32C0X1, STM32C071, STM32F0, STM32F1, STM32F100, STM32F105_107, STM32F2, STM32F3, STM32F4, STM32F7,
+          STM32G0, STM32G4, STM32H5, STM32H7, STM32H7AB, STM32H7RS, STM32L0, STM32L1, STM32L4,
+          STM32L5, STM32U0, STM32U3, STM32U5, STM32WL]
 
 
 def main():

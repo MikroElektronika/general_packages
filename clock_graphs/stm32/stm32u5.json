@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "stm32u5",
+  "title": "STM32U5 system clock tree",
+  "vendor": "STMicroelectronics",
+  "source": "RM0456",
+  "devices": ["^STM32U5"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE frequency", "default": 16000000, "min": 4000000, "max": 50000000}
+  },
+  "settings": ["RCC_CR.HSEBYP", "PWR_VOSR.VOS", "PWR_VOSR.BOOSTEN", "RCC_PLL1CFGR.PLL1MBOOST"],
+  "nodes": [
+    {
+      "id": "msis",
+      "label": "MSIS 4 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "MSIS 4 MHz", "mul": 4000000}
+      ],
+      "enable": {"field": "RCC_CR.MSISON", "on": "00000001", "off": "00000000", "auto": "both"},
+      "tooltip": "MSIS at its reset range (4 MHz)."
+    },
+    {
+      "id": "hsi16",
+      "label": "HSI16 16 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "HSI16 16 MHz", "mul": 16000000}
+      ],
+      "enable": {"field": "RCC_CR.HSION", "on": "00000100", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hse",
+      "label": "HSE",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hse",
+      "enable": {"field": "RCC_CR.HSEON", "on": "00010000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "LSI 32 kHz", "mul": 32000}
+      ],
+      "enable": {"field": "RCC_BDCR.LSION", "on": "04000000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lse",
+      "label": "LSE 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 5,
+      "options": [
+        {"id": "on", "label": "LSE 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "RCC_BDCR.LSEON", "on": "00000001", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL1 source",
+      "kind": "mux",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "msis", "label": "MSIS", "from": "msis", "set": {"RCC_PLL1CFGR.PLL1SRC": "00000001"}},
+        {"id": "hsi16", "label": "HSI16", "from": "hsi16", "set": {"RCC_PLL1CFGR.PLL1SRC": "00000002"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"RCC_PLL1CFGR.PLL1SRC": "00000003"}}
+      ]
+    },
+    {
+      "id": "pllm",
+      "label": "/M",
+      "kind": "divider",
+      "x": 2,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000100"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000200"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000300"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000400"}, "div": 5},
+        {"id": "6", "label": "/6", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000500"}, "div": 6},
+        {"id": "7", "label": "/7", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000600"}, "div": 7},
+        {"id": "8", "label": "/8", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000700"}, "div": 8},
+        {"id": "9", "label": "/9", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000800"}, "div": 9},
+        {"id": "10", "label": "/10", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000900"}, "div": 10},
+        {"id": "11", "label": "/11", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000A00"}, "div": 11},
+        {"id": "12", "label": "/12", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000B00"}, "div": 12},
+        {"id": "13", "label": "/13", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000C00"}, "div": 13},
+        {"id": "14", "label": "/14", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000D00"}, "div": 14},
+        {"id": "15", "label": "/15", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000E00"}, "div": 15},
+        {"id": "16", "label": "/16", "from": "pllsrc", "set": {"RCC_PLL1CFGR.PLL1M": "00000F00"}, "div": 16}
+      ],
+      "min": 4000000,
+      "max": 16000000,
+      "tooltip": "PLL1 input: 4-16 MHz. PLL1RGE follows it automatically."
+    },
+    {
+      "id": "plln",
+      "label": "xN",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 2,
+      "range": {"from": "pllm", "op": "mul", "min": 4, "max": 512, "field": "RCC_PLL1DIVR.PLL1N", "lsb": 0, "scale": 1, "offset": -1},
+      "min": 64000000,
+      "max": 344000000,
+      "enable": {"field": "RCC_CR.PLL1ON", "on": "01000000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "pllr",
+      "label": "/R",
+      "kind": "divider",
+      "x": 4,
+      "y": 2,
+      "range": {"from": "plln", "op": "div", "min": 1, "max": 128, "field": "RCC_PLL1DIVR.PLL1R", "lsb": 24, "scale": 1, "offset": -1},
+      "max": 160000000,
+      "enable": {"field": "RCC_PLL1CFGR.PLL1REN", "on": "00040000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK",
+      "kind": "mux",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "msis", "label": "MSIS", "from": "msis", "set": {"RCC_CFGR1.SW": "00000000"}},
+        {"id": "hsi16", "label": "HSI16", "from": "hsi16", "set": {"RCC_CFGR1.SW": "00000001"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"RCC_CFGR1.SW": "00000002"}},
+        {"id": "pll", "label": "PLL1 R", "from": "pllr", "set": {"RCC_CFGR1.SW": "00000003"}}
+      ],
+      "max": 160000000
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK (AHB)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "00000008"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "00000009"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000A"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000B"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000C"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000D"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000E"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sysclk", "set": {"RCC_CFGR2.HPRE": "0000000F"}, "div": 512}
+      ],
+      "max": 160000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk1",
+      "label": "PCLK1 (APB1)",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000050"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000060"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFGR2.PPRE1": "00000070"}, "div": 16}
+      ],
+      "max": 160000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk2",
+      "label": "PCLK2 (APB2)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000400"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000500"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000600"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFGR2.PPRE2": "00000700"}, "div": 16}
+      ],
+      "max": 160000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk3",
+      "label": "PCLK3 (APB3)",
+      "kind": "divider",
+      "x": 7,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000050"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000060"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFGR3.PPRE3": "00000070"}, "div": 16}
+      ],
+      "max": 160000000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "RCC_PLL1CFGR.PLL1RGE", "cases": [{"when": "f.pllm < 8000000", "value": "00000000"}], "default": "0000000C"}
+  ],
+  "constraints": [
+    {"expr": "reg(\"PWR_VOSR.VOS\") != 0x20000 || f.sysclk <= 110000000", "message": "Range 2 limits SYSCLK to 110 MHz."},
+    {"expr": "reg(\"PWR_VOSR.VOS\") != 0x10000 || f.sysclk <= 55000000", "message": "Range 3 limits SYSCLK to 55 MHz."},
+    {"expr": "reg(\"PWR_VOSR.VOS\") != 0 || f.sysclk <= 25000000", "message": "Range 4 limits SYSCLK to 25 MHz."},
+    {"expr": "f.sysclk <= 55000000 || reg(\"PWR_VOSR.BOOSTEN\") == 0x40000", "message": "Above 55 MHz the EPOD booster (BOOSTEN) must be on."}
+  ]
+}
