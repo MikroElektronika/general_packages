@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "ht32f5_pll48_20",
+  "title": "Holtek HT32F5 clock tree (CK_AHB 20 MHz)",
+  "vendor": "Holtek",
+  "source": "Holtek HT32_DFP 1.0.81 (system_ht32f5xxxx_01/02/07.c, system_ht32f0006.c, system_ht32f5826.c)",
+  "devices": ["^HT32F59045-"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE crystal frequency", "default": 8000000, "min": 4000000, "max": 16000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 8 MHz", "mul": 8000000}
+      ],
+      "tooltip": "8 MHz internal RC"
+    },
+    {
+      "id": "hse",
+      "label": "HSE",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hse",
+      "enable": {"field": "CKCU_GCCR.HSEEN", "on": "00000400", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal 4-16 MHz on XTALIN / XTALOUT"
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL source (PLLSRC)",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"CKCU_GCFGR.PLLSRC": "00000000"}},
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"CKCU_GCFGR.PLLSRC": "00000100"}}
+      ]
+    },
+    {
+      "id": "vco",
+      "label": "PLL VCO x NF2 (PFBD)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "x1", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "00800000"}, "mul": 1},
+        {"id": "2", "label": "x2", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "01000000"}, "mul": 2},
+        {"id": "3", "label": "x3", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "01800000"}, "mul": 3},
+        {"id": "4", "label": "x4", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "02000000"}, "mul": 4},
+        {"id": "5", "label": "x5", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "02800000"}, "mul": 5},
+        {"id": "6", "label": "x6", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "03000000"}, "mul": 6},
+        {"id": "7", "label": "x7", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "03800000"}, "mul": 7},
+        {"id": "8", "label": "x8", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "04000000"}, "mul": 8},
+        {"id": "9", "label": "x9", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "04800000"}, "mul": 9},
+        {"id": "10", "label": "x10", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "05000000"}, "mul": 10},
+        {"id": "11", "label": "x11", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "05800000"}, "mul": 11},
+        {"id": "12", "label": "x12", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "06000000"}, "mul": 12},
+        {"id": "13", "label": "x13", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "06800000"}, "mul": 13},
+        {"id": "14", "label": "x14", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "07000000"}, "mul": 14},
+        {"id": "15", "label": "x15", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "07800000"}, "mul": 15},
+        {"id": "16", "label": "x16", "from": "pllsrc", "set": {"CKCU_PLLCFGR.PFBD": "00000000"}, "mul": 16}
+      ],
+      "tooltip": "VCO = PLL input x NF2 must be 24-48 MHz"
+    },
+    {
+      "id": "pll",
+      "label": "PLL / NO2 (POTD)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "vco", "set": {"CKCU_PLLCFGR.POTD": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "vco", "set": {"CKCU_PLLCFGR.POTD": "00200000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "vco", "set": {"CKCU_PLLCFGR.POTD": "00400000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "vco", "set": {"CKCU_PLLCFGR.POTD": "00600000"}, "div": 8}
+      ],
+      "enable": {"field": "CKCU_GCCR.PLLEN", "on": "00000200", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "LSI 32 kHz", "mul": 32000}
+      ],
+      "tooltip": "32 kHz internal RC"
+    },
+    {
+      "id": "sysclk",
+      "label": "CK_SYS (SW)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CKCU_GCCR.SW": "00000001"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"CKCU_GCCR.SW": "00000002"}},
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"CKCU_GCCR.SW": "00000003"}},
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"CKCU_GCCR.SW": "00000007"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "CK_AHB / HCLK (AHBPRE)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000005"}, "div": 32}
+      ],
+      "max": 20000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "sel.sysclk != 'pll' || (f.pllsrc >= 4000000 && f.pllsrc <= 16000000)", "message": "PLL input must be 4-16 MHz."},
+    {"expr": "sel.sysclk != 'pll' || (f.vco >= 24000000 && f.vco <= 48000000)", "message": "PLL VCO must be 24-48 MHz."},
+    {"expr": "sel.sysclk != 'pll' || (f.pll >= 4000000 && f.pll <= 48000000)", "message": "PLL output must be 4-48 MHz."}
+  ]
+}

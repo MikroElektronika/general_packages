@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "id": "ht32f5_pll80_80",
+  "title": "Holtek HT32F5 clock tree (CK_AHB 80 MHz)",
+  "vendor": "Holtek",
+  "source": "Holtek HT32_DFP 1.0.81 (system_ht32f5xxxx_16.c)",
+  "devices": ["^HT32F66246-", "^HT32F66256-"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE crystal frequency", "default": 8000000, "min": 4000000, "max": 16000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 8 MHz", "mul": 8000000}
+      ],
+      "tooltip": "8 MHz internal RC"
+    },
+    {
+      "id": "hse",
+      "label": "HSE",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hse",
+      "enable": {"field": "CKCU_GCCR.HSEEN", "on": "00000400", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal 4-16 MHz on XTALIN / XTALOUT"
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL source (PLLSRC)",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"CKCU_GCFGR.PLLSRC": "00000000"}},
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"CKCU_GCFGR.PLLSRC": "00000100"}}
+      ]
+    },
+    {
+      "id": "refdiv",
+      "label": "PLL input divider (REFDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pllsrc", "set": {"CKCU_PLLCFGR.REFDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "pllsrc", "set": {"CKCU_PLLCFGR.REFDIV": "10000000"}, "div": 2}
+      ],
+      "tooltip": "PLL input after REFDIV must be 4-16 MHz"
+    },
+    {
+      "id": "vco",
+      "label": "PLL VCO x NF2 (PFBD)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "x1", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "00800000"}, "mul": 1},
+        {"id": "2", "label": "x2", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "01000000"}, "mul": 2},
+        {"id": "3", "label": "x3", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "01800000"}, "mul": 3},
+        {"id": "4", "label": "x4", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "02000000"}, "mul": 4},
+        {"id": "5", "label": "x5", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "02800000"}, "mul": 5},
+        {"id": "6", "label": "x6", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "03000000"}, "mul": 6},
+        {"id": "7", "label": "x7", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "03800000"}, "mul": 7},
+        {"id": "8", "label": "x8", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "04000000"}, "mul": 8},
+        {"id": "9", "label": "x9", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "04800000"}, "mul": 9},
+        {"id": "10", "label": "x10", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "05000000"}, "mul": 10},
+        {"id": "11", "label": "x11", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "05800000"}, "mul": 11},
+        {"id": "12", "label": "x12", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "06000000"}, "mul": 12},
+        {"id": "13", "label": "x13", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "06800000"}, "mul": 13},
+        {"id": "14", "label": "x14", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "07000000"}, "mul": 14},
+        {"id": "15", "label": "x15", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "07800000"}, "mul": 15},
+        {"id": "16", "label": "x16", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "08000000"}, "mul": 16},
+        {"id": "17", "label": "x17", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "08800000"}, "mul": 17},
+        {"id": "18", "label": "x18", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "09000000"}, "mul": 18},
+        {"id": "19", "label": "x19", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "09800000"}, "mul": 19},
+        {"id": "20", "label": "x20", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0A000000"}, "mul": 20},
+        {"id": "21", "label": "x21", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0A800000"}, "mul": 21},
+        {"id": "22", "label": "x22", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0B000000"}, "mul": 22},
+        {"id": "23", "label": "x23", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0B800000"}, "mul": 23},
+        {"id": "24", "label": "x24", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0C000000"}, "mul": 24},
+        {"id": "25", "label": "x25", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0C800000"}, "mul": 25},
+        {"id": "26", "label": "x26", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0D000000"}, "mul": 26},
+        {"id": "27", "label": "x27", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0D800000"}, "mul": 27},
+        {"id": "28", "label": "x28", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0E000000"}, "mul": 28},
+        {"id": "29", "label": "x29", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0E800000"}, "mul": 29},
+        {"id": "30", "label": "x30", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0F000000"}, "mul": 30},
+        {"id": "31", "label": "x31", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "0F800000"}, "mul": 31},
+        {"id": "32", "label": "x32", "from": "refdiv", "set": {"CKCU_PLLCFGR.PFBD": "00000000"}, "mul": 32}
+      ],
+      "tooltip": "VCO = PLL input x NF2 must be 64-96 MHz"
+    },
+    {
+      "id": "pll",
+      "label": "PLL / NO2 (POTD)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "vco", "set": {"CKCU_PLLCFGR.POTD": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "vco", "set": {"CKCU_PLLCFGR.POTD": "00200000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "vco", "set": {"CKCU_PLLCFGR.POTD": "00400000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "vco", "set": {"CKCU_PLLCFGR.POTD": "00600000"}, "div": 8}
+      ],
+      "enable": {"field": "CKCU_GCCR.PLLEN", "on": "00000200", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "LSI 32 kHz", "mul": 32000}
+      ],
+      "tooltip": "32 kHz internal RC"
+    },
+    {
+      "id": "sysclk",
+      "label": "CK_SYS (SW)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CKCU_GCCR.SW": "00000001"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"CKCU_GCCR.SW": "00000002"}},
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"CKCU_GCCR.SW": "00000003"}},
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"CKCU_GCCR.SW": "00000007"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "CK_AHB / HCLK (AHBPRE)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000005"}, "div": 32}
+      ],
+      "max": 80000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "sel.sysclk != 'pll' || (f.refdiv >= 4000000 && f.refdiv <= 16000000)", "message": "PLL input must be 4-16 MHz."},
+    {"expr": "sel.sysclk != 'pll' || (f.vco >= 64000000 && f.vco <= 96000000)", "message": "PLL VCO must be 64-96 MHz."},
+    {"expr": "sel.sysclk != 'pll' || (f.pll >= 8000000 && f.pll <= 96000000)", "message": "PLL output must be 8-96 MHz."}
+  ]
+}
