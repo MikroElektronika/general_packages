@@ -47,8 +47,20 @@ do not validate.
 * **STM32** graphs are written by hand from the STM32 reference manuals and datasheets. No
   STM32CubeMX database content is used (its SLA0048 license forbids open-source
   redistribution).
-* **Toshiba** graphs (TMPM3H, TMPM4K, TMPM4L) and **NXP Kinetis** MCG graphs (K20/K5x/K60, K22F/K64F,
-  K65/K66, K80/K82, KV4x, KV5x) are written by hand from the reference manuals.
+* **Toshiba** graphs (TMPM3H, TMPM4K, TMPM4L) and **NXP Kinetis** MCG graphs (K20/K5x/K60, K22F/K64F, K65/K66,
+  K80/K82, KV4x, KV5x) are written by hand from the reference manuals. The Toshiba TMPM4G, TMPM4GN/GQ/GR, TMPM4N,
+  TMPM4K0-K4 (xA / xB), TMPM4KH, TMPM4KL-KQ, TMPM4M and TMPM4H graphs follow the Toshiba DFPs (system_TMPM4*.c,
+  SVD), the TMPM471 graph the TX04-M471 DFP; the TX03 graphs (TMPM33x, TMPM34x, TMPM361-369, TMPM37x, TMPM38x,
+  TMPM3U, TMPM3V) use only the PLLSET constants of the Toshiba system_TMPM3xx.c files (Toshiba GitHub CMSIS
+  packages, TX03 DFPs); the TMPM36BFY graph uses the PLLSET constants of Toshiba's system_TMPM36B.c (Keil TMPM3
+  DFP), the TMPM36BF10 graph (64 MHz PLL) those of the IAR TMPM36BF10-SK example (register value = PLLSET << 1). The
+  TMPM390 / 395 graph (no PLL) follows Toshiba's system_TMPM390.c / system_TMPM395.c: internal oscillator about 9.91
+  MHz and GEAR only. The TMPM4L1 / L2 (non-A) graph follows the TXZ4-M4L1 DFP and the TMPM4V graph the
+  TXZplus4E-M4V DFP; the TMPM4L (xA) and TMPM4V PLL0SELCORR values are Toshiba's TXZ+4E constants (Fosc / 333 kHz).
+  The TX04 (TMPM440, TMPM461 / 462, TMPM46B, TMPM470 / 475) and TX00 (TMPM036 / 037, TMPM061, TMPM066-068,
+  TMPM072-074) graphs use the PLLSET / PLL0SET constants of the Toshiba system files in the Keil TMPM4 / TMPM0 DFPs
+  (TMPM461 / 462: the datasheet PLLSET table); TMPM061 has no PLL and on TMPM066-068 fc = fPLL / 4.
+  `toshiba_graphs.py --defs` checks every Toshiba definition against its graph.
 * **Texas Instruments** graphs (TM4C123, TM4C129, MSPM0, MSPM0C1103/C1104), **Nuvoton** (M2354) and **Analog
   Devices** (MAX32690) graphs are written by hand from the datasheets / reference manuals.
 * **Nuvoton** classic Cortex-M0 graphs (NUC100/120/130/140, NUC122, NUC123, NUC200/220, NUC2201, NUC230/240,

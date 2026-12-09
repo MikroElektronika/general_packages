@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "id": "tmpm4l",
-  "title": "TMPM4L clock tree",
+  "title": "TMPM4L (xA) clock tree",
   "vendor": "Toshiba",
-  "source": "TMPM4L group reference manual, Clock Control (CG)",
-  "devices": ["^TMPM4L"],
+  "source": "TMPM4L group reference manual, Clock Control (CG); PLL0SELCORR as the Toshiba TXZ+4E DFP constants (Fosc / 333 kHz)",
+  "devices": ["^TMPM4L\\dF\\wA"],
   "fosc": "fc",
   "inputs": {
     "ehosc": {"label": "EHOSC frequency", "default": 10000000, "min": 6000000, "max": 12000000}
@@ -383,7 +383,7 @@
   ],
   "derive": [
     {"field": "SYSTEM_CGPLL0SEL.PLL0SELFOSC", "cases": [{"when": "f.pllref <= 7000000", "value": "00000000"}, {"when": "f.pllref <= 8000000", "value": "00400000"}, {"when": "f.pllref <= 10000000", "value": "00800000"}, {"when": "f.pllref <= 12000000", "value": "00C00000"}, {"when": "f.pllref <= 15000000", "value": "01000000"}, {"when": "f.pllref <= 19000000", "value": "01400000"}, {"when": "f.pllref <= 24000000", "value": "01800000"}], "default": "01800000"},
-    {"field": "SYSTEM_CGPLL0SEL.PLL0SELCORR", "cases": [{"when": "f.pllref == 6000000", "value": "1C000000"}, {"when": "f.pllref == 8000000", "value": "24000000"}, {"when": "f.pllref == 10000000", "value": "3C000000"}, {"when": "f.pllref == 12000000", "value": "4C000000"}], "default": "1C000000"}
+    {"field": "SYSTEM_CGPLL0SEL.PLL0SELCORR", "cases": [{"when": "f.pllref == 6000000", "value": "24000000"}, {"when": "f.pllref == 8000000", "value": "30000000"}, {"when": "f.pllref == 10000000", "value": "3C000000"}, {"when": "f.pllref == 12000000", "value": "48000000"}], "default": "24000000"}
   ],
   "constraints": [
     {"expr": "sel.fc != 'pll' || f.pllref == 6000000 || f.pllref == 8000000 || f.pllref == 10000000 || f.pllref == 12000000", "message": "The PLL reference must be 6, 8, 10, 12 MHz (PLL0SELCORR values)."}

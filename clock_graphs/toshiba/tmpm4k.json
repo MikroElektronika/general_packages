@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "id": "tmpm4k",
-  "title": "TMPM4K clock tree",
+  "title": "TMPM4KL / KM / KN (xA) clock tree",
   "vendor": "Toshiba",
-  "source": "TMPM4K group reference manuals, Clock Control (CG)",
-  "devices": ["^TMPM4K"],
+  "source": "TMPM4K group reference manuals, Clock Control (CG); Toshiba TXZplus4A-M4K2 DFP (system_TMPM4KyA.c)",
+  "devices": ["^TMPM4K[LMN]F(\\w|10)A"],
   "fosc": "fc",
   "inputs": {
     "ehosc": {"label": "EHOSC frequency", "default": 10000000, "min": 6000000, "max": 12000000}
@@ -383,13 +383,9 @@
   ],
   "derive": [
     {"field": "SYSTEM_CGPLL0SEL.PLL0SELFOSC", "cases": [{"when": "f.fosc <= 7000000", "value": "00000000"}, {"when": "f.fosc <= 8000000", "value": "00400000"}, {"when": "f.fosc <= 10000000", "value": "00800000"}, {"when": "f.fosc <= 12000000", "value": "00C00000"}, {"when": "f.fosc <= 15000000", "value": "01000000"}, {"when": "f.fosc <= 19000000", "value": "01400000"}, {"when": "f.fosc <= 24000000", "value": "01800000"}], "default": "01800000"},
-    {"field": "SYSTEM_CGPLL0SEL.PLL0SELCORR", "cases": [{"when": "f.fosc == 6000000", "value": "1C000000"}, {"when": "f.fosc == 8000000", "value": "24000000"}, {"when": "f.fosc == 10000000", "value": "3C000000"}, {"when": "f.fosc == 12000000", "value": "4C000000"}], "default": "1C000000"}
+    {"field": "SYSTEM_CGPLL0SEL.PLL0SELCORR", "cases": [{"when": "f.fosc == 6000000", "value": "1C000000"}, {"when": "f.fosc == 8000000", "value": "24000000"}, {"when": "f.fosc == 10000000", "value": "2E000000"}, {"when": "f.fosc == 12000000", "value": "36000000"}], "default": "1C000000"}
   ],
   "constraints": [
     {"expr": "sel.fc != 'pll' || f.fosc == 6000000 || f.fosc == 8000000 || f.fosc == 10000000 || f.fosc == 12000000", "message": "The PLL reference must be 6, 8, 10, 12 MHz (PLL0SELCORR values)."}
-  ],
-  "variants": [
-    {"devices": ["^TMPM4K[0-4]F..A"], "limits": {"fc": {"max": 80000000}}},
-    {"devices": ["^TMPM4K[0-4]F..B", "^TMPM4KH"], "limits": {"fc": {"max": 120000000}}}
   ]
 }
