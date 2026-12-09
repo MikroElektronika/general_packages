@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "ht32f675",
+  "title": "Holtek HT32F675x5 / HT32F67593 clock tree",
+  "vendor": "Holtek",
+  "source": "Holtek HT32F675x5_DFP 1.0.7 (system_ARMCM33.c), HT32_DFP 1.0.81 (system_ARMCM0plus.c, HT32F67593)",
+  "devices": ["^HT32F675", "^HT32F67593-"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "rom",
+      "label": "CPU clock 64 MHz (set by the boot ROM)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "CPU clock 64 MHz (set by the boot ROM)", "mul": 64000000}
+      ],
+      "tooltip": "The boot ROM configures the clock system; the Holtek packs document no clock registers"
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "rom", "div": 1}
+      ],
+      "max": 64000000,
+      "consumer": true
+    }
+  ]
+}

@@ -1763,6 +1763,333 @@
       ]
     },
     {
+      "id": "ht32f125x_72",
+      "file": "holtek/ht32f125x_72.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F125X clock tree (CK_AHB 72 MHz)",
+      "devices": [
+        "^HT32F1251-",
+        "^HT32F1251B-",
+        "^HT32F1252-",
+        "^HT32F1253-"
+      ]
+    },
+    {
+      "id": "ht32f1_pll72_72",
+      "file": "holtek/ht32f1_pll72_72.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F1 clock tree (CK_AHB 72 MHz)",
+      "devices": [
+        "^HT32F1653-",
+        "^HT32F1654-",
+        "^HT32F1655-",
+        "^HT32F1656-",
+        "^HT32F1755-",
+        "^HT32F1765-",
+        "^HT32F2755-"
+      ]
+    },
+    {
+      "id": "ht32f1_pll76_76",
+      "file": "holtek/ht32f1_pll76_76.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F1 clock tree (CK_AHB 76 MHz)",
+      "devices": [
+        "^HT32F12364-"
+      ]
+    },
+    {
+      "id": "ht32f1_pll96_96",
+      "file": "holtek/ht32f1_pll96_96.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F1 clock tree (CK_AHB 96 MHz)",
+      "devices": [
+        "^HT32F12345-",
+        "^HT32F12365-",
+        "^HT32F12366-",
+        "^HT32F22366-"
+      ]
+    },
+    {
+      "id": "ht32f490",
+      "file": "holtek/ht32f490.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F490x1 clock tree",
+      "devices": [
+        "^HT32F490"
+      ]
+    },
+    {
+      "id": "ht32f491",
+      "file": "holtek/ht32f491.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F491x3 clock tree",
+      "devices": [
+        "^HT32F491"
+      ]
+    },
+    {
+      "id": "ht32f493",
+      "file": "holtek/ht32f493.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F493x5 clock tree",
+      "devices": [
+        "^HT32F493"
+      ]
+    },
+    {
+      "id": "ht32f4_pll168_168",
+      "file": "holtek/ht32f4_pll168_168.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F4 clock tree (CK_AHB 168 MHz)",
+      "devices": [
+        "^HT32F42366-",
+        "^HT32F42386-"
+      ]
+    },
+    {
+      "id": "ht32f5_hsi16_16",
+      "file": "holtek/ht32f5_hsi16_16.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 16 MHz)",
+      "devices": [
+        "^HT32F50020-",
+        "^HT32F50030-",
+        "^HT32F61030-",
+        "^HT32F61031-",
+        "^HT32F61630-",
+        "^HT32F61730-",
+        "^MXTX5030-"
+      ]
+    },
+    {
+      "id": "ht32f5_hsi20_16",
+      "file": "holtek/ht32f5_hsi20_16.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 16 MHz)",
+      "devices": [
+        "^HT32F61041-",
+        "^HT32F61641-"
+      ]
+    },
+    {
+      "id": "ht32f5_hsi20_20",
+      "file": "holtek/ht32f5_hsi20_20.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 20 MHz)",
+      "devices": [
+        "^HF5032L-",
+        "^HF5032Q-",
+        "^HF5032S-",
+        "^HT32F50220-",
+        "^HT32F50230-",
+        "^HT32F50231-",
+        "^HT32F50241-",
+        "^HT32F59041-",
+        "^HT32F59043-",
+        "^HT32F61741-",
+        "^HT50F32002-",
+        "^HT50F32034-"
+      ]
+    },
+    {
+      "id": "ht32f5_pll48_20",
+      "file": "holtek/ht32f5_pll48_20.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 20 MHz)",
+      "devices": [
+        "^HT32F59045-"
+      ]
+    },
+    {
+      "id": "ht32f5_pll48_40",
+      "file": "holtek/ht32f5_pll48_40.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 40 MHz)",
+      "devices": [
+        "^HT32F52220-",
+        "^HT32F52230-",
+        "^HT32F52231-",
+        "^HT32F52241-",
+        "^HT32F52243-",
+        "^HT32F52253-",
+        "^HT32F62030-",
+        "^HT32F62040-",
+        "^HT32F62050-",
+        "^HT32F62132-",
+        "^HT32F62143-",
+        "^HT32F67232-",
+        "^HT32F67233-",
+        "^HT32F67741-",
+        "^HT50F32016-",
+        "^HT50F32022-",
+        "^HT50F32023-",
+        "^MXTX52231-"
+      ]
+    },
+    {
+      "id": "ht32f5_pll48_48",
+      "file": "holtek/ht32f5_pll48_48.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 48 MHz)",
+      "devices": [
+        "^HT32F0006-",
+        "^HT32F52331-",
+        "^HT32F52341-",
+        "^HT32F52342-",
+        "^HT32F52352-",
+        "^HT32F5826-",
+        "^HT32F61352-",
+        "^HT32F61355-",
+        "^HT32F61356-",
+        "^HT32F61357-",
+        "^HT50F32003-",
+        "^MXTX52352-"
+      ]
+    },
+    {
+      "id": "ht32f5_pll48r_48",
+      "file": "holtek/ht32f5_pll48r_48.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 48 MHz)",
+      "devices": [
+        "^HT32F61141-",
+        "^HT32F61152-",
+        "^HT32F61244-",
+        "^HT32F61245-",
+        "^NW32F61242-"
+      ]
+    },
+    {
+      "id": "ht32f5_pll60_40",
+      "file": "holtek/ht32f5_pll60_40.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 40 MHz)",
+      "devices": [
+        "^HT32F52234-",
+        "^HT32F52244-",
+        "^HT32F62140-",
+        "^HT50F3200U-"
+      ]
+    },
+    {
+      "id": "ht32f5_pll60_60",
+      "file": "holtek/ht32f5_pll60_60.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 60 MHz)",
+      "devices": [
+        "^HT32F0008-",
+        "^HT32F50343-",
+        "^HT32F50431-",
+        "^HT32F50441-",
+        "^HT32F50442-",
+        "^HT32F50452-",
+        "^HT32F52142-",
+        "^HT32F52344-",
+        "^HT32F52354-",
+        "^HT32F52357-",
+        "^HT32F52367-",
+        "^HT32F53231-",
+        "^HT32F53241-",
+        "^HT32F53242-",
+        "^HT32F53252-",
+        "^HT32F53742-",
+        "^HT32F53752-",
+        "^HT32F54231-",
+        "^HT32F54241-",
+        "^HT32F54243-",
+        "^HT32F54253-",
+        "^HT32F57331-",
+        "^HT32F57341-",
+        "^HT32F57342-",
+        "^HT32F57352-",
+        "^HT32F57541-",
+        "^HT32F57552-",
+        "^HT32F5828-",
+        "^HT32F59740-",
+        "^HT32F59741-",
+        "^HT32F59746-",
+        "^HT32F59750-",
+        "^HT32F61049-",
+        "^HT32F61052-",
+        "^HT32F61930-",
+        "^HT32F61940-",
+        "^HT32F65230-",
+        "^HT32F65232-",
+        "^HT32F64951-",
+        "^HT32F65233-",
+        "^HT32F65240-",
+        "^HT32F67041-",
+        "^HT32F67051-",
+        "^HT32F67742-",
+        "^HT50F3200S-",
+        "^HT50F3200T-",
+        "^KW32F55-",
+        "^MXTX6232-",
+        "^MXTX6306-"
+      ]
+    },
+    {
+      "id": "ht32f5_pll64_64",
+      "file": "holtek/ht32f5_pll64_64.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 64 MHz)",
+      "devices": [
+        "^HT32F68040-",
+        "^HT32F68045-"
+      ]
+    },
+    {
+      "id": "ht32f5_pll80_80",
+      "file": "holtek/ht32f5_pll80_80.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F5 clock tree (CK_AHB 80 MHz)",
+      "devices": [
+        "^HT32F66246-",
+        "^HT32F66256-"
+      ]
+    },
+    {
+      "id": "ht32f675",
+      "file": "holtek/ht32f675.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F675x5 / HT32F67593 clock tree",
+      "devices": [
+        "^HT32F675",
+        "^HT32F67593-"
+      ]
+    },
+    {
+      "id": "ht32f7_pll72_72",
+      "file": "holtek/ht32f7_pll72_72.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32F7 clock tree (CK_AHB 72 MHz)",
+      "devices": [
+        "^HT32F72388-"
+      ]
+    },
+    {
+      "id": "ht32l5_48",
+      "file": "holtek/ht32l5_48.json",
+      "vendor": "Holtek",
+      "title": "Holtek HT32L5 clock tree (CK_AHB 48 MHz)",
+      "devices": [
+        "^HT32L52231-",
+        "^HT32L52241-",
+        "^HT32L52343-",
+        "^HT32L52353-",
+        "^HT32L57231-",
+        "^HT32L57241-",
+        "^HT32L59046-",
+        "^HT32L62141-",
+        "^HT32L64041-",
+        "^HT32L64141-",
+        "^HT50L3200U-",
+        "^HT50L3200W-",
+        "^HT50L3200X-"
+      ]
+    },
+    {
       "id": "hpm5301",
       "file": "hpmicro/hpm5301.json",
       "vendor": "HPMicro",

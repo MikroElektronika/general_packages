@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "id": "ht32f490",
+  "title": "Holtek HT32F490x1 clock tree",
+  "vendor": "Holtek",
+  "source": "Holtek HT32F490x1 DFP 1.0.3 (register compatible with ArteryTek AT32F425)",
+  "devices": ["^HT32F490"],
+  "fosc": "hclk",
+  "inputs": {
+    "hext": {"label": "HEXT crystal frequency", "default": 8000000, "min": 4000000, "max": 25000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hick",
+      "label": "HICK 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HICK 8 MHz", "mul": 8000000}
+      ],
+      "tooltip": "8 MHz internal RC (48 MHz / 6)"
+    },
+    {
+      "id": "hext",
+      "label": "HEXT crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hext",
+      "enable": {"field": "CRM_CTRL.HEXTEN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal 4-25 MHz on HEXT_IN / HEXT_OUT"
+    },
+    {
+      "id": "hickpll",
+      "label": "HICK / 2 to PLL",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "div2", "label": "/2", "from": "hick", "div": 2}
+      ]
+    },
+    {
+      "id": "hextdiv",
+      "label": "HEXT / 2",
+      "kind": "divider",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "div2", "label": "/2", "from": "hext", "div": 2}
+      ]
+    },
+    {
+      "id": "hextpll",
+      "label": "HEXT to PLL (PLLHEXTDIV)",
+      "kind": "mux",
+      "x": 2,
+      "y": 2,
+      "options": [
+        {"id": "hext", "label": "HEXT", "from": "hext", "set": {"CRM_CFG.PLLHEXTDIV": "00000000"}},
+        {"id": "div", "label": "HEXT / 2", "from": "hextdiv", "set": {"CRM_CFG.PLLHEXTDIV": "00020000"}}
+      ]
+    },
+    {
+      "id": "pllin",
+      "label": "PLL source (PLLRCS)",
+      "kind": "mux",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "hick", "label": "HICK", "from": "hickpll", "set": {"CRM_CFG.PLLRCS": "00000000"}},
+        {"id": "hext", "label": "HEXT", "from": "hextpll", "set": {"CRM_CFG.PLLRCS": "00010000"}}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "PLL x n (PLLMULT)",
+      "kind": "multiplier",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "2", "label": "x2", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00000000"}, "mul": 2},
+        {"id": "3", "label": "x3", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00040000"}, "mul": 3},
+        {"id": "4", "label": "x4", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00080000"}, "mul": 4},
+        {"id": "5", "label": "x5", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "000C0000"}, "mul": 5},
+        {"id": "6", "label": "x6", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00100000"}, "mul": 6},
+        {"id": "7", "label": "x7", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00140000"}, "mul": 7},
+        {"id": "8", "label": "x8", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00180000"}, "mul": 8},
+        {"id": "9", "label": "x9", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "001C0000"}, "mul": 9},
+        {"id": "10", "label": "x10", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00200000"}, "mul": 10},
+        {"id": "11", "label": "x11", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00240000"}, "mul": 11},
+        {"id": "12", "label": "x12", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00280000"}, "mul": 12},
+        {"id": "13", "label": "x13", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "002C0000"}, "mul": 13},
+        {"id": "14", "label": "x14", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00300000"}, "mul": 14},
+        {"id": "15", "label": "x15", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00340000"}, "mul": 15},
+        {"id": "16", "label": "x16", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "00380000"}, "mul": 16},
+        {"id": "17", "label": "x17", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20000000"}, "mul": 17},
+        {"id": "18", "label": "x18", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20040000"}, "mul": 18},
+        {"id": "19", "label": "x19", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20080000"}, "mul": 19},
+        {"id": "20", "label": "x20", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "200C0000"}, "mul": 20},
+        {"id": "21", "label": "x21", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20100000"}, "mul": 21},
+        {"id": "22", "label": "x22", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20140000"}, "mul": 22},
+        {"id": "23", "label": "x23", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20180000"}, "mul": 23},
+        {"id": "24", "label": "x24", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "201C0000"}, "mul": 24},
+        {"id": "25", "label": "x25", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20200000"}, "mul": 25},
+        {"id": "26", "label": "x26", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20240000"}, "mul": 26},
+        {"id": "27", "label": "x27", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20280000"}, "mul": 27},
+        {"id": "28", "label": "x28", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "202C0000"}, "mul": 28},
+        {"id": "29", "label": "x29", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20300000"}, "mul": 29},
+        {"id": "30", "label": "x30", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20340000"}, "mul": 30},
+        {"id": "31", "label": "x31", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "20380000"}, "mul": 31},
+        {"id": "32", "label": "x32", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "203C0000"}, "mul": 32},
+        {"id": "33", "label": "x33", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40000000"}, "mul": 33},
+        {"id": "34", "label": "x34", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40040000"}, "mul": 34},
+        {"id": "35", "label": "x35", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40080000"}, "mul": 35},
+        {"id": "36", "label": "x36", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "400C0000"}, "mul": 36},
+        {"id": "37", "label": "x37", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40100000"}, "mul": 37},
+        {"id": "38", "label": "x38", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40140000"}, "mul": 38},
+        {"id": "39", "label": "x39", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40180000"}, "mul": 39},
+        {"id": "40", "label": "x40", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "401C0000"}, "mul": 40},
+        {"id": "41", "label": "x41", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40200000"}, "mul": 41},
+        {"id": "42", "label": "x42", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40240000"}, "mul": 42},
+        {"id": "43", "label": "x43", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40280000"}, "mul": 43},
+        {"id": "44", "label": "x44", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "402C0000"}, "mul": 44},
+        {"id": "45", "label": "x45", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40300000"}, "mul": 45},
+        {"id": "46", "label": "x46", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40340000"}, "mul": 46},
+        {"id": "47", "label": "x47", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "40380000"}, "mul": 47},
+        {"id": "48", "label": "x48", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "403C0000"}, "mul": 48},
+        {"id": "49", "label": "x49", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60000000"}, "mul": 49},
+        {"id": "50", "label": "x50", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60040000"}, "mul": 50},
+        {"id": "51", "label": "x51", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60080000"}, "mul": 51},
+        {"id": "52", "label": "x52", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "600C0000"}, "mul": 52},
+        {"id": "53", "label": "x53", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60100000"}, "mul": 53},
+        {"id": "54", "label": "x54", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60140000"}, "mul": 54},
+        {"id": "55", "label": "x55", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60180000"}, "mul": 55},
+        {"id": "56", "label": "x56", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "601C0000"}, "mul": 56},
+        {"id": "57", "label": "x57", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60200000"}, "mul": 57},
+        {"id": "58", "label": "x58", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60240000"}, "mul": 58},
+        {"id": "59", "label": "x59", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60280000"}, "mul": 59},
+        {"id": "60", "label": "x60", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "602C0000"}, "mul": 60},
+        {"id": "61", "label": "x61", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60300000"}, "mul": 61},
+        {"id": "62", "label": "x62", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60340000"}, "mul": 62},
+        {"id": "63", "label": "x63", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "60380000"}, "mul": 63},
+        {"id": "64", "label": "x64", "from": "pllin", "set": {"CRM_CFG.PLLMULT": "603C0000"}, "mul": 64}
+      ],
+      "max": 96000000,
+      "tooltip": "Set CRM_PLL.PLLFREF to the range of the PLL input clock"
+    },
+    {
+      "id": "sclk",
+      "label": "SCLK (SCLKSEL)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "hick", "label": "HICK", "from": "hick", "set": {"CRM_CFG.SCLKSEL": "00000000"}},
+        {"id": "hext", "label": "HEXT", "from": "hext", "set": {"CRM_CFG.SCLKSEL": "00000001"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CRM_CFG.SCLKSEL": "00000002"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (AHBDIV)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000B0"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000D0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000E0"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sclk", "set": {"CRM_CFG.AHBDIV": "000000F0"}, "div": 512}
+      ],
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk1",
+      "label": "PCLK1 / APB1 (APB1DIV)",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00000400"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00000500"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00000600"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"CRM_CFG.APB1DIV": "00000700"}, "div": 16}
+      ],
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk2",
+      "label": "PCLK2 / APB2 (APB2DIV)",
+      "kind": "divider",
+      "x": 7,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "00002000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "00002800"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "00003000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"CRM_CFG.APB2DIV": "00003800"}, "div": 16}
+      ],
+      "max": 96000000,
+      "consumer": true
+    }
+  ]
+}

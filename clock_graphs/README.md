@@ -35,6 +35,7 @@ clock_graphs/
   hdsc/*.json          written by scripts/clock_graphs/hdsc_graphs.py (HC32 Cortex-M0+ and Cortex-M4)
   cmsemicon/*.json     written by scripts/clock_graphs/cms_graphs.py (BAT32/CMS32 Cortex-M0+, BAT32G439)
   geehy/*.json         written by scripts/clock_graphs/geehy_graphs.py (APM32 / G32)
+  holtek/*.json        written by scripts/clock_graphs/holtek_graphs.py (HT32 CKCU, HT32F49x Artery-compatible CRM)
 ```
 
 Do not edit the JSON files by hand: change the generator and run it again, then
@@ -139,6 +140,17 @@ do not validate.
   G32M3101 SCU (HSI 64 MHz or LSI 32.768 kHz, HDIV / PDIV), the APM32F003 master clock
   switch (HIRC 48 MHz / HIRCDIV, HXT, LIRC; / CPUDIV) and the BMP561 dividers (HSICLK 4 MHz). `geehy_graphs.py --defs`
   checks graph HCLK == definition clock.
+* **Holtek** graphs are written by hand from the Holtek HT32_DFP 1.0.81 system files (`system_ht32f5xxxx_NN.c`,
+  `system_ht32l5xxxx_01.c`, `system_ht32f1xxxx_NN.c`, `system_ht32f175x_275x.c`, `system_ht32f0006.c`,
+  `system_ht32f5826.c`, `system_ht32f125x.c`, `system_ht32f4xxxx_01.c`, `system_ht32f7xxxx_01.c`) for the registers
+  the core_packages system library applies
+  (`system/src/holtek/<folder>/init_clock.c`): the HT32 CKCU (PLL input HSE or HSI, optionally / 2 by REFDIV, VCO =
+  input x NF2, PLL = VCO / NO2, CK_SYS = PLL, HSE, HSI or LSI, CK_AHB = CK_SYS / AHBPRE), with the VCO, PLL and CK_AHB
+  limits of each system file; one graph per system file group and maximum CK_AHB (the database max_speed where it is
+  below the system file limit). The HT32F490x1 / HT32F491x3 / HT32F493x5 (Holtek DFPs 1.0.3 / 1.0.6 / 1.0.8) are
+  register compatible with the ArteryTek AT32F425 / AT32F423 / AT32F403A and use the artery_graphs builders. The
+  HT32F675x5 / HT32F67593 graph is the fixed 64 MHz CPU clock set by the boot ROM (the packs document no clock
+  registers).
 * **MindMotion** MM32 graphs are written by hand from the MindMotion device packs (Keil index: `system_<part>.c`,
   SVD files) and the MindMotion SDKs (github.com/mm32) for the registers the core_packages system library applies
   (`system/src/mindmotion/<folder>/init_clock.c`): the HSI-only RCC of the MM32F0010/F003/F031 (x4/x6)/L050/L051/

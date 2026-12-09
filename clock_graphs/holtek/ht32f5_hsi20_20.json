@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "ht32f5_hsi20_20",
+  "title": "Holtek HT32F5 clock tree (CK_AHB 20 MHz)",
+  "vendor": "Holtek",
+  "source": "Holtek HT32_DFP 1.0.81 (system_ht32f5xxxx_04.c)",
+  "devices": ["^HF5032L-", "^HF5032Q-", "^HF5032S-", "^HT32F50220-", "^HT32F50230-", "^HT32F50231-", "^HT32F50241-", "^HT32F59041-", "^HT32F59043-", "^HT32F61741-", "^HT50F32002-", "^HT50F32034-"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE crystal frequency", "default": 8000000, "min": 4000000, "max": 16000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 20 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 20 MHz", "mul": 20000000}
+      ],
+      "tooltip": "20 MHz internal RC"
+    },
+    {
+      "id": "hse",
+      "label": "HSE",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hse",
+      "enable": {"field": "CKCU_GCCR.HSEEN", "on": "00000400", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal 4-16 MHz on XTALIN / XTALOUT"
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "LSI 32 kHz", "mul": 32000}
+      ],
+      "tooltip": "32 kHz internal RC"
+    },
+    {
+      "id": "sysclk",
+      "label": "CK_SYS (SW)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"CKCU_GCCR.SW": "00000002"}},
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"CKCU_GCCR.SW": "00000003"}},
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"CKCU_GCCR.SW": "00000007"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "CK_AHB / HCLK (AHBPRE)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysclk", "set": {"CKCU_AHBCFGR.AHBPRE": "00000005"}, "div": 32}
+      ],
+      "max": 20000000,
+      "consumer": true
+    }
+  ]
+}
