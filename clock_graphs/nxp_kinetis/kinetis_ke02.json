@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "kinetis_ke02",
+  "title": "Kinetis KE02 ICS clock tree",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MKE02Z4 fsl_clock.c (ICS FLL factor 1024, 32 kHz IRC)",
+  "devices": ["^MKE02Z"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": ["ICS_C1.IREFS"],
+  "nodes": [
+    {
+      "id": "irc",
+      "label": "Internal reference 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "Internal reference 32 kHz", "mul": 32000}
+      ],
+      "tooltip": "Factory trimmed internal reference clock (ICSIRCLK)."
+    },
+    {
+      "id": "fll",
+      "label": "FLL x1024",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1024", "label": "x1024", "from": "irc", "mul": 1024}
+      ]
+    },
+    {
+      "id": "icsout_src",
+      "label": "ICS output (CLKS)",
+      "kind": "mux",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "fll", "label": "FLL (FEI)", "from": "fll", "set": {"ICS_C1.CLKS": "00000000"}},
+        {"id": "irc", "label": "Internal reference (FBI)", "from": "irc", "set": {"ICS_C1.CLKS": "00000040"}}
+      ]
+    },
+    {
+      "id": "icsout",
+      "label": "ICSOUTCLK (BDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000020"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000040"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000060"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000080"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "icsout_src", "set": {"ICS_C2.BDIV": "000000A0"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "icsout_src", "set": {"ICS_C2.BDIV": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "icsout_src", "set": {"ICS_C2.BDIV": "000000E0"}, "div": 128}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system clock",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "max": 40000000,
+      "consumer": true,
+      "options": [
+        {"id": "1", "label": "/1", "from": "icsout", "div": 1}
+      ]
+    },
+    {
+      "id": "bus",
+      "label": "Bus / flash (BUSDIV)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "core", "set": {"SIM_BUSDIV.BUSDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "core", "set": {"SIM_BUSDIV.BUSDIV": "00000001"}, "div": 2}
+      ],
+      "max": 20000000,
+      "consumer": true
+    }
+  ]
+}

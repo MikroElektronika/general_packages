@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "id": "kinetis_ke1xf",
+  "title": "Kinetis KE14F / KE16F / KE18F SCG clock tree",
+  "vendor": "NXP",
+  "source": "KE1xFP100M168SF0 data sheet table 34 and SPLL specifications",
+  "devices": ["^MKE1[468]F"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "Slow IRC 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Slow IRC 8 MHz", "mul": 8000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "Fast IRC (FIRC)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"SCG_FIRCCFG.RANGE": "00000000"}}
+      ]
+    },
+    {
+      "id": "spll_src",
+      "label": "SPLL reference (SOURCE)",
+      "kind": "mux",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "firc", "label": "Fast IRC", "from": "firc", "set": {"SCG_SPLLCFG.SOURCE": "00000001"}}
+      ]
+    },
+    {
+      "id": "prediv",
+      "label": "SPLL /PREDIV",
+      "kind": "divider",
+      "x": 2,
+      "y": 2,
+      "range": {"from": "spll_src", "op": "div", "min": 1, "max": 8, "field": "SCG_SPLLCFG.PREDIV", "lsb": 8, "scale": 1, "offset": -1},
+      "min": 8000000,
+      "max": 32000000,
+      "tooltip": "SPLL reference: 8-32 MHz."
+    },
+    {
+      "id": "vco",
+      "label": "SPLL VCO (xMULT)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 2,
+      "range": {"from": "prediv", "op": "mul", "min": 16, "max": 47, "field": "SCG_SPLLCFG.MULT", "lsb": 16, "scale": 1, "offset": -16},
+      "min": 180000000,
+      "max": 360000000,
+      "tooltip": "VCO: 180-360 MHz."
+    },
+    {
+      "id": "spll",
+      "label": "SPLL_CLK (VCO/2)",
+      "kind": "divider",
+      "x": 4,
+      "y": 2,
+      "options": [
+        {"id": "2", "label": "/2", "from": "vco", "div": 2}
+      ]
+    },
+    {
+      "id": "scs",
+      "label": "System clock source (SCS)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "sirc", "label": "Slow IRC", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "Fast IRC", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}},
+        {"id": "spll", "label": "System PLL", "from": "spll", "set": {"SCG_RCCR.SCS": "06000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (DIVCORE)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "range": {"from": "scs", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVCORE", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 168000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus (DIVBUS)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVBUS", "lsb": 4, "scale": 1, "offset": -1},
+      "max": 84000000,
+      "consumer": true
+    },
+    {
+      "id": "slow",
+      "label": "Flash (DIVSLOW)",
+      "kind": "divider",
+      "x": 7,
+      "y": 2,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVSLOW", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 25000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "f.core > 120000000 || f.bus <= 60000000", "message": "In RUN mode (core clock up to 120 MHz) the bus clock is at most 60 MHz."}
+  ],
+  "notes": ["Above 120 MHz core clock SystemInit switches to HSRUN mode (no flash programming in HSRUN)."]
+}

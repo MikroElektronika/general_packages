@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "kinetis_kl_fll",
+  "title": "Kinetis KL02 / KL1x / KL2x / KL3x / KL46, KW2xZ / KW3x / KW41Z MCG FLL clock tree",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MKL25Z4 / MKW41Z4 fsl_clock.c (FEI), KL25 / KL46 data sheets (core 48 MHz, bus 24 MHz)",
+  "devices": ["^(MKL02Z16VFG4|MKL02Z16VFK4|MKL02Z16VFM4|MKL02Z32CAF4|MKL02Z32VFG4|MKL02Z32VFK4|MKL02Z32VFM4|MKL02Z8VFG4|MKL14Z32VFM4|MKL14Z32VFT4|MKL14Z32VLH4|MKL14Z32VLK4|MKL14Z64VFM4|MKL14Z64VFT4|MKL14Z64VLH4|MKL14Z64VLK4|MKL15Z128CAD4|MKL15Z128VFM4|MKL15Z128VFT4|MKL15Z128VLH4|MKL15Z128VLK4|MKL15Z32VFM4|MKL15Z32VFT4|MKL15Z32VLH4|MKL15Z32VLK4|MKL15Z64VFM4|MKL15Z64VFT4|MKL15Z64VLH4|MKL15Z64VLK4|MKL16Z128VFM4|MKL16Z128VFT4|MKL16Z128VLH4|MKL16Z256VLH4|MKL16Z256VMP4|MKL16Z32VFM4|MKL16Z32VFT4|MKL16Z32VLH4|MKL16Z64VFM4|MKL16Z64VFT4|MKL16Z64VLH4|MKL24Z32VFM4|MKL24Z32VFT4|MKL24Z32VLH4|MKL24Z32VLK4|MKL24Z64VFM4|MKL24Z64VFT4|MKL24Z64VLH4|MKL24Z64VLK4|MKL25Z128VFM4|MKL25Z128VFT4|MKL25Z128VLH4|MKL25Z128VLK4|MKL25Z32VFM4|MKL25Z32VFT4|MKL25Z32VLH4|MKL25Z32VLK4|MKL25Z64VFM4|MKL25Z64VFT4|MKL25Z64VLH4|MKL25Z64VLK4|MKL26Z128CAL4|MKL26Z128VFM4|MKL26Z128VFT4|MKL26Z128VLH4|MKL26Z128VLL4|MKL26Z128VMC4|MKL26Z256VLH4|MKL26Z256VLL4|MKL26Z256VMC4|MKL26Z256VMP4|MKL26Z32VFM4|MKL26Z32VFT4|MKL26Z32VLH4|MKL26Z64VFM4|MKL26Z64VFT4|MKL26Z64VLH4|MKL34Z64VLH4|MKL34Z64VLL4|MKL36Z128VLH4|MKL36Z128VLL4|MKL36Z128VMC4|MKL36Z256VLH4|MKL36Z256VLL4|MKL36Z256VMC4|MKL36Z256VMP4|MKL36Z64VLH4|MKL36Z64VLL4|MKL46Z128VLH4|MKL46Z128VLL4|MKL46Z128VMC4|MKL46Z256VLH4|MKL46Z256VLL4|MKL46Z256VMC4|MKL46Z256VMP4|MKW21Z256VHT4|MKW21Z512VHT4|MKW31Z256VHT4|MKW31Z512CAT4|MKW31Z512VHT4|MKW34A512VFT4|MKW35A512VFP4|MKW35A512VFT4|MKW35Z512VHT4|MKW36A512VFP4|MKW36A512VFT4|MKW36A512VHT4|MKW36Z512VFP4|MKW36Z512VHT4|MKW37A512VFT4|MKW37Z512VFT4|MKW38A512VFT4|MKW38Z512VFT4|MKW39A512VFT4|MKW41Z256VHT4|MKW41Z512CAT4|MKW41Z512VHT4)$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "irc_slow",
+      "label": "Slow IRC 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Slow IRC 32.768 kHz", "mul": 32768}
+      ],
+      "tooltip": "Factory trimmed slow internal reference (FEI)."
+    },
+    {
+      "id": "fll",
+      "label": "FLL (DRS, DMX32)",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "640", "label": "x640", "from": "irc_slow", "mul": 640, "set": {"MCG_C4.DRST_DRS": "00000000", "MCG_C4.DMX32": "00000000"}},
+        {"id": "1280", "label": "x1280", "from": "irc_slow", "mul": 1280, "set": {"MCG_C4.DRST_DRS": "00000020", "MCG_C4.DMX32": "00000000"}},
+        {"id": "1920", "label": "x1920", "from": "irc_slow", "mul": 1920, "set": {"MCG_C4.DRST_DRS": "00000040", "MCG_C4.DMX32": "00000000"}},
+        {"id": "2560", "label": "x2560", "from": "irc_slow", "mul": 2560, "set": {"MCG_C4.DRST_DRS": "00000060", "MCG_C4.DMX32": "00000000"}},
+        {"id": "732", "label": "x732", "from": "irc_slow", "mul": 732, "set": {"MCG_C4.DRST_DRS": "00000000", "MCG_C4.DMX32": "00000080"}},
+        {"id": "1464", "label": "x1464", "from": "irc_slow", "mul": 1464, "set": {"MCG_C4.DRST_DRS": "00000020", "MCG_C4.DMX32": "00000080"}},
+        {"id": "2197", "label": "x2197", "from": "irc_slow", "mul": 2197, "set": {"MCG_C4.DRST_DRS": "00000040", "MCG_C4.DMX32": "00000080"}},
+        {"id": "2929", "label": "x2929", "from": "irc_slow", "mul": 2929, "set": {"MCG_C4.DRST_DRS": "00000060", "MCG_C4.DMX32": "00000080"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (OUTDIV1)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "range": {"from": "fll", "op": "div", "min": 1, "max": 16, "field": "SIM_CLKDIV1.OUTDIV1", "lsb": 28, "scale": 1, "offset": -1},
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus / flash (OUTDIV4)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 8, "field": "SIM_CLKDIV1.OUTDIV4", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 24000000,
+      "consumer": true
+    }
+  ]
+}

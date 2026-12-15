@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "lpc864",
+  "title": "NXP LPC864 FRO / SYSCON clock tree",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK LPC864/LPC865 fsl_clock.c",
+  "devices": ["^LPC864"],
+  "fosc": "sysclk",
+  "inputs": {
+    "sysosc": {"label": "System oscillator (crystal) frequency", "default": 12000000, "min": 1000000, "max": 25000000}
+  },
+  "settings": ["SYSCON_SYSOSCCTRL.BYPASS"],
+  "nodes": [
+    {
+      "id": "froosc",
+      "label": "FRO oscillator (ROM API)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "tooltip": "FRO oscillator frequency, set through the ROM set_fro_frequency API",
+      "options": [
+        {"id": "36", "label": "36 MHz", "mul": 36000000, "set": {"SYSCON_FROOSCCTRL.FREQ": "00000000"}},
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"SYSCON_FROOSCCTRL.FREQ": "00000001"}},
+        {"id": "60", "label": "60 MHz", "mul": 60000000, "set": {"SYSCON_FROOSCCTRL.FREQ": "00000002"}}
+      ]
+    },
+    {
+      "id": "fro",
+      "label": "FRO (FRO_DIRECT)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1 (direct)", "from": "froosc", "div": 1, "set": {"SYSCON_FROOSCCTRL.FRO_DIRECT": "00020000"}},
+        {"id": "2", "label": "/2", "from": "froosc", "div": 2, "set": {"SYSCON_FROOSCCTRL.FRO_DIRECT": "00000000"}}
+      ]
+    },
+    {
+      "id": "frodiv",
+      "label": "FRO_DIV (/2)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "2", "label": "/2", "from": "fro", "div": 2}
+      ]
+    },
+    {
+      "id": "sysosc",
+      "label": "System oscillator",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "sysosc",
+      "tooltip": "Crystal (or external clock, BYPASS) on XTALIN / XTALOUT"
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL input (SYSPLLCLKSEL)",
+      "kind": "mux",
+      "x": 3,
+      "y": 2,
+      "options": [
+        {"id": "fro", "label": "FRO", "from": "fro", "set": {"SYSCON_SYSPLLCLKSEL.SEL": "00000000"}},
+        {"id": "ext", "label": "External clock (system oscillator)", "from": "sysosc", "set": {"SYSCON_SYSPLLCLKSEL.SEL": "00000001"}},
+        {"id": "frodiv", "label": "FRO_DIV", "from": "frodiv", "set": {"SYSCON_SYSPLLCLKSEL.SEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "System PLL x M (MSEL)",
+      "kind": "multiplier",
+      "x": 4,
+      "y": 2,
+      "range": {"from": "pllsrc", "op": "mul", "min": 1, "max": 32, "field": "SYSCON_SYSPLLCTRL.MSEL", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 100000000,
+      "tooltip": "PLL output = input x M, at most 100 MHz"
+    },
+    {
+      "id": "fcco",
+      "label": "FCCO = 2 x P (PSEL)",
+      "kind": "multiplier",
+      "x": 5,
+      "y": 3,
+      "options": [
+        {"id": "2", "label": "x2", "from": "pll", "set": {"SYSCON_SYSPLLCTRL.PSEL": "00000000"}, "mul": 2},
+        {"id": "4", "label": "x4", "from": "pll", "set": {"SYSCON_SYSPLLCTRL.PSEL": "00000020"}, "mul": 4},
+        {"id": "8", "label": "x8", "from": "pll", "set": {"SYSCON_SYSPLLCTRL.PSEL": "00000040"}, "mul": 8},
+        {"id": "16", "label": "x16", "from": "pll", "set": {"SYSCON_SYSPLLCTRL.PSEL": "00000060"}, "mul": 16}
+      ],
+      "tooltip": "Current-controlled oscillator: 156-320 MHz"
+    },
+    {
+      "id": "mainpre",
+      "label": "Main clock source (MAINCLKSEL)",
+      "kind": "mux",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "fro", "label": "FRO", "from": "fro", "set": {"SYSCON_MAINCLKSEL.SEL": "00000000"}},
+        {"id": "ext", "label": "External clock (system oscillator)", "from": "sysosc", "set": {"SYSCON_MAINCLKSEL.SEL": "00000001"}},
+        {"id": "frodiv", "label": "FRO_DIV", "from": "frodiv", "set": {"SYSCON_MAINCLKSEL.SEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "mainclk",
+      "label": "Main clock (MAINCLKPLLSEL)",
+      "kind": "mux",
+      "x": 6,
+      "y": 0,
+      "options": [
+        {"id": "pre", "label": "Main clock source", "from": "mainpre", "set": {"SYSCON_MAINCLKPLLSEL.SEL": "00000000"}},
+        {"id": "pll", "label": "System PLL", "from": "pll", "set": {"SYSCON_MAINCLKPLLSEL.SEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "System clock (SYSAHBCLKDIV)",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "range": {"from": "mainclk", "op": "div", "min": 1, "max": 16, "field": "SYSCON_SYSAHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": 0},
+      "max": 48000000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "SYSCON_SYSOSCCTRL.FREQRANGE", "cases": [{"when": "in.sysosc > 20000000", "value": "00000002"}], "default": "00000000"}
+  ],
+  "constraints": [
+    {"expr": "!(sel.mainclk == 'pll') || (f.pllsrc >= 10000000 && f.pllsrc <= 25000000)", "message": "PLL input must be 10-25 MHz."},
+    {"expr": "!(sel.mainclk == 'pll') || (f.fcco >= 156000000 && f.fcco <= 320000000)", "message": "PLL FCCO (2 x P x PLL output) must be 156-320 MHz: change PSEL."}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "lpc8n04",
+  "title": "NXP LPC8N04 SFRO clock tree",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK LPC8N04 fsl_clock.h, LPC8N04 SVD",
+  "devices": ["^LPC8N04"],
+  "fosc": "sysclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sfro",
+      "label": "SFRO 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "SFRO 8 MHz", "mul": 8000000}
+      ],
+      "tooltip": "System free-running oscillator"
+    },
+    {
+      "id": "sysclk",
+      "label": "System clock (SYSCLKDIV)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sfro", "set": {"SYSCON_SYSCLKCTRL.SYSCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sfro", "set": {"SYSCON_SYSCLKCTRL.SYSCLKDIV": "00000002"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sfro", "set": {"SYSCON_SYSCLKCTRL.SYSCLKDIV": "00000004"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sfro", "set": {"SYSCON_SYSCLKCTRL.SYSCLKDIV": "00000006"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sfro", "set": {"SYSCON_SYSCLKCTRL.SYSCLKDIV": "00000008"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sfro", "set": {"SYSCON_SYSCLKCTRL.SYSCLKDIV": "0000000A"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sfro", "set": {"SYSCON_SYSCLKCTRL.SYSCLKDIV": "0000000C"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sfro", "set": {"SYSCON_SYSCLKCTRL.SYSCLKDIV": "0000000E"}, "div": 128}
+      ],
+      "max": 8000000,
+      "consumer": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "kinetis_km_fll_clkdivsys",
+  "title": "Kinetis KM34 / KM35 (75 MHz) MCG FLL clock tree",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MKM34Z7 / MKM35Z7 fsl_clock.c, TWR-KM35Z75M clock_config.c (CLKDIVSYS, CLKDIVBUS)",
+  "devices": ["^(MKM34Z256VLL7|MKM34Z256VLQ7|MKM35Z256VLL7|MKM35Z256VLL7R|MKM35Z256VLQ7|MKM35Z256VLQ7R|MKM35Z512VLL7|MKM35Z512VLL7R|MKM35Z512VLQ7|MKM35Z512VLQ7R)$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": ["SIM_CLKDIV1.FLASHCLKMODE"],
+  "nodes": [
+    {
+      "id": "irc_slow",
+      "label": "Slow IRC 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Slow IRC 32.768 kHz", "mul": 32768}
+      ],
+      "tooltip": "Factory trimmed slow internal reference (FEI)."
+    },
+    {
+      "id": "fll",
+      "label": "FLL (DRS, DMX32)",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "640", "label": "x640", "from": "irc_slow", "mul": 640, "set": {"MCG_C4.DRST_DRS": "00000000", "MCG_C4.DMX32": "00000000"}},
+        {"id": "1280", "label": "x1280", "from": "irc_slow", "mul": 1280, "set": {"MCG_C4.DRST_DRS": "00000020", "MCG_C4.DMX32": "00000000"}},
+        {"id": "1920", "label": "x1920", "from": "irc_slow", "mul": 1920, "set": {"MCG_C4.DRST_DRS": "00000040", "MCG_C4.DMX32": "00000000"}},
+        {"id": "2560", "label": "x2560", "from": "irc_slow", "mul": 2560, "set": {"MCG_C4.DRST_DRS": "00000060", "MCG_C4.DMX32": "00000000"}},
+        {"id": "732", "label": "x732", "from": "irc_slow", "mul": 732, "set": {"MCG_C4.DRST_DRS": "00000000", "MCG_C4.DMX32": "00000080"}},
+        {"id": "1464", "label": "x1464", "from": "irc_slow", "mul": 1464, "set": {"MCG_C4.DRST_DRS": "00000020", "MCG_C4.DMX32": "00000080"}},
+        {"id": "2197", "label": "x2197", "from": "irc_slow", "mul": 2197, "set": {"MCG_C4.DRST_DRS": "00000040", "MCG_C4.DMX32": "00000080"}},
+        {"id": "2929", "label": "x2929", "from": "irc_slow", "mul": 2929, "set": {"MCG_C4.DRST_DRS": "00000060", "MCG_C4.DMX32": "00000080"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (CLKDIVSYS)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "range": {"from": "fll", "op": "div", "min": 1, "max": 16, "field": "SIM_CLKDIV1.CLKDIVSYS", "lsb": 28, "scale": 1, "offset": -1},
+      "max": 75000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus / flash (CLKDIVBUS)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 4, "field": "SIM_CLKDIV1.CLKDIVBUS", "lsb": 24, "scale": 1, "offset": -1},
+      "max": 25000000,
+      "consumer": true
+    }
+  ]
+}

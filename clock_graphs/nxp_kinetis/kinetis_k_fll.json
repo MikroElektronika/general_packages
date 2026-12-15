@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "kinetis_k_fll",
+  "title": "Kinetis K1x / K2x (50 / 72 MHz), KW21D / KW24D, KV46 MCG FLL clock tree",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MK22D5 / MK10D7 / MKV46F16 fsl_clock.c (FEI); K20 / K22 / KV4x data sheets",
+  "devices": ["^(MK10DN128VFM5|MK10DN128VFT5|MK10DN128VLF5|MK10DN128VLH5|MK10DN128VMP5|MK10DN32VFM5|MK10DN32VFT5|MK10DN32VLF5|MK10DN32VLH5|MK10DN32VMP5|MK10DN64VFM5|MK10DN64VFT5|MK10DN64VLF5|MK10DN64VLH5|MK10DN64VMP5|MK10DX128VFM5|MK10DX128VFT5|MK10DX128VLF5|MK10DX128VLH5|MK10DX128VMP5|MK10DX32VFM5|MK10DX32VFT5|MK10DX32VLF5|MK10DX32VLH5|MK10DX32VMP5|MK10DX64VFM5|MK10DX64VFT5|MK10DX64VLF5|MK10DX64VLH5|MK10DX64VMP5|MK11DN512AVLK5|MK11DN512AVMC5|MK11DN512VLK5|MK11DN512VMC5|MK11DX128AVLK5|MK11DX128AVMC5|MK11DX128VLK5|MK11DX128VMC5|MK11DX256AVLK5|MK11DX256AVMC5|MK11DX256VLK5|MK11DX256VMC5|MK12DN512VLH5|MK12DN512VLK5|MK12DN512VMC5|MK12DX128VLF5|MK12DX128VLH5|MK12DX128VLK5|MK12DX128VMC5|MK12DX256VLF5|MK12DX256VLH5|MK12DX256VLK5|MK12DX256VMC5|MK20DN32VFT5|MK20DN32VLF5|MK20DN64VFT5|MK20DN64VLF5|MK20DX128VFT5|MK20DX128VLF5|MK20DX32VFT5|MK20DX32VLF5|MK20DX64VFT5|MK20DX64VLF5|MK21DN512AVLK5|MK21DN512AVMC5|MK21DN512VLK5|MK21DN512VMC5|MK21DX128AVLK5|MK21DX128AVMC5|MK21DX128VLK5|MK21DX128VMC5|MK21DX256AVLK5|MK21DX256AVMC5|MK21DX256VLK5|MK21DX256VMC5|MK22DN512VLH5|MK22DN512VLK5|MK22DN512VMC5|MK22DX128VLF5|MK22DX128VLH5|MK22DX128VLK5|MK22DX128VMC5|MK22DX256VLF5|MK22DX256VLH5|MK22DX256VLK5|MK22DX256VMC5|MKW21D256VHA5|MKW21D512VHA5|MKW24D512VHA5|MK30DX128VLK7|MK30DX256VLK7|MK30DX64VLK7|MK40DX128VLL7|MK40DX128VMC7|MK40DX256VLL7|MK40DX256VMC7|MK40DX64VMC7|MKV46F256VLL16Q)$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "irc_slow",
+      "label": "Slow IRC 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Slow IRC 32.768 kHz", "mul": 32768}
+      ],
+      "tooltip": "Factory trimmed slow internal reference (FEI)."
+    },
+    {
+      "id": "fll",
+      "label": "FLL (DRS, DMX32)",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "640", "label": "x640", "from": "irc_slow", "mul": 640, "set": {"MCG_C4.DRST_DRS": "00000000", "MCG_C4.DMX32": "00000000"}},
+        {"id": "1280", "label": "x1280", "from": "irc_slow", "mul": 1280, "set": {"MCG_C4.DRST_DRS": "00000020", "MCG_C4.DMX32": "00000000"}},
+        {"id": "1920", "label": "x1920", "from": "irc_slow", "mul": 1920, "set": {"MCG_C4.DRST_DRS": "00000040", "MCG_C4.DMX32": "00000000"}},
+        {"id": "2560", "label": "x2560", "from": "irc_slow", "mul": 2560, "set": {"MCG_C4.DRST_DRS": "00000060", "MCG_C4.DMX32": "00000000"}},
+        {"id": "732", "label": "x732", "from": "irc_slow", "mul": 732, "set": {"MCG_C4.DRST_DRS": "00000000", "MCG_C4.DMX32": "00000080"}},
+        {"id": "1464", "label": "x1464", "from": "irc_slow", "mul": 1464, "set": {"MCG_C4.DRST_DRS": "00000020", "MCG_C4.DMX32": "00000080"}},
+        {"id": "2197", "label": "x2197", "from": "irc_slow", "mul": 2197, "set": {"MCG_C4.DRST_DRS": "00000040", "MCG_C4.DMX32": "00000080"}},
+        {"id": "2929", "label": "x2929", "from": "irc_slow", "mul": 2929, "set": {"MCG_C4.DRST_DRS": "00000060", "MCG_C4.DMX32": "00000080"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (OUTDIV1)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "range": {"from": "fll", "op": "div", "min": 1, "max": 16, "field": "SIM_CLKDIV1.OUTDIV1", "lsb": 28, "scale": 1, "offset": -1},
+      "max": 50000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus (OUTDIV2)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "range": {"from": "fll", "op": "div", "min": 1, "max": 16, "field": "SIM_CLKDIV1.OUTDIV2", "lsb": 24, "scale": 1, "offset": -1},
+      "max": 50000000,
+      "consumer": true
+    },
+    {
+      "id": "flash",
+      "label": "Flash (OUTDIV4)",
+      "kind": "divider",
+      "x": 5,
+      "y": 3,
+      "range": {"from": "fll", "op": "div", "min": 1, "max": 16, "field": "SIM_CLKDIV1.OUTDIV4", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 25000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "f.core >= f.bus && f.bus >= f.flash", "message": "The core clock must be at least the bus clock, and the bus clock at least the flash clock."}
+  ],
+  "variants": [
+    {"devices": ["^(MK30DX128VLK7|MK30DX256VLK7|MK30DX64VLK7|MK40DX128VLL7|MK40DX128VMC7|MK40DX256VLL7|MK40DX256VMC7|MK40DX64VMC7)$"], "limits": {"core": {"max": 72000000}, "bus": {"max": 50000000}, "flash": {"max": 25000000}}},
+    {"devices": ["^(MKV46F256VLL16Q)$"], "limits": {"core": {"max": 168000000}, "bus": {"max": 84000000}, "flash": {"max": 24000000}}}
+  ]
+}

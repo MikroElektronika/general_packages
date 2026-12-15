@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "lpc177x_8x_40xx",
+  "title": "NXP LPC177x / LPC178x / LPC407x / LPC408x PLL0 clock tree",
+  "vendor": "NXP",
+  "source": "Keil LPC4000_DFP 2.2.2 (system_LPC407x_8x_177x_8x.c, LPC407x_8x_177x_8x.h), UM10470",
+  "devices": ["^LPC17[78]", "^LPC40[78]"],
+  "fosc": "cclk",
+  "inputs": {
+    "mainosc": {"label": "Main oscillator (crystal) frequency", "default": 12000000, "min": 1000000, "max": 25000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "irc",
+      "label": "IRC 12 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IRC 12 MHz", "mul": 12000000}
+      ],
+      "tooltip": "12 MHz internal RC oscillator"
+    },
+    {
+      "id": "mainosc",
+      "label": "Main oscillator",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "mainosc",
+      "tooltip": "Crystal on XTAL1 / XTAL2"
+    },
+    {
+      "id": "clksrc",
+      "label": "sysclk (CLKSRCSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "irc", "label": "IRC", "from": "irc", "set": {"SC_CLKSRCSEL.CLKSRC": "00000000"}},
+        {"id": "mainosc", "label": "Main oscillator", "from": "mainosc", "set": {"SC_CLKSRCSEL.CLKSRC": "00000001"}}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "PLL0 x M (MSEL)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 1,
+      "range": {"from": "clksrc", "op": "mul", "min": 1, "max": 32, "field": "SC_PLL0CFG.MSEL", "lsb": 0, "scale": 1, "offset": -1},
+      "tooltip": "PLL0 output = sysclk x M"
+    },
+    {
+      "id": "fcco",
+      "label": "FCCO = 2 x P (PSEL)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 2,
+      "options": [
+        {"id": "2", "label": "x2", "from": "pll", "set": {"SC_PLL0CFG.PSEL": "00000000"}, "mul": 2},
+        {"id": "4", "label": "x4", "from": "pll", "set": {"SC_PLL0CFG.PSEL": "00000020"}, "mul": 4},
+        {"id": "8", "label": "x8", "from": "pll", "set": {"SC_PLL0CFG.PSEL": "00000040"}, "mul": 8},
+        {"id": "16", "label": "x16", "from": "pll", "set": {"SC_PLL0CFG.PSEL": "00000060"}, "mul": 16}
+      ],
+      "tooltip": "Current-controlled oscillator: 156-320 MHz"
+    },
+    {
+      "id": "cpusrc",
+      "label": "CPU clock source (CCLKSEL)",
+      "kind": "mux",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "sysclk", "label": "sysclk", "from": "clksrc", "set": {"SC_CCLKSEL.CCLKSEL": "00000000"}},
+        {"id": "pll0", "label": "PLL0 output", "from": "pll", "set": {"SC_CCLKSEL.CCLKSEL": "00000100"}}
+      ]
+    },
+    {
+      "id": "cclk",
+      "label": "CPU clock (CCLKDIV)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "range": {"from": "cpusrc", "op": "div", "min": 1, "max": 31, "field": "SC_CCLKSEL.CCLKDIV", "lsb": 0, "scale": 1, "offset": 0},
+      "max": 120000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "Peripheral clock (PCLKDIV)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "range": {"from": "cpusrc", "op": "div", "min": 1, "max": 31, "field": "SC_PCLKSEL.PCLKDIV", "lsb": 0, "scale": 1, "offset": 0},
+      "max": 120000000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "SC_SCS.OSCRANGE", "cases": [{"when": "in.mainosc > 20000000", "value": "00000010"}], "default": "00000000"}
+  ],
+  "constraints": [
+    {"expr": "sel.cpusrc != 'pll0' || (f.clksrc >= 1000000 && f.clksrc <= 25000000)", "message": "PLL0 input must be 1-25 MHz."},
+    {"expr": "sel.cpusrc != 'pll0' || (f.fcco >= 156000000 && f.fcco <= 320000000)", "message": "PLL0 FCCO (2 x P x PLL0 output) must be 156-320 MHz: change PSEL."}
+  ]
+}

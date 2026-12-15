@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "lpc11x6x",
+  "title": "NXP LPC11E6x / LPC11U6x SYSCON clock tree",
+  "vendor": "NXP",
+  "source": "Keil LPC1100_DFP 1.4.1 (system_LPC11xx.c, system_LPC11Uxx.c, system_LPC11E6x.c ...), LPC1100 SVDs",
+  "devices": ["^LPC11[EU]6"],
+  "fosc": "sysclk",
+  "inputs": {
+    "sysosc": {"label": "System oscillator (crystal) frequency", "default": 12000000, "min": 1000000, "max": 25000000}
+  },
+  "settings": ["SYSCON_SYSOSCCTRL.BYPASS"],
+  "nodes": [
+    {
+      "id": "irc",
+      "label": "IRC 12 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IRC 12 MHz", "mul": 12000000}
+      ],
+      "tooltip": "12 MHz internal RC oscillator"
+    },
+    {
+      "id": "sysosc",
+      "label": "System oscillator",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "sysosc",
+      "tooltip": "Crystal (or external clock, BYPASS) on XTALIN / XTALOUT"
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL input (SYSPLLCLKSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "irc", "label": "IRC", "from": "irc", "set": {"SYSCON_SYSPLLCLKSEL.SEL": "00000000"}},
+        {"id": "sysosc", "label": "System oscillator", "from": "sysosc", "set": {"SYSCON_SYSPLLCLKSEL.SEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "System PLL x M (MSEL)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 1,
+      "range": {"from": "pllsrc", "op": "mul", "min": 1, "max": 32, "field": "SYSCON_SYSPLLCTRL.MSEL", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 100000000,
+      "tooltip": "PLL output = input x M, at most 100 MHz"
+    },
+    {
+      "id": "fcco",
+      "label": "FCCO = 2 x P (PSEL)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 2,
+      "options": [
+        {"id": "2", "label": "x2", "from": "pll", "set": {"SYSCON_SYSPLLCTRL.PSEL": "00000000"}, "mul": 2},
+        {"id": "4", "label": "x4", "from": "pll", "set": {"SYSCON_SYSPLLCTRL.PSEL": "00000020"}, "mul": 4},
+        {"id": "8", "label": "x8", "from": "pll", "set": {"SYSCON_SYSPLLCTRL.PSEL": "00000040"}, "mul": 8},
+        {"id": "16", "label": "x16", "from": "pll", "set": {"SYSCON_SYSPLLCTRL.PSEL": "00000060"}, "mul": 16}
+      ],
+      "tooltip": "Current-controlled oscillator: 156-320 MHz"
+    },
+    {
+      "id": "mainclk",
+      "label": "Main clock (MAINCLKSEL)",
+      "kind": "mux",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "irc", "label": "IRC", "from": "irc", "set": {"SYSCON_MAINCLKSEL.SEL": "00000000"}},
+        {"id": "pllin", "label": "PLL input", "from": "pllsrc", "set": {"SYSCON_MAINCLKSEL.SEL": "00000001"}},
+        {"id": "pllout", "label": "PLL output", "from": "pll", "set": {"SYSCON_MAINCLKSEL.SEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "System clock (SYSAHBCLKDIV)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "range": {"from": "mainclk", "op": "div", "min": 1, "max": 16, "field": "SYSCON_SYSAHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": 0},
+      "max": 50000000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "SYSCON_SYSOSCCTRL.FREQRANGE", "cases": [{"when": "in.sysosc > 20000000", "value": "00000002"}], "default": "00000000"}
+  ],
+  "constraints": [
+    {"expr": "!(sel.mainclk == 'pllout') || (f.pllsrc >= 10000000 && f.pllsrc <= 25000000)", "message": "PLL input must be 10-25 MHz."},
+    {"expr": "!(sel.mainclk == 'pllout') || (f.fcco >= 156000000 && f.fcco <= 320000000)", "message": "PLL FCCO (2 x P x PLL output) must be 156-320 MHz: change PSEL."}
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "lpc1759_1769",
+  "title": "NXP LPC1759 / LPC1769 PLL0 clock tree (120 MHz)",
+  "vendor": "NXP",
+  "source": "Keil LPC1700_DFP 2.7.2 (system_LPC17xx.c, LPC17xx.h), UM10360",
+  "devices": ["^LPC1759", "^LPC1769"],
+  "fosc": "cclk",
+  "inputs": {
+    "mainosc": {"label": "Main oscillator (crystal) frequency", "default": 12000000, "min": 1000000, "max": 25000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "irc",
+      "label": "IRC 4 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IRC 4 MHz", "mul": 4000000}
+      ],
+      "tooltip": "4 MHz internal RC oscillator"
+    },
+    {
+      "id": "mainosc",
+      "label": "Main oscillator",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "mainosc",
+      "tooltip": "Crystal on XTAL1 / XTAL2"
+    },
+    {
+      "id": "clksrc",
+      "label": "sysclk (CLKSRCSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "irc", "label": "IRC", "from": "irc", "set": {"SC_CLKSRCSEL.CLKSRC": "00000000"}},
+        {"id": "mainosc", "label": "Main oscillator", "from": "mainosc", "set": {"SC_CLKSRCSEL.CLKSRC": "00000001"}}
+      ]
+    },
+    {
+      "id": "pll0n",
+      "label": "PLL0 / N (NSEL0)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "range": {"from": "clksrc", "op": "div", "min": 1, "max": 32, "field": "SC_PLL0CFG.NSEL0", "lsb": 16, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "pll0m",
+      "label": "PLL0 x M (MSEL0)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 1,
+      "range": {"from": "pll0n", "op": "mul", "min": 6, "max": 128, "field": "SC_PLL0CFG.MSEL0", "lsb": 0, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "fcco",
+      "label": "PLL0 FCCO (x2)",
+      "kind": "multiplier",
+      "x": 4,
+      "y": 1,
+      "tooltip": "FCCO = 2 x M x input / N, 275-550 MHz",
+      "options": [
+        {"id": "2", "label": "x2", "from": "pll0m", "mul": 2}
+      ]
+    },
+    {
+      "id": "cpusrc",
+      "label": "CPU clock source (PLL0CON)",
+      "kind": "mux",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "sysclk", "label": "sysclk (PLL0 off)", "from": "clksrc", "set": {"SC_PLL0CON.PLLC0": "00000000"}},
+        {"id": "pll0", "label": "PLL0 connected", "from": "fcco", "set": {"SC_PLL0CON.PLLC0": "00000003"}}
+      ]
+    },
+    {
+      "id": "cclk",
+      "label": "CPU clock (CCLKCFG)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "range": {"from": "cpusrc", "op": "div", "min": 1, "max": 32, "field": "SC_CCLKCFG.CCLKSEL", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 120000000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "SC_SCS.OSCRANGE", "cases": [{"when": "in.mainosc > 20000000", "value": "00000010"}], "default": "00000000"}
+  ],
+  "constraints": [
+    {"expr": "sel.cpusrc != 'pll0' || (f.fcco >= 275000000 && f.fcco <= 550000000)", "message": "PLL0 FCCO (2 x M x input / N) must be 275-550 MHz: change M or N."},
+    {"expr": "sel.cpusrc != 'pll0' || f.cclk < f.fcco", "message": "With PLL0 connected the CPU clock divider must be at least / 2."}
+  ]
+}
