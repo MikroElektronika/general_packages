@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "mcxa16x_36x",
+  "title": "NXP MCX A16x-A36x (FRO12M / FRO180M, 180 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MCXA156 fsl_clock.c (CLOCK_SetupFROHFClocking), fsl_spc.c, project_template clock_config.c (BOARD_BootClockFRO96M)",
+  "devices": ["^MCXA165VLH$", "^MCXA165VLL$", "^MCXA165VLQ$", "^MCXA165VPN$", "^MCXA166VLH$", "^MCXA166VLL$", "^MCXA166VLQ$", "^MCXA166VPN$", "^MCXA175VLH$", "^MCXA175VLL$", "^MCXA175VLQ$", "^MCXA175VPN$", "^MCXA176VLH$", "^MCXA176VLL$", "^MCXA176VLQ$", "^MCXA176VPN$", "^MCXA185VLH$", "^MCXA185VLL$", "^MCXA185VLQ$", "^MCXA185VPN$", "^MCXA186VLH$", "^MCXA186VLL$", "^MCXA186VLQ$", "^MCXA186VPN$", "^MCXA255VLH$", "^MCXA255VLL$", "^MCXA255VLQ$", "^MCXA255VPN$", "^MCXA256VLH$", "^MCXA256VLL$", "^MCXA256VLQ$", "^MCXA256VPN$", "^MCXA265VLH$", "^MCXA265VLL$", "^MCXA265VLQ$", "^MCXA265VPN$", "^MCXA266VLH$", "^MCXA266VLL$", "^MCXA266VLQ$", "^MCXA266VPN$", "^MCXA275VLH$", "^MCXA275VLL$", "^MCXA275VLQ$", "^MCXA275VPN$", "^MCXA276VLH$", "^MCXA276VLL$", "^MCXA276VLQ$", "^MCXA276VPN$", "^MCXA345VLH$", "^MCXA345VLL$", "^MCXA345VLQ$", "^MCXA345VPN$", "^MCXA346VLH$", "^MCXA346VLL$", "^MCXA346VLQ$", "^MCXA346VPN$", "^MCXA355VLH$", "^MCXA355VLL$", "^MCXA355VLQ$", "^MCXA355VPN$", "^MCXA356VLH$", "^MCXA356VLL$", "^MCXA356VLQ$", "^MCXA356VPN$", "^MCXA365VLH$", "^MCXA365VLL$", "^MCXA365VLQ$", "^MCXA365VPN$", "^MCXA366VLH$", "^MCXA366VLL$", "^MCXA366VLQ$", "^MCXA366VPN$", "^MCXA173VFM$", "^MCXA173VLF$", "^MCXA173VLH$", "^MCXA173VLL$", "^MCXA174VFM$", "^MCXA174VLF$", "^MCXA174VLH$", "^MCXA174VLL$", "^MCXA343VFM$", "^MCXA343VLF$", "^MCXA343VLH$", "^MCXA343VLL$", "^MCXA344VFM$", "^MCXA344VLF$", "^MCXA344VLH$", "^MCXA344VLL$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "FRO12M (SIRC 12 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "FRO12M (SIRC 12 MHz)", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "FRO_HF (FIRC)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "45", "label": "45 MHz", "mul": 45000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "00000002"}},
+        {"id": "60", "label": "60 MHz", "mul": 60000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "00000006"}},
+        {"id": "90", "label": "90 MHz", "mul": 90000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "0000000A"}},
+        {"id": "180", "label": "180 MHz", "mul": 180000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "0000000E"}}
+      ]
+    },
+    {
+      "id": "main",
+      "label": "Main clock (SCG RCCR.SCS)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "sirc", "label": "FRO12M", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "FRO_HF", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (AHBCLKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 16, "field": "SYSCON_AHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 180000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["SystemInit keeps LDO_CORE at overdrive (1.2 V) and SRAM at 1.2 V for every speed (SDK configurations), and sets the flash wait states: 0 at 12 MHz, 1 up to 60 MHz, 2 up to 90 MHz, 3 up to 135 MHz, 4 up to 180 MHz.", "The 240 MHz parts (A185/186/265/266/355/356/365/366) run at up to 180 MHz here: 240 MHz needs the FRO 240 MHz trim and a wait-state setting not given by the SDK."]
+}
