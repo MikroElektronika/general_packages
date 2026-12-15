@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "lpc43xx",
+  "title": "NXP LPC43xx CGU clock tree (PLL1, BASE_M4_CLK)",
+  "vendor": "NXP",
+  "source": "Keil LPC4300_DFP 2.10.2 (system_LPC43xx.c, LPC43xx.h), UM10503",
+  "devices": ["^LPC43"],
+  "fosc": "cpu",
+  "inputs": {
+    "xtal": {"label": "Crystal oscillator frequency", "default": 12000000, "min": 1000000, "max": 25000000}
+  },
+  "settings": ["CGU_XTAL_OSC_CTRL.BYPASS"],
+  "nodes": [
+    {
+      "id": "irc",
+      "label": "IRC 12 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IRC 12 MHz", "mul": 12000000}
+      ],
+      "tooltip": "12 MHz internal RC oscillator"
+    },
+    {
+      "id": "xtal",
+      "label": "Crystal oscillator",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "xtal",
+      "tooltip": "Crystal (or external clock, BYPASS) on XTAL1 / XTAL2"
+    },
+    {
+      "id": "pll1src",
+      "label": "PLL1 input (CLK_SEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "irc", "label": "IRC", "from": "irc", "set": {"CGU_PLL1_CTRL.CLK_SEL": "01000000"}},
+        {"id": "xtal", "label": "Crystal oscillator", "from": "xtal", "set": {"CGU_PLL1_CTRL.CLK_SEL": "06000000"}}
+      ]
+    },
+    {
+      "id": "pll1n",
+      "label": "PLL1 / N (NSEL)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "range": {"from": "pll1src", "op": "div", "min": 1, "max": 4, "field": "CGU_PLL1_CTRL.NSEL", "lsb": 12, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "pll1m",
+      "label": "PLL1 x M (MSEL)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 1,
+      "range": {"from": "pll1n", "op": "mul", "min": 1, "max": 256, "field": "CGU_PLL1_CTRL.MSEL", "lsb": 16, "scale": 1, "offset": -1},
+      "tooltip": "M x input / N: FCCO in direct and non-integer mode, PLL1 output in integer mode"
+    },
+    {
+      "id": "pll1",
+      "label": "PLL1 output (DIRECT / FBSEL / PSEL)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "direct", "label": "Direct (output = FCCO)", "from": "pll1m", "div": 1, "set": {"CGU_PLL1_CTRL.DIRECT": "00000080", "CGU_PLL1_CTRL.FBSEL": "00000000", "CGU_PLL1_CTRL.PSEL": "00000000"}},
+        {"id": "int_p1", "label": "Integer mode, P = 1 (FCCO = 2 x output)", "from": "pll1m", "div": 1, "set": {"CGU_PLL1_CTRL.DIRECT": "00000000", "CGU_PLL1_CTRL.FBSEL": "00000040", "CGU_PLL1_CTRL.PSEL": "00000000"}},
+        {"id": "int_p2", "label": "Integer mode, P = 2 (FCCO = 4 x output)", "from": "pll1m", "div": 1, "set": {"CGU_PLL1_CTRL.DIRECT": "00000000", "CGU_PLL1_CTRL.FBSEL": "00000040", "CGU_PLL1_CTRL.PSEL": "00000100"}},
+        {"id": "int_p4", "label": "Integer mode, P = 4 (FCCO = 8 x output)", "from": "pll1m", "div": 1, "set": {"CGU_PLL1_CTRL.DIRECT": "00000000", "CGU_PLL1_CTRL.FBSEL": "00000040", "CGU_PLL1_CTRL.PSEL": "00000200"}},
+        {"id": "int_p8", "label": "Integer mode, P = 8 (FCCO = 16 x output)", "from": "pll1m", "div": 1, "set": {"CGU_PLL1_CTRL.DIRECT": "00000000", "CGU_PLL1_CTRL.FBSEL": "00000040", "CGU_PLL1_CTRL.PSEL": "00000300"}},
+        {"id": "frac_p1", "label": "Non-integer mode, / 2 (2 x P)", "from": "pll1m", "div": 2, "set": {"CGU_PLL1_CTRL.DIRECT": "00000000", "CGU_PLL1_CTRL.FBSEL": "00000000", "CGU_PLL1_CTRL.PSEL": "00000000"}},
+        {"id": "frac_p2", "label": "Non-integer mode, / 4 (2 x P)", "from": "pll1m", "div": 4, "set": {"CGU_PLL1_CTRL.DIRECT": "00000000", "CGU_PLL1_CTRL.FBSEL": "00000000", "CGU_PLL1_CTRL.PSEL": "00000100"}},
+        {"id": "frac_p4", "label": "Non-integer mode, / 8 (2 x P)", "from": "pll1m", "div": 8, "set": {"CGU_PLL1_CTRL.DIRECT": "00000000", "CGU_PLL1_CTRL.FBSEL": "00000000", "CGU_PLL1_CTRL.PSEL": "00000200"}},
+        {"id": "frac_p8", "label": "Non-integer mode, / 16 (2 x P)", "from": "pll1m", "div": 16, "set": {"CGU_PLL1_CTRL.DIRECT": "00000000", "CGU_PLL1_CTRL.FBSEL": "00000000", "CGU_PLL1_CTRL.PSEL": "00000300"}}
+      ]
+    },
+    {
+      "id": "base",
+      "label": "BASE_M4_CLK (CLK_SEL)",
+      "kind": "mux",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "irc", "label": "IRC", "from": "irc", "set": {"CGU_BASE_M4_CLK.CLK_SEL": "01000000"}},
+        {"id": "xtal", "label": "Crystal oscillator", "from": "xtal", "set": {"CGU_BASE_M4_CLK.CLK_SEL": "06000000"}},
+        {"id": "pll1", "label": "PLL1", "from": "pll1", "set": {"CGU_BASE_M4_CLK.CLK_SEL": "09000000"}}
+      ]
+    },
+    {
+      "id": "cpu",
+      "label": "CPU clock (Cortex-M4)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "base", "div": 1}
+      ],
+      "max": 204000000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "CGU_XTAL_OSC_CTRL.HF", "cases": [{"when": "in.xtal > 20000000", "value": "00000004"}], "default": "00000000"}
+  ],
+  "constraints": [
+    {"expr": "!(sel.base == 'pll1') || (f.pll1src >= 1000000 && f.pll1src <= 50000000)", "message": "PLL1 input must be 1-50 MHz."},
+    {"expr": "!(sel.base == 'pll1') || (sel.pll1 != 'direct' && sel.pll1 != 'frac_p1' && sel.pll1 != 'frac_p2' && sel.pll1 != 'frac_p4' && sel.pll1 != 'frac_p8') || (f.pll1m >= 156000000 && f.pll1m <= 320000000)", "message": "PLL1 FCCO (M x input / N) must be 156-320 MHz: change M or N."},
+    {"expr": "!(sel.base == 'pll1') || sel.pll1 != 'int_p1' || (f.pll1m * 2 >= 156000000 && f.pll1m * 2 <= 320000000)", "message": "PLL1 FCCO (2 x output in integer mode) must be 156-320 MHz: change PSEL."},
+    {"expr": "!(sel.base == 'pll1') || sel.pll1 != 'int_p2' || (f.pll1m * 4 >= 156000000 && f.pll1m * 4 <= 320000000)", "message": "PLL1 FCCO (4 x output in integer mode) must be 156-320 MHz: change PSEL."},
+    {"expr": "!(sel.base == 'pll1') || sel.pll1 != 'int_p4' || (f.pll1m * 8 >= 156000000 && f.pll1m * 8 <= 320000000)", "message": "PLL1 FCCO (8 x output in integer mode) must be 156-320 MHz: change PSEL."},
+    {"expr": "!(sel.base == 'pll1') || sel.pll1 != 'int_p8' || (f.pll1m * 16 >= 156000000 && f.pll1m * 16 <= 320000000)", "message": "PLL1 FCCO (16 x output in integer mode) must be 156-320 MHz: change PSEL."},
+    {"expr": "!(sel.base == 'pll1') || sel.pll1 == 'direct' || f.cpu <= 110000000", "message": "Above 110 MHz use PLL1 direct mode (the system library ramps the CPU clock only in direct mode)."}
+  ]
+}

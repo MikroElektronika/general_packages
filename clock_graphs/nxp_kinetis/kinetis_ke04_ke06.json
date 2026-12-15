@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "kinetis_ke04_ke06",
+  "title": "Kinetis KE04 / KE06 ICS clock tree",
+  "vendor": "NXP",
+  "source": "NXP MKE04Z4 / MKE06Z4 DFP 14.0.0 fsl_clock.c (ICS FLL factor 1280, 37.5 kHz IRC)",
+  "devices": ["^MKE0[46]Z"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": ["ICS_C1.IREFS"],
+  "nodes": [
+    {
+      "id": "irc",
+      "label": "Internal reference 37.5 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "Internal reference 37.5 kHz", "mul": 37500}
+      ],
+      "tooltip": "Factory trimmed internal reference clock (ICSIRCLK)."
+    },
+    {
+      "id": "fll",
+      "label": "FLL x1280",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1280", "label": "x1280", "from": "irc", "mul": 1280}
+      ]
+    },
+    {
+      "id": "icsout_src",
+      "label": "ICS output (CLKS)",
+      "kind": "mux",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "fll", "label": "FLL (FEI)", "from": "fll", "set": {"ICS_C1.CLKS": "00000000"}},
+        {"id": "irc", "label": "Internal reference (FBI)", "from": "irc", "set": {"ICS_C1.CLKS": "00000040"}}
+      ]
+    },
+    {
+      "id": "icsout",
+      "label": "ICSOUTCLK (BDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000020"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000040"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000060"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "icsout_src", "set": {"ICS_C2.BDIV": "00000080"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "icsout_src", "set": {"ICS_C2.BDIV": "000000A0"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "icsout_src", "set": {"ICS_C2.BDIV": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "icsout_src", "set": {"ICS_C2.BDIV": "000000E0"}, "div": 128}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (OUTDIV1)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "range": {"from": "icsout", "op": "div", "min": 1, "max": 4, "field": "SIM_CLKDIV.OUTDIV1", "lsb": 28, "scale": 1, "offset": -1},
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus / flash (OUTDIV2)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "core", "set": {"SIM_CLKDIV.OUTDIV2": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "core", "set": {"SIM_CLKDIV.OUTDIV2": "01000000"}, "div": 2}
+      ],
+      "max": 24000000,
+      "consumer": true
+    },
+    {
+      "id": "timer",
+      "label": "Timer (OUTDIV3)",
+      "kind": "divider",
+      "x": 4,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "icsout", "set": {"SIM_CLKDIV.OUTDIV3": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "icsout", "set": {"SIM_CLKDIV.OUTDIV3": "00100000"}, "div": 2}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

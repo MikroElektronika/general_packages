@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "kinetis_ke1xz_72m",
+  "title": "Kinetis KE12Z / KE13Z / KE14Z / KE15Z / KE17Z (72 MHz) SCG clock tree",
+  "vendor": "NXP",
+  "source": "KE1xZP100M72SF1 data sheet table 31, MCUXpresso SDK MKE17Z7, FRDM-KE17Z clock_config.c",
+  "devices": ["^MKE1[2-7]Z\\d+V\\w\\w7$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "Slow IRC 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Slow IRC 8 MHz", "mul": 8000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "Fast IRC (FIRC)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"SCG_FIRCCFG.RANGE": "00000000"}},
+        {"id": "52", "label": "52 MHz", "mul": 52000000, "set": {"SCG_FIRCCFG.RANGE": "00000001"}},
+        {"id": "56", "label": "56 MHz", "mul": 56000000, "set": {"SCG_FIRCCFG.RANGE": "00000002"}},
+        {"id": "60", "label": "60 MHz", "mul": 60000000, "set": {"SCG_FIRCCFG.RANGE": "00000003"}}
+      ]
+    },
+    {
+      "id": "lpfll",
+      "label": "Low power FLL (LPFLL)",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"SCG_LPFLLCFG.FSEL": "00000000"}},
+        {"id": "72", "label": "72 MHz", "mul": 72000000, "set": {"SCG_LPFLLCFG.FSEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "scs",
+      "label": "System clock source (SCS)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "sirc", "label": "Slow IRC", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "Fast IRC", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}},
+        {"id": "lpfll", "label": "LPFLL", "from": "lpfll", "set": {"SCG_RCCR.SCS": "05000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (DIVCORE)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "range": {"from": "scs", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVCORE", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 72000000,
+      "consumer": true
+    },
+    {
+      "id": "slow",
+      "label": "Bus / flash (DIVSLOW)",
+      "kind": "divider",
+      "x": 7,
+      "y": 2,
+      "range": {"from": "core", "op": "div", "min": 2, "max": 16, "field": "SCG_RCCR.DIVSLOW", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 24000000,
+      "consumer": true
+    }
+  ]
+}

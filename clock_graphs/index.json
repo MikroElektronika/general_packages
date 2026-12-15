@@ -5449,14 +5449,23 @@
       ]
     },
     {
+      "id": "kinetis_k02f_kv3x",
+      "file": "nxp_kinetis/kinetis_k02f_kv3x.json",
+      "vendor": "NXP",
+      "title": "Kinetis K02F / KV30F / KV31F128 MCG FLL (IRC48M) clock tree",
+      "devices": [
+        "^(MK02FN128VFM10|MK02FN128VLF10|MK02FN128VLH10|MK02FN64VFM10|MK02FN64VLF10|MK02FN64VLH10|MKV30F128VFM10|MKV30F128VLF10|MKV30F128VLH10|MKV30F64VFM10|MKV30F64VLF10|MKV30F64VLH10|MKV31F128VLH10|MKV31F128VLL10)$"
+      ]
+    },
+    {
       "id": "kinetis_k20_k5x_k60",
       "file": "nxp_kinetis/kinetis_k20_k5x_k60.json",
       "vendor": "NXP",
       "title": "Kinetis K20/K51/K53/K60 MCG clock tree",
       "devices": [
-        "^MK20D[NX](32|64|128)V",
+        "^(?!(MK20DN32VFT5|MK20DN32VLF5|MK20DN64VFT5|MK20DN64VLF5|MK20DX128VFT5|MK20DX128VLF5|MK20DX32VFT5|MK20DX32VLF5|MK20DX64VFT5|MK20DX64VLF5|MK20DN512VLK10|MK20DN512VLL10|MK20DN512VLQ10|MK20DN512VMC10|MK20DN512VMD10|MK20DN512ZVLQ10|MK20DN512ZVMD10|MK20DX128VLQ10|MK20DX128VMD10|MK20DX128ZVLQ10|MK20DX128ZVMD10|MK20DX256VLK10|MK20DX256VLL10|MK20DX256VLQ10|MK20DX256VMC10|MK20DX256VMD10|MK20DX256ZVLQ10|MK20DX256ZVMD10|MK60DN256ZVLQ10|MK60DN256ZVMD10|MK60DN512ZVLQ10|MK60DN512ZVMD10|MK60DX256ZVLQ10|MK60DX256ZVMD10)$)MK20D[NX](32|64|128)V",
         "^MK5[13]D",
-        "^MK60D"
+        "^(?!(MK20DN32VFT5|MK20DN32VLF5|MK20DN64VFT5|MK20DN64VLF5|MK20DX128VFT5|MK20DX128VLF5|MK20DX32VFT5|MK20DX32VLF5|MK20DX64VFT5|MK20DX64VLF5|MK20DN512VLK10|MK20DN512VLL10|MK20DN512VLQ10|MK20DN512VMC10|MK20DN512VMD10|MK20DN512ZVLQ10|MK20DN512ZVMD10|MK20DX128VLQ10|MK20DX128VMD10|MK20DX128ZVLQ10|MK20DX128ZVMD10|MK20DX256VLK10|MK20DX256VLL10|MK20DX256VLQ10|MK20DX256VMC10|MK20DX256VMD10|MK20DX256ZVLQ10|MK20DX256ZVMD10|MK60DN256ZVLQ10|MK60DN256ZVMD10|MK60DN512ZVLQ10|MK60DN512ZVMD10|MK60DX256ZVLQ10|MK60DX256ZVMD10)$)MK60D"
       ]
     },
     {
@@ -5467,6 +5476,33 @@
       "devices": [
         "^MK22F",
         "^MK64F"
+      ]
+    },
+    {
+      "id": "kinetis_k24_k63",
+      "file": "nxp_kinetis/kinetis_k24_k63.json",
+      "vendor": "NXP",
+      "title": "Kinetis K24F256 MCG PLL (IRC48M) clock tree",
+      "devices": [
+        "^(MK24FN256VDC12)$"
+      ]
+    },
+    {
+      "id": "kinetis_k24_k63_fb",
+      "file": "nxp_kinetis/kinetis_k24_k63_fb.json",
+      "vendor": "NXP",
+      "title": "Kinetis K24F / K63F MCG PLL (IRC48M) clock tree",
+      "devices": [
+        "^(MK24FN1M0CAJ12|MK24FN1M0VDC12|MK24FN1M0VLL12|MK24FN1M0VLQ12|MK63FN1M0VLQ12|MK63FN1M0VMD12)$"
+      ]
+    },
+    {
+      "id": "kinetis_k26_k28_k8x",
+      "file": "nxp_kinetis/kinetis_k26_k28_k8x.json",
+      "vendor": "NXP",
+      "title": "Kinetis K26F / K27F / K28F / K80F / K82F MCG PLL (IRC48M) clock tree",
+      "devices": [
+        "^(MK26FN2M0CAC18R|MK26FN2M0VLQ18|MK26FN2M0VMD18|MK26FN2M0VMI18|MK27FN2M0AVMI15|MK27FN2M0VMI15|MK28FN2M0ACAU15R|MK28FN2M0AVMI15|MK28FN2M0CAU15|MK28FN2M0CAU15R|MK28FN2M0VMI15|MK80FN256CAX15|MK82FN256CAX15)$"
       ]
     },
     {
@@ -5488,6 +5524,151 @@
       ]
     },
     {
+      "id": "kinetis_k_fll",
+      "file": "nxp_kinetis/kinetis_k_fll.json",
+      "vendor": "NXP",
+      "title": "Kinetis K1x / K2x (50 / 72 MHz), KW21D / KW24D, KV46 MCG FLL clock tree",
+      "devices": [
+        "^(MK10DN128VFM5|MK10DN128VFT5|MK10DN128VLF5|MK10DN128VLH5|MK10DN128VMP5|MK10DN32VFM5|MK10DN32VFT5|MK10DN32VLF5|MK10DN32VLH5|MK10DN32VMP5|MK10DN64VFM5|MK10DN64VFT5|MK10DN64VLF5|MK10DN64VLH5|MK10DN64VMP5|MK10DX128VFM5|MK10DX128VFT5|MK10DX128VLF5|MK10DX128VLH5|MK10DX128VMP5|MK10DX32VFM5|MK10DX32VFT5|MK10DX32VLF5|MK10DX32VLH5|MK10DX32VMP5|MK10DX64VFM5|MK10DX64VFT5|MK10DX64VLF5|MK10DX64VLH5|MK10DX64VMP5|MK11DN512AVLK5|MK11DN512AVMC5|MK11DN512VLK5|MK11DN512VMC5|MK11DX128AVLK5|MK11DX128AVMC5|MK11DX128VLK5|MK11DX128VMC5|MK11DX256AVLK5|MK11DX256AVMC5|MK11DX256VLK5|MK11DX256VMC5|MK12DN512VLH5|MK12DN512VLK5|MK12DN512VMC5|MK12DX128VLF5|MK12DX128VLH5|MK12DX128VLK5|MK12DX128VMC5|MK12DX256VLF5|MK12DX256VLH5|MK12DX256VLK5|MK12DX256VMC5|MK20DN32VFT5|MK20DN32VLF5|MK20DN64VFT5|MK20DN64VLF5|MK20DX128VFT5|MK20DX128VLF5|MK20DX32VFT5|MK20DX32VLF5|MK20DX64VFT5|MK20DX64VLF5|MK21DN512AVLK5|MK21DN512AVMC5|MK21DN512VLK5|MK21DN512VMC5|MK21DX128AVLK5|MK21DX128AVMC5|MK21DX128VLK5|MK21DX128VMC5|MK21DX256AVLK5|MK21DX256AVMC5|MK21DX256VLK5|MK21DX256VMC5|MK22DN512VLH5|MK22DN512VLK5|MK22DN512VMC5|MK22DX128VLF5|MK22DX128VLH5|MK22DX128VLK5|MK22DX128VMC5|MK22DX256VLF5|MK22DX256VLH5|MK22DX256VLK5|MK22DX256VMC5|MKW21D256VHA5|MKW21D512VHA5|MKW24D512VHA5|MK30DX128VLK7|MK30DX256VLK7|MK30DX64VLK7|MK40DX128VLL7|MK40DX128VMC7|MK40DX256VLL7|MK40DX256VMC7|MK40DX64VMC7|MKV46F256VLL16Q)$"
+      ]
+    },
+    {
+      "id": "kinetis_k_fll_fb",
+      "file": "nxp_kinetis/kinetis_k_fll_fb.json",
+      "vendor": "NXP",
+      "title": "Kinetis K10 - K60 (D / F), K21F MCG FLL clock tree (FlexBus divider)",
+      "devices": [
+        "^(MK10DN512VLK10|MK10DN512VLL10|MK10DN512VLQ10|MK10DN512VMC10|MK10DN512VMD10|MK10DN512ZVLK10|MK10DN512ZVLL10|MK10DN512ZVMB10|MK10DN512ZVMC10|MK10DX128VLQ10|MK10DX128VMD10|MK10DX256VLQ10|MK10DX256VMD10|MK20DN512VLK10|MK20DN512VLL10|MK20DN512VLQ10|MK20DN512VMC10|MK20DN512VMD10|MK20DN512ZVLQ10|MK20DN512ZVMD10|MK20DX128VLQ10|MK20DX128VMD10|MK20DX128ZVLQ10|MK20DX128ZVMD10|MK20DX256VLK10|MK20DX256VLL10|MK20DX256VLQ10|MK20DX256VMC10|MK20DX256VMD10|MK20DX256ZVLQ10|MK20DX256ZVMD10|MK30DN512VLK10|MK30DN512VLL10|MK30DN512VLQ10|MK30DN512VMC10|MK30DN512VMD10|MK30DX128VLQ10|MK30DX128VMD10|MK30DX256VLQ10|MK30DX256VMD10|MK40DN512VLK10|MK40DN512VLL10|MK40DN512VLQ10|MK40DN512VMC10|MK40DN512VMD10|MK40DN512ZVLQ10|MK40DN512ZVMD10|MK40DX128VLQ10|MK40DX128VMD10|MK40DX128ZVLQ10|MK40DX128ZVMD10|MK40DX256VLQ10|MK40DX256VMD10|MK40DX256ZVLQ10|MK40DX256ZVMD10|MK50DN512CLL10|MK50DN512CLQ10|MK50DN512CMC10|MK50DN512CMD10|MK50DX256CLK10|MK50DX256CLL10|MK50DX256CMC10|MK50DX256CMD10|MK52DN512CLQ10|MK52DN512CMD10|MK60DN256ZVLQ10|MK60DN256ZVMD10|MK60DN512ZVLQ10|MK60DN512ZVMD10|MK60DX256ZVLQ10|MK60DX256ZVMD10|MK10DX128VLH7|MK10DX128VLK7|MK10DX128VLL7|MK10DX128VMC7|MK10DX256VLH7|MK10DX256VLK7|MK10DX256VLL7|MK10DX256VMC7|MK10DX64VLH7|MK10DX64VLK7|MK10DX64VMC7|MK21FN1M0AVLQ12|MK21FN1M0AVMC12|MK21FN1M0AVMD12|MK21FN1M0VLQ12|MK21FN1M0VMC12|MK21FN1M0VMD12|MK21FX512AVLQ12|MK21FX512AVMC12|MK21FX512AVMD12|MK21FX512VLQ12|MK21FX512VMC12|MK21FX512VMD12|MK60FN1M0VLQ12|MK60FN1M0VMD12|MK60FX512VLQ12|MK60FX512VMD12|MK61FN1M0CAA12|MK61FN1M0VMD12|MK61FX512VMD12|MK60FN1M0VLQ15|MK60FN1M0VMD15|MK60FX512VLQ15|MK60FX512VMD15|MK61FN1M0VMD15|MK61FX512VMD15)$"
+      ]
+    },
+    {
+      "id": "kinetis_ke02",
+      "file": "nxp_kinetis/kinetis_ke02.json",
+      "vendor": "NXP",
+      "title": "Kinetis KE02 ICS clock tree",
+      "devices": [
+        "^MKE02Z"
+      ]
+    },
+    {
+      "id": "kinetis_ke04_ke06",
+      "file": "nxp_kinetis/kinetis_ke04_ke06.json",
+      "vendor": "NXP",
+      "title": "Kinetis KE04 / KE06 ICS clock tree",
+      "devices": [
+        "^MKE0[46]Z"
+      ]
+    },
+    {
+      "id": "kinetis_ke1xf",
+      "file": "nxp_kinetis/kinetis_ke1xf.json",
+      "vendor": "NXP",
+      "title": "Kinetis KE14F / KE16F / KE18F SCG clock tree",
+      "devices": [
+        "^MKE1[468]F"
+      ]
+    },
+    {
+      "id": "kinetis_ke1xz_48m",
+      "file": "nxp_kinetis/kinetis_ke1xz_48m.json",
+      "vendor": "NXP",
+      "title": "Kinetis KE14Z / KE15Z / KE16Z (48 MHz) SCG clock tree",
+      "devices": [
+        "^MKE1[456]Z\\d+V\\w\\w4$"
+      ]
+    },
+    {
+      "id": "kinetis_ke1xz_72m",
+      "file": "nxp_kinetis/kinetis_ke1xz_72m.json",
+      "vendor": "NXP",
+      "title": "Kinetis KE12Z / KE13Z / KE14Z / KE15Z / KE17Z (72 MHz) SCG clock tree",
+      "devices": [
+        "^MKE1[2-7]Z\\d+V\\w\\w7$"
+      ]
+    },
+    {
+      "id": "kinetis_ke1xz_96m",
+      "file": "nxp_kinetis/kinetis_ke1xz_96m.json",
+      "vendor": "NXP",
+      "title": "Kinetis KE12Z / KE13Z / KE17Z (96 MHz) SCG clock tree",
+      "devices": [
+        "^MKE1[237]Z\\d+V\\w\\w9$"
+      ]
+    },
+    {
+      "id": "kinetis_kl28_k32l2a",
+      "file": "nxp_kinetis/kinetis_kl28_k32l2a.json",
+      "vendor": "NXP",
+      "title": "Kinetis KL28Z / K32 L2A SCG clock tree",
+      "devices": [
+        "^MKL28Z",
+        "^K32L2A"
+      ]
+    },
+    {
+      "id": "kinetis_kl82",
+      "file": "nxp_kinetis/kinetis_kl82.json",
+      "vendor": "NXP",
+      "title": "Kinetis KL82Z MCG PLL (IRC48M) clock tree",
+      "devices": [
+        "^(MKL82Z128VLH7|MKL82Z128VLK7|MKL82Z128VLL7|MKL82Z128VMC7|MKL82Z128VMP7)$"
+      ]
+    },
+    {
+      "id": "kinetis_kl_fll",
+      "file": "nxp_kinetis/kinetis_kl_fll.json",
+      "vendor": "NXP",
+      "title": "Kinetis KL02 / KL1x / KL2x / KL3x / KL46, KW2xZ / KW3x / KW41Z MCG FLL clock tree",
+      "devices": [
+        "^(MKL02Z16VFG4|MKL02Z16VFK4|MKL02Z16VFM4|MKL02Z32CAF4|MKL02Z32VFG4|MKL02Z32VFK4|MKL02Z32VFM4|MKL02Z8VFG4|MKL14Z32VFM4|MKL14Z32VFT4|MKL14Z32VLH4|MKL14Z32VLK4|MKL14Z64VFM4|MKL14Z64VFT4|MKL14Z64VLH4|MKL14Z64VLK4|MKL15Z128CAD4|MKL15Z128VFM4|MKL15Z128VFT4|MKL15Z128VLH4|MKL15Z128VLK4|MKL15Z32VFM4|MKL15Z32VFT4|MKL15Z32VLH4|MKL15Z32VLK4|MKL15Z64VFM4|MKL15Z64VFT4|MKL15Z64VLH4|MKL15Z64VLK4|MKL16Z128VFM4|MKL16Z128VFT4|MKL16Z128VLH4|MKL16Z256VLH4|MKL16Z256VMP4|MKL16Z32VFM4|MKL16Z32VFT4|MKL16Z32VLH4|MKL16Z64VFM4|MKL16Z64VFT4|MKL16Z64VLH4|MKL24Z32VFM4|MKL24Z32VFT4|MKL24Z32VLH4|MKL24Z32VLK4|MKL24Z64VFM4|MKL24Z64VFT4|MKL24Z64VLH4|MKL24Z64VLK4|MKL25Z128VFM4|MKL25Z128VFT4|MKL25Z128VLH4|MKL25Z128VLK4|MKL25Z32VFM4|MKL25Z32VFT4|MKL25Z32VLH4|MKL25Z32VLK4|MKL25Z64VFM4|MKL25Z64VFT4|MKL25Z64VLH4|MKL25Z64VLK4|MKL26Z128CAL4|MKL26Z128VFM4|MKL26Z128VFT4|MKL26Z128VLH4|MKL26Z128VLL4|MKL26Z128VMC4|MKL26Z256VLH4|MKL26Z256VLL4|MKL26Z256VMC4|MKL26Z256VMP4|MKL26Z32VFM4|MKL26Z32VFT4|MKL26Z32VLH4|MKL26Z64VFM4|MKL26Z64VFT4|MKL26Z64VLH4|MKL34Z64VLH4|MKL34Z64VLL4|MKL36Z128VLH4|MKL36Z128VLL4|MKL36Z128VMC4|MKL36Z256VLH4|MKL36Z256VLL4|MKL36Z256VMC4|MKL36Z256VMP4|MKL36Z64VLH4|MKL36Z64VLL4|MKL46Z128VLH4|MKL46Z128VLL4|MKL46Z128VMC4|MKL46Z256VLH4|MKL46Z256VLL4|MKL46Z256VMC4|MKL46Z256VMP4|MKW21Z256VHT4|MKW21Z512VHT4|MKW31Z256VHT4|MKW31Z512CAT4|MKW31Z512VHT4|MKW34A512VFT4|MKW35A512VFP4|MKW35A512VFT4|MKW35Z512VHT4|MKW36A512VFP4|MKW36A512VFT4|MKW36A512VHT4|MKW36Z512VFP4|MKW36Z512VHT4|MKW37A512VFT4|MKW37Z512VFT4|MKW38A512VFT4|MKW38Z512VFT4|MKW39A512VFT4|MKW41Z256VHT4|MKW41Z512CAT4|MKW41Z512VHT4)$"
+      ]
+    },
+    {
+      "id": "kinetis_km_fll_clkdivsys",
+      "file": "nxp_kinetis/kinetis_km_fll_clkdivsys.json",
+      "vendor": "NXP",
+      "title": "Kinetis KM34 / KM35 (75 MHz) MCG FLL clock tree",
+      "devices": [
+        "^(MKM34Z256VLL7|MKM34Z256VLQ7|MKM35Z256VLL7|MKM35Z256VLL7R|MKM35Z256VLQ7|MKM35Z256VLQ7R|MKM35Z512VLL7|MKM35Z512VLL7R|MKM35Z512VLQ7|MKM35Z512VLQ7R)$"
+      ]
+    },
+    {
+      "id": "kinetis_km_fll_sysdiv",
+      "file": "nxp_kinetis/kinetis_km_fll_sysdiv.json",
+      "vendor": "NXP",
+      "title": "Kinetis KM14 / KM33 / KM34 (50 MHz) MCG FLL clock tree",
+      "devices": [
+        "^(MKM14Z128ACHH5|MKM14Z64ACHH5|MKM33Z128ACLH5|MKM33Z128ACLL5|MKM33Z64ACLH5|MKM33Z64ACLL5|MKM34Z128ACLL5)$"
+      ]
+    },
+    {
+      "id": "kinetis_kv1x_fll",
+      "file": "nxp_kinetis/kinetis_kv1x_fll.json",
+      "vendor": "NXP",
+      "title": "Kinetis KV10 / KV11 MCG FLL clock tree",
+      "devices": [
+        "^(MKV10Z128VFM7|MKV10Z128VLC7|MKV10Z128VLF7|MKV10Z128VLH7|MKV10Z16VFM7|MKV10Z16VLC7|MKV10Z16VLF7|MKV10Z32VFM7|MKV10Z32VLC7|MKV10Z32VLF7|MKV10Z64VFM7|MKV10Z64VLC7|MKV10Z64VLF7|MKV10Z64VLH7|MKV11Z128VFM7|MKV11Z128VLC7|MKV11Z128VLF7|MKV11Z128VLH7|MKV11Z64VFM7|MKV11Z64VLC7|MKV11Z64VLF7|MKV11Z64VLH7)$"
+      ]
+    },
+    {
+      "id": "kinetis_kv31_ks2x",
+      "file": "nxp_kinetis/kinetis_kv31_ks2x.json",
+      "vendor": "NXP",
+      "title": "Kinetis KV31F256 / KS20 / KS22 MCG PLL (IRC48M) clock tree",
+      "devices": [
+        "^(MKS20FN128VFT12|MKS20FN128VLH12|MKS20FN128VLL12|MKS20FN256VFT12|MKS20FN256VLH12|MKS20FN256VLL12|MKS22FN128VFT12|MKS22FN128VLH12|MKS22FN128VLL12|MKS22FN256VFT12|MKS22FN256VLH12|MKS22FN256VLL12|MKV31F256VLH12|MKV31F256VLL12)$"
+      ]
+    },
+    {
+      "id": "kinetis_kv31_ks2x_fb",
+      "file": "nxp_kinetis/kinetis_kv31_ks2x_fb.json",
+      "vendor": "NXP",
+      "title": "Kinetis KV31F512 MCG PLL (IRC48M) clock tree",
+      "devices": [
+        "^(MKV31F512VLH12|MKV31F512VLL12)$"
+      ]
+    },
+    {
       "id": "kinetis_kv4x",
       "file": "nxp_kinetis/kinetis_kv4x.json",
       "vendor": "NXP",
@@ -5503,6 +5684,315 @@
       "title": "Kinetis KV5x MCG clock tree",
       "devices": [
         "^MKV5[68]F"
+      ]
+    },
+    {
+      "id": "kinetis_kw45",
+      "file": "nxp_kinetis/kinetis_kw45.json",
+      "vendor": "NXP",
+      "title": "KW45 SCG clock tree",
+      "devices": [
+        "^KW45"
+      ]
+    },
+    {
+      "id": "kinetis_mcg_lite",
+      "file": "nxp_kinetis/kinetis_mcg_lite.json",
+      "vendor": "NXP",
+      "title": "Kinetis KL03 / KL13 / KL17 / KL27 / KL33 / KL43, K32 L2B, MCX C MCG_Lite clock tree",
+      "devices": [
+        "^(K32L2B11VFM0A|K32L2B11VFT0A|K32L2B11VLH0A|K32L2B11VMP0A|K32L2B21VFM0A|K32L2B21VFT0A|K32L2B21VLH0A|K32L2B21VMP0A|K32L2B31VFM0A|K32L2B31VFT0A|K32L2B31VLH0A|K32L2B31VMP0A|MCXC141VFM|MCXC141VLH|MCXC142VFM|MCXC242VFM|MCXC242VLH|MCXC041VFG|MCXC041VFK|MCXC143VFM|MCXC143VFT|MCXC144VFM|MCXC144VFT|MCXC243VFT|MCXC244VFM|MCXC244VFT|MCXC443VLH|MCXC443VMP|MCXC444VLH|MCXC444VMP|MKL03Z16VFG4|MKL03Z16VFK4|MKL03Z32CAF4|MKL03Z32CBF4|MKL03Z32VFG4|MKL03Z32VFK4|MKL03Z8VFG4|MKL03Z8VFK4|MKL13Z32VFM4|MKL13Z32VFT4|MKL13Z32VLH4|MKL13Z32VLK4|MKL13Z32VMP4|MKL13Z64VFM4|MKL13Z64VFT4|MKL13Z64VLH4|MKL13Z64VLK4|MKL13Z64VMP4|MKL17Z128VFM4|MKL17Z128VFT4|MKL17Z128VLH4|MKL17Z128VMP4|MKL17Z256CAL4R|MKL17Z256VFM4|MKL17Z256VFT4|MKL17Z256VLH4|MKL17Z256VMP4|MKL17Z32VDA4|MKL17Z32VFM4|MKL17Z32VFT4|MKL17Z32VLH4|MKL17Z32VMP4|MKL17Z64VDA4|MKL17Z64VFM4|MKL17Z64VFT4|MKL17Z64VLH4|MKL17Z64VMP4|MKL27Z128VFM4|MKL27Z128VFT4|MKL27Z128VLH4|MKL27Z128VMP4|MKL27Z256VFM4|MKL27Z256VFT4|MKL27Z256VLH4|MKL27Z256VMP4|MKL27Z32VDA4|MKL27Z32VFM4|MKL27Z32VFT4|MKL27Z32VLH4|MKL27Z32VMP4|MKL27Z64VDA4|MKL27Z64VFM4|MKL27Z64VFT4|MKL27Z64VLH4|MKL27Z64VMP4|MKL33Z128VLH4|MKL33Z128VMP4|MKL33Z256VLH4|MKL33Z256VMP4|MKL33Z32VFT4|MKL33Z32VLH4|MKL33Z32VLK4|MKL33Z32VMP4|MKL33Z64VFT4|MKL33Z64VLH4|MKL33Z64VLK4|MKL33Z64VMP4|MKL43Z128VLH4|MKL43Z128VMP4|MKL43Z256VLH4|MKL43Z256VMP4)$"
+      ]
+    },
+    {
+      "id": "lpc11x6x",
+      "file": "nxp_lpc/lpc11x6x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC11E6x / LPC11U6x SYSCON clock tree",
+      "devices": [
+        "^LPC11[EU]6"
+      ]
+    },
+    {
+      "id": "lpc11xx",
+      "file": "nxp_lpc/lpc11xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC11xx / LPC11Uxx / LPC11Exx SYSCON clock tree",
+      "devices": [
+        "^LPC110[124]",
+        "^LPC111[0-5]",
+        "^LPC112[45]",
+        "^LPC11A",
+        "^LPC11C",
+        "^LPC11D",
+        "^LPC11U[123]",
+        "^LPC11E[13]"
+      ]
+    },
+    {
+      "id": "lpc12xx",
+      "file": "nxp_lpc/lpc12xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC122x SYSCON clock tree",
+      "devices": [
+        "^LPC122"
+      ]
+    },
+    {
+      "id": "lpc13uxx",
+      "file": "nxp_lpc/lpc13uxx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC1315-LPC1317 / LPC1345-LPC1347 (LPC13Uxx) SYSCON clock tree",
+      "devices": [
+        "^LPC13(15|16|17|45|46|47)"
+      ]
+    },
+    {
+      "id": "lpc13xx",
+      "file": "nxp_lpc/lpc13xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC1311 / LPC1313 / LPC1342 / LPC1343 SYSCON clock tree",
+      "devices": [
+        "^LPC13(11|13|42|43)"
+      ]
+    },
+    {
+      "id": "lpc15xx",
+      "file": "nxp_lpc/lpc15xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC15xx SYSCON clock tree",
+      "devices": [
+        "^LPC15"
+      ]
+    },
+    {
+      "id": "lpc1759_1769",
+      "file": "nxp_lpc/lpc1759_1769.json",
+      "vendor": "NXP",
+      "title": "NXP LPC1759 / LPC1769 PLL0 clock tree (120 MHz)",
+      "devices": [
+        "^LPC1759",
+        "^LPC1769"
+      ]
+    },
+    {
+      "id": "lpc177x_8x_40xx",
+      "file": "nxp_lpc/lpc177x_8x_40xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC177x / LPC178x / LPC407x / LPC408x PLL0 clock tree",
+      "devices": [
+        "^LPC17[78]",
+        "^LPC40[78]"
+      ]
+    },
+    {
+      "id": "lpc17xx",
+      "file": "nxp_lpc/lpc17xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC175x / LPC176x PLL0 clock tree (100 MHz)",
+      "devices": [
+        "^LPC175[1-8]",
+        "^LPC176[4-8]"
+      ]
+    },
+    {
+      "id": "lpc18xx",
+      "file": "nxp_lpc/lpc18xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC18xx CGU clock tree (PLL1, BASE_M3_CLK)",
+      "devices": [
+        "^LPC18"
+      ]
+    },
+    {
+      "id": "lpc43xx",
+      "file": "nxp_lpc/lpc43xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC43xx CGU clock tree (PLL1, BASE_M4_CLK)",
+      "devices": [
+        "^LPC43"
+      ]
+    },
+    {
+      "id": "lpc51u68_5411x",
+      "file": "nxp_lpc/lpc51u68_5411x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC51U68 / LPC5411x FRO / system PLL clock tree",
+      "devices": [
+        "^LPC51U68",
+        "^LPC5411"
+      ]
+    },
+    {
+      "id": "lpc5410x",
+      "file": "nxp_lpc/lpc5410x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC5410x IRC / system PLL clock tree",
+      "devices": [
+        "^LPC5410"
+      ]
+    },
+    {
+      "id": "lpc54628",
+      "file": "nxp_lpc/lpc54628.json",
+      "vendor": "NXP",
+      "title": "NXP LPC54628 FRO / system PLL clock tree (220 MHz)",
+      "devices": [
+        "^LPC5462"
+      ]
+    },
+    {
+      "id": "lpc546xx",
+      "file": "nxp_lpc/lpc546xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC54605 - LPC54618 FRO / system PLL clock tree (180 MHz)",
+      "devices": [
+        "^LPC5460",
+        "^LPC5461"
+      ]
+    },
+    {
+      "id": "lpc550x_55s0x",
+      "file": "nxp_lpc/lpc550x_55s0x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC550x / LPC55S0x FRO / PLL0 clock tree (96 MHz)",
+      "devices": [
+        "^LPC550",
+        "^LPC55S0"
+      ]
+    },
+    {
+      "id": "lpc551x_55s1x",
+      "file": "nxp_lpc/lpc551x_55s1x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC551x / LPC55S1x FRO / PLL0 clock tree",
+      "devices": [
+        "^LPC551",
+        "^LPC55S1"
+      ]
+    },
+    {
+      "id": "lpc552x_55s2x_55s6x",
+      "file": "nxp_lpc/lpc552x_55s2x_55s6x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC552x / LPC55S2x / LPC55S6x FRO / PLL0 clock tree",
+      "devices": [
+        "^LPC552",
+        "^LPC55S2",
+        "^LPC55S6"
+      ]
+    },
+    {
+      "id": "lpc553x_55s3x",
+      "file": "nxp_lpc/lpc553x_55s3x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC553x / LPC55S3x FRO / PLL0 clock tree",
+      "devices": [
+        "^LPC553",
+        "^LPC55S3"
+      ]
+    },
+    {
+      "id": "lpc80x",
+      "file": "nxp_lpc/lpc80x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC802 / LPC804 FRO clock tree",
+      "devices": [
+        "^LPC80[24]"
+      ]
+    },
+    {
+      "id": "lpc810",
+      "file": "nxp_lpc/lpc810.json",
+      "vendor": "NXP",
+      "title": "NXP LPC810 SYSCON clock tree (no crystal pins)",
+      "devices": [
+        "^LPC810"
+      ]
+    },
+    {
+      "id": "lpc81x",
+      "file": "nxp_lpc/lpc81x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC811 / LPC812 SYSCON clock tree",
+      "devices": [
+        "^LPC81[12]"
+      ]
+    },
+    {
+      "id": "lpc82x",
+      "file": "nxp_lpc/lpc82x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC82x / LPC83x SYSCON clock tree",
+      "devices": [
+        "^LPC8[23]"
+      ]
+    },
+    {
+      "id": "lpc84x",
+      "file": "nxp_lpc/lpc84x.json",
+      "vendor": "NXP",
+      "title": "NXP LPC84x FRO / SYSCON clock tree",
+      "devices": [
+        "^LPC84"
+      ]
+    },
+    {
+      "id": "lpc864",
+      "file": "nxp_lpc/lpc864.json",
+      "vendor": "NXP",
+      "title": "NXP LPC864 FRO / SYSCON clock tree",
+      "devices": [
+        "^LPC864"
+      ]
+    },
+    {
+      "id": "lpc865",
+      "file": "nxp_lpc/lpc865.json",
+      "vendor": "NXP",
+      "title": "NXP LPC865 FRO / SYSCON clock tree",
+      "devices": [
+        "^LPC865"
+      ]
+    },
+    {
+      "id": "lpc8n04",
+      "file": "nxp_lpc/lpc8n04.json",
+      "vendor": "NXP",
+      "title": "NXP LPC8N04 SFRO clock tree",
+      "devices": [
+        "^LPC8N04"
+      ]
+    },
+    {
+      "id": "mcxc151",
+      "file": "nxp_mcx/mcxc151.json",
+      "vendor": "NXP",
+      "title": "NXP MCX C151 (FRO12M / FRO_HF, 48 MHz)",
+      "devices": [
+        "^MCXC151VFG$",
+        "^MCXC151VFK$",
+        "^MCXC151VFM$",
+        "^MCXC151VFT$",
+        "^MCXC151VLF$"
+      ]
+    },
+    {
+      "id": "mcxc16x",
+      "file": "nxp_mcx/mcxc16x.json",
+      "vendor": "NXP",
+      "title": "NXP MCX C161 / C162 (FRO12M / FRO_HF, 72 MHz)",
+      "devices": [
+        "^MCXC161VFG$",
+        "^MCXC161VFK$",
+        "^MCXC161VFM$",
+        "^MCXC161VFT$",
+        "^MCXC161VLF$",
+        "^MCXC162VFG$",
+        "^MCXC162VFK$",
+        "^MCXC162VFM$",
+        "^MCXC162VFT$",
+        "^MCXC162VLF$"
       ]
     },
     {

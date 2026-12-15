@@ -14,6 +14,8 @@ clock_graphs/
   microchip_sam/*.json written by scripts/clock_graphs/microchip_sam_graphs.py
   ti/*.json            written by scripts/clock_graphs/ti_graphs.py
   nxp_kinetis/*.json   written by scripts/clock_graphs/nxp_kinetis_graphs.py
+  nxp_lpc/*.json       written by scripts/clock_graphs/nxp_lpc_graphs.py (LPC8xx, LPC11xx-LPC15xx SYSCON / FRO, LPC17xx / LPC40xx PLL0, LPC18xx / LPC43xx CGU, LPC51U68 / LPC5410x / LPC5411x / LPC546xx encoded SYSPLL, LPC55xx PLL0)
+  nxp_mcx/*.json       written by scripts/clock_graphs/nxp_mcx_graphs.py (MCX C151 / C161 / C162 SCG FRO12M / FRO_HF, SYSCON AHBCLKDIV)
   toshiba/*.json       written by scripts/clock_graphs/toshiba_graphs.py
   nuvoton/*.json       written by scripts/clock_graphs/nuvoton_graphs.py
   adi/*.json           written by scripts/clock_graphs/adi_graphs.py
@@ -49,7 +51,11 @@ do not validate.
   STM32CubeMX database content is used (its SLA0048 license forbids open-source
   redistribution).
 * **Toshiba** graphs (TMPM3H, TMPM4K, TMPM4L) and **NXP Kinetis** MCG graphs (K20/K5x/K60, K22F/K64F, K65/K66,
-  K80/K82, KV4x, KV5x) are written by hand from the reference manuals. The Toshiba TMPM4G, TMPM4GN/GQ/GR, TMPM4N,
+  K80/K82, KV4x, KV5x) are written by hand from the reference manuals. The NXP Kinetis KE02 / KE04 / KE06 (ICS),
+  KE1xZ / KE1xF / KL28 / K32 L2A and KW45 (SCG) graphs, and the internal-source MCG graphs of the other Kinetis
+  families (MCG_Lite HIRC; MCG FEI for KL / K1x-K6x / KM / KV1x / KV46 / KW; IRC48M FEE / PEE for K02F / KV3x / KS2x /
+  K24 / K26-K28 / K8x / KL82) follow the NXP data sheets (device clock specifications) and the MCUXpresso SDK
+  fsl_clock.c / board clock_config.c files. The Toshiba TMPM4G, TMPM4GN/GQ/GR, TMPM4N,
   TMPM4K0-K4 (xA / xB), TMPM4KH, TMPM4KL-KQ, TMPM4M and TMPM4H graphs follow the Toshiba DFPs (system_TMPM4*.c,
   SVD), the TMPM471 graph the TX04-M471 DFP; the TX03 graphs (TMPM33x, TMPM34x, TMPM361-369, TMPM37x, TMPM38x,
   TMPM3U, TMPM3V) use only the PLLSET constants of the Toshiba system_TMPM3xx.c files (Toshiba GitHub CMSIS

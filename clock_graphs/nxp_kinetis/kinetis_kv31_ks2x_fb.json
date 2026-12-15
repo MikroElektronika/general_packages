@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "id": "kinetis_kv31_ks2x_fb",
+  "title": "Kinetis KV31F512 MCG PLL (IRC48M) clock tree",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MKV31F51212 fsl_clock.c (PEE, OSCSEL IRC48M), FRDM-KV31F clock_config.c",
+  "devices": ["^(MKV31F512VLH12|MKV31F512VLL12)$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "irc48m",
+      "label": "IRC48M 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IRC48M 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "48 MHz internal oscillator, MCG external reference (OSCSEL)."
+    },
+    {
+      "id": "fllref",
+      "label": "FRDIV /1280",
+      "kind": "divider",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "1280", "label": "/1280", "from": "irc48m", "div": 1280}
+      ]
+    },
+    {
+      "id": "fll",
+      "label": "FLL (DRS)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "640", "label": "x640", "from": "fllref", "mul": 640, "set": {"MCG_C4.DRST_DRS": "00000000"}},
+        {"id": "1280", "label": "x1280", "from": "fllref", "mul": 1280, "set": {"MCG_C4.DRST_DRS": "00000020"}},
+        {"id": "1920", "label": "x1920", "from": "fllref", "mul": 1920, "set": {"MCG_C4.DRST_DRS": "00000040"}},
+        {"id": "2560", "label": "x2560", "from": "fllref", "mul": 2560, "set": {"MCG_C4.DRST_DRS": "00000060"}}
+      ]
+    },
+    {
+      "id": "prdiv",
+      "label": "PLL /PRDIV",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "range": {"from": "irc48m", "op": "div", "min": 1, "max": 24, "field": "MCG_C5.PRDIV", "lsb": 0, "scale": 1, "offset": -1},
+      "min": 2000000,
+      "max": 4000000,
+      "tooltip": "PLL reference: 2-4 MHz."
+    },
+    {
+      "id": "pll",
+      "label": "PLL xVDIV",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "prdiv", "op": "mul", "min": 24, "max": 55, "field": "MCG_C6.VDIV", "lsb": 0, "scale": 1, "offset": -24},
+      "min": 48000000,
+      "max": 120000000
+    },
+    {
+      "id": "mcgout",
+      "label": "MCGOUTCLK (PLLS)",
+      "kind": "mux",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "pll", "label": "PLL (PEE)", "from": "pll", "set": {"MCG_C6.PLLS": "00000040"}},
+        {"id": "fll", "label": "FLL (FEE)", "from": "fll", "set": {"MCG_C6.PLLS": "00000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (OUTDIV1)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "range": {"from": "mcgout", "op": "div", "min": 1, "max": 16, "field": "SIM_CLKDIV1.OUTDIV1", "lsb": 28, "scale": 1, "offset": -1},
+      "max": 120000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus (OUTDIV2)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "range": {"from": "mcgout", "op": "div", "min": 1, "max": 16, "field": "SIM_CLKDIV1.OUTDIV2", "lsb": 24, "scale": 1, "offset": -1},
+      "max": 60000000,
+      "consumer": true
+    },
+    {
+      "id": "flexbus",
+      "label": "FlexBus (OUTDIV3)",
+      "kind": "divider",
+      "x": 5,
+      "y": 2,
+      "range": {"from": "mcgout", "op": "div", "min": 1, "max": 16, "field": "SIM_CLKDIV1.OUTDIV3", "lsb": 20, "scale": 1, "offset": -1},
+      "tooltip": "FlexBus clock: at most 30 MHz when the FlexBus is used."
+    },
+    {
+      "id": "flash",
+      "label": "Flash (OUTDIV4)",
+      "kind": "divider",
+      "x": 5,
+      "y": 3,
+      "range": {"from": "mcgout", "op": "div", "min": 1, "max": 16, "field": "SIM_CLKDIV1.OUTDIV4", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 25000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "f.core >= f.bus && f.bus >= f.flash", "message": "The core clock must be at least the bus clock, and the bus clock at least the flash clock."}
+  ],
+  "notes": ["Above 80 MHz core clock SystemInit switches to HSRUN mode (no flash programming in HSRUN)."]
+}

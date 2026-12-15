@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "kinetis_kw45",
+  "title": "KW45 SCG clock tree",
+  "vendor": "NXP",
+  "source": "KW45 data sheet table 27 (VDD_CORE 1.1 V), KW45B41Z-EVK clock_config.c",
+  "devices": ["^KW45"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "Slow IRC 6 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Slow IRC 6 MHz", "mul": 6000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "Fast IRC (FIRC)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"SCG_FIRCCFG.RANGE": "00000000"}},
+        {"id": "64", "label": "64 MHz", "mul": 64000000, "set": {"SCG_FIRCCFG.RANGE": "00000001"}},
+        {"id": "96", "label": "96 MHz", "mul": 96000000, "set": {"SCG_FIRCCFG.RANGE": "00000002"}}
+      ]
+    },
+    {
+      "id": "scs",
+      "label": "System clock source (SCS)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "sirc", "label": "Slow IRC", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "Fast IRC", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (DIVCORE)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "range": {"from": "scs", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVCORE", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus (DIVBUS)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVBUS", "lsb": 4, "scale": 1, "offset": -1},
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "slow",
+      "label": "Flash (DIVSLOW)",
+      "kind": "divider",
+      "x": 7,
+      "y": 2,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVSLOW", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 24000000,
+      "consumer": true
+    }
+  ]
+}

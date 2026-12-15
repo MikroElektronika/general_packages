@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "mcxc151",
+  "title": "NXP MCX C151 (FRO12M / FRO_HF, 48 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MCXC162 / MCXC151 fsl_clock.c (CLOCK_SetupFROHFClocking, CLOCK_SetFLASHAccessCyclesForFreq), project_template clock_config.c (BOARD_BootClockFROHF72M)",
+  "devices": ["^MCXC151VFG$", "^MCXC151VFK$", "^MCXC151VFM$", "^MCXC151VFT$", "^MCXC151VLF$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "FRO12M (SIRC 12 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "FRO12M (SIRC 12 MHz)", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "FRO_HF (FIRC)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "36", "label": "36 MHz", "mul": 36000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "00000000"}},
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "00000004"}}
+      ]
+    },
+    {
+      "id": "main",
+      "label": "Main clock (SCG RCCR.SCS)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "sirc", "label": "FRO12M", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "FRO_HF", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (AHBCLKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 16, "field": "SYSCON_AHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 48000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["SystemInit sets the flash wait states for the core clock (0 up to 36 MHz, 1 up to 72 MHz, SD mode)."]
+}

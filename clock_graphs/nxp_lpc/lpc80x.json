@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "lpc80x",
+  "title": "NXP LPC802 / LPC804 FRO clock tree",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK LPC804 fsl_clock.c, fsl_romapi.h",
+  "devices": ["^LPC80[24]"],
+  "fosc": "sysclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "fro",
+      "label": "FRO 15 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "FRO 15 MHz", "mul": 15000000}
+      ],
+      "tooltip": "FRO oscillator set to 30 MHz by the system library (ROM API), FRO = oscillator / 2"
+    },
+    {
+      "id": "frodiv",
+      "label": "FRO_DIV (/2)",
+      "kind": "divider",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "2", "label": "/2", "from": "fro", "div": 2}
+      ]
+    },
+    {
+      "id": "mainclk",
+      "label": "Main clock (MAINCLKSEL)",
+      "kind": "mux",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "fro", "label": "FRO", "from": "fro", "set": {"SYSCON_MAINCLKSEL.SEL": "00000000"}},
+        {"id": "frodiv", "label": "FRO_DIV", "from": "frodiv", "set": {"SYSCON_MAINCLKSEL.SEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "System clock (SYSAHBCLKDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "range": {"from": "mainclk", "op": "div", "min": 1, "max": 16, "field": "SYSCON_SYSAHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": 0},
+      "max": 15000000,
+      "consumer": true
+    }
+  ]
+}
