@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "mcxa14x",
+  "title": "NXP MCX A144 / A145 / A146 (FRO12M / FRO_HF, 48 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MCXA156 fsl_clock.c (CLOCK_SetupFROHFClocking), fsl_spc.c, project_template clock_config.c (BOARD_BootClockFRO96M)",
+  "devices": ["^MCXA144VFT$", "^MCXA144VLH$", "^MCXA144VLL$", "^MCXA144VMP$", "^MCXA144VPJ$", "^MCXA145VFT$", "^MCXA145VLH$", "^MCXA145VLL$", "^MCXA145VMP$", "^MCXA145VPJ$", "^MCXA146VFT$", "^MCXA146VLH$", "^MCXA146VLL$", "^MCXA146VMP$", "^MCXA146VPJ$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "FRO12M (SIRC 12 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "FRO12M (SIRC 12 MHz)", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "FRO_HF (FIRC)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "00000002"}}
+      ]
+    },
+    {
+      "id": "main",
+      "label": "Main clock (SCG RCCR.SCS)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "sirc", "label": "FRO12M", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "FRO_HF", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (AHBCLKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 16, "field": "SYSCON_AHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 48000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["SystemInit sets LDO_CORE 1.1 V and SRAM 1.1 V above 48 MHz core clock (else 1.0 V), and the flash wait states: 0 up to 24 MHz, 1 up to 64 MHz, 2 up to 96 MHz."]
+}

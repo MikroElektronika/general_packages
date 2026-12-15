@@ -15,7 +15,7 @@ clock_graphs/
   ti/*.json            written by scripts/clock_graphs/ti_graphs.py
   nxp_kinetis/*.json   written by scripts/clock_graphs/nxp_kinetis_graphs.py
   nxp_lpc/*.json       written by scripts/clock_graphs/nxp_lpc_graphs.py (LPC8xx, LPC11xx-LPC15xx SYSCON / FRO, LPC17xx / LPC40xx PLL0, LPC18xx / LPC43xx CGU, LPC51U68 / LPC5410x / LPC5411x / LPC546xx encoded SYSPLL, LPC55xx PLL0)
-  nxp_mcx/*.json       written by scripts/clock_graphs/nxp_mcx_graphs.py (MCX C151 / C161 / C162 SCG FRO12M / FRO_HF, SYSCON AHBCLKDIV)
+  nxp_mcx/*.json       written by scripts/clock_graphs/nxp_mcx_graphs.py (MCX C151 / C161 / C162 and MCX A SCG FRO12M / FRO_HF, SYSCON AHBCLKDIV)
   toshiba/*.json       written by scripts/clock_graphs/toshiba_graphs.py
   nuvoton/*.json       written by scripts/clock_graphs/nuvoton_graphs.py
   adi/*.json           written by scripts/clock_graphs/adi_graphs.py

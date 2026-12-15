@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "mcxa2x_5x",
+  "title": "NXP MCX A28x / A45x / A53x / A56x / A577 (FRO12M / FRO_HF, 192 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MCXA577 fsl_clock.c (CLOCK_SetupFROHFClocking, CLOCK_SetFLASHAccessCyclesForFreq), fsl_spc.c, FRDM-MCXA577 clock_config.c (BOARD_BootClockFROHF192M)",
+  "devices": ["^MCXA286VLL$", "^MCXA286VLQ$", "^MCXA286VPN$", "^MCXA287VLL$", "^MCXA287VLQ$", "^MCXA287VPN$", "^MCXA456VLL$", "^MCXA456VLQ$", "^MCXA456VPN$", "^MCXA457VLL$", "^MCXA457VLQ$", "^MCXA457VPN$", "^MCXA536VLL$", "^MCXA536VLQ$", "^MCXA536VPN$", "^MCXA537VLL$", "^MCXA537VLQ$", "^MCXA537VPN$", "^MCXA566VLL$", "^MCXA566VLQ$", "^MCXA566VPN$", "^MCXA567VLL$", "^MCXA567VLQ$", "^MCXA567VPN$", "^MCXA577VLL$", "^MCXA577VLQ$", "^MCXA577VPN$", "^MCXA556VPN$", "^MCXA556BVPN$", "^MCXA557VPN$", "^MCXA557BVPN$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "FRO12M (SIRC 12 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "FRO12M (SIRC 12 MHz)", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "FRO_HF (FIRC)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "00000002"}},
+        {"id": "64", "label": "64 MHz", "mul": 64000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "00000006"}},
+        {"id": "96", "label": "96 MHz", "mul": 96000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "0000000A"}},
+        {"id": "192", "label": "192 MHz", "mul": 192000000, "set": {"SCG_FIRCCFG.FREQ_SEL": "0000000E"}}
+      ]
+    },
+    {
+      "id": "main",
+      "label": "Main clock (SCG RCCR.SCS)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "sirc", "label": "FRO12M", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "FRO_HF", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (AHBCLKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 16, "field": "SYSCON_AHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 192000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["SystemInit keeps LDO_CORE at overdrive (1.2 V) and SRAM at 1.2 V for every speed (FRDM-MCXA577 configurations), and sets the flash wait states: 0 up to 40 MHz, 1 up to 80 MHz, 2 up to 160 MHz, 4 up to 192 MHz.", "The parts are rated 240 MHz, which needs PLL1; FRO_HF 192 MHz is the highest core clock here."]
+}
