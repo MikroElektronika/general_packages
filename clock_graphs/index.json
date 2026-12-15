@@ -6185,6 +6185,15 @@
       ]
     },
     {
+      "id": "ra6b1",
+      "file": "renesas_ra/ra6b1.json",
+      "vendor": "Renesas",
+      "title": "Renesas RA6B1 (RA for Wireless) clock tree",
+      "devices": [
+        "^R7KA6B1"
+      ]
+    },
+    {
       "id": "ra6e1",
       "file": "renesas_ra/ra6e1.json",
       "vendor": "Renesas",

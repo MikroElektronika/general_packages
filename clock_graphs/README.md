@@ -33,6 +33,7 @@ clock_graphs/
   microchip_pic_usb/*.json written by scripts/clock_graphs/microchip_pic_usb_graphs.py (USB PIC16/PIC18: CPUDIV/PLLDIV)
   microchip_dspic/*.json written by scripts/clock_graphs/microchip_dspic_graphs.py (dsPIC30F/dsPIC33F/E, PIC24F/H/E)
   renesas_ra/*.json    converted from Renesas FSP packs by scripts/clock_graphs/convert_fsp_ra.py
+                       (ra6b1.json: written by scripts/clock_graphs/renesas_rafw_graphs.py, RA for Wireless)
   sonix/*.json         written by scripts/clock_graphs/sonix_graphs.py (SN32F1/F2/F7/F8)
   hdsc/*.json          written by scripts/clock_graphs/hdsc_graphs.py (HC32 Cortex-M0+ and Cortex-M4)
   cmsemicon/*.json     written by scripts/clock_graphs/cms_graphs.py (BAT32/CMS32 Cortex-M0+, BAT32G439)
@@ -171,7 +172,10 @@ do not validate.
 * **Renesas RA** graphs are converted from the `<clock>` section of the FSP MCU packs
   (`.module_descriptions/Renesas##BSP##<family>##fsp####<version>.xml`), part of the RA MCU BSP
   released by Renesas under BSD-3-Clause (see https://github.com/renesas/fsp/blob/master/LICENSE.md).
-  Each converted file names its FSP version in `source`.
+  Each converted file names its FSP version in `source`. RA6B1 (RA for Wireless) has its own clock generator
+  (CRG_TOP) and no `<clock>` section in the FSP pack: `renesas_rafw_graphs.py` writes its graph by hand from the
+  datasheet (sys_clk = RCHS / XTAL32M / XTAL64M / PLL 128 MHz, HCLK = sys_clk / HCLK_DIV, PCLK = HCLK / PCLK_DIV,
+  lp_clk = RCLP / RCX / XTAL32K); `--defs` checks graph HCLK == definition clock.
 
 ## Graph format (schema 1)
 
