@@ -7,6 +7,21 @@
  * on TFT displays with touch support.
  */
 
+/*
+ * IPS Display Click pins.
+ * The display uses the mikroBUS socket chosen in the configuration.
+ * To use other pins, uncomment the ones you need and set them here, above the includes.
+ * Pins left commented out stay on the socket.
+ */
+// #define DISPLAY_SPI_MIKROBUS MIKROBUS_1  // Another mikroBUS socket.
+// #define IPS_CS_PIN           HAL_PIN_NC  // Or single pins, e.g. GPIO_PD15.
+// #define IPS_RST_PIN          HAL_PIN_NC
+// #define IPS_DC_PIN           HAL_PIN_NC
+// #define IPS_BCK_PIN          HAL_PIN_NC  // Backlight.
+// #define IPS_SCK_PIN          HAL_PIN_NC  // SCK, MISO and MOSI must be on the same SPI module.
+// #define IPS_MISO_PIN         HAL_PIN_NC
+// #define IPS_MOSI_PIN         HAL_PIN_NC
+
 #ifdef PREINIT_SUPPORTED
 #include "preinit.h"
 #endif
@@ -73,8 +88,14 @@ void board_init()
     touch_controller_init(&display_driver, TFT_MAX_BACKLIGHT);
 
     #if defined(tp_st7789) && (_TFT_HEIGHT_ > _TFT_WIDTH_)
+    #ifdef IPS_MAP_CS
+    // Pins the SDK gives the display, the mikroBUS socket or pins set one by one.
+    digital_out_init(&disp_pin_cs, IPS_MAP_CS);
+    digital_out_init(&disp_pin_dc, IPS_MAP_DC);
+    #else
     digital_out_init(&disp_pin_cs, MIKROBUS(DISPLAY_SPI_MIKROBUS, MIKROBUS_CS));
     digital_out_init(&disp_pin_dc, MIKROBUS(DISPLAY_SPI_MIKROBUS, MIKROBUS_INT));
+    #endif
     display_driver.fill_f = display_fill_offset;
     display_driver.begin_frame_f = display_begin_frame_offset;
     #endif
