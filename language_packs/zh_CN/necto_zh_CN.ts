@@ -618,6 +618,10 @@ Do you want to update now?</source>
         <source>Update</source>
         <translation>更新</translation>
     </message>
+    <message>
+        <source>Don't show again</source>
+        <translation>不再显示</translation>
+    </message>
 </context>
 <context>
     <name>AuthorCommitterDate</name>
@@ -979,6 +983,10 @@ They may be read-only, or the disk may be full. If you continue, files that are 
 Double-click to open it in the Package manager</source>
         <translation>%1
 双击可在包管理器中打开</translation>
+    </message>
+    <message>
+        <source>Display</source>
+        <translation>显示屏</translation>
     </message>
 </context>
 <context>
@@ -11596,7 +11604,20 @@ Tick: kernel ticks counted since the scheduler started.</source>
         <source>Changes will be visible after you restart NECTO Studio.</source>
         <translation>重启 NECTO Studio 后更改将生效。</translation>
     </message>
-<message><source>Browse</source><translation>浏览</translation></message></context>
+<message><source>Browse</source><translation>浏览</translation></message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Don't show update notices</source>
+        <translation>不显示更新通知</translation>
+    </message>
+    <message>
+        <source>Don't tell about new versions of NECTO Studio and mikroSDK at startup. Help &gt; Check for updates still does.</source>
+        <translation>启动时不提示 NECTO Studio 和 mikroSDK 的新版本。“帮助 &gt; 检查更新”仍会显示。</translation>
+    </message>
+</context>
 <context>
     <name>GeneralPanel</name>
     <message>
@@ -11976,6 +11997,5850 @@ Tick: kernel ticks counted since the scheduler started.</source>
     <message>
         <source>&lt;p&gt;The &lt;strong&gt;Application Output&lt;/strong&gt; logs runtime behavior and debug messages from your application, helping you track execution flow.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;strong&gt;应用程序输出&lt;/strong&gt;记录应用程序的运行时行为和调试消息，帮助您跟踪执行流程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Editor</source>
+        <translation>编辑器</translation>
+    </message>
+    <message>
+        <source>Libraries and packages</source>
+        <translation>库和软件包</translation>
+    </message>
+    <message>
+        <source>Build and output</source>
+        <translation>构建和输出</translation>
+    </message>
+    <message>
+        <source>Configurations</source>
+        <translation>配置</translation>
+    </message>
+    <message>
+        <source>Debugging</source>
+        <translation>调试</translation>
+    </message>
+    <message>
+        <source>Projects</source>
+        <translation>项目</translation>
+    </message>
+    <message>
+        <source>Build with AI</source>
+        <translation>使用 AI 构建</translation>
+    </message>
+    <message>
+        <source>Remote Board Farm</source>
+        <translation>远程板卡农场</translation>
+    </message>
+    <message>
+        <source>Trace</source>
+        <translation>跟踪</translation>
+    </message>
+    <message>
+        <source>Getting started</source>
+        <translation>入门</translation>
+    </message>
+    <message>
+        <source>Visual designers</source>
+        <translation>可视化设计器</translation>
+    </message>
+    <message>
+        <source>Source control</source>
+        <translation>版本控制</translation>
+    </message>
+    <message>
+        <source>Add and manage project files</source>
+        <translation>添加和管理项目文件</translation>
+    </message>
+    <message>
+        <source>Create source and header files, add existing files, and remove, rename, copy the path of or locate files from the Project explorer.</source>
+        <translation>创建源文件和头文件、添加现有文件，并在项目资源管理器中移除、重命名、定位文件或复制文件路径。</translation>
+    </message>
+    <message>
+        <source>Add libraries and packages to a project</source>
+        <translation>向项目添加库和软件包</translation>
+    </message>
+    <message>
+        <source>Choose the libraries your project uses with Manage project libraries, install a missing package, include it in your code and build.</source>
+        <translation>通过“管理项目库”选择项目使用的库，安装缺少的软件包，将其包含到代码中并构建。</translation>
+    </message>
+    <message>
+        <source>Ask the NECTO Assistant</source>
+        <translation>向 NECTO 助手提问</translation>
+    </message>
+    <message>
+        <source>Ask the AI about your code, MCUs and Click boards in the NECTO Assistant panel, and let it explain build errors.</source>
+        <translation>在 NECTO 助手面板中就您的代码、MCU 和 Click 板向 AI 提问，并让它解释构建错误。</translation>
+    </message>
+    <message>
+        <source>Turn on TabNine code completion</source>
+        <translation>启用 TabNine 代码补全</translation>
+    </message>
+    <message>
+        <source>Enable TabNine in the editor settings and get AI suggestions next to the language server's completions.</source>
+        <translation>在编辑器设置中启用 TabNine，在语言服务器的补全项之外获得 AI 建议。</translation>
+    </message>
+    <message>
+        <source>Print debug messages with printf</source>
+        <translation>使用 printf 打印调试消息</translation>
+    </message>
+    <message>
+        <source>Add printf calls to your code, run it on a remote board and read the messages in Application output.</source>
+        <translation>在代码中添加 printf 调用，在远程开发板上运行，并在“应用程序输出”中查看消息。</translation>
+    </message>
+    <message>
+        <source>Build and fix errors</source>
+        <translation>构建并修复错误</translation>
+    </message>
+    <message>
+        <source>Build a project, read the compiler output, jump from Issues to the line with the error, fix it and build again.</source>
+        <translation>构建项目，阅读编译器输出，从“问题”跳转到出错的代码行，修复后重新构建。</translation>
+    </message>
+    <message>
+        <source>Change the project configuration</source>
+        <translation>更改项目配置</translation>
+    </message>
+    <message>
+        <source>Switch an open project to another configuration and review what changes when you do.</source>
+        <translation>将已打开的项目切换到另一个配置，并查看切换后发生的变化。</translation>
+    </message>
+    <message>
+        <source>Choose a compiler</source>
+        <translation>选择编译器</translation>
+    </message>
+    <message>
+        <source>Pick the compiler a configuration builds with, mikroC AI, GCC, Clang or Microchip XC, and open its settings.</source>
+        <translation>选择配置构建时使用的编译器（mikroC AI、GCC、Clang 或 Microchip XC），并打开其设置。</translation>
+    </message>
+    <message>
+        <source>Change the build system settings</source>
+        <translation>更改构建系统设置</translation>
+    </message>
+    <message>
+        <source>Set the active target and build output folder, edit CMake cache entries and add build and clean steps.</source>
+        <translation>设置活动目标和构建输出文件夹，编辑 CMake 缓存条目，并添加构建和清理步骤。</translation>
+    </message>
+    <message>
+        <source>Navigate and complete code</source>
+        <translation>代码导航与补全</translation>
+    </message>
+    <message>
+        <source>Use the language server: code completion, go to definition, references and symbols, and where to look when it stops working.</source>
+        <translation>使用语言服务器：代码补全、转到定义、查找引用和符号，以及它停止工作时的排查方法。</translation>
+    </message>
+    <message>
+        <source>CODEGRIP programmer settings</source>
+        <translation>CODEGRIP 编程器设置</translation>
+    </message>
+    <message>
+        <source>Where CODEGRIP's devices, Wi-Fi, GDB server and target options live, and what NECTO sets for you on Remote Board Farm boards.</source>
+        <translation>了解 CODEGRIP 的设备、Wi-Fi、GDB 服务器和目标选项的位置，以及 NECTO 为远程板卡农场的开发板自动设置的内容。</translation>
+    </message>
+    <message>
+        <source>Set the MCU clock and configuration registers</source>
+        <translation>设置 MCU 时钟和配置寄存器</translation>
+    </message>
+    <message>
+        <source>Open the MCU settings of a configuration to set the clock in MHz, apply a config scheme and review the configuration registers.</source>
+        <translation>打开配置的 MCU 设置，以 MHz 为单位设置时钟，应用配置方案并查看配置寄存器。</translation>
+    </message>
+    <message>
+        <source>Convert numbers with the Converter</source>
+        <translation>使用转换器转换数值</translation>
+    </message>
+    <message>
+        <source>Convert integers between decimal, hex, binary and character, and floating-point values to IEEE 754, Microchip and radix 1.15 bit patterns.</source>
+        <translation>在十进制、十六进制、二进制和字符之间转换整数，并将浮点值转换为 IEEE 754、Microchip 和 radix 1.15 位模式。</translation>
+    </message>
+    <message>
+        <source>Define a custom board</source>
+        <translation>定义自定义开发板</translation>
+    </message>
+    <message>
+        <source>Describe your own board with the Custom board tool: name, SDK, image, MCU and mikroBUS sockets with their pin mapping.</source>
+        <translation>使用自定义开发板工具描述您自己的开发板：名称、SDK、图片、MCU，以及 mikroBUS 插座及其引脚映射。</translation>
+    </message>
+    <message>
+        <source>Read the debugger output</source>
+        <translation>阅读调试器输出</translation>
+    </message>
+    <message>
+        <source>Find what your program prints in Application output, and turn on Debugger output to see what the debugger itself does.</source>
+        <translation>在“应用程序输出”中查看程序打印的内容，并启用“调试器输出”以了解调试器自身的操作。</translation>
+    </message>
+    <message>
+        <source>Work with files in the code editor</source>
+        <translation>在代码编辑器中处理文件</translation>
+    </message>
+    <message>
+        <source>Open files in tabs, save and close them from the File menu, and split the editor to see two files side by side.</source>
+        <translation>在标签页中打开文件，通过“文件”菜单保存和关闭文件，并拆分编辑器以并排查看两个文件。</translation>
+    </message>
+    <message>
+        <source>Appearance and debugging settings</source>
+        <translation>外观和调试设置</translation>
+    </message>
+    <message>
+        <source>Fine-tune how NECTO Studio looks and moves, and how debug sessions show values and wait for remote boards.</source>
+        <translation>微调 NECTO Studio 的外观和动画效果，以及调试会话显示值和等待远程开发板的方式。</translation>
+    </message>
+    <message>
+        <source>Flash a program to a remote board</source>
+        <translation>将程序烧录到远程开发板</translation>
+    </message>
+    <message>
+        <source>Build your project, flash it to a Remote Board Farm board and watch it run through the live camera.</source>
+        <translation>构建项目，将其烧录到远程板卡农场的开发板，并通过实时摄像头观看运行情况。</translation>
+    </message>
+    <message>
+        <source>Inspect FreeRTOS tasks and queues</source>
+        <translation>检查 FreeRTOS 任务和队列</translation>
+    </message>
+    <message>
+        <source>Debug a FreeRTOS project on a Remote Board Farm board and read its scheduler, tasks, queues and heap.</source>
+        <translation>在远程板卡农场的开发板上调试 FreeRTOS 项目，并查看其调度器、任务、队列和堆。</translation>
+    </message>
+    <message>
+        <source>Branches, merges and conflicts</source>
+        <translation>分支、合并与冲突</translation>
+    </message>
+    <message>
+        <source>Create and switch branches, merge, rebase and cherry-pick, keep work aside in a stash, tag releases and resolve merge conflicts.</source>
+        <translation>创建和切换分支，进行合并、变基和拣选，将工作暂时保存到贮藏区，为发布版本添加标签并解决合并冲突。</translation>
+    </message>
+    <message>
+        <source>Commit and sync your changes</source>
+        <translation>提交并同步更改</translation>
+    </message>
+    <message>
+        <source>Review your changes in the diff view, stage, discard or ignore files, then commit, push and sync with the remote.</source>
+        <translation>在差异视图中查看更改，暂存、放弃或忽略文件，然后提交、推送并与远程仓库同步。</translation>
+    </message>
+    <message>
+        <source>Set up source control with Git</source>
+        <translation>使用 Git 设置版本控制</translation>
+    </message>
+    <message>
+        <source>Start a Git repository for your project or clone one, then set up HTTPS credentials or an SSH key and add it to GitHub.</source>
+        <translation>为项目创建 Git 仓库或克隆现有仓库，然后设置 HTTPS 凭据或 SSH 密钥并将其添加到 GitHub。</translation>
+    </message>
+    <message>
+        <source>Debug a program on a remote board</source>
+        <translation>在远程开发板上调试程序</translation>
+    </message>
+    <message>
+        <source>Run your first hardware debug session on a Remote Board Farm board: step through code, continue and stop.</source>
+        <translation>在远程板卡农场的开发板上运行您的首次硬件调试会话：单步执行代码、继续运行和停止。</translation>
+    </message>
+    <message>
+        <source>Get help and browse the web</source>
+        <translation>获取帮助和浏览网页</translation>
+    </message>
+    <message>
+        <source>Read the NECTO Studio documentation and open web pages in the built-in browser without leaving the IDE.</source>
+        <translation>无需离开 IDE，即可在内置浏览器中阅读 NECTO Studio 文档和打开网页。</translation>
+    </message>
+    <message>
+        <source>Upload with the HID bootloader</source>
+        <translation>使用 HID 引导加载器上传</translation>
+    </message>
+    <message>
+        <source>Choose a HEX file and upload it over USB to a device running the MIKROE USB HID bootloader, without a programmer.</source>
+        <translation>选择 HEX 文件，通过 USB 将其上传到运行 MIKROE USB HID 引导加载程序的设备，无需编程器。</translation>
+    </message>
+    <message>
+        <source>Exchange reports with a USB HID device</source>
+        <translation>与 USB HID 设备交换报告</translation>
+    </message>
+    <message>
+        <source>Choose a USB HID device, set the report size and fill character, connect, and send and receive reports.</source>
+        <translation>选择 USB HID 设备，设置报告大小和填充字符，建立连接，然后发送和接收报告。</translation>
+    </message>
+    <message>
+        <source>Get to know NECTO Studio</source>
+        <translation>了解 NECTO Studio</translation>
+    </message>
+    <message>
+        <source>A short tour of the main window: navigation, build, flash and debug, the active configuration and the output panel.</source>
+        <translation>快速浏览主窗口：导航、构建、烧录和调试、活动配置以及输出面板。</translation>
+    </message>
+    <message>
+        <source>Import a legacy mikroC project</source>
+        <translation>导入旧版 mikroC 项目</translation>
+    </message>
+    <message>
+        <source>Open a mikroC PRO project (.mcpar, .mcppi, .mcp32, .mcpds, .mcpav); NECTO converts it to CMake and builds it with a configuration.</source>
+        <translation>打开 mikroC PRO 项目（.mcpar、.mcppi、.mcp32、.mcpds、.mcpav）；NECTO 会将其转换为 CMake 项目，并使用配置进行构建。</translation>
+    </message>
+    <message>
+        <source>Use the integrated terminal</source>
+        <translation>使用集成终端</translation>
+    </message>
+    <message>
+        <source>Show the Terminal page of the output panel and run shell commands in your project's folder without leaving NECTO.</source>
+        <translation>显示输出面板的“终端”页面，无需离开 NECTO 即可在项目文件夹中运行 shell 命令。</translation>
+    </message>
+    <message>
+        <source>Write an interrupt routine with the Interrupt assistant</source>
+        <translation>使用中断助手编写中断例程</translation>
+    </message>
+    <message>
+        <source>Pick an interrupt of your MCU and get a ready interrupt routine for the compiler of the active configuration.</source>
+        <translation>选择 MCU 的一个中断，即可获得适用于活动配置编译器的现成中断例程。</translation>
+    </message>
+    <message>
+        <source>Find and change keyboard shortcuts</source>
+        <translation>查找和更改键盘快捷键</translation>
+    </message>
+    <message>
+        <source>See the editor's keyboard shortcuts and give a command the key combination you want.</source>
+        <translation>查看编辑器的键盘快捷键，并为命令指定您想要的组合键。</translation>
+    </message>
+    <message>
+        <source>Draw an LCD custom character</source>
+        <translation>绘制 LCD 自定义字符</translation>
+    </message>
+    <message>
+        <source>Draw a 5x8 character for a character LCD, keep it in your library, and get the code that shows it.</source>
+        <translation>为字符 LCD 绘制 5x8 字符，将其保存到您的字符库，并获取显示该字符的代码。</translation>
+    </message>
+    <message>
+        <source>Explore the Library manager</source>
+        <translation>探索库管理器</translation>
+    </message>
+    <message>
+        <source>Add and remove project libraries, filter them by layer and peripheral, copy include directives and open Click board examples.</source>
+        <translation>添加和移除项目库，按层和外设筛选，复制 include 指令并打开 Click 板示例。</translation>
+    </message>
+    <message>
+        <source>Design a screen with LVGL</source>
+        <translation>使用 LVGL 设计界面</translation>
+    </message>
+    <message>
+        <source>Build an LVGL 9 user interface visually: add a screen, place widgets, style them and build to generate the code.</source>
+        <translation>以可视化方式构建 LVGL 9 用户界面：添加屏幕、放置控件、设置样式，然后构建以生成代码。</translation>
+    </message>
+    <message>
+        <source>Manage your configurations</source>
+        <translation>管理您的配置</translation>
+    </message>
+    <message>
+        <source>Rename, clone, edit, repair and delete configurations, and switch the configuration the open project builds with.</source>
+        <translation>重命名、克隆、编辑、修复和删除配置，并切换已打开项目构建时使用的配置。</translation>
+    </message>
+    <message>
+        <source>Check memory usage</source>
+        <translation>查看内存使用情况</translation>
+    </message>
+    <message>
+        <source>See how much flash and RAM your built application uses, and the breakdown per memory region.</source>
+        <translation>查看构建后的应用程序占用多少 Flash 和 RAM，以及各内存区域的明细。</translation>
+    </message>
+    <message>
+        <source>Migrate an LVGL 8 project to LVGL 9</source>
+        <translation>将 LVGL 8 项目迁移到 LVGL 9</translation>
+    </message>
+    <message>
+        <source>Open an LVGL 8 designer project and let NECTO move it to LVGL 9, then review the migration report and warnings.</source>
+        <translation>打开 LVGL 8 设计器项目，让 NECTO 将其迁移到 LVGL 9，然后查看迁移报告和警告。</translation>
+    </message>
+    <message>
+        <source>Generate code with the Visual Code Generator</source>
+        <translation>使用可视化代码生成器生成代码</translation>
+    </message>
+    <message>
+        <source>Pick a configuration, put Click boards on mikroBUS sockets, choose an output and let the Visual Code Generator write the code or a whole project.</source>
+        <translation>选择配置，将 Click 板放到 mikroBUS 插座上，选择输出方式，然后让可视化代码生成器编写代码或整个项目。</translation>
+    </message>
+    <message>
+        <source>Network, proxy and privacy</source>
+        <translation>网络、代理和隐私</translation>
+    </message>
+    <message>
+        <source>Connect through a proxy server, choose which online services NECTO Studio uses and clear its download cache.</source>
+        <translation>通过代理服务器连接，选择 NECTO Studio 使用哪些在线服务，并清除其下载缓存。</translation>
+    </message>
+    <message>
+        <source>Create a configuration</source>
+        <translation>创建配置</translation>
+    </message>
+    <message>
+        <source>Set up the hardware and tools a project builds for: start from an MCU or a board, review the compiler, programmer and SDK, and save.</source>
+        <translation>设置项目构建所针对的硬件和工具：从 MCU 或开发板开始，检查编译器、编程器和 SDK，然后保存。</translation>
+    </message>
+    <message>
+        <source>Create your first project</source>
+        <translation>创建您的第一个项目</translation>
+    </message>
+    <message>
+        <source>Walks through the New project wizard: name, location, project type and configuration, then builds the project.</source>
+        <translation>逐步完成新建项目向导：名称、位置、项目类型和配置，然后构建项目。</translation>
+    </message>
+    <message>
+        <source>Install and update packages</source>
+        <translation>安装和更新软件包</translation>
+    </message>
+    <message>
+        <source>Browse the Package manager, install, update and remove packages, and read a package's description.</source>
+        <translation>浏览包管理器，安装、更新和移除软件包，并阅读软件包说明。</translation>
+    </message>
+    <message>
+        <source>Reserve a remote board in the Remote Board Farm</source>
+        <translation>在远程板卡农场中预约远程开发板</translation>
+    </message>
+    <message>
+        <source>Find a board on the Remote Board Farm, connect to it, watch it through the live camera and release it when you are done.</source>
+        <translation>在远程板卡农场中查找开发板并连接，通过实时摄像头观看，使用完毕后将其释放。</translation>
+    </message>
+    <message>
+        <source>Plot your application's data</source>
+        <translation>绘制应用程序的数据</translation>
+    </message>
+    <message>
+        <source>Send values from your code with one line and watch them as a live table and chart in NECTO's Plot tool, on a remote board.</source>
+        <translation>只需一行代码即可发送数值，并在 NECTO 的绘图工具中以实时表格和图表的形式查看远程开发板上的数据。</translation>
+    </message>
+    <message>
+        <source>Choose the right project type</source>
+        <translation>选择合适的项目类型</translation>
+    </message>
+    <message>
+        <source>Compare the project types in the New project wizard: standard, library, designer, dual-core and FreeRTOS projects.</source>
+        <translation>比较新建项目向导中的项目类型：标准、库、设计器、双核和 FreeRTOS 项目。</translation>
+    </message>
+    <message>
+        <source>Make NECTO Studio yours</source>
+        <translation>个性化您的 NECTO Studio</translation>
+    </message>
+    <message>
+        <source>Change the theme and language, the editor font and the default project folder in Settings.</source>
+        <translation>在“设置”中更改主题和语言、编辑器字体以及默认项目文件夹。</translation>
+    </message>
+    <message>
+        <source>Customize your theme and accent color</source>
+        <translation>自定义主题和强调色</translation>
+    </message>
+    <message>
+        <source>Preview the color themes side by side, choose one and give NECTO Studio your own accent color.</source>
+        <translation>并排预览颜色主题，选择其中一个，并为 NECTO Studio 设置您自己的强调色。</translation>
+    </message>
+    <message>
+        <source>Calculate a timer with the Timer calculator</source>
+        <translation>使用定时器计算器计算定时器</translation>
+    </message>
+    <message>
+        <source>Pick a device, timer, clock and interrupt time, and get the code that sets up the timer and its interrupt.</source>
+        <translation>选择器件、定时器、时钟和中断时间，并获取用于设置定时器及其中断的代码。</translation>
+    </message>
+    <message>
+        <source>Tour the NECTO tools</source>
+        <translation>NECTO 工具导览</translation>
+    </message>
+    <message>
+        <source>A quick look at the Tools panel and each tool: terminals, bootloaders, the timer calculator, the interrupt assistant and more.</source>
+        <translation>快速了解工具面板及各个工具：终端、引导加载器、定时器计算器、中断助手等。</translation>
+    </message>
+    <message>
+        <source>Compare recordings and add notes</source>
+        <translation>比较录制内容并添加备注</translation>
+    </message>
+    <message>
+        <source>Compare a failing run with a recording that worked to find where they part, and mark moments with notes.</source>
+        <translation>将运行失败的录制与正常运行的录制进行比较，找出二者开始出现差异的位置，并用备注标记关键时刻。</translation>
+    </message>
+    <message>
+        <source>Turn on firmware Trace</source>
+        <translation>启用固件跟踪</translation>
+    </message>
+    <message>
+        <source>Add the trace library to your project and see your firmware's I2C, SPI, UART and pin activity live from a remote board.</source>
+        <translation>将跟踪库添加到项目中，实时查看远程开发板上固件的 I2C、SPI、UART 和引脚活动。</translation>
+    </message>
+    <message>
+        <source>Inject faults with Trace</source>
+        <translation>使用跟踪注入故障</translation>
+    </message>
+    <message>
+        <source>Make a device stop answering, hold an input high or low, or force an ADC value, and watch how your firmware copes.</source>
+        <translation>让器件停止响应、将输入保持为高电平或低电平，或强制设定 ADC 值，并观察固件如何应对。</translation>
+    </message>
+    <message>
+        <source>Record and replay a trace</source>
+        <translation>录制和回放跟踪</translation>
+    </message>
+    <message>
+        <source>Record your firmware's trace to a file, name it, open it again in its own tab, and follow the newest events live.</source>
+        <translation>将固件的跟踪录制到文件并命名，在单独的标签页中重新打开，并实时跟随最新事件。</translation>
+    </message>
+    <message>
+        <source>Read the Trace timeline</source>
+        <translation>阅读跟踪时间线</translation>
+    </message>
+    <message>
+        <source>Lanes, zoom and lane heights, markers A and B, delays between lanes, the longest gap, and copying a measurement.</source>
+        <translation>了解通道、缩放和通道高度、标记 A 和 B、通道之间的延迟、最长间隔以及复制测量值。</translation>
+    </message>
+    <message>
+        <source>Search and export protocol transfers</source>
+        <translation>搜索和导出协议传输</translation>
+    </message>
+    <message>
+        <source>Read decoded I2C, SPI, UART and 1-Wire transfers, find the ones you need, and export them as CSV.</source>
+        <translation>阅读解码后的 I2C、SPI、UART 和 1-Wire 传输，找到所需内容并导出为 CSV。</translation>
+    </message>
+    <message>
+        <source>Upload with the UART bootloader</source>
+        <translation>使用 UART 引导加载器上传</translation>
+    </message>
+    <message>
+        <source>Set the serial port, choose a HEX file and upload it to a device running the MIKROE UART bootloader, without a programmer.</source>
+        <translation>设置串口，选择 HEX 文件，并将其上传到运行 MIKROE UART 引导加载程序的设备，无需编程器。</translation>
+    </message>
+    <message>
+        <source>Talk to your board with the UART terminal</source>
+        <translation>使用 UART 终端与开发板通信</translation>
+    </message>
+    <message>
+        <source>Pick a serial port and baud rate, connect, send text or hex bytes and read what your firmware prints.</source>
+        <translation>选择串口和波特率，建立连接，发送文本或十六进制字节，并读取固件打印的内容。</translation>
+    </message>
+    <message>
+        <source>Send and receive UDP packets</source>
+        <translation>发送和接收 UDP 数据包</translation>
+    </message>
+    <message>
+        <source>Set the local and remote address and port, connect, and exchange UDP packets with a board on Ethernet or Wi-Fi.</source>
+        <translation>设置本地和远程地址及端口，建立连接，并通过以太网或 Wi-Fi 与开发板交换 UDP 数据包。</translation>
+    </message>
+    <message>
+        <source>Publish a project in the Package manager</source>
+        <translation>在包管理器中发布项目</translation>
+    </message>
+    <message>
+        <source>Upload a project as a package, describe it, and publish it so others can install it from the Package manager.</source>
+        <translation>将项目作为软件包上传，添加说明并发布，以便其他人从包管理器安装。</translation>
+    </message>
+    <message>
+        <source>Inspect variables, expressions and the call stack</source>
+        <translation>检查变量、表达式和调用堆栈</translation>
+    </message>
+    <message>
+        <source>While the program is paused, read and change local variables, watch your own expressions and follow the call stack.</source>
+        <translation>程序暂停时，读取和更改局部变量，监视您自己的表达式，并跟踪调用堆栈。</translation>
+    </message>
+    <message>
+        <source>Design a screen with Visual TFT</source>
+        <translation>使用 Visual TFT 设计界面</translation>
+    </message>
+    <message>
+        <source>Add a screen, place components on it, set their properties and build to turn the design into code.</source>
+        <translation>添加屏幕，在其上放置组件，设置组件属性，然后构建以将设计转换为代码。</translation>
+    </message>
+    <message>
+        <source>Work with several projects</source>
+        <translation>处理多个项目</translation>
+    </message>
+    <message>
+        <source>Keep several projects open, choose the active one, and clean, locate and close projects.</source>
+        <translation>同时打开多个项目，选择活动项目，并清理、定位和关闭项目。</translation>
+    </message>
+    <message>
+        <source>Arrange your workspace</source>
+        <translation>布置您的工作区</translation>
+    </message>
+    <message>
+        <source>Move panels between the left and right sidebars, show or hide the sidebars and the bottom panel, and choose a layout in Settings.</source>
+        <translation>在左右侧边栏之间移动面板，显示或隐藏侧边栏和底部面板，并在“设置”中选择布局。</translation>
+    </message>
+    <message>
+        <source>Project files</source>
+        <translation>项目文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Project explorer&lt;/strong&gt; is where you add files to a project and manage them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;项目资源管理器&lt;/strong&gt;是向项目添加文件并管理文件的地方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your practice project</source>
+        <translation>您的练习项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Standard project&lt;/strong&gt; with your default configuration, so every step works on a clean slate.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个&lt;strong&gt;标准项目&lt;/strong&gt;，让每个步骤都从干净的状态开始。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Right-click for actions</source>
+        <translation>右键单击以执行操作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every item has a context menu. What it offers depends on the item: a project, a target, the &lt;strong&gt;Sources&lt;/strong&gt; or &lt;strong&gt;Headers&lt;/strong&gt; folder, or a file.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个项都有上下文菜单。菜单内容取决于具体的项：项目、目标、&lt;strong&gt;源文件&lt;/strong&gt;或&lt;strong&gt;头文件&lt;/strong&gt;文件夹，或单个文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create a source file</source>
+        <translation>创建源文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-clicking the &lt;strong&gt;Sources&lt;/strong&gt; folder (or a project's target) opens its menu. Let's open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击&lt;strong&gt;源文件&lt;/strong&gt;文件夹（或项目的目标）可打开其菜单。让我们打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>New</source>
+        <translation>新建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Point to &lt;strong&gt;New&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;指向&lt;strong&gt;新建&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source</source>
+        <translation>源</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Source&lt;/strong&gt;. A prompt asks for the file's name.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;源&lt;/strong&gt;。系统会提示您输入文件名。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the file</source>
+        <translation>为文件命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name such as &lt;code&gt;sensor.c&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一个名称，例如 &lt;code&gt;sensor.c&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create it</source>
+        <translation>创建文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Create&lt;/strong&gt;. NECTO creates the file on disk and adds it to the project. &lt;strong&gt;Cancel&lt;/strong&gt; leaves everything as it was.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;新建&lt;/strong&gt;。NECTO 会在磁盘上创建该文件并将其添加到项目中。&lt;strong&gt;取消&lt;/strong&gt;则保持一切不变。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Headers and other files</source>
+        <translation>头文件和其他文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;New &amp;gt; Header&lt;/strong&gt; creates a &lt;code&gt;.h&lt;/code&gt; file the same way. &lt;strong&gt;New &amp;gt; Other&lt;/strong&gt; creates a file of any other type.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;新建 &amp;gt; 头文件&lt;/strong&gt;以同样的方式创建 &lt;code&gt;.h&lt;/code&gt; 文件。&lt;strong&gt;新建 &amp;gt; 其他&lt;/strong&gt;可创建任意其他类型的文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add an existing file</source>
+        <translation>添加现有文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add &amp;gt; Existing file&lt;/strong&gt; picks a file from disk, such as a &lt;code&gt;.c&lt;/code&gt; or &lt;code&gt;.h&lt;/code&gt; file, and adds it to the target.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加 &amp;gt; 现有文件&lt;/strong&gt;用于从磁盘选择文件（例如 &lt;code&gt;.c&lt;/code&gt; 或 &lt;code&gt;.h&lt;/code&gt; 文件）并将其添加到目标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Remove or rename</source>
+        <translation>移除或重命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a file: &lt;strong&gt;Remove&lt;/strong&gt; takes it out of the project (the file stays on disk), &lt;strong&gt;Rename…&lt;/strong&gt; renames it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击文件：&lt;strong&gt;移除&lt;/strong&gt;会将其从项目中移出（文件仍保留在磁盘上），&lt;strong&gt;重命名…&lt;/strong&gt;可更改其名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Copy the path, open the folder</source>
+        <translation>复制路径、打开文件夹</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Copy absolute path&lt;/strong&gt; puts the file's full path on the clipboard. &lt;strong&gt;Open &amp;gt; Open file location&lt;/strong&gt; shows it in your file manager.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;复制绝对路径&lt;/strong&gt;会将文件的完整路径放入剪贴板。&lt;strong&gt;打开 &amp;gt; 打开文件位置&lt;/strong&gt;会在文件管理器中显示该文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a file</source>
+        <translation>查找文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a file name to filter the tree.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入文件名的一部分即可筛选文件树。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Files under control</source>
+        <translation>文件尽在掌控</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next, try &lt;strong&gt;Work with several projects&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接下来，请尝试&lt;strong&gt;处理多个项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project libraries</source>
+        <translation>项目库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A project builds with the libraries checked for it in the &lt;strong&gt;Library manager&lt;/strong&gt;. Libraries come from the SDK and from the packages you install.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目在构建时会使用在&lt;strong&gt;库管理器&lt;/strong&gt;中为其勾选的库。这些库来自 SDK 以及您安装的软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Manage project libraries</source>
+        <translation>管理项目库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click your project and choose &lt;strong&gt;Manage project libraries&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击您的项目，然后选择&lt;strong&gt;管理项目库&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Check the libraries you need</source>
+        <translation>勾选所需的库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Check a library to add it to the project, for example a mikroSDK driver for the peripheral you use. Uncheck it to remove it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;勾选某个库即可将其添加到项目，例如您所用外设的 mikroSDK 驱动程序。取消勾选即可将其移除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>See what the project uses</source>
+        <translation>查看项目使用的库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open the filters and turn on &lt;strong&gt;Selected only&lt;/strong&gt; to list just the project's libraries. Close the filters again when you are done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开筛选器并启用&lt;strong&gt;仅所选项&lt;/strong&gt;，即可只列出项目的库。完成后请再次关闭筛选器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Missing a library?</source>
+        <translation>缺少某个库？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A Click board library comes in its own package. Search for your Click board here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个 Click 板的库都有单独的软件包。请在此处搜索您的 Click 板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Install the package</source>
+        <translation>安装软件包</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Install&lt;/strong&gt; on the package and wait until it is installed, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击软件包上的&lt;strong&gt;安装&lt;/strong&gt;并等待安装完成，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add the new library</source>
+        <translation>添加新库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The new library is listed under &lt;strong&gt;Click board libraries&lt;/strong&gt;. Check it to add it to the project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;新库列在&lt;strong&gt;Click board 库&lt;/strong&gt;下。勾选它即可将其添加到项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Include it in your code</source>
+        <translation>在代码中包含该库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the library and choose &lt;strong&gt;Copy include directive&lt;/strong&gt;, then paste the line at the top of &lt;code&gt;main.c&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击该库并选择&lt;strong&gt;复制 include 指令&lt;/strong&gt;，然后将该行粘贴到 &lt;code&gt;main.c&lt;/code&gt; 的顶部。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build</source>
+        <translation>构建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt; to compile the project with its new libraries.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;，使用新添加的库编译项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Building</source>
+        <translation>正在构建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project is being compiled. The tutorial continues when the build is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目正在编译。构建完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your project now uses the new library. If the build failed, try &lt;strong&gt;Build and fix errors&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的项目现在已使用新库。如果构建失败，请尝试&lt;strong&gt;构建并修复错误&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>NECTO Assistant</source>
+        <translation>NECTO 助手</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;An AI assistant that knows mikroSDK, MIKROE boards and Click boards. Ask it how to do something, or to write and explain code.&lt;/p&gt;&lt;p&gt;It needs an internet connection and is not available in offline mode.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;一个熟悉 mikroSDK、MIKROE 开发板和 Click 板的 AI 助手。您可以询问它如何完成某项任务，或让它编写和解释代码。&lt;/p&gt;&lt;p&gt;它需要互联网连接，在离线模式下不可用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The NECTO Assistant panel</source>
+        <translation>NECTO 助手面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The assistant lives in this side panel, next to your code. &lt;strong&gt;Show &amp;gt; NECTO Assistant&lt;/strong&gt; opens it too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;助手位于此侧边面板中，就在您的代码旁边。您也可以通过&lt;strong&gt;显示 &amp;gt; NECTO 助手&lt;/strong&gt;打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ask a question</source>
+        <translation>提出问题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Sign in if the panel asks you to, then type a question, for example &lt;em&gt;How do I read a temperature over I2C with mikroSDK?&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Answers can include code you copy straight into your project. Ask follow-up questions in the same conversation.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果面板要求登录，请先登录，然后输入问题，例如&lt;em&gt;如何使用 mikroSDK 通过 I2C 读取温度？&lt;/em&gt;&lt;/p&gt;&lt;p&gt;回答中可能包含可直接复制到项目中的代码。您可以在同一对话中继续追问。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Visual Code Generator</source>
+        <translation>可视化代码生成器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Rather show than tell? &lt;strong&gt;Generate&lt;/strong&gt; opens the step-by-step code generator: pick a board and Click boards, and the assistant writes the code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更愿意直观操作而不是文字描述？&lt;strong&gt;生成&lt;/strong&gt;会打开分步代码生成器：选择开发板和 Click 板，助手就会编写代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Explain build errors</source>
+        <translation>解释构建错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After a build with errors, &lt;strong&gt;Explain all&lt;/strong&gt; in &lt;strong&gt;Issues&lt;/strong&gt; sends them to the assistant, which explains them and suggests fixes.&lt;/p&gt;&lt;p&gt;Hover an issue for &lt;strong&gt;Ask AI to explain this issue&lt;/strong&gt; on just that one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建出现错误后，&lt;strong&gt;问题&lt;/strong&gt;中的&lt;strong&gt;全部解释&lt;/strong&gt;会将错误发送给助手，由它解释原因并提出修复建议。&lt;/p&gt;&lt;p&gt;将鼠标悬停在某个问题上，可以使用&lt;strong&gt;请求 AI 解释此问题&lt;/strong&gt;仅解释该问题。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ask away</source>
+        <translation>尽管提问</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Build errors land in &lt;strong&gt;Issues&lt;/strong&gt;, below the editor, where the assistant can explain them.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Generate code with the Visual Code Generator&lt;/strong&gt; to generate code for your hardware.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建错误会显示在编辑器下方的&lt;strong&gt;问题&lt;/strong&gt;中，助手可以在那里为您解释。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;使用可视化代码生成器生成代码&lt;/strong&gt;，为您的硬件生成代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>TabNine code completion</source>
+        <translation>TabNine 代码补全</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;TabNine adds AI suggestions to the editor's completion list, next to the language server's.&lt;/p&gt;&lt;p&gt;It is off by default. Let's turn it on in &lt;strong&gt;Settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;TabNine 会在编辑器的补全列表中加入 AI 建议，与语言服务器的建议一同显示。&lt;/p&gt;&lt;p&gt;它默认处于关闭状态。让我们在&lt;strong&gt;设置&lt;/strong&gt;中启用它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Editor&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;编辑器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Turn on TabNine</source>
+        <translation>启用 TabNine</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch on &lt;strong&gt;TabNine code completion&lt;/strong&gt;. Scroll down if you don't see it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开&lt;strong&gt;TabNine 代码补全&lt;/strong&gt;。如果没有看到它，请向下滚动。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt;. Open editors pick up the change right away.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;。已打开的编辑器会立即应用此更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open a source file</source>
+        <translation>打开源文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Double-click a source file of your project, for example &lt;code&gt;main.c&lt;/code&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;双击项目中的一个源文件，例如 &lt;code&gt;main.c&lt;/code&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Try it</source>
+        <translation>试一试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Start typing code. TabNine's suggestions appear in the completion list; press &lt;kbd&gt;Ctrl+Space&lt;/kbd&gt; to open it yourself.&lt;/p&gt;&lt;p&gt;Pick a suggestion and press &lt;kbd&gt;Enter&lt;/kbd&gt;. The first suggestions can take a moment while TabNine starts.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;开始输入代码。TabNine 的建议会出现在补全列表中；按 &lt;kbd&gt;Ctrl+Space&lt;/kbd&gt; 可手动打开该列表。&lt;/p&gt;&lt;p&gt;选择一条建议并按 &lt;kbd&gt;Enter&lt;/kbd&gt;。TabNine 启动期间，首批建议可能需要稍等片刻。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>TabNine is on</source>
+        <translation>TabNine 已启用</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn it off again under &lt;strong&gt;File &amp;gt; Settings… &amp;gt; Editor&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Navigate and complete code&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;可在&lt;strong&gt;文件 &amp;gt; 设置… &amp;gt; 编辑器&lt;/strong&gt;中将其关闭。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;代码导航与补全&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>printf debugging</source>
+        <translation>printf 调试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Text your program prints with &lt;code&gt;printf&lt;/code&gt; shows in NECTO's &lt;strong&gt;Application output&lt;/strong&gt; while you debug it.&lt;/p&gt;&lt;p&gt;You need a board: reserve a remote one first with the &lt;strong&gt;Reserve a remote board in the Remote Board Farm&lt;/strong&gt; tutorial, then come back.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在您调试程序时，程序使用 &lt;code&gt;printf&lt;/code&gt; 打印的文本会显示在 NECTO 的&lt;strong&gt;应用程序输出&lt;/strong&gt;中。&lt;/p&gt;&lt;p&gt;您需要一块开发板：请先通过&lt;strong&gt;在远程板卡农场中预约远程开发板&lt;/strong&gt;教程预约一块远程开发板，然后再回到这里。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connect to a remote board</source>
+        <translation>连接到远程开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial connects to a free board of the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; that has a Click board fitted and is set up for the &lt;strong&gt;GCC for ARM&lt;/strong&gt; compiler, an &lt;strong&gt;STM32F407ZG&lt;/strong&gt; when one is free.&lt;/p&gt;&lt;p&gt;It continues once the board's camera shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会连接到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中一块空闲的开发板，该开发板装有 Click 板并已针对 &lt;strong&gt;GCC for ARM&lt;/strong&gt; 编译器进行设置；如果有空闲的 &lt;strong&gt;STM32F407ZG&lt;/strong&gt;，则优先使用。&lt;/p&gt;&lt;p&gt;开发板的摄像头画面显示后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connected</source>
+        <translation>已连接</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;You are connected. The live camera shows your board on the farm.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您已连接。实时摄像头正在显示农场中您的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial opens a copy of the &lt;strong&gt;Click board example&lt;/strong&gt; for the Click board on your board as a new project, installing the Click board's package first when it is missing.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会将与开发板上所装 Click 板对应的 &lt;strong&gt;Click 板示例&lt;/strong&gt;副本作为新项目打开；如果缺少该 Click 板的软件包，会先进行安装。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Preparing the board's configuration</source>
+        <translation>正在准备开发板的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO sets the practice project up for this board: MCU, CODEGRIP programmer, GCC for ARM compiler and SDK. The first time can take a few minutes.&lt;/p&gt;&lt;p&gt;The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会为此开发板设置练习项目：MCU、CODEGRIP 编程器、GCC for ARM 编译器和 SDK。首次设置可能需要几分钟。&lt;/p&gt;&lt;p&gt;完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open main.c</source>
+        <translation>打开 main.c</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Double-click &lt;code&gt;main.c&lt;/code&gt; in your project, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;双击项目中的 &lt;code&gt;main.c&lt;/code&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a printf</source>
+        <translation>添加 printf</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;In &lt;code&gt;main()&lt;/code&gt;, add a line such as &lt;code&gt;printf("Hello from NECTO\n");&lt;/code&gt; and save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt; when done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在 &lt;code&gt;main()&lt;/code&gt; 中添加一行代码，例如 &lt;code&gt;printf("Hello from NECTO\n");&lt;/code&gt;，并使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存。&lt;/p&gt;&lt;p&gt;完成后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Start debugging</source>
+        <translation>开始调试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debug&lt;/strong&gt; to start a debug session on the remote board. Let the program run.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试&lt;/strong&gt;，在远程开发板上启动调试会话。让程序运行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Show the output panel</source>
+        <translation>显示输出面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;If the output panel at the bottom is hidden, click here to show it, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果底部的输出面板处于隐藏状态，请点击此处显示它，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your program's messages appear here as it runs; NECTO brings this tab to the front when new text arrives.&lt;/p&gt;&lt;p&gt;Use the search field to find a message, and the clear button to start over.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;程序运行时，其消息会显示在此处；有新文本到达时，NECTO 会将此标签页切换到最前面。&lt;/p&gt;&lt;p&gt;使用搜索框查找消息，使用清除按钮重新开始。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Stop the debug session from the debugger toolbar when you are finished.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Use the integrated terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;完成后，请从调试器工具栏停止调试会话。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;使用集成终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every project hits a compiler error sooner or later. This tutorial shows how to find and fix one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个项目迟早都会遇到编译错误。本教程介绍如何找到并修复错误。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Make a mistake</source>
+        <translation>制造一个错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial deletes the semicolon &lt;code&gt;;&lt;/code&gt; after &lt;code&gt;return 0&lt;/code&gt;, the kind of typo that stops a build. In your own code, delete one at the end of a line and save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会删除 &lt;code&gt;return 0&lt;/code&gt; 后面的分号 &lt;code&gt;;&lt;/code&gt;，这正是会导致构建中断的那类笔误。在您自己的代码中，请删除某行末尾的分号，并使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存。&lt;/p&gt;&lt;p&gt;按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt; to compile the active project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;，编译活动项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Everything the compiler printed is in &lt;strong&gt;Compile output&lt;/strong&gt;. Use its search field to find a word in a long log.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编译器打印的所有内容都在&lt;strong&gt;编译输出&lt;/strong&gt;中。使用其搜索框可在较长的日志中查找字词。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Jump to the error</source>
+        <translation>跳转到错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Issues&lt;/strong&gt; lists the errors and warnings, each with its file and line.&lt;/p&gt;&lt;p&gt;Double-click the error to open the file at that line.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;问题&lt;/strong&gt;列出了错误和警告，并注明各自所在的文件和行。&lt;/p&gt;&lt;p&gt;双击错误即可打开文件并定位到该行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Filter the list</source>
+        <translation>筛选列表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn errors, warnings and hints on or off with these buttons to focus on what matters.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用这些按钮打开或关闭错误、警告和提示的显示，以便专注于重要内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Explain the errors</source>
+        <translation>解释错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Stuck on an error? &lt;strong&gt;Explain all&lt;/strong&gt; asks the AI for an explanation and a suggested fix.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;被某个错误难住了？&lt;strong&gt;全部解释&lt;/strong&gt;会请求 AI 给出解释和修复建议。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fix it</source>
+        <translation>修复错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Put the semicolon back and save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将分号放回原处，使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build again</source>
+        <translation>重新构建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial continues when the build is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fixed</source>
+        <translation>已修复</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;No errors this time: &lt;strong&gt;Issues&lt;/strong&gt; says &lt;strong&gt;No issues found&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Check memory usage&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;这次没有错误：&lt;strong&gt;问题&lt;/strong&gt;中显示&lt;strong&gt;未发现问题&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;查看内存使用情况&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Change the configuration of a project</source>
+        <translation>更改项目的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A project builds with one configuration: its MCU, board, compiler, programmer and SDK.&lt;/p&gt;&lt;p&gt;Let's switch it to another configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目使用一个配置进行构建：其 MCU、开发板、编译器、编程器和 SDK。&lt;/p&gt;&lt;p&gt;让我们将其切换到另一个配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The active configuration</source>
+        <translation>活动配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The configuration of the active project shows here.&lt;/p&gt;&lt;p&gt;Click it. You can also right-click a project in the &lt;strong&gt;Project explorer&lt;/strong&gt; and choose &lt;strong&gt;Change project configuration&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;活动项目的配置显示在此处。&lt;/p&gt;&lt;p&gt;点击它。您也可以在&lt;strong&gt;项目资源管理器&lt;/strong&gt;中右键单击项目，然后选择&lt;strong&gt;更改项目配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose a configuration</source>
+        <translation>选择配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your configurations are listed and the current one is selected. Those that do not fit this project type are grayed out.&lt;/p&gt;&lt;p&gt;Click the configuration you want. Missing a suitable one? Use the &lt;strong&gt;Create new configuration&lt;/strong&gt; card.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处列出了您的所有配置，并选中了当前配置。不适合此项目类型的配置显示为灰色。&lt;/p&gt;&lt;p&gt;点击您想要的配置。没有合适的？请使用&lt;strong&gt;新建配置&lt;/strong&gt;卡片。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Apply it</source>
+        <translation>应用配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Apply configuration&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO copies the configuration into the project's &lt;code&gt;.meproject&lt;/code&gt; folder, uses a new &lt;code&gt;build-&amp;lt;configuration&amp;gt;&lt;/code&gt; output folder, deletes the previous build output and parses the project again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;应用配置&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;NECTO 会将该配置复制到项目的 &lt;code&gt;.meproject&lt;/code&gt; 文件夹，使用新的 &lt;code&gt;build-&amp;lt;configuration&amp;gt;&lt;/code&gt; 输出文件夹，删除之前的构建输出，并重新解析项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Reconfiguring</source>
+        <translation>正在重新配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO installs any missing packages and parses the project. The tutorial continues when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会安装所有缺少的软件包并解析项目。完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>New configuration in use</source>
+        <translation>新配置已生效</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project now builds with the configuration shown here. Hover over it to see the details.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目现在使用此处显示的配置进行构建。将鼠标悬停在其上可查看详细信息。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration notices</source>
+        <translation>配置通知</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This icon appears when the project's configuration was edited elsewhere, or is not installed on this computer.&lt;/p&gt;&lt;p&gt;Click it, then choose &lt;strong&gt;Use updated configuration&lt;/strong&gt; or &lt;strong&gt;Keep project configuration&lt;/strong&gt;, or &lt;strong&gt;Install configuration&lt;/strong&gt; if it is missing.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当项目的配置在其他位置被编辑，或未安装在此计算机上时，会出现此图标。&lt;/p&gt;&lt;p&gt;点击它，然后选择&lt;strong&gt;使用更新后的配置&lt;/strong&gt;或&lt;strong&gt;保留项目配置&lt;/strong&gt;；如果缺少该配置，则选择&lt;strong&gt;安装配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Build the project to check it with the new configuration.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Set the MCU clock and configuration registers&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建项目，以使用新配置进行检查。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;设置 MCU 时钟和配置寄存器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Which compiler?</source>
+        <translation>选择哪种编译器？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The compiler is part of the configuration. NECTO offers the compilers that support your MCU:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;mikroC AI&lt;/strong&gt;: MIKROE's compilers for ARM, PIC, PIC32, dsPIC and AVR.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;GCC&lt;/strong&gt; and &lt;strong&gt;Clang&lt;/strong&gt;: open-source toolchains for ARM, RISC-V, RX and RL78.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Microchip XC8, XC16, XC32&lt;/strong&gt;: for PIC, dsPIC and PIC32.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;编译器是配置的一部分。NECTO 会提供支持您的 MCU 的编译器：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;mikroC AI&lt;/strong&gt;：MIKROE 面向 ARM、PIC、PIC32、dsPIC 和 AVR 的编译器。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;GCC&lt;/strong&gt; 和 &lt;strong&gt;Clang&lt;/strong&gt;：面向 ARM、RISC-V、RX 和 RL78 的开源工具链。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Microchip XC8, XC16, XC32&lt;/strong&gt;：面向 PIC、dsPIC 和 PIC32。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Edit a configuration</source>
+        <translation>编辑配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Edit&lt;/strong&gt; on the configuration whose compiler you want to change. (When you create a configuration, the same &lt;strong&gt;Compiler&lt;/strong&gt; row is there.)&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在要更改编译器的配置上点击&lt;strong&gt;编辑&lt;/strong&gt;。（创建配置时，也会有相同的&lt;strong&gt;编译器&lt;/strong&gt;行。）&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Compiler row</source>
+        <translation>“编译器”行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The selected compiler and its version are shown here. NECTO picks a compatible one when you choose the MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示所选编译器及其版本。选择 MCU 时，NECTO 会自动选用兼容的编译器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Change the compiler</source>
+        <translation>更换编译器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Change&lt;/strong&gt; to see every compiler available for this MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;更改&lt;/strong&gt;，查看适用于此 MCU 的所有编译器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick one</source>
+        <translation>选择一个编译器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a compiler to select it.&lt;/p&gt;&lt;p&gt;The SDK must support it too. If it does not, NECTO asks you to change the SDK next.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某个编译器即可将其选中。&lt;/p&gt;&lt;p&gt;SDK 也必须支持该编译器。如果不支持，NECTO 随后会要求您更换 SDK。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose&lt;/strong&gt; to use the selected compiler. The tutorial continues when the list closes.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择&lt;/strong&gt;以使用所选编译器。列表关闭后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Compiler settings</source>
+        <translation>编译器设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Settings&lt;/strong&gt; opens the compiler's options, for example the debugger it uses. The Microchip XC compilers have no settings here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;设置&lt;/strong&gt;用于打开编译器的选项，例如它使用的调试器。Microchip XC 编译器在此处没有设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save configuration&lt;/strong&gt;. NECTO installs the compiler if it is missing.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存配置&lt;/strong&gt;。如果缺少该编译器，NECTO 会进行安装。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Compiler chosen</source>
+        <translation>编译器已选定</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Projects that use this configuration keep their own copy. A notice icon in the status bar offers &lt;strong&gt;Use updated configuration&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Change the project configuration&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用此配置的项目会保留各自的副本。状态栏中的通知图标会提供&lt;strong&gt;使用更新后的配置&lt;/strong&gt;选项。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;更改项目配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build settings</source>
+        <translation>构建设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO projects are CMake projects. Their build settings are per project: the target that is built, where the output goes, CMake cache entries and the build steps.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 项目是 CMake 项目。每个项目都有自己的构建设置：要构建的目标、输出位置、CMake 缓存条目以及构建步骤。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the build settings</source>
+        <translation>打开构建设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click your project in the &lt;strong&gt;Project explorer&lt;/strong&gt;: its menu has &lt;strong&gt;Build settings…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;项目资源管理器&lt;/strong&gt;中右键单击您的项目：其菜单中有&lt;strong&gt;构建设置…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build settings…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建设置…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Active target</source>
+        <translation>活动目标</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The target that &lt;strong&gt;Build&lt;/strong&gt;, &lt;strong&gt;Run&lt;/strong&gt; and &lt;strong&gt;Debug&lt;/strong&gt; use, when the project has more than one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当项目有多个目标时，&lt;strong&gt;构建&lt;/strong&gt;、&lt;strong&gt;运行&lt;/strong&gt;和&lt;strong&gt;调试&lt;/strong&gt;所使用的目标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build output path</source>
+        <translation>构建输出路径</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The folder for the generated build files. Type a path or use &lt;strong&gt;Browse…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;存放所生成构建文件的文件夹。输入路径或使用&lt;strong&gt;浏览…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Cache entries</source>
+        <translation>缓存条目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;CMake variables passed to the build, such as &lt;code&gt;CMAKE_BUILD_TYPE&lt;/code&gt;. Search them, or select one and click &lt;strong&gt;Remove&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;传递给构建过程的 CMake 变量，例如 &lt;code&gt;CMAKE_BUILD_TYPE&lt;/code&gt;。您可以搜索条目，或选中一个条目并点击&lt;strong&gt;移除&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add an entry</source>
+        <translation>添加条目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add&lt;/strong&gt; asks for the key, its type and the value.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加&lt;/strong&gt;会要求输入键、键的类型和值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build steps</source>
+        <translation>构建步骤</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;What a build and a clean run. By default a build runs &lt;code&gt;cmake --build&lt;/code&gt; and a clean runs the CMake &lt;code&gt;clean&lt;/code&gt; target.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建和清理时运行的内容。默认情况下，构建会运行 &lt;code&gt;cmake --build&lt;/code&gt;，清理会运行 CMake 的 &lt;code&gt;clean&lt;/code&gt; 目标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a step</source>
+        <translation>添加步骤</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add step&lt;/strong&gt; adds to the list. With an install step, a build also builds the &lt;code&gt;install&lt;/code&gt; target when the active target has one. A custom step runs a program of your own before or after CMake's step.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加步骤&lt;/strong&gt;会在列表中新增一项。使用安装步骤时，如果活动目标有 &lt;code&gt;install&lt;/code&gt; 目标，构建也会一并构建它。自定义步骤会在 CMake 的步骤之前或之后运行您自己的程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to apply the settings, or &lt;strong&gt;Cancel&lt;/strong&gt; to discard them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以应用设置，或点击&lt;strong&gt;取消&lt;/strong&gt;以放弃更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Settings saved</source>
+        <translation>设置已保存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The next build uses them.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Build and fix errors&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;下次构建会使用这些设置。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;构建并修复错误&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code intelligence</source>
+        <translation>代码智能</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO's language server reads your project and its SDK, so the editor can complete code, jump to definitions and find references.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 的语言服务器会读取您的项目及其 SDK，因此编辑器可以补全代码、跳转到定义和查找引用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Double-click a source file, for example &lt;code&gt;main.c&lt;/code&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;双击一个源文件，例如 &lt;code&gt;main.c&lt;/code&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code completion</source>
+        <translation>代码补全</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Start typing a function or variable name: suggestions appear as you type. Press &lt;kbd&gt;Ctrl+Space&lt;/kbd&gt; to ask for them at any time.&lt;/p&gt;&lt;p&gt;Pick one with the arrow keys and press &lt;kbd&gt;Enter&lt;/kbd&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;开始输入函数名或变量名：建议会随着输入出现。随时按 &lt;kbd&gt;Ctrl+Space&lt;/kbd&gt; 即可主动调出建议。&lt;/p&gt;&lt;p&gt;使用方向键选择一项，然后按 &lt;kbd&gt;Enter&lt;/kbd&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Go to definition</source>
+        <translation>转到定义</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Hold &lt;kbd&gt;Ctrl&lt;/kbd&gt; and click a function name, or put the cursor on it and press &lt;kbd&gt;F12&lt;/kbd&gt;, to open where it is defined.&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Alt+Left&lt;/kbd&gt; brings you back.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;按住 &lt;kbd&gt;Ctrl&lt;/kbd&gt; 并点击函数名，或将光标置于函数名上并按 &lt;kbd&gt;F12&lt;/kbd&gt;，即可打开其定义位置。&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Alt+Left&lt;/kbd&gt; 可返回原处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>References and header files</source>
+        <translation>引用和头文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a name for &lt;strong&gt;Go to Definition&lt;/strong&gt;, its references and more.&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Shift+F4&lt;/kbd&gt; switches between a source file and its header (&lt;strong&gt;Switch Header/Source&lt;/strong&gt;).&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击某个名称，可使用&lt;strong&gt;转到定义&lt;/strong&gt;、查看其引用等功能。&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Shift+F4&lt;/kbd&gt; 可在源文件与其头文件之间切换（&lt;strong&gt;切换头文件/源文件&lt;/strong&gt;）。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Go to a symbol</source>
+        <translation>转到符号</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Press &lt;kbd&gt;Ctrl+T&lt;/kbd&gt; (&lt;strong&gt;Go to Workspace Symbol...&lt;/strong&gt;) and type part of a name to jump to any function, type or variable in the project.&lt;/p&gt;&lt;p&gt;Underlined code marks problems the language server found; hover it to read them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;按 &lt;kbd&gt;Ctrl+T&lt;/kbd&gt;（&lt;strong&gt;转到工作区符号...&lt;/strong&gt;）并输入名称的一部分，即可跳转到项目中的任意函数、类型或变量。&lt;/p&gt;&lt;p&gt;带下划线的代码表示语言服务器发现的问题；将鼠标悬停在其上即可查看。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code model status</source>
+        <translation>代码模型状态</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Issues&lt;/strong&gt; shows messages from the language server, for example while it indexes the project. Completion and navigation work fully once indexing is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;问题&lt;/strong&gt;会显示来自语言服务器的消息，例如在它为项目建立索引时。索引完成后，补全和导航功能才能完全正常工作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Language server log</source>
+        <translation>语言服务器日志</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the output tabs: the menu turns pages such as &lt;strong&gt;Language server&lt;/strong&gt; on and off.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击输出标签页：该菜单可打开或关闭&lt;strong&gt;语言服务器&lt;/strong&gt;等页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Language server</source>
+        <translation>语言服务器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Language server&lt;/strong&gt; to show its page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;语言服务器&lt;/strong&gt;以显示其页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>When something stops working</source>
+        <translation>当某些功能停止工作时</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The language server's own messages and errors appear here. Look here first if completion or navigation stops working.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;语言服务器自身的消息和错误显示在此处。如果补全或导航停止工作，请先查看这里。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next, try &lt;strong&gt;Explore the Library manager&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接下来，请尝试&lt;strong&gt;探索库管理器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>CODEGRIP</source>
+        <translation>CODEGRIP</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;CODEGRIP is MIKROE's programmer and debugger. Every board on the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; is programmed and debugged through its own CODEGRIP, over the network.&lt;/p&gt;&lt;p&gt;When you connect to a remote board, NECTO sets CODEGRIP up for you: device address, ports, link password and target options. This tutorial shows where those settings live.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;CODEGRIP 是 MIKROE 的编程器和调试器。&lt;strong&gt;远程板卡农场&lt;/strong&gt;中的每块开发板都通过各自的 CODEGRIP 经由网络进行编程和调试。&lt;/p&gt;&lt;p&gt;当您连接到远程开发板时，NECTO 会为您设置好 CODEGRIP：设备地址、端口、链接密码和目标选项。本教程介绍这些设置所在的位置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Before you start</source>
+        <translation>开始之前</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open a project whose configuration uses CODEGRIP, with no remote board connected.&lt;/p&gt;&lt;p&gt;During a Remote Board Farm session NECTO manages CODEGRIP itself, and the programmer button takes you to the board instead.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开一个配置中使用 CODEGRIP 的项目，并且不要连接远程开发板。&lt;/p&gt;&lt;p&gt;在远程板卡农场会话期间，NECTO 会自行管理 CODEGRIP，此时点击编程器按钮会转到开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Programmer button</source>
+        <translation>编程器按钮</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This button shows the programmer device of the active project.&lt;/p&gt;&lt;p&gt;Click it to open &lt;strong&gt;Programmer settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此按钮显示活动项目的编程器设备。&lt;/p&gt;&lt;p&gt;点击它可打开&lt;strong&gt;编程器设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Available devices</source>
+        <translation>可用设备</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The CODEGRIPs NECTO found, with their serial number and IP address. Select the one the project should use.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 找到的 CODEGRIP 及其序列号和 IP 地址。选择项目要使用的设备。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Scan</source>
+        <translation>扫描</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Scan&lt;/strong&gt; looks for CODEGRIPs again, including at the Wi-Fi addresses set under &lt;strong&gt;Scan settings&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Remote Board Farm boards need no scan: NECTO picks the farm's CODEGRIP when you connect.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;扫描&lt;/strong&gt;会再次查找 CODEGRIP，包括在&lt;strong&gt;扫描设置&lt;/strong&gt;中设置的 Wi-Fi 地址。&lt;/p&gt;&lt;p&gt;远程板卡农场的开发板无需扫描：您连接时，NECTO 会自动选用农场的 CODEGRIP。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Scan settings</source>
+        <translation>扫描设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Scan settings…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;扫描设置…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Wi-Fi options</source>
+        <translation>Wi-Fi 选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A CODEGRIP reachable over the network: its &lt;strong&gt;Address&lt;/strong&gt;, &lt;strong&gt;Scan port&lt;/strong&gt;, &lt;strong&gt;Communication port&lt;/strong&gt; and &lt;strong&gt;Link password&lt;/strong&gt;. &lt;strong&gt;Add&lt;/strong&gt; puts the address on the &lt;strong&gt;Remote scan addresses&lt;/strong&gt; list.&lt;/p&gt;&lt;p&gt;For a remote board, NECTO fills these in from the farm.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;可通过网络访问的 CODEGRIP：其&lt;strong&gt;地址&lt;/strong&gt;、&lt;strong&gt;扫描端口&lt;/strong&gt;、&lt;strong&gt;通信端口&lt;/strong&gt;和&lt;strong&gt;链接密码&lt;/strong&gt;。&lt;strong&gt;添加&lt;/strong&gt;会将地址放入&lt;strong&gt;远程扫描地址&lt;/strong&gt;列表。&lt;/p&gt;&lt;p&gt;对于远程开发板，NECTO 会根据农场信息自动填写这些内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>GDB server options</source>
+        <translation>GDB 服务器选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Debugging goes through the CODEGRIP GDB server. &lt;strong&gt;Auto-start local GDB server&lt;/strong&gt; starts it for you; &lt;strong&gt;Connect to remote GDB server&lt;/strong&gt; uses one already running at &lt;strong&gt;Address&lt;/strong&gt;, &lt;strong&gt;Control port&lt;/strong&gt; and &lt;strong&gt;GDB port&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;For a remote board, NECTO sets the server up as the farm needs.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试通过 CODEGRIP GDB 服务器进行。&lt;strong&gt;自动启动本地 GDB 服务器&lt;/strong&gt;会为您启动该服务器；&lt;strong&gt;连接到远程 GDB 服务器&lt;/strong&gt;则使用已在&lt;strong&gt;地址&lt;/strong&gt;、&lt;strong&gt;控制端口&lt;/strong&gt;和 &lt;strong&gt;GDB 端口&lt;/strong&gt;上运行的服务器。&lt;/p&gt;&lt;p&gt;对于远程开发板，NECTO 会按农场的要求设置服务器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Target options</source>
+        <translation>目标选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Options CODEGRIP offers for the project's MCU. They load from CODEGRIP, so they can take a moment to appear.&lt;/p&gt;&lt;p&gt;For a remote board, NECTO applies the options the farm set for that board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;CODEGRIP 为项目的 MCU 提供的选项。这些选项从 CODEGRIP 加载，因此可能需要稍等片刻才会出现。&lt;/p&gt;&lt;p&gt;对于远程开发板，NECTO 会应用农场为该开发板设置的选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Close the settings</source>
+        <translation>关闭设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Cancel&lt;/strong&gt; to go back to the device list, then &lt;strong&gt;Cancel&lt;/strong&gt; again to close. To keep your changes, click &lt;strong&gt;Apply and rescan&lt;/strong&gt; here, then &lt;strong&gt;Save&lt;/strong&gt; in the device list.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;取消&lt;/strong&gt;返回设备列表，再次点击&lt;strong&gt;取消&lt;/strong&gt;即可关闭。如要保留更改，请在此处点击&lt;strong&gt;应用并重新扫描&lt;/strong&gt;，然后在设备列表中点击&lt;strong&gt;保存&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's CODEGRIP</source>
+        <translation>以上就是 CODEGRIP</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With a remote board you can leave all of this to NECTO.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Flash a program to a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用远程开发板时，这一切都可以交给 NECTO 处理。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;将程序烧录到远程开发板&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>MCU settings</source>
+        <translation>MCU 设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each configuration stores the MCU clock and its configuration registers (oscillator, watchdog, protection bits).&lt;/p&gt;&lt;p&gt;Let's open them from &lt;strong&gt;Configurations&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个配置都会存储 MCU 时钟及其配置寄存器（振荡器、看门狗、保护位）。&lt;/p&gt;&lt;p&gt;让我们从&lt;strong&gt;配置&lt;/strong&gt;中打开它们。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Edit&lt;/strong&gt; on the configuration you want to change.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在要更改的配置上点击&lt;strong&gt;编辑&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the MCU settings</source>
+        <translation>打开 MCU 设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Settings&lt;/strong&gt; in the &lt;strong&gt;MCU&lt;/strong&gt; row.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;MCU&lt;/strong&gt; 行中的&lt;strong&gt;设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clock (MHz)</source>
+        <translation>时钟 (MHz)</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type the frequency the MCU runs at, in megahertz. Delays and baud rates in the SDK are computed from it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入 MCU 的运行频率，以兆赫兹为单位。SDK 中的延时和波特率均据此计算。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Config scheme</source>
+        <translation>配置方案</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick a predefined &lt;strong&gt;Config scheme&lt;/strong&gt; for this MCU and board. It sets the clock and every configuration register at once.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为此 MCU 和开发板选择一个预定义的&lt;strong&gt;配置方案&lt;/strong&gt;。它会一次性设置时钟和所有配置寄存器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration registers</source>
+        <translation>配置寄存器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each register field has its own list of values. Change only the ones you need.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Careful:&lt;/strong&gt; wrong oscillator, protection or debug pin settings can stop the MCU from running or being programmed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个寄存器字段都有自己的取值列表。请仅更改所需的字段。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;注意：&lt;/strong&gt;错误的振荡器、保护或调试引脚设置可能导致 MCU 无法运行或无法编程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the settings</source>
+        <translation>保存设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your changes, or &lt;strong&gt;Cancel&lt;/strong&gt; to discard them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留更改，或点击&lt;strong&gt;取消&lt;/strong&gt;以放弃更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the configuration</source>
+        <translation>保存配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save configuration&lt;/strong&gt; to store it. NECTO builds mikroSDK again with the new values.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存配置&lt;/strong&gt;进行存储。NECTO 会使用新的值重新构建 mikroSDK。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clock and registers set</source>
+        <translation>时钟和寄存器已设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;For the open project, the MCU name in the status bar opens the same settings.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Choose a compiler&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;对于已打开的项目，点击状态栏中的 MCU 名称可打开相同的设置。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;选择编译器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Converter</source>
+        <translation>转换器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Converter shows one value in every form you meet in embedded code: decimal, hex, binary, a character, and the bit patterns of floating-point numbers.&lt;/p&gt;&lt;p&gt;Type in any field and the others follow.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;转换器以嵌入式代码中常见的各种形式显示同一个值：十进制、十六进制、二进制、字符，以及浮点数的位模式。&lt;/p&gt;&lt;p&gt;在任意字段中输入，其他字段会随之更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tools panel</source>
+        <translation>工具面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Converter lives in the &lt;strong&gt;Tools&lt;/strong&gt; panel, with the other tools.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;转换器与其他工具一起位于&lt;strong&gt;工具&lt;/strong&gt;面板中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to the list</source>
+        <translation>返回列表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A tool is open in the panel. Click &lt;strong&gt;Close&lt;/strong&gt; to get back to the list of tools.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;面板中已打开一个工具。点击&lt;strong&gt;关闭&lt;/strong&gt;可返回工具列表。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Converter</source>
+        <translation>打开转换器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Converter&lt;/strong&gt; to open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;转换器&lt;/strong&gt;将其打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Integer conversion</source>
+        <translation>整数转换</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This section converts whole numbers, such as register values and constants. Click its header to expand it if it is collapsed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此部分用于转换整数，例如寄存器值和常量。如果该部分已折叠，请点击其标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Integer width</source>
+        <translation>整数宽度</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick the width of the variable: 8, 16, 32 or 64 bits. Hex and binary show exactly that many bits.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择变量的宽度：8、16、32 或 64 位。十六进制和二进制会按该位数显示。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Signed or unsigned</source>
+        <translation>有符号或无符号</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Signed&lt;/strong&gt; reads the bits as two's complement, so &lt;code&gt;FF&lt;/code&gt; in 8 bits is &lt;code&gt;-1&lt;/code&gt;; &lt;strong&gt;Unsigned&lt;/strong&gt; reads it as &lt;code&gt;255&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;A value that does not fit the width and sign is marked as out of range.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;有符号&lt;/strong&gt;按二进制补码读取各位，因此 8 位的 &lt;code&gt;FF&lt;/code&gt; 为 &lt;code&gt;-1&lt;/code&gt;；&lt;strong&gt;无符号&lt;/strong&gt;则将其读作 &lt;code&gt;255&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;不符合所选宽度和符号的值会被标记为超出范围。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Decimal</source>
+        <translation>十进制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a whole number here, for example &lt;code&gt;200&lt;/code&gt;. Hex, binary and character update as you type.&lt;/p&gt;&lt;p&gt;Try it, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处输入一个整数，例如 &lt;code&gt;200&lt;/code&gt;。十六进制、二进制和字符会随输入同步更新。&lt;/p&gt;&lt;p&gt;试一试，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Hex</source>
+        <translation>十六进制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The hex field keeps a fixed number of digits. Typing overwrites the digit at the caret, &lt;strong&gt;Backspace&lt;/strong&gt; and &lt;strong&gt;Delete&lt;/strong&gt; write a zero, and typing at the end shifts the value left.&lt;/p&gt;&lt;p&gt;The copy button at the right copies the value.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;十六进制字段保持固定的位数。输入会覆盖光标处的数字，&lt;strong&gt;Backspace&lt;/strong&gt; 和 &lt;strong&gt;Delete&lt;/strong&gt; 会写入零，在末尾输入则会使数值左移。&lt;/p&gt;&lt;p&gt;右侧的复制按钮可复制该值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Binary</source>
+        <translation>二进制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The bits in groups of four, sixteen per line. Edit them the same way as hex: type &lt;code&gt;0&lt;/code&gt; or &lt;code&gt;1&lt;/code&gt; to overwrite a bit.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;各位按四位一组显示，每行十六位。编辑方式与十六进制相同：输入 &lt;code&gt;0&lt;/code&gt; 或 &lt;code&gt;1&lt;/code&gt; 可覆盖一位。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Character</source>
+        <translation>字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The character whose code is the lowest byte of the value. Type a single character to see its code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编码等于该值最低字节的字符。输入单个字符即可查看其编码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Floating-point conversion</source>
+        <translation>浮点转换</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This section shows how a real number is stored. Click its header to expand it if it is collapsed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此部分显示实数的存储方式。如果该部分已折叠，请点击其标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Precision</source>
+        <translation>精度</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;32-bit&lt;/strong&gt; is a C &lt;code&gt;float&lt;/code&gt;, &lt;strong&gt;64-bit&lt;/strong&gt; a &lt;code&gt;double&lt;/code&gt;. The Microchip and radix 1.15 forms exist only in 32-bit.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;32 位&lt;/strong&gt;对应 C 语言的 &lt;code&gt;float&lt;/code&gt;，&lt;strong&gt;64 位&lt;/strong&gt;对应 &lt;code&gt;double&lt;/code&gt;。Microchip 和 radix 1.15 形式仅支持 32 位。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Binary or hex</source>
+        <translation>二进制或十六进制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Shows the bit patterns below in binary or in hex. Switching keeps the value.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;以二进制或十六进制显示下方的位模式。切换时数值保持不变。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Decimal value</source>
+        <translation>十进制值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a number such as &lt;code&gt;3.14&lt;/code&gt; or &lt;code&gt;-0.5&lt;/code&gt;. The bit patterns below fill in.&lt;/p&gt;&lt;p&gt;Try it, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一个数，例如 &lt;code&gt;3.14&lt;/code&gt; 或 &lt;code&gt;-0.5&lt;/code&gt;。下方的位模式会自动填充。&lt;/p&gt;&lt;p&gt;试一试，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>IEEE 754</source>
+        <translation>IEEE 754</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The standard float layout most compilers use: sign, exponent and fraction. You can also type a bit pattern here, for example one read from memory, to see its value.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;大多数编译器使用的标准浮点格式：符号、指数和尾数。您也可以在此处输入位模式（例如从内存中读取的位模式）来查看其数值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Microchip</source>
+        <translation>Microchip</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The 32-bit Microchip float format, used by some 8-bit PIC compilers and older libraries. It stores the same value with the exponent first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;32 位 Microchip 浮点格式，由部分 8 位 PIC 编译器和较旧的库使用。它存储相同的数值，但指数在最前面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Radix 1.15</source>
+        <translation>Radix 1.15</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The 16-bit fixed-point (Q15) form used by dsPIC DSP code. It holds values from &lt;code&gt;-1&lt;/code&gt; to just under &lt;code&gt;1&lt;/code&gt;; anything outside is marked as out of range.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;dsPIC DSP 代码使用的 16 位定点（Q15）形式。它可表示从 &lt;code&gt;-1&lt;/code&gt; 到略小于 &lt;code&gt;1&lt;/code&gt; 的数值；超出此范围的值会被标记为超出范围。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Convert anything</source>
+        <translation>转换任意数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type in any field and copy the form you need with its copy button.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在任意字段中输入，然后使用复制按钮复制所需的形式。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your own board</source>
+        <translation>您自己的开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Built your own hardware? Describe it once with the &lt;strong&gt;Custom board tool&lt;/strong&gt; and choose it like any other board when you create a configuration.&lt;/p&gt;&lt;p&gt;You will name the board, pick its MCU and add its mikroBUS sockets.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;制作了自己的硬件？使用&lt;strong&gt;自定义开发板工具&lt;/strong&gt;描述一次，创建配置时即可像选择其他开发板一样选择它。&lt;/p&gt;&lt;p&gt;您将为开发板命名、选择其 MCU 并添加 mikroBUS 插座。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Import or create</source>
+        <translation>导入或创建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Have a board ZIP exported from NECTO? Drop it here or click &lt;strong&gt;Browse…&lt;/strong&gt; to import it.&lt;/p&gt;&lt;p&gt;Otherwise, create the board manually below.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;有从 NECTO 导出的开发板 ZIP 文件？将其拖放到此处，或点击&lt;strong&gt;浏览…&lt;/strong&gt;进行导入。&lt;/p&gt;&lt;p&gt;否则，请在下方手动创建开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Board name</source>
+        <translation>开发板名称</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name for your board. It is how the board is listed in the board choice.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入开发板的名称。选择开发板时，列表中会显示此名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>SDK version</source>
+        <translation>SDK 版本</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose the SDK the board is generated for. Its MCU must be supported by this SDK.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择为哪个 SDK 生成该开发板。此 SDK 必须支持开发板的 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Board image</source>
+        <translation>开发板图片</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Optionally add a picture of the board: PNG, JPG or BMP, up to 2 MB.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;可选择添加开发板的图片：PNG、JPG 或 BMP，最大 2 MB。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose the MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以选择 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose the MCU</source>
+        <translation>选择 MCU</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Search for and click the MCU on your board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;搜索并点击您开发板上的 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to define the sockets.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以定义插座。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a mikroBUS socket</source>
+        <translation>添加 mikroBUS 插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Add mikroBUS socket&lt;/strong&gt; for each mikroBUS socket on the board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;针对开发板上的每个 mikroBUS 插座，分别点击一次&lt;strong&gt;添加 mikroBUS 插座&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Map the pins</source>
+        <translation>映射引脚</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;For each socket signal (AN, RST, CS, SCK, MISO, MOSI, PWM, INT, RX, TX, SCL, SDA) choose the MCU pin it is wired to.&lt;/p&gt;&lt;p&gt;The count at the bottom shows how many pins are assigned.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为插座的每个信号（AN、RST、CS、SCK、MISO、MOSI、PWM、INT、RX、TX、SCL、SDA）选择其所连接的 MCU 引脚。&lt;/p&gt;&lt;p&gt;底部的计数显示已分配的引脚数。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the socket</source>
+        <translation>保存插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to add the socket to the board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;，将插座添加到开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Edit or remove a socket</source>
+        <translation>编辑或移除插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Edit pin mapping&lt;/strong&gt; reopens the socket's pins; the trash icon removes the socket. &lt;strong&gt;Add mikroBUS socket&lt;/strong&gt; adds another one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;编辑引脚映射&lt;/strong&gt;可重新打开该插座的引脚；点击垃圾桶图标可移除插座。&lt;strong&gt;添加 mikroBUS 插座&lt;/strong&gt;可再添加一个。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create the board</source>
+        <translation>创建开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Create board&lt;/strong&gt;. NECTO generates the board files and installs the board in the SDK.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;创建开发板&lt;/strong&gt;。NECTO 会生成开发板文件，并将开发板安装到 SDK 中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Board created</source>
+        <translation>开发板已创建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your board is listed when you choose a board in a configuration. Run the tool again from &lt;strong&gt;Tools&lt;/strong&gt; to create more.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Create a configuration&lt;/strong&gt; with your new board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在配置中选择开发板时，会列出您的开发板。如需创建更多开发板，请从&lt;strong&gt;工具&lt;/strong&gt;中再次运行此工具。&lt;/p&gt;&lt;p&gt;接下来，请使用您的新开发板尝试&lt;strong&gt;创建配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Two pages for debugging</source>
+        <translation>两个调试页面</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The output panel has two pages for debug sessions:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Application output&lt;/strong&gt;: what your program prints.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Debugger output&lt;/strong&gt;: what the debugger does behind the scenes.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;输出面板中有两个用于调试会话的页面：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;应用程序输出&lt;/strong&gt;：程序打印的内容。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;调试器输出&lt;/strong&gt;：调试器在后台执行的操作。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Text your program prints while it is debugged on a board appears here. The page comes forward by itself when the program prints.&lt;/p&gt;&lt;p&gt;It needs &lt;strong&gt;Standard output&lt;/strong&gt; set to &lt;strong&gt;Application output&lt;/strong&gt; in the SDK settings of the project's configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在开发板上调试程序时，程序打印的文本会显示在此处。程序打印内容时，此页面会自动切换到最前面。&lt;/p&gt;&lt;p&gt;这需要在项目配置的 SDK 设置中将&lt;strong&gt;标准输出&lt;/strong&gt;设为&lt;strong&gt;应用程序输出&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Turn on Debugger output</source>
+        <translation>启用调试器输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the output tabs: the menu turns pages such as &lt;strong&gt;Debugger output&lt;/strong&gt; on and off.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击输出标签页：该菜单可打开或关闭&lt;strong&gt;调试器输出&lt;/strong&gt;等页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debugger output</source>
+        <translation>调试器输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debugger output&lt;/strong&gt; to show its page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试器输出&lt;/strong&gt;以显示其页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The debug adapter's messages, the gdb commands NECTO sends and the remote packets show here.&lt;/p&gt;&lt;p&gt;It fills from the next debug session on.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示调试适配器的消息、NECTO 发送的 gdb 命令以及远程数据包。&lt;/p&gt;&lt;p&gt;从下一次调试会话开始，此处会填充内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>When to look where</source>
+        <translation>何时查看何处</translation>
+    </message>
+    <message>
+        <source>&lt;ul&gt;&lt;li&gt;The session does not start, a breakpoint is never hit, or stepping looks wrong: check &lt;strong&gt;Debugger output&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Your &lt;code&gt;printf&lt;/code&gt; text or UART log: &lt;strong&gt;Application output&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;The build failed before the session: &lt;strong&gt;Compile output&lt;/strong&gt; and &lt;strong&gt;Issues&lt;/strong&gt;.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;ul&gt;&lt;li&gt;会话无法启动、断点从未命中或单步执行看起来不正常：请查看&lt;strong&gt;调试器输出&lt;/strong&gt;。&lt;/li&gt;&lt;li&gt;您的 &lt;code&gt;printf&lt;/code&gt; 文本或 UART 日志：请查看&lt;strong&gt;应用程序输出&lt;/strong&gt;。&lt;/li&gt;&lt;li&gt;会话开始前构建失败：请查看&lt;strong&gt;编译输出&lt;/strong&gt;和&lt;strong&gt;问题&lt;/strong&gt;。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Build messages land in &lt;strong&gt;Compile output&lt;/strong&gt;. Errors and warnings are also listed under &lt;strong&gt;Issues&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建消息显示在&lt;strong&gt;编译输出&lt;/strong&gt;中。错误和警告还会列在&lt;strong&gt;问题&lt;/strong&gt;中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>You know where to look</source>
+        <translation>您已知道该查看哪里</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Debugger output is noisy: turn it off the same way when you no longer need it.&lt;/p&gt;&lt;p&gt;Back to the basics? Try &lt;strong&gt;Debug a program on a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试器输出的内容较多：不再需要时，请以同样的方式将其关闭。&lt;/p&gt;&lt;p&gt;想回到基础内容？请尝试&lt;strong&gt;在远程开发板上调试程序&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The code editor</source>
+        <translation>代码编辑器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial shows the everyday editor tasks: opening files in tabs, saving, closing and splitting the editor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程介绍日常的编辑器操作：在标签页中打开文件、保存、关闭以及拆分编辑器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open a file</source>
+        <translation>打开文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Expand your project and double-click a source file, for example &lt;code&gt;main.c&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt; when it is open.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;展开您的项目并双击一个源文件，例如 &lt;code&gt;main.c&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;打开后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tabs</source>
+        <translation>标签页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every file opens in its own tab at the top of the editor. Click a tab to switch to it, or press &lt;kbd&gt;Ctrl+Tab&lt;/kbd&gt; for the next one.&lt;/p&gt;&lt;p&gt;Close a tab with its &lt;strong&gt;x&lt;/strong&gt; or &lt;kbd&gt;Ctrl+W&lt;/kbd&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个文件都会在编辑器顶部的单独标签页中打开。点击标签页即可切换到该文件，或按 &lt;kbd&gt;Ctrl+Tab&lt;/kbd&gt; 切换到下一个。&lt;/p&gt;&lt;p&gt;使用标签页的 &lt;strong&gt;x&lt;/strong&gt; 或 &lt;kbd&gt;Ctrl+W&lt;/kbd&gt; 可将其关闭。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Edit and save</source>
+        <translation>编辑和保存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a change in the file, then press &lt;kbd&gt;Ctrl+S&lt;/kbd&gt; to save it.&lt;/p&gt;&lt;p&gt;If you close a file with unsaved changes, NECTO asks whether to save them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在文件中输入更改，然后按 &lt;kbd&gt;Ctrl+S&lt;/kbd&gt; 保存。&lt;/p&gt;&lt;p&gt;如果关闭含有未保存更改的文件，NECTO 会询问是否保存。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The File menu</source>
+        <translation>“文件”菜单</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open &lt;strong&gt;File&lt;/strong&gt; to find:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Save&lt;/strong&gt;: the active file&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Save all&lt;/strong&gt;: every open file (&lt;kbd&gt;Ctrl+Shift+Alt+S&lt;/kbd&gt;)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Close&lt;/strong&gt;: the active file&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Close all&lt;/strong&gt;: every open file (&lt;kbd&gt;Ctrl+Shift+W&lt;/kbd&gt;)&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;打开&lt;strong&gt;文件&lt;/strong&gt;菜单可找到：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;保存&lt;/strong&gt;：活动文件&lt;/li&gt;&lt;li&gt;&lt;strong&gt;全部保存&lt;/strong&gt;：所有打开的文件（&lt;kbd&gt;Ctrl+Shift+Alt+S&lt;/kbd&gt;）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;关闭&lt;/strong&gt;：活动文件&lt;/li&gt;&lt;li&gt;&lt;strong&gt;全部关闭&lt;/strong&gt;：所有打开的文件（&lt;kbd&gt;Ctrl+Shift+W&lt;/kbd&gt;）&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Split the editor</source>
+        <translation>拆分编辑器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The buttons at the right end of the tab bar split the editor: &lt;strong&gt;Split vertical&lt;/strong&gt; puts a copy of the active file beside it, &lt;strong&gt;Split horizontal&lt;/strong&gt; below it.&lt;/p&gt;&lt;p&gt;Try one, then open another file in the new half.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;标签栏右端的按钮用于拆分编辑器：&lt;strong&gt;垂直拆分&lt;/strong&gt;会将活动文件的副本放在其旁边，&lt;strong&gt;水平拆分&lt;/strong&gt;则放在其下方。&lt;/p&gt;&lt;p&gt;试用其中一个，然后在新的区域中打开另一个文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Jump back</source>
+        <translation>跳回原处</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After jumping around your code, &lt;kbd&gt;Alt+Left&lt;/kbd&gt; takes you back to where you were and &lt;kbd&gt;Alt+Right&lt;/kbd&gt; forward again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在代码中多次跳转后，&lt;kbd&gt;Alt+Left&lt;/kbd&gt; 会带您返回之前的位置，&lt;kbd&gt;Alt+Right&lt;/kbd&gt; 则再次前进。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>You know the basics</source>
+        <translation>您已掌握基础操作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Use &lt;strong&gt;File &amp;gt; Close all&lt;/strong&gt; to start fresh at any time.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Navigate and complete code&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;随时可使用&lt;strong&gt;文件 &amp;gt; 全部关闭&lt;/strong&gt;重新开始。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;代码导航与补全&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Appearance and debugging</source>
+        <translation>外观和调试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Appearance&lt;/strong&gt; and &lt;strong&gt;Debugging&lt;/strong&gt; pages of Settings control how the IDE looks and how debug sessions behave.&lt;/p&gt;&lt;p&gt;For the color theme, see &lt;strong&gt;Customize your theme and accent color&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;“设置”中的&lt;strong&gt;外观&lt;/strong&gt;和&lt;strong&gt;调试&lt;/strong&gt;页面用于控制 IDE 的外观以及调试会话的行为。&lt;/p&gt;&lt;p&gt;有关颜色主题，请参阅&lt;strong&gt;自定义主题和强调色&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Appearance</source>
+        <translation>外观</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Appearance&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;外观&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flat style</source>
+        <translation>扁平样式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show panels, lists, settings and filters without cards. Lines divide sections and rows, and only the selected item keeps its card.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;不使用卡片显示面板、列表、设置和筛选器。各部分和各行以线条分隔，只有所选项保留卡片。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Generic images only</source>
+        <translation>仅使用通用图片</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show generic icons instead of pictures of Click boards, boards, MCU cards, displays and programmers. The pictures are not downloaded either, which helps on slow connections.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示通用图标，而不是 Click 板、开发板、MCU 卡、显示屏和编程器的图片。这些图片也不会下载，在网速较慢时很有帮助。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Icon panels in lists</source>
+        <translation>列表中的图标底板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Put the icons on Home and in the Tools, Package manager and Remote Board Farm lists on a panel instead of directly on the row.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将主页以及工具、包管理器和远程板卡农场列表中的图标放在底板上，而不是直接放在行上。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Further down the page</source>
+        <translation>页面下方的更多选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Scroll down the Appearance page for:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Indent guides&lt;/strong&gt;: lines at each nesting level of the Project explorer tree&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Animations&lt;/strong&gt;: turn them off to shorten transitions and stop decorative motion&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Shadows&lt;/strong&gt; under dialogs and popups&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;在“外观”页面向下滚动可看到：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;缩进参考线&lt;/strong&gt;：项目资源管理器树中每个嵌套层级的线条&lt;/li&gt;&lt;li&gt;&lt;strong&gt;动画&lt;/strong&gt;：将其关闭可缩短过渡效果并停止装饰性动画&lt;/li&gt;&lt;li&gt;对话框和弹出窗口下的&lt;strong&gt;阴影&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debugging&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Inline debug values</source>
+        <translation>内联调试值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While you debug, show the values of local variables at the end of the lines that use them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试时，在使用局部变量的代码行末尾显示这些变量的值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Remote debugging timeout</source>
+        <translation>远程调试超时</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How many seconds NECTO waits for the remote debugger and the target to respond. Raise it for slow targets or slow networks, for example with a &lt;strong&gt;Remote Board Farm&lt;/strong&gt; board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 等待远程调试器和目标响应的秒数。对于较慢的目标或网络（例如使用&lt;strong&gt;远程板卡农场&lt;/strong&gt;的开发板时），请增大此值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Reset a page</source>
+        <translation>重置页面</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Reset page to defaults&lt;/strong&gt; restores the current page only. Nothing changes until you save.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;将页面重置为默认值&lt;/strong&gt;仅恢复当前页面。在您保存之前不会有任何更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to apply your changes.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以应用更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>All set</source>
+        <translation>一切就绪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next, see &lt;strong&gt;Get help and browse the web&lt;/strong&gt; to find the documentation without leaving NECTO.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接下来，请参阅&lt;strong&gt;获取帮助和浏览网页&lt;/strong&gt;，无需离开 NECTO 即可查找文档。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flash to a remote board</source>
+        <translation>烧录到远程开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial flashes the active project to a board on the &lt;strong&gt;Remote Board Farm&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会将活动项目烧录到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial connects to a free board of the &lt;strong&gt;Remote Board Farm&lt;/strong&gt;; NECTO sets the project up for it.&lt;/p&gt;&lt;p&gt;It continues once the board's camera shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会连接到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中一块空闲的开发板；NECTO 会为其设置项目。&lt;/p&gt;&lt;p&gt;开发板的摄像头画面显示后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO sets the active project up for this board: MCU, CODEGRIP programmer, compiler and SDK. The first time can take a few minutes.&lt;/p&gt;&lt;p&gt;The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会为此开发板设置活动项目：MCU、CODEGRIP 编程器、编译器和 SDK。首次设置可能需要几分钟。&lt;/p&gt;&lt;p&gt;完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flash target</source>
+        <translation>烧录目标</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The remote board's name here tells you where &lt;strong&gt;Flash&lt;/strong&gt; goes. Each farm board is programmed through its own CODEGRIP, over the network.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示的远程开发板名称表明&lt;strong&gt;烧录&lt;/strong&gt;的目标位置。农场中的每块开发板都通过各自的 CODEGRIP 经由网络进行编程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flash</source>
+        <translation>烧录</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Flash&lt;/strong&gt; (Ctrl+P). NECTO builds the project first, then programs the board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;烧录&lt;/strong&gt;（Ctrl+P）。NECTO 会先构建项目，然后对开发板进行编程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Programmer output</source>
+        <translation>编程器输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The programmer's own messages show here while flashing: tool, probe, erase and verify.&lt;/p&gt;&lt;p&gt;The tutorial continues when flashing is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;烧录时，编程器自身的消息会显示在此处：工具、探针、擦除和校验。&lt;/p&gt;&lt;p&gt;烧录完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Watch it run</source>
+        <translation>观看运行情况</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your program is running on the board. Watch its LEDs and display in the camera.&lt;/p&gt;&lt;p&gt;While flashing, the &lt;strong&gt;Flash&lt;/strong&gt; button is a &lt;strong&gt;Stop&lt;/strong&gt; button, in case you need to cancel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的程序正在开发板上运行。请通过摄像头观察其 LED 和显示屏。&lt;/p&gt;&lt;p&gt;烧录期间，&lt;strong&gt;烧录&lt;/strong&gt;按钮会变为&lt;strong&gt;停止&lt;/strong&gt;按钮，以便您在需要时取消。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Something went wrong?</source>
+        <translation>出现问题了？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Build errors and connection warnings are listed under &lt;strong&gt;Issues&lt;/strong&gt;. If you turned off &lt;strong&gt;Automatically apply board configuration&lt;/strong&gt;, a warning here also tells you when the project's MCU differs from the one on the remote board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建错误和连接警告列在&lt;strong&gt;问题&lt;/strong&gt;中。如果您关闭了&lt;strong&gt;自动应用开发板配置&lt;/strong&gt;，当项目的 MCU 与远程开发板上的 MCU 不同时，此处也会显示警告。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flashed</source>
+        <translation>烧录完成</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Change your code and press &lt;strong&gt;Flash&lt;/strong&gt; again to see the new version on the board.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Debug a program on a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更改代码后再次按&lt;strong&gt;烧录&lt;/strong&gt;，即可在开发板上查看新版本。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;在远程开发板上调试程序&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>FreeRTOS awareness</source>
+        <translation>FreeRTOS 感知</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While you debug a FreeRTOS project, NECTO reads the kernel's state from the board: scheduler, tasks, queues and heap.&lt;/p&gt;&lt;p&gt;You need a FreeRTOS project open. No project yet? Create one with the &lt;strong&gt;New project&lt;/strong&gt; wizard and pick the &lt;strong&gt;FreeRTOS Blinky&lt;/strong&gt; project type; &lt;strong&gt;Create your first project&lt;/strong&gt; shows the wizard.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试 FreeRTOS 项目时，NECTO 会从开发板读取内核状态：调度器、任务、队列和堆。&lt;/p&gt;&lt;p&gt;您需要打开一个 FreeRTOS 项目。还没有项目？请使用&lt;strong&gt;新建项目&lt;/strong&gt;向导创建一个，并选择 &lt;strong&gt;FreeRTOS 闪灯&lt;/strong&gt;项目类型；&lt;strong&gt;创建您的第一个项目&lt;/strong&gt;介绍了该向导。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;FreeRTOS Blinky project&lt;/strong&gt; with your default configuration, so every step works on a clean slate.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个 &lt;strong&gt;FreeRTOS 闪灯项目&lt;/strong&gt;，让每个步骤都从干净的状态开始。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial connects to a free board of the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; that has a Click board fitted and is set up for the &lt;strong&gt;GCC for ARM&lt;/strong&gt; compiler, an &lt;strong&gt;STM32F407ZG&lt;/strong&gt; when one is free.&lt;/p&gt;&lt;p&gt;NECTO sets the project up for it. It continues once the board's camera shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会连接到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中一块空闲的开发板，该开发板装有 Click 板并已针对 &lt;strong&gt;GCC for ARM&lt;/strong&gt; 编译器进行设置；如果有空闲的 &lt;strong&gt;STM32F407ZG&lt;/strong&gt;，则优先使用。&lt;/p&gt;&lt;p&gt;NECTO 会为其设置项目。开发板的摄像头画面显示后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO sets the active project up for this board: MCU, CODEGRIP programmer, GCC for ARM compiler and SDK. The first time can take a few minutes.&lt;/p&gt;&lt;p&gt;The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会为此开发板设置活动项目：MCU、CODEGRIP 编程器、GCC for ARM 编译器和 SDK。首次设置可能需要几分钟。&lt;/p&gt;&lt;p&gt;完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>FreeRTOS panel</source>
+        <translation>FreeRTOS 面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;FreeRTOS projects get this &lt;strong&gt;FreeRTOS&lt;/strong&gt; panel. It fills in once a debug session halts the target.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;FreeRTOS 项目会显示此 &lt;strong&gt;FreeRTOS&lt;/strong&gt; 面板。调试会话使目标暂停后，面板中会填充内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debug&lt;/strong&gt; (F9). NECTO builds the project, flashes it through the board's CODEGRIP and starts the debugger.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试&lt;/strong&gt;（F9）。NECTO 会构建项目，通过开发板的 CODEGRIP 进行烧录，然后启动调试器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Building and flashing</source>
+        <translation>正在构建和烧录</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project is being built and flashed. The tutorial continues when the debug session starts.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目正在构建和烧录。调试会话启动后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Let the scheduler run</source>
+        <translation>让调度器运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The program stops at the start of &lt;code&gt;main()&lt;/code&gt;, before any task exists.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Continue&lt;/strong&gt; (F6), wait a second or two, then click the same button again to pause. Then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;程序会在 &lt;code&gt;main()&lt;/code&gt; 的开头停止，此时还没有任何任务。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;继续&lt;/strong&gt;（F6），等待一两秒，然后再次点击同一按钮以暂停。随后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Scheduler and tick</source>
+        <translation>调度器和节拍</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Scheduler&lt;/strong&gt; says whether the scheduler is running, suspended or not started yet. &lt;strong&gt;Tick&lt;/strong&gt; is the kernel tick count.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;调度器&lt;/strong&gt;显示调度器是正在运行、已挂起还是尚未启动。&lt;strong&gt;节拍&lt;/strong&gt;是内核的节拍计数。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tasks</source>
+        <translation>任务</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every task with its &lt;strong&gt;State&lt;/strong&gt;, &lt;strong&gt;Priority&lt;/strong&gt; and &lt;strong&gt;Stack usage&lt;/strong&gt;. A stack close to full is how many FreeRTOS crashes start.&lt;/p&gt;&lt;p&gt;Double-click a task to open the code where it is.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示每个任务及其&lt;strong&gt;状态&lt;/strong&gt;、&lt;strong&gt;优先级&lt;/strong&gt;和&lt;strong&gt;堆栈使用量&lt;/strong&gt;。许多 FreeRTOS 崩溃都始于接近用满的堆栈。&lt;/p&gt;&lt;p&gt;双击任务可打开其当前所在的代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Queues</source>
+        <translation>队列</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Queues, semaphores and mutexes with their &lt;strong&gt;Fill level&lt;/strong&gt;, and which task a mutex is &lt;strong&gt;Held by&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Only objects added to the queue registry appear here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示队列、信号量和互斥量及其&lt;strong&gt;填充程度&lt;/strong&gt;，以及互斥量的&lt;strong&gt;持有者&lt;/strong&gt;是哪个任务。&lt;/p&gt;&lt;p&gt;只有添加到队列注册表的对象才会显示在此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Heap</source>
+        <translation>堆</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How much of the FreeRTOS heap is used and how much is free.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示 FreeRTOS 堆的已用量和可用量。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fresh on every stop</source>
+        <translation>每次停止时刷新</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The panel refreshes each time the target halts: a step, a breakpoint or a pause.&lt;/p&gt;&lt;p&gt;The panel's menu moves it to a sidebar, and it can also be detached into its own window.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每当目标暂停时，面板都会刷新：单步执行、遇到断点或手动暂停。&lt;/p&gt;&lt;p&gt;可通过面板的菜单将其移至侧边栏，也可以将其分离到单独的窗口中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Stop debugger&lt;/strong&gt; (Ctrl+F2) to end the session.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;停止调试器&lt;/strong&gt;（Ctrl+F2）以结束会话。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's FreeRTOS awareness</source>
+        <translation>以上就是 FreeRTOS 感知</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Use these panes whenever a task misbehaves. Release the board with &lt;strong&gt;Release board&lt;/strong&gt; in the camera when you are done.&lt;/p&gt;&lt;p&gt;For the basics of stepping, see &lt;strong&gt;Debug a program on a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当某个任务行为异常时，请使用这些窗格。完成后，请在摄像头画面中使用&lt;strong&gt;释放开发板&lt;/strong&gt;释放开发板。&lt;/p&gt;&lt;p&gt;有关单步执行的基础知识，请参阅&lt;strong&gt;在远程开发板上调试程序&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Branches</source>
+        <translation>分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A branch is a separate line of work: try a feature or a fix without touching the code that already works, then merge it back.&lt;/p&gt;&lt;p&gt;You practice on a repository the tutorial makes for you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;分支是一条独立的工作线：您可以尝试新功能或修复，而不影响已正常工作的代码，然后再将其合并回来。&lt;/p&gt;&lt;p&gt;您将在本教程为您创建的仓库中进行练习。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your practice repository</source>
+        <translation>您的练习仓库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Standard project&lt;/strong&gt; and makes it a small Git repository with a sample history: two commits on &lt;strong&gt;main&lt;/strong&gt;, a &lt;strong&gt;feature/button&lt;/strong&gt; branch and a few uncommitted changes.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会新建一个&lt;strong&gt;标准项目&lt;/strong&gt;，并将其变为一个带有示例历史记录的小型 Git 仓库：&lt;strong&gt;main&lt;/strong&gt; 上有两次提交、一个 &lt;strong&gt;feature/button&lt;/strong&gt; 分支以及一些未提交的更改。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Branch commands</source>
+        <translation>分支命令</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;More actions&lt;/strong&gt; (…) menu has a &lt;strong&gt;Branch&lt;/strong&gt; submenu: &lt;strong&gt;Check out…&lt;/strong&gt;, &lt;strong&gt;Merge branch…&lt;/strong&gt;, &lt;strong&gt;Rebase branch…&lt;/strong&gt;, &lt;strong&gt;Create branch…&lt;/strong&gt;, &lt;strong&gt;Rename branch…&lt;/strong&gt;, &lt;strong&gt;Delete branch…&lt;/strong&gt; and &lt;strong&gt;Publish branch…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;更多操作&lt;/strong&gt;（…）菜单中有一个&lt;strong&gt;分支&lt;/strong&gt;子菜单：&lt;strong&gt;检出…&lt;/strong&gt;、&lt;strong&gt;合并分支…&lt;/strong&gt;、&lt;strong&gt;变基分支…&lt;/strong&gt;、&lt;strong&gt;创建分支…&lt;/strong&gt;、&lt;strong&gt;重命名分支…&lt;/strong&gt;、&lt;strong&gt;删除分支…&lt;/strong&gt;和&lt;strong&gt;发布分支…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create a branch</source>
+        <translation>创建分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;More actions&lt;/strong&gt; (…) to open the menu.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;更多操作&lt;/strong&gt;（…）以打开菜单。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Branch</source>
+        <translation>分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Point to &lt;strong&gt;Branch&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;指向&lt;strong&gt;分支&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create branch</source>
+        <translation>创建分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose &lt;strong&gt;Create branch…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择&lt;strong&gt;创建分支…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the branch</source>
+        <translation>为分支命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name such as &lt;code&gt;feature/led&lt;/code&gt; and click &lt;strong&gt;Create and check out&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO switches to the new branch; your uncommitted changes come along.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一个名称，例如 &lt;code&gt;feature/led&lt;/code&gt;，然后点击&lt;strong&gt;创建并检出&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;NECTO 会切换到新分支；未提交的更改会一并带过去。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Current branch</source>
+        <translation>当前分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The repository and the branch you are on.&lt;/p&gt;&lt;p&gt;To switch, choose &lt;strong&gt;Branch &amp;gt; Check out…&lt;/strong&gt; from the &lt;strong&gt;More actions&lt;/strong&gt; (…) menu and pick a branch or tag. Commit or stash your changes first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示仓库以及您当前所在的分支。&lt;/p&gt;&lt;p&gt;如需切换，请从&lt;strong&gt;更多操作&lt;/strong&gt;（…）菜单中选择&lt;strong&gt;分支 &amp;gt; 检出…&lt;/strong&gt;，然后选择分支或标签。请先提交或贮藏您的更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge a branch</source>
+        <translation>合并分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Check out the branch that receives the work (for example &lt;code&gt;main&lt;/code&gt;).&lt;/p&gt;&lt;p&gt;Then click &lt;strong&gt;More actions&lt;/strong&gt; (…) to open the menu.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;检出要接收更改的分支（例如 &lt;code&gt;main&lt;/code&gt;）。&lt;/p&gt;&lt;p&gt;然后点击&lt;strong&gt;更多操作&lt;/strong&gt;（…）以打开菜单。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge branch</source>
+        <translation>合并分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose &lt;strong&gt;Merge branch…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择&lt;strong&gt;合并分支…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick the branch</source>
+        <translation>选择分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type to filter, select the branch to merge from and click &lt;strong&gt;Merge&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入文字进行筛选，选择要合并的来源分支，然后点击&lt;strong&gt;合并&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Rebase</source>
+        <translation>变基</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Branch &amp;gt; Rebase branch…&lt;/strong&gt; replays your commits on top of another branch, for a straight history.&lt;/p&gt;&lt;p&gt;If it stops on a conflict, resolve it, stage it and click &lt;strong&gt;Continue rebase&lt;/strong&gt;. &lt;strong&gt;Pull (rebase)&lt;/strong&gt; does the same with the remote's commits.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;分支 &amp;gt; 变基分支…&lt;/strong&gt;会将您的提交重新应用到另一个分支之上，从而得到线性的历史记录。&lt;/p&gt;&lt;p&gt;如果因冲突而停止，请解决冲突、暂存文件，然后点击&lt;strong&gt;继续变基&lt;/strong&gt;。&lt;strong&gt;拉取（变基）&lt;/strong&gt;会对远程仓库的提交执行同样的操作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Cherry-pick a commit</source>
+        <translation>拣选提交</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a commit in the &lt;strong&gt;Graph&lt;/strong&gt; and choose &lt;strong&gt;Cherry-pick&lt;/strong&gt; to copy just that commit to your branch.&lt;/p&gt;&lt;p&gt;The same menu has &lt;strong&gt;Create branch…&lt;/strong&gt;, &lt;strong&gt;Create tag…&lt;/strong&gt; and &lt;strong&gt;Revert commit&lt;/strong&gt;. The filter in the &lt;strong&gt;Graph&lt;/strong&gt; heading shows all branches.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;图形&lt;/strong&gt;中右键单击某个提交并选择&lt;strong&gt;拣选&lt;/strong&gt;，即可仅将该提交复制到您的分支。&lt;/p&gt;&lt;p&gt;同一菜单中还有&lt;strong&gt;创建分支…&lt;/strong&gt;、&lt;strong&gt;创建标签…&lt;/strong&gt;和&lt;strong&gt;还原提交&lt;/strong&gt;。使用&lt;strong&gt;图形&lt;/strong&gt;标题中的筛选器可显示所有分支。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stash</source>
+        <translation>贮藏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Need a clean tree for a moment? &lt;strong&gt;Stash &amp;gt; Stash&lt;/strong&gt; puts your changes aside (&lt;strong&gt;Stash (include untracked)&lt;/strong&gt; takes new files too).&lt;/p&gt;&lt;p&gt;Bring them back with &lt;strong&gt;Pop latest stash&lt;/strong&gt;, or pick one with &lt;strong&gt;Apply stash…&lt;/strong&gt; or &lt;strong&gt;Pop stash…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;暂时需要一个干净的工作树？&lt;strong&gt;贮藏 &amp;gt; 贮藏&lt;/strong&gt;会将您的更改暂放一旁（&lt;strong&gt;贮藏（包含未跟踪的文件）&lt;/strong&gt;还会包括新文件）。&lt;/p&gt;&lt;p&gt;使用&lt;strong&gt;弹出最新贮藏&lt;/strong&gt;可恢复更改，或使用&lt;strong&gt;应用贮藏…&lt;/strong&gt;或&lt;strong&gt;弹出贮藏…&lt;/strong&gt;选择其中一个。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tags</source>
+        <translation>标签</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Mark a release with &lt;strong&gt;Tags &amp;gt; Create tag…&lt;/strong&gt;. A message makes it an annotated tag.&lt;/p&gt;&lt;p&gt;Tags are not pushed with your commits: use &lt;strong&gt;Pull, push &amp;gt; Push tags&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用&lt;strong&gt;标签 &amp;gt; 创建标签…&lt;/strong&gt;标记发布版本。填写消息后，它会成为附注标签。&lt;/p&gt;&lt;p&gt;标签不会随提交一起推送：请使用&lt;strong&gt;拉取、推送 &amp;gt; 推送标签&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge conflicts</source>
+        <translation>合并冲突</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When both branches changed the same lines, Git can't merge them alone and stops with conflicts.&lt;/p&gt;&lt;p&gt;The next steps show where to resolve them. They appear when a merge is in progress.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当两个分支更改了相同的行时，Git 无法自行合并，会因冲突而停止。&lt;/p&gt;&lt;p&gt;接下来的步骤介绍在何处解决冲突。这些内容会在合并进行时出现。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge in progress</source>
+        <translation>合并进行中</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This bar says a merge (or rebase) is in progress.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abort&lt;/strong&gt; goes back to how things were before it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此栏表示正在进行合并（或变基）。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;中止&lt;/strong&gt;会恢复到操作之前的状态。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge changes</source>
+        <translation>合并更改</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Conflicted files are listed under &lt;strong&gt;Merge changes&lt;/strong&gt;. Right-click one:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Accept current (ours)&lt;/strong&gt; keeps your side.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Accept incoming (theirs)&lt;/strong&gt; takes the other branch's side.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Stage changes (mark resolved)&lt;/strong&gt; once you fixed it by hand.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Click a file to resolve it in the merge editor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;存在冲突的文件列在&lt;strong&gt;合并更改&lt;/strong&gt;下。右键单击其中一个：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;接受当前更改（我们的）&lt;/strong&gt;保留您这一侧的内容。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;接受传入更改（他们的）&lt;/strong&gt;采用另一分支的内容。&lt;/li&gt;&lt;li&gt;手动修复后，使用&lt;strong&gt;暂存更改（标记为已解决）&lt;/strong&gt;。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;点击文件可在合并编辑器中解决冲突。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge editor</source>
+        <translation>合并编辑器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Edit the result until it is right. Its toolbar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Accept all current&lt;/strong&gt; or &lt;strong&gt;Accept all incoming&lt;/strong&gt; for the whole file.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Previous conflict&lt;/strong&gt; and &lt;strong&gt;Next conflict&lt;/strong&gt; jump between them.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Show incoming and current&lt;/strong&gt; shows both sides.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Complete merge&lt;/strong&gt; saves and stages the file.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;编辑结果，直到其正确无误。其工具栏包括：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;接受所有当前更改&lt;/strong&gt;或&lt;strong&gt;接受所有传入更改&lt;/strong&gt;：应用于整个文件。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;上一个冲突&lt;/strong&gt;和&lt;strong&gt;下一个冲突&lt;/strong&gt;：在冲突之间跳转。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;显示传入和当前更改&lt;/strong&gt;：显示双方的内容。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;完成合并&lt;/strong&gt;：保存并暂存文件。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Finish the merge</source>
+        <translation>完成合并</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When every file is resolved and staged, click &lt;strong&gt;Commit&lt;/strong&gt;; the merge message is filled in for you. During a rebase the button says &lt;strong&gt;Continue rebase&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所有文件都已解决并暂存后，点击&lt;strong&gt;提交&lt;/strong&gt;；合并消息已为您填好。变基期间，该按钮显示为&lt;strong&gt;继续变基&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Branch out</source>
+        <translation>善用分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Keep &lt;code&gt;main&lt;/code&gt; working, and do new work on branches.&lt;/p&gt;&lt;p&gt;For committing and syncing, see &lt;strong&gt;Commit and sync your changes&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;让 &lt;code&gt;main&lt;/code&gt; 始终保持可用，并在分支上进行新的工作。&lt;/p&gt;&lt;p&gt;有关提交和同步，请参阅&lt;strong&gt;提交并同步更改&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your everyday Git loop</source>
+        <translation>日常 Git 工作流程</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Change some code, review it, stage it, commit it and share it.&lt;/p&gt;&lt;p&gt;You practice on a repository the tutorial makes for you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更改代码、查看更改、暂存、提交并共享。&lt;/p&gt;&lt;p&gt;您将在本教程为您创建的仓库中进行练习。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your changes</source>
+        <translation>您的更改</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Changed files are grouped in &lt;strong&gt;Staged changes&lt;/strong&gt; and &lt;strong&gt;Changes&lt;/strong&gt;, each with a letter for its status: &lt;code&gt;M&lt;/code&gt; modified, &lt;code&gt;A&lt;/code&gt; added, &lt;code&gt;D&lt;/code&gt; deleted, &lt;code&gt;U&lt;/code&gt; untracked.&lt;/p&gt;&lt;p&gt;Hover a file for its buttons: open file, discard and stage.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已更改的文件按&lt;strong&gt;已暂存的更改&lt;/strong&gt;和&lt;strong&gt;更改&lt;/strong&gt;分组，每个文件都带有表示状态的字母：&lt;code&gt;M&lt;/code&gt; 已修改、&lt;code&gt;A&lt;/code&gt; 已添加、&lt;code&gt;D&lt;/code&gt; 已删除、&lt;code&gt;U&lt;/code&gt; 未跟踪。&lt;/p&gt;&lt;p&gt;将鼠标悬停在文件上可看到其按钮：打开文件、放弃和暂存。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Review a change</source>
+        <translation>查看更改</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a file to open its changes in a diff tab, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某个文件，在差异标签页中打开其更改，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Diff view</source>
+        <translation>差异视图</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The old version is on the left, yours on the right. Its toolbar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Inline view&lt;/strong&gt; switches between side by side and one column.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Collapse unchanged regions&lt;/strong&gt; shows only what changed.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ignore trim whitespace&lt;/strong&gt; hides indentation-only edits.&lt;/li&gt;&lt;li&gt;The arrows jump to the previous (&lt;kbd&gt;Shift+Alt+F5&lt;/kbd&gt;) or next (&lt;kbd&gt;Alt+F5&lt;/kbd&gt;) change.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;You can edit the right side, and stage or revert selected lines from the right-click menu.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;左侧是旧版本，右侧是您的版本。其工具栏包括：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;内联视图&lt;/strong&gt;：在并排显示和单列显示之间切换。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;折叠未更改的区域&lt;/strong&gt;：仅显示已更改的内容。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;忽略行首和行尾空格&lt;/strong&gt;：隐藏仅涉及缩进的更改。&lt;/li&gt;&lt;li&gt;箭头：跳转到上一处（&lt;kbd&gt;Shift+Alt+F5&lt;/kbd&gt;）或下一处（&lt;kbd&gt;Alt+F5&lt;/kbd&gt;）更改。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;您可以编辑右侧内容，并通过右键菜单暂存或还原所选行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stage</source>
+        <translation>暂存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Staged files go into the next commit. Hover a file and click &lt;strong&gt;+&lt;/strong&gt; (&lt;strong&gt;Stage changes&lt;/strong&gt;), or the &lt;strong&gt;+&lt;/strong&gt; on the &lt;strong&gt;Changes&lt;/strong&gt; group to stage all of them.&lt;/p&gt;&lt;p&gt;Stage only what belongs together; the rest waits for another commit.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已暂存的文件会进入下一次提交。将鼠标悬停在文件上并点击 &lt;strong&gt;+&lt;/strong&gt;（&lt;strong&gt;暂存更改&lt;/strong&gt;），或点击&lt;strong&gt;更改&lt;/strong&gt;组上的 &lt;strong&gt;+&lt;/strong&gt; 以暂存全部文件。&lt;/p&gt;&lt;p&gt;请仅暂存彼此相关的内容；其余的留待下一次提交。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Discard or ignore</source>
+        <translation>放弃或忽略</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a file:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Discard changes&lt;/strong&gt; throws your edits away. It cannot be undone.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Add to .gitignore&lt;/strong&gt; (new files and folders) stops Git from listing build output and other generated files.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;右键单击文件：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;放弃更改&lt;/strong&gt;会丢弃您的编辑内容。此操作无法撤销。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;添加到 .gitignore&lt;/strong&gt;（新文件和文件夹）可让 Git 不再列出构建输出和其他生成的文件。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Commit message</source>
+        <translation>提交消息</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Describe the change: a short first line, then details if needed.&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Ctrl+Enter&lt;/kbd&gt; commits.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;描述更改内容：第一行简明扼要，如有需要再补充详细信息。&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Ctrl+Enter&lt;/kbd&gt; 可执行提交。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Commit</source>
+        <translation>提交</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Commit&lt;/strong&gt; to record the staged changes. With nothing staged, NECTO offers to commit all changes.&lt;/p&gt;&lt;p&gt;The arrow has more: &lt;strong&gt;Commit &amp;amp; push&lt;/strong&gt; and &lt;strong&gt;Commit &amp;amp; sync&lt;/strong&gt; share the commit right away.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;提交&lt;/strong&gt;以记录已暂存的更改。如果没有暂存任何内容，NECTO 会询问是否提交所有更改。&lt;/p&gt;&lt;p&gt;箭头中还有更多选项：&lt;strong&gt;提交并推送&lt;/strong&gt;和&lt;strong&gt;提交并同步&lt;/strong&gt;会在提交后立即共享。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fix the last commit</source>
+        <translation>修正上一次提交</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Forgot a file or made a typo? Stage the fix and choose &lt;strong&gt;Commit (amend)&lt;/strong&gt; from the arrow: it replaces the last commit.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Undo last commit&lt;/strong&gt; brings its changes back to the list. Avoid both once the commit is pushed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;漏了文件或有笔误？暂存修正内容，然后从箭头菜单中选择&lt;strong&gt;提交（修改）&lt;/strong&gt;：它会替换上一次提交。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;撤销上次提交&lt;/strong&gt;会将其更改放回列表。提交推送之后，请避免使用这两项操作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Push and sync</source>
+        <translation>推送和同步</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With nothing left to commit, this button shares your work:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Sync changes&lt;/strong&gt; pulls the remote's new commits, then pushes yours. The numbers count commits to pull and to push.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publish branch&lt;/strong&gt; pushes a branch the remote doesn't have yet.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;没有内容可提交时，此按钮用于共享您的工作：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;同步更改&lt;/strong&gt;会先拉取远程仓库的新提交，然后推送您的提交。数字表示要拉取和要推送的提交数。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;发布分支&lt;/strong&gt;会推送远程仓库中尚不存在的分支。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Pull, push and fetch</source>
+        <translation>拉取、推送和获取</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;More actions&lt;/strong&gt; (…) menu has &lt;strong&gt;Pull&lt;/strong&gt;, &lt;strong&gt;Push&lt;/strong&gt;, &lt;strong&gt;Fetch&lt;/strong&gt; and &lt;strong&gt;Sync&lt;/strong&gt;, and under &lt;strong&gt;Pull, push&lt;/strong&gt; variants like &lt;strong&gt;Pull (rebase)&lt;/strong&gt; and &lt;strong&gt;Push tags&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;更多操作&lt;/strong&gt;（…）菜单中有&lt;strong&gt;拉取&lt;/strong&gt;、&lt;strong&gt;推送&lt;/strong&gt;、&lt;strong&gt;获取&lt;/strong&gt;和&lt;strong&gt;同步&lt;/strong&gt;，在&lt;strong&gt;拉取、推送&lt;/strong&gt;下还有&lt;strong&gt;拉取（变基）&lt;/strong&gt;和&lt;strong&gt;推送标签&lt;/strong&gt;等变体。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Graph</source>
+        <translation>图形</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The commits of your branch. Click one to see its files, and a file to see what that commit changed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示您分支上的提交。点击某个提交可查看其文件，点击文件可查看该提交更改了什么。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's the loop</source>
+        <translation>以上就是工作流程</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Change, review, stage, commit, sync. Repeat.&lt;/p&gt;&lt;p&gt;Working on several things at once? Try &lt;strong&gt;Branches, merges and conflicts&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更改、查看、暂存、提交、同步，然后重复。&lt;/p&gt;&lt;p&gt;需要同时处理多项工作？请尝试&lt;strong&gt;分支、合并与冲突&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source control with Git</source>
+        <translation>使用 Git 进行版本控制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO has Git built in: track every change of your project, go back to any version and share your work through GitHub or another host.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 内置了 Git：跟踪项目的每次更改，回到任意版本，并通过 GitHub 或其他托管平台共享您的工作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source control panel</source>
+        <translation>版本控制面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Everything Git lives here: the &lt;strong&gt;Repositories&lt;/strong&gt; of your project, the &lt;strong&gt;Commit&lt;/strong&gt; section with your changes, the commit &lt;strong&gt;Graph&lt;/strong&gt; and the Git &lt;strong&gt;Output&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;It follows the active project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所有 Git 功能都在这里：项目的&lt;strong&gt;仓库&lt;/strong&gt;、包含您更改内容的&lt;strong&gt;提交&lt;/strong&gt;部分、提交&lt;strong&gt;图形&lt;/strong&gt;以及 Git &lt;strong&gt;输出&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;它会跟随活动项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Initialize a repository</source>
+        <translation>初始化仓库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project's folder has no repository yet.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Initialize repository&lt;/strong&gt; to start tracking it, or press &lt;strong&gt;Next&lt;/strong&gt; to clone an existing one instead.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目的文件夹中还没有仓库。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;初始化仓库&lt;/strong&gt;开始跟踪，或按&lt;strong&gt;下一步&lt;/strong&gt;改为克隆现有仓库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clone a repository</source>
+        <translation>克隆仓库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Clone repository…&lt;/strong&gt; asks for the repository URL, then for a folder to clone into.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Open repository…&lt;/strong&gt; opens a repository that is already on your computer.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;克隆仓库…&lt;/strong&gt;会先询问仓库 URL，然后询问要克隆到的文件夹。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;打开仓库…&lt;/strong&gt;用于打开已在您计算机上的仓库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>More actions</source>
+        <translation>更多操作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;More actions&lt;/strong&gt; (…) menu has the Git commands: &lt;strong&gt;Clone repository…&lt;/strong&gt;, &lt;strong&gt;Open repository…&lt;/strong&gt; and &lt;strong&gt;Initialize repository…&lt;/strong&gt; too, plus pull, push, branches, stashes and tags.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;更多操作&lt;/strong&gt;（…）菜单包含各种 Git 命令：同样有&lt;strong&gt;克隆仓库…&lt;/strong&gt;、&lt;strong&gt;打开仓库…&lt;/strong&gt;和&lt;strong&gt;初始化仓库…&lt;/strong&gt;，此外还有拉取、推送、分支、贮藏和标签。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>HTTPS or SSH</source>
+        <translation>HTTPS 或 SSH</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A remote is reached over HTTPS or SSH.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;HTTPS&lt;/strong&gt; (&lt;code&gt;https://github.com/user/repo.git&lt;/code&gt;): the first push or pull asks for your &lt;strong&gt;Username&lt;/strong&gt; and &lt;strong&gt;Password&lt;/strong&gt;. GitHub wants a personal access token as the password. Tick &lt;strong&gt;Remember credentials&lt;/strong&gt; to be asked once.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SSH&lt;/strong&gt; (&lt;code&gt;git@github.com:user/repo.git&lt;/code&gt;): uses a key pair instead of a password. Let's create a key.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;远程仓库通过 HTTPS 或 SSH 访问。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;HTTPS&lt;/strong&gt;（&lt;code&gt;https://github.com/user/repo.git&lt;/code&gt;）：首次推送或拉取时会要求输入&lt;strong&gt;用户名&lt;/strong&gt;和&lt;strong&gt;密码&lt;/strong&gt;。GitHub 要求使用个人访问令牌作为密码。勾选&lt;strong&gt;保存凭证&lt;/strong&gt;后只需输入一次。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SSH&lt;/strong&gt;（&lt;code&gt;git@github.com:user/repo.git&lt;/code&gt;）：使用密钥对代替密码。让我们创建一个密钥。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Source control settings</source>
+        <translation>版本控制设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose &lt;strong&gt;Source control settings…&lt;/strong&gt; at the bottom of the menu.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择菜单底部的&lt;strong&gt;版本控制设置…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Credentials and SSH</source>
+        <translation>凭证和 SSH</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Scroll down to &lt;strong&gt;Credentials and SSH&lt;/strong&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;向下滚动到&lt;strong&gt;凭证和 SSH&lt;/strong&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Saved passwords and tokens</source>
+        <translation>已保存的密码和令牌</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Shows where remembered HTTPS credentials are kept and whether they are &lt;strong&gt;Encrypted&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示已记住的 HTTPS 凭证的保存位置，以及它们是否&lt;strong&gt;已加密&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create an SSH key</source>
+        <translation>创建 SSH 密钥</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;No key yet? Click &lt;strong&gt;Generate…&lt;/strong&gt; to create an ed25519 key in your &lt;code&gt;.ssh&lt;/code&gt; folder.&lt;/p&gt;&lt;p&gt;A passphrase is recommended: it protects the key if someone copies it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;还没有密钥？点击&lt;strong&gt;生成…&lt;/strong&gt;，在您的 &lt;code&gt;.ssh&lt;/code&gt; 文件夹中创建 ed25519 密钥。&lt;/p&gt;&lt;p&gt;建议设置密码短语：即使有人复制了密钥，密码短语也能保护它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add the key to GitHub</source>
+        <translation>将密钥添加到 GitHub</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add to GitHub…&lt;/strong&gt; copies your public key and opens GitHub's &lt;strong&gt;Add new SSH key&lt;/strong&gt; page: paste it there and save.&lt;/p&gt;&lt;p&gt;For another host, use &lt;strong&gt;Copy&lt;/strong&gt; and paste the key in its settings.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加到 GitHub…&lt;/strong&gt;会复制您的公钥并打开 GitHub 的 &lt;strong&gt;Add new SSH key&lt;/strong&gt; 页面：将公钥粘贴到该页面并保存。&lt;/p&gt;&lt;p&gt;对于其他托管平台，请使用&lt;strong&gt;复制&lt;/strong&gt;，然后将密钥粘贴到该平台的设置中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Use an existing key</source>
+        <translation>使用现有密钥</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Already have a key? &lt;strong&gt;Choose…&lt;/strong&gt; picks its private key file. &lt;strong&gt;Use default&lt;/strong&gt; goes back to the default key.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已有密钥？&lt;strong&gt;选择…&lt;/strong&gt;用于选取其私钥文件。&lt;strong&gt;使用默认值&lt;/strong&gt;可恢复为默认密钥。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your settings, or &lt;strong&gt;Cancel&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留设置，或点击&lt;strong&gt;取消&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ready to go</source>
+        <translation>准备就绪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your project is under source control. With SSH, use remote URLs like &lt;code&gt;git@github.com:user/repo.git&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Commit and sync your changes&lt;/strong&gt; from the Tutorials page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的项目已纳入版本控制。使用 SSH 时，请使用 &lt;code&gt;git@github.com:user/repo.git&lt;/code&gt; 这样的远程 URL。&lt;/p&gt;&lt;p&gt;接下来，请从“教程”页面尝试&lt;strong&gt;提交并同步更改&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debug on real hardware</source>
+        <translation>在真实硬件上调试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial runs a debug session on a board on the &lt;strong&gt;Remote Board Farm&lt;/strong&gt;: the code really runs on the MCU while you step through it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会在&lt;strong&gt;远程板卡农场&lt;/strong&gt;的开发板上运行调试会话：您单步执行代码时，代码确实在 MCU 上运行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debug toolbar</source>
+        <translation>调试工具栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The program stops at the start of &lt;code&gt;main()&lt;/code&gt;, highlighted in the editor.&lt;/p&gt;&lt;p&gt;This toolbar floats over the editor while you debug: continue, stop, step, run to line and restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;程序会在 &lt;code&gt;main()&lt;/code&gt; 的开头停止，并在编辑器中高亮显示。&lt;/p&gt;&lt;p&gt;调试时，此工具栏会悬浮在编辑器上方：继续、停止、单步执行、运行到指定行和重启。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Step over</source>
+        <translation>单步越过</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Step over&lt;/strong&gt; (F8) to run the current line and stop at the next one. Function calls run in one go.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;单步越过&lt;/strong&gt;（F8）可运行当前行并停在下一行。函数调用会一次性执行完毕。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Step into</source>
+        <translation>单步进入</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;On a line that calls one of your functions, click &lt;strong&gt;Step into&lt;/strong&gt; (F7) to stop inside that function.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在调用您自己函数的代码行上，点击&lt;strong&gt;单步进入&lt;/strong&gt;（F7）可停在该函数内部。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Step out</source>
+        <translation>单步跳出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Step out&lt;/strong&gt; (Ctrl+F8) to finish the current function and stop back in its caller.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;单步跳出&lt;/strong&gt;（Ctrl+F8）可执行完当前函数，并停在其调用者处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debugger panel</source>
+        <translation>调试器面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Locals&lt;/strong&gt;, &lt;strong&gt;Expressions&lt;/strong&gt;, &lt;strong&gt;Breakpoints&lt;/strong&gt;, &lt;strong&gt;Call stack&lt;/strong&gt;, &lt;strong&gt;Registers&lt;/strong&gt; and &lt;strong&gt;Memory&lt;/strong&gt; update every time the program stops.&lt;/p&gt;&lt;p&gt;With a remote board, NECTO keeps the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; panel open when debugging starts, so open this panel from the right bar.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每次程序停止时，&lt;strong&gt;局部变量&lt;/strong&gt;、&lt;strong&gt;表达式&lt;/strong&gt;、&lt;strong&gt;断点&lt;/strong&gt;、&lt;strong&gt;调用堆栈&lt;/strong&gt;、&lt;strong&gt;寄存器&lt;/strong&gt;和&lt;strong&gt;内存&lt;/strong&gt;都会更新。&lt;/p&gt;&lt;p&gt;使用远程开发板时，NECTO 会在调试开始后保持&lt;strong&gt;远程板卡农场&lt;/strong&gt;面板打开，因此请从右侧栏打开此面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Breakpoints</source>
+        <translation>断点</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click left of a line number in the editor to set a breakpoint there. &lt;strong&gt;Continue&lt;/strong&gt; runs the program until it reaches one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在编辑器中点击行号左侧即可在该处设置断点。&lt;strong&gt;继续&lt;/strong&gt;会运行程序，直到到达断点。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Continue&lt;/strong&gt; (F6) to let the program run. While it runs, the same button pauses it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;继续&lt;/strong&gt;（F6）让程序运行。程序运行期间，同一按钮用于暂停程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Watch the board</source>
+        <translation>观察开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The camera shows the board running your program, live.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;摄像头会实时显示正在运行您程序的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Stop debugger&lt;/strong&gt; (Ctrl+F2) to end the session. The board stays connected for your next run.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;停止调试器&lt;/strong&gt;（Ctrl+F2）以结束会话。开发板会保持连接，供您下次运行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debug session done</source>
+        <translation>调试会话完成</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Release the board with &lt;strong&gt;Release board&lt;/strong&gt; in the camera when you no longer need it.&lt;/p&gt;&lt;p&gt;Working with FreeRTOS? Try &lt;strong&gt;Inspect FreeRTOS tasks and queues&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;不再需要开发板时，请在摄像头画面中使用&lt;strong&gt;释放开发板&lt;/strong&gt;将其释放。&lt;/p&gt;&lt;p&gt;正在使用 FreeRTOS？请尝试&lt;strong&gt;检查 FreeRTOS 任务和队列&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Help without leaving NECTO</source>
+        <translation>无需离开 NECTO 即可获取帮助</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO Studio has its own documentation page and a built-in web browser.&lt;/p&gt;&lt;p&gt;Let's open both.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO Studio 有自己的文档页面和内置网页浏览器。&lt;/p&gt;&lt;p&gt;让我们打开这两者。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open Help</source>
+        <translation>打开帮助</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The help buttons are at the bottom of &lt;strong&gt;Home&lt;/strong&gt;. Click &lt;strong&gt;Help&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;帮助按钮位于&lt;strong&gt;主页&lt;/strong&gt;底部。点击&lt;strong&gt;帮助&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>NECTO Studio documentation</source>
+        <translation>NECTO Studio 文档</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Guides and reference for NECTO Studio. Links open here, just like in a browser.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO Studio 的指南和参考资料。链接会在此处打开，就像在浏览器中一样。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find your way</source>
+        <translation>浏览文档</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Use &lt;strong&gt;Back&lt;/strong&gt; and &lt;strong&gt;Forward&lt;/strong&gt; to move between pages you visited. &lt;strong&gt;Help home&lt;/strong&gt; brings you back to the start page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用&lt;strong&gt;返回&lt;/strong&gt;和&lt;strong&gt;前进&lt;/strong&gt;在您访问过的页面之间移动。&lt;strong&gt;帮助主页&lt;/strong&gt;会带您回到起始页。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to work</source>
+        <translation>返回工作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Close&lt;/strong&gt; puts Help away and returns you to what you were doing, such as Home or the code editor. Help opens over the window, so your work stays where it was.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;关闭&lt;/strong&gt;会收起帮助并返回您之前所在的位置，例如主页或代码编辑器。帮助会在窗口上方打开，因此您的工作内容保持原位。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Web</source>
+        <translation>网页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The built-in browser, for mikroe.com, datasheets and the forum. Open it any time from &lt;strong&gt;Show &amp;gt; Web browser&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;内置浏览器，可用于访问 mikroe.com、数据手册和论坛。随时可从&lt;strong&gt;显示 &amp;gt; 网页浏览器&lt;/strong&gt;打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Address bar</source>
+        <translation>地址栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type an address and press &lt;kbd&gt;Enter&lt;/kbd&gt;. &lt;kbd&gt;Ctrl+L&lt;/kbd&gt; jumps here from anywhere on the page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入地址并按 &lt;kbd&gt;Enter&lt;/kbd&gt;。在页面的任意位置按 &lt;kbd&gt;Ctrl+L&lt;/kbd&gt; 均可跳转到此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;+&lt;/strong&gt; for a new tab, and drag tabs to reorder them. Right-click a tab to duplicate, reload or close it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;+&lt;/strong&gt; 可新建标签页，拖动标签页可调整顺序。右键单击标签页可复制、重新加载或关闭它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Home</source>
+        <translation>主页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Go back to the MIKROE home page in the current tab.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在当前标签页中返回 MIKROE 主页。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Product links</source>
+        <translation>产品链接</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Product links in the &lt;strong&gt;Package manager&lt;/strong&gt; open in a new &lt;strong&gt;Web&lt;/strong&gt; tab. To use your own browser instead, right-click the link and choose &lt;strong&gt;Open in external browser&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;包管理器&lt;/strong&gt;中的产品链接会在新的&lt;strong&gt;网页&lt;/strong&gt;标签页中打开。如需改用您自己的浏览器，请右键单击链接并选择&lt;strong&gt;在外部浏览器中打开&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>More help</source>
+        <translation>更多帮助</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next to &lt;strong&gt;Help&lt;/strong&gt; on Home, &lt;strong&gt;Send feedback&lt;/strong&gt; opens the feedback page in Web. For guided tours like this one, click &lt;strong&gt;View all tutorials&lt;/strong&gt; on Home or choose &lt;strong&gt;Help &amp;gt; Tutorials&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;主页上&lt;strong&gt;帮助&lt;/strong&gt;旁边的&lt;strong&gt;发送反馈&lt;/strong&gt;会在网页中打开反馈页面。如需查看类似本教程的分步指引，请点击主页上的&lt;strong&gt;查看所有教程&lt;/strong&gt;，或选择&lt;strong&gt;帮助 &amp;gt; 教程&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Help, Web and the Tutorials page are one click away whenever you need them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;需要时，只需点击一下即可打开帮助、网页和“教程”页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>HID bootloader</source>
+        <translation>HID 引导加载器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The HID bootloader tool uploads a HEX file over USB to a device that runs the MIKROE USB HID bootloader. No programmer or debugger is needed, and no driver: the device shows up as a USB HID device.&lt;/p&gt;&lt;p&gt;Let's open it and go through an upload.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;HID 引导加载器工具通过 USB 将 HEX 文件上传到运行 MIKROE USB HID 引导加载程序的设备。无需编程器或调试器，也无需驱动程序：设备会显示为 USB HID 设备。&lt;/p&gt;&lt;p&gt;让我们打开它并完成一次上传。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The bootloaders live in the &lt;strong&gt;Tools&lt;/strong&gt; panel, with the other tools.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;引导加载器与其他工具一起位于&lt;strong&gt;工具&lt;/strong&gt;面板中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the HID bootloader</source>
+        <translation>打开 HID 引导加载器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;HID bootloader&lt;/strong&gt; to open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;HID 引导加载器&lt;/strong&gt;将其打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Device status</source>
+        <translation>设备状态</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;There is nothing to set up: the tool watches USB for a device named &lt;strong&gt;USB HID Bootloader&lt;/strong&gt;. When the device starts its bootloader (after a reset or when you plug it in), the status turns to &lt;strong&gt;Connected&lt;/strong&gt; and shows the MCU name the device reports.&lt;/p&gt;&lt;p&gt;The bootloader waits only a short time before it starts the program already in flash, so the status may go back to &lt;strong&gt;Disconnected&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;无需进行任何设置：该工具会监视 USB，查找名为 &lt;strong&gt;USB HID Bootloader&lt;/strong&gt; 的设备。当设备启动其引导加载程序时（复位后或插入时），状态会变为&lt;strong&gt;已连接&lt;/strong&gt;，并显示设备报告的 MCU 名称。&lt;/p&gt;&lt;p&gt;引导加载程序只会短暂等待，随后便启动 Flash 中已有的程序，因此状态可能会恢复为&lt;strong&gt;已断开连接&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose the HEX file</source>
+        <translation>选择 HEX 文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Drop the &lt;code&gt;.hex&lt;/code&gt; file of your program here, or click &lt;strong&gt;Choose file…&lt;/strong&gt; to pick it. Build your project first; the HEX file is in its build output.&lt;/p&gt;&lt;p&gt;Choose one now if you like, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将程序的 &lt;code&gt;.hex&lt;/code&gt; 文件拖放到此处，或点击&lt;strong&gt;选择文件…&lt;/strong&gt;进行选取。请先构建项目；HEX 文件位于其构建输出中。&lt;/p&gt;&lt;p&gt;如果需要，现在就可以选择一个，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Messages</source>
+        <translation>消息</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This bar shows the selected file, then what the upload is doing and how it ended.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此栏会显示所选文件，随后显示上传的进度和结果。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Upload</source>
+        <translation>上传</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With a file chosen, click &lt;strong&gt;Upload&lt;/strong&gt;.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;If the device is connected, the upload starts right away.&lt;/li&gt;&lt;li&gt;Otherwise the tool says &lt;strong&gt;Waiting for device&lt;/strong&gt;: reset or plug in the device and the upload starts as soon as it shows up. &lt;strong&gt;Cancel&lt;/strong&gt; stops waiting.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A progress bar shows the upload; &lt;strong&gt;Cancel&lt;/strong&gt; stops it. When it is complete, the tool tells the device to restart and run your program.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择文件后，点击&lt;strong&gt;上传&lt;/strong&gt;。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;如果设备已连接，上传会立即开始。&lt;/li&gt;&lt;li&gt;否则，该工具会显示&lt;strong&gt;正在等待设备&lt;/strong&gt;：复位或插入设备，设备一出现就会开始上传。&lt;strong&gt;取消&lt;/strong&gt;可停止等待。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;进度条会显示上传进度；&lt;strong&gt;取消&lt;/strong&gt;可将其停止。上传完成后，该工具会通知设备重新启动并运行您的程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ready to upload</source>
+        <translation>可以上传了</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose the HEX file, click &lt;strong&gt;Upload&lt;/strong&gt; and reset the device when asked.&lt;/p&gt;&lt;p&gt;For devices with the UART bootloader, use the &lt;strong&gt;UART bootloader&lt;/strong&gt; tool instead.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择 HEX 文件，点击&lt;strong&gt;上传&lt;/strong&gt;，并在提示时复位设备。&lt;/p&gt;&lt;p&gt;对于使用 UART 引导加载程序的设备，请改用 &lt;strong&gt;UART 引导加载器&lt;/strong&gt;工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>HID terminal</source>
+        <translation>HID 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;HID terminal&lt;/strong&gt; talks to a USB HID device, such as a board whose firmware uses the USB HID class.&lt;/p&gt;&lt;p&gt;Data goes out and comes in as fixed-size reports, with no driver to install.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;HID 终端&lt;/strong&gt;用于与 USB HID 设备通信，例如固件使用 USB HID 类的开发板。&lt;/p&gt;&lt;p&gt;数据以固定大小的报告形式收发，无需安装驱动程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The terminals live in the &lt;strong&gt;Tools&lt;/strong&gt; panel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;各种终端位于&lt;strong&gt;工具&lt;/strong&gt;面板中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the HID terminal</source>
+        <translation>打开 HID 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;HID terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;HID 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Terminal options</source>
+        <translation>终端选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The device and report settings are in the options. Click the &lt;strong&gt;gear&lt;/strong&gt; button.&lt;/p&gt;&lt;p&gt;The options can be changed only while the terminal is disconnected.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设备和报告设置位于选项中。点击&lt;strong&gt;齿轮&lt;/strong&gt;按钮。&lt;/p&gt;&lt;p&gt;只有在终端断开连接时才能更改选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>HID device</source>
+        <translation>HID 设备</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The USB HID devices plugged in now, by manufacturer and product name. The list is read again each time you open it, so plug the device in first. With no HID device plugged in, the list is empty and &lt;strong&gt;Save&lt;/strong&gt; stays off.&lt;/p&gt;&lt;p&gt;Keyboards and mice are HID devices too: pick your board, not them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当前插入的 USB HID 设备，以制造商和产品名称显示。每次打开时都会重新读取该列表，因此请先插入设备。如果没有插入 HID 设备，列表为空，且&lt;strong&gt;保存&lt;/strong&gt;不可用。&lt;/p&gt;&lt;p&gt;键盘和鼠标也是 HID 设备：请选择您的开发板，而不是它们。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Report size</source>
+        <translation>报告大小</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The number of data bytes in each report your device expects, from 1 to 1024. Full-speed HID devices mostly use &lt;code&gt;64&lt;/code&gt;, the default.&lt;/p&gt;&lt;p&gt;Longer data is split into several reports.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的设备所期望的每个报告中的数据字节数，范围为 1 到 1024。全速 HID 设备大多使用默认值 &lt;code&gt;64&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;较长的数据会拆分为多个报告。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fill character</source>
+        <translation>填充字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pads the last report up to the report size. Type one character, such as &lt;code&gt;.&lt;/code&gt;; leave it empty to pad with zero bytes.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将最后一个报告填充到报告大小。输入一个字符，例如 &lt;code&gt;.&lt;/code&gt;；留空则使用零字节填充。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the options</source>
+        <translation>保存选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your choices, or &lt;strong&gt;Cancel&lt;/strong&gt; to leave them as they were.&lt;/p&gt;&lt;p&gt;NECTO remembers the device by its name, so it finds it again next time you start NECTO.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留您的选择，或点击&lt;strong&gt;取消&lt;/strong&gt;以保持原样。&lt;/p&gt;&lt;p&gt;NECTO 会按名称记住设备，因此下次启动 NECTO 时会再次找到它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connect</source>
+        <translation>连接</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Connect&lt;/strong&gt; opens the device and starts reading its reports; the status shows the product and manufacturer. &lt;strong&gt;Disconnect&lt;/strong&gt; closes it.&lt;/p&gt;&lt;p&gt;If the device cannot be opened, &lt;strong&gt;Failed to connect&lt;/strong&gt; appears in red in &lt;strong&gt;Received data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;连接&lt;/strong&gt;会打开设备并开始读取其报告；状态中会显示产品和制造商。&lt;strong&gt;断开连接&lt;/strong&gt;会将其关闭。&lt;/p&gt;&lt;p&gt;如果无法打开设备，&lt;strong&gt;接收的数据&lt;/strong&gt;中会以红色显示&lt;strong&gt;连接失败&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Send data</source>
+        <translation>发送数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a line and press &lt;strong&gt;Enter&lt;/strong&gt; or click &lt;strong&gt;Send&lt;/strong&gt;. &lt;strong&gt;CR&lt;/strong&gt; and &lt;strong&gt;LF&lt;/strong&gt; add a line ending, &lt;strong&gt;HEX&lt;/strong&gt; sends raw bytes, and &lt;strong&gt;Send file…&lt;/strong&gt; sends a whole file.&lt;/p&gt;&lt;p&gt;In &lt;strong&gt;Instant&lt;/strong&gt; mode every character goes out as its own report.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一行内容，然后按 &lt;strong&gt;Enter&lt;/strong&gt; 或点击&lt;strong&gt;发送&lt;/strong&gt;。&lt;strong&gt;CR&lt;/strong&gt; 和 &lt;strong&gt;LF&lt;/strong&gt; 会添加行尾，&lt;strong&gt;HEX&lt;/strong&gt; 发送原始字节，&lt;strong&gt;发送文件…&lt;/strong&gt;则发送整个文件。&lt;/p&gt;&lt;p&gt;在&lt;strong&gt;即时&lt;/strong&gt;模式下，每个字符都作为单独的报告发送。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Received data</source>
+        <translation>接收的数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The reports the device sends. Show them as &lt;strong&gt;ASCII&lt;/strong&gt;, &lt;strong&gt;DEC&lt;/strong&gt;, &lt;strong&gt;HEX&lt;/strong&gt; or &lt;strong&gt;BIN&lt;/strong&gt;, add &lt;strong&gt;Timestamps&lt;/strong&gt;, and clear the view with the eraser.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设备发送的报告。可以将其显示为 &lt;strong&gt;ASCII&lt;/strong&gt;、&lt;strong&gt;DEC&lt;/strong&gt;、&lt;strong&gt;HEX&lt;/strong&gt; 或 &lt;strong&gt;BIN&lt;/strong&gt;，添加&lt;strong&gt;时间戳&lt;/strong&gt;，并使用橡皮擦清除视图。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ready for USB</source>
+        <translation>已准备好使用 USB</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick your device, match the report size to its firmware and &lt;strong&gt;Connect&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;For serial ports, see the &lt;strong&gt;UART terminal&lt;/strong&gt; tutorial.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择您的设备，使报告大小与其固件一致，然后点击&lt;strong&gt;连接&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;有关串口，请参阅 &lt;strong&gt;UART 终端&lt;/strong&gt;教程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Go from idea to a working embedded application in minutes.&lt;/p&gt;&lt;p&gt;Here is a one-minute tour of the main window.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;只需几分钟，即可将创意转化为可运行的嵌入式应用。&lt;/p&gt;&lt;p&gt;下面用一分钟带您浏览主窗口。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Navigation bar</source>
+        <translation>导航栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch between the main pages of NECTO here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处切换 NECTO 的主要页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Create or open projects, and find examples and news.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;创建或打开项目，查找示例和新闻。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code editor</source>
+        <translation>代码编辑器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Write and navigate your code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编写和浏览代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Manage the MCU, board, compiler, programmer and SDK combinations your projects use.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;管理项目所使用的 MCU、开发板、编译器、编程器和 SDK 组合。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Compile the active project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编译活动项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Program the built application to your MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将构建好的应用程序写入 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Start a debug session: breakpoints, stepping, variables and registers.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;启动调试会话：断点、单步执行、变量和寄存器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tutorials</source>
+        <translation>教程</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Interactive tutorials like this one. Open them from &lt;strong&gt;Help &amp;gt; Tutorials&lt;/strong&gt; or from &lt;strong&gt;Home&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;类似本教程的交互式教程。可从&lt;strong&gt;帮助 &amp;gt; 教程&lt;/strong&gt;或&lt;strong&gt;主页&lt;/strong&gt;打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Active configuration</source>
+        <translation>活动配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The configuration the open project builds with. Click it to switch.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当前打开的项目构建时使用的配置。点击它可进行切换。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project explorer</source>
+        <translation>项目资源管理器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The files and folders of your projects. The icons at the edges of the window open the other side panels: search, packages, debugger and more.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您项目中的文件和文件夹。窗口边缘的图标用于打开其他侧边面板：搜索、软件包、调试器等。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;New packages and updates for installed ones appear here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;新软件包以及已安装软件包的更新会显示在此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Output</source>
+        <translation>输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the output panel: build messages, issues and application output.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏输出面板：构建消息、问题和应用程序输出。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's the tour</source>
+        <translation>导览到此结束</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Ready to start? Try &lt;strong&gt;Create your first project&lt;/strong&gt; from the Tutorials page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;准备好开始了吗？请从“教程”页面尝试&lt;strong&gt;创建您的第一个项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Bring an older project</source>
+        <translation>导入较旧的项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO opens projects from the classic mikroC PRO compilers: &lt;code&gt;.mcpar&lt;/code&gt; (ARM), &lt;code&gt;.mcppi&lt;/code&gt; (PIC), &lt;code&gt;.mcp32&lt;/code&gt; (PIC32), &lt;code&gt;.mcpds&lt;/code&gt; (dsPIC) and &lt;code&gt;.mcpav&lt;/code&gt; (AVR).&lt;/p&gt;&lt;p&gt;It converts the project to CMake and keeps your sources where they are.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 可以打开经典 mikroC PRO 编译器的项目：&lt;code&gt;.mcpar&lt;/code&gt;（ARM）、&lt;code&gt;.mcppi&lt;/code&gt;（PIC）、&lt;code&gt;.mcp32&lt;/code&gt;（PIC32）、&lt;code&gt;.mcpds&lt;/code&gt;（dsPIC）和 &lt;code&gt;.mcpav&lt;/code&gt;（AVR）。&lt;/p&gt;&lt;p&gt;它会将项目转换为 CMake 项目，并保留源文件的原有位置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the project</source>
+        <translation>打开项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Open project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;打开项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose the legacy project file</source>
+        <translation>选择旧版项目文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;In the file dialog, select the &lt;code&gt;.mcpar&lt;/code&gt;, &lt;code&gt;.mcppi&lt;/code&gt;, &lt;code&gt;.mcp32&lt;/code&gt;, &lt;code&gt;.mcpds&lt;/code&gt; or &lt;code&gt;.mcpav&lt;/code&gt; file and open it.&lt;/p&gt;&lt;p&gt;NECTO writes a &lt;code&gt;CMakeLists.txt&lt;/code&gt; next to it. If the folder already has one, confirm &lt;strong&gt;Overwrite&lt;/strong&gt; to convert again.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Next&lt;/strong&gt; becomes available once the project is open.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在文件对话框中，选择 &lt;code&gt;.mcpar&lt;/code&gt;、&lt;code&gt;.mcppi&lt;/code&gt;、&lt;code&gt;.mcp32&lt;/code&gt;、&lt;code&gt;.mcpds&lt;/code&gt; 或 &lt;code&gt;.mcpav&lt;/code&gt; 文件并将其打开。&lt;/p&gt;&lt;p&gt;NECTO 会在其旁边写入 &lt;code&gt;CMakeLists.txt&lt;/code&gt;。如果文件夹中已有该文件，请确认&lt;strong&gt;覆盖&lt;/strong&gt;以重新转换。&lt;/p&gt;&lt;p&gt;项目打开后，&lt;strong&gt;下一步&lt;/strong&gt;即可使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Opening the project</source>
+        <translation>正在打开项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO configures and parses the converted project. The tutorial continues when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会配置并解析转换后的项目。完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The converted project</source>
+        <translation>转换后的项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your source and header files are listed as in the original project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的源文件和头文件与原项目中的列表一致。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Check the configuration</source>
+        <translation>检查配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project uses your default configuration when it fits; otherwise NECTO asks you to choose one.&lt;/p&gt;&lt;p&gt;Make sure the MCU and compiler match the original project. Click here to change them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果默认配置适合该项目，则会使用默认配置；否则 NECTO 会要求您选择一个。&lt;/p&gt;&lt;p&gt;请确保 MCU 和编译器与原项目一致。点击此处可进行更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt; to compile the converted project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;，编译转换后的项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fix what the compiler reports</source>
+        <translation>修复编译器报告的问题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Code written for the old compiler may need small changes. Errors and warnings are listed here; double-click one to jump to the code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为旧编译器编写的代码可能需要少量修改。错误和警告列在此处；双击其中一项即可跳转到相应代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project imported</source>
+        <translation>项目已导入</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;From now on, open the project's &lt;code&gt;CMakeLists.txt&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Change the project configuration&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;今后请打开该项目的 &lt;code&gt;CMakeLists.txt&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;更改项目配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The integrated terminal</source>
+        <translation>集成终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO can run your shell in a page of the output panel, starting in the active project's folder.&lt;/p&gt;&lt;p&gt;Let's open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 可以在输出面板的页面中运行您的 shell，并从活动项目的文件夹开始。&lt;/p&gt;&lt;p&gt;让我们打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click here to show the output panel at the bottom.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击此处显示底部的输出面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Turn on the terminal</source>
+        <translation>启用终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the output tabs: the menu turns pages such as &lt;strong&gt;Terminal&lt;/strong&gt; on and off.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击输出标签页：该菜单可打开或关闭&lt;strong&gt;终端&lt;/strong&gt;等页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Terminal</source>
+        <translation>终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A check mark means the page is shown, which is the default: then press &lt;strong&gt;Next&lt;/strong&gt;. If &lt;strong&gt;Terminal&lt;/strong&gt; is not checked, click it to show its page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;勾选标记表示该页面已显示，这是默认状态：此时请按&lt;strong&gt;下一步&lt;/strong&gt;。如果&lt;strong&gt;终端&lt;/strong&gt;未勾选，请点击它以显示其页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Run commands</source>
+        <translation>运行命令</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click inside and type a command, for example &lt;code&gt;ls&lt;/code&gt; on Linux and macOS or &lt;code&gt;dir&lt;/code&gt; on Windows, then press &lt;strong&gt;Enter&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在其中点击并输入命令，例如在 Linux 和 macOS 上输入 &lt;code&gt;ls&lt;/code&gt;，或在 Windows 上输入 &lt;code&gt;dir&lt;/code&gt;，然后按 &lt;strong&gt;Enter&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Copy, paste and restart</source>
+        <translation>复制、粘贴和重启</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the terminal to &lt;strong&gt;Copy&lt;/strong&gt;, &lt;strong&gt;Paste&lt;/strong&gt;, &lt;strong&gt;Clear&lt;/strong&gt; it, &lt;strong&gt;Restart&lt;/strong&gt; it or &lt;strong&gt;Kill terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击终端，可&lt;strong&gt;复制&lt;/strong&gt;、&lt;strong&gt;粘贴&lt;/strong&gt;、&lt;strong&gt;清除&lt;/strong&gt;、&lt;strong&gt;重启&lt;/strong&gt;或&lt;strong&gt;终止终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Hide it again</source>
+        <translation>再次隐藏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;To remove the page, right-click the tabs and uncheck &lt;strong&gt;Terminal&lt;/strong&gt;. That also stops the shell.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如需移除该页面，请右键单击标签页并取消勾选&lt;strong&gt;终端&lt;/strong&gt;。这也会停止 shell。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The same right-click menu turns other output pages on and off, such as &lt;strong&gt;Programmer output&lt;/strong&gt; and &lt;strong&gt;Language server&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Build and fix errors&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;同一右键菜单还可打开或关闭其他输出页面，例如&lt;strong&gt;编程器输出&lt;/strong&gt;和&lt;strong&gt;语言服务器&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;构建并修复错误&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Interrupt assistant</source>
+        <translation>中断助手</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Interrupt assistant&lt;/strong&gt; writes the empty interrupt routine for an interrupt of your MCU, with the right name and syntax for your compiler.&lt;/p&gt;&lt;p&gt;It works on the active project: its configuration gives the MCU and the compiler.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;中断助手&lt;/strong&gt;会为 MCU 的某个中断编写空的中断例程，并使用适合您编译器的正确名称和语法。&lt;/p&gt;&lt;p&gt;它针对活动项目工作：由项目的配置提供 MCU 和编译器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Standard project&lt;/strong&gt; with your default configuration, so the Interrupt assistant has an MCU and a compiler to work with.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个&lt;strong&gt;标准项目&lt;/strong&gt;，以便中断助手有可用的 MCU 和编译器。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Interrupt assistant is one of the NECTO tools. The &lt;strong&gt;Tools&lt;/strong&gt; menu opens it too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;中断助手是 NECTO 工具之一。您也可以从&lt;strong&gt;工具&lt;/strong&gt;菜单打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Interrupt assistant</source>
+        <translation>打开中断助手</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Interrupt assistant&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;It is grayed out while no configuration is active. Then select a configuration for the project first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;中断助手&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;没有活动配置时，它显示为灰色。这种情况下，请先为项目选择配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>MCU and compiler</source>
+        <translation>MCU 和编译器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;MCU&lt;/strong&gt; and &lt;strong&gt;Compiler&lt;/strong&gt; come from the active configuration. To write code for another MCU or compiler, change the configuration.&lt;/p&gt;&lt;p&gt;GCC for ARM, XC8, XC16, XC32 and mikroC for ARM, PIC, dsPIC and PIC32 are supported.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;MCU&lt;/strong&gt; 和&lt;strong&gt;编译器&lt;/strong&gt;来自活动配置。如需为其他 MCU 或编译器编写代码，请更改配置。&lt;/p&gt;&lt;p&gt;支持 GCC for ARM、XC8、XC16、XC32，以及适用于 ARM、PIC、dsPIC 和 PIC32 的 mikroC。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick an interrupt</source>
+        <translation>选择中断</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The list holds every interrupt of your MCU, read from the SDK files of the configuration (the vector table of the startup file for ARM, &lt;code&gt;interrupts_mcu.h&lt;/code&gt; for the others).&lt;/p&gt;&lt;p&gt;Pick the one you want to handle, for example a timer or UART interrupt.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;列表包含 MCU 的所有中断，从配置的 SDK 文件中读取（ARM 读取启动文件的向量表，其他架构读取 &lt;code&gt;interrupts_mcu.h&lt;/code&gt;）。&lt;/p&gt;&lt;p&gt;选择您要处理的中断，例如定时器或 UART 中断。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Initialize interrupt</source>
+        <translation>初始化中断</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn this on to also get the &lt;code&gt;interrupt_enable()&lt;/code&gt; line that enables the interrupt. Copy that line to your &lt;code&gt;main()&lt;/code&gt; function.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;启用此选项还会得到用于使能中断的 &lt;code&gt;interrupt_enable()&lt;/code&gt; 代码行。请将该行复制到您的 &lt;code&gt;main()&lt;/code&gt; 函数中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Generated code</source>
+        <translation>生成的代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;code&gt;#include&lt;/code&gt; and the interrupt routine for the selected interrupt. Its comments list the usual steps: check the interrupt is pending, clear its flag, then do your work.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Copy&lt;/strong&gt; button in the code's heading copies it to the clipboard; paste it into &lt;code&gt;main.c&lt;/code&gt;, outside other functions. Nothing is added to your files for you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所选中断的 &lt;code&gt;#include&lt;/code&gt; 和中断例程。其注释列出了常规步骤：检查中断是否挂起、清除其标志，然后执行您的工作。&lt;/p&gt;&lt;p&gt;代码标题中的&lt;strong&gt;复制&lt;/strong&gt;按钮会将代码复制到剪贴板；请将其粘贴到 &lt;code&gt;main.c&lt;/code&gt; 中其他函数之外的位置。系统不会自动向您的文件添加任何内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your interrupt routine</source>
+        <translation>您的中断例程</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick another interrupt any time: the code updates right away. After you change the configuration, close and reopen the tool to see the new MCU and compiler.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Calculate a timer with the Timer calculator&lt;/strong&gt; to get a timer that fires the interrupt.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您可以随时选择其他中断：代码会立即更新。更改配置后，请关闭并重新打开该工具，以显示新的 MCU 和编译器。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;使用定时器计算器计算定时器&lt;/strong&gt;，获取触发该中断的定时器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Keyboard shortcuts</source>
+        <translation>键盘快捷键</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The editor's shortcuts, such as Find, Undo and Go to line, can be changed in &lt;strong&gt;File &amp;gt; Settings…&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Let's open them and change one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编辑器的快捷键，例如“查找”、“撤销”和“转到行”，可以在&lt;strong&gt;文件 &amp;gt; 设置…&lt;/strong&gt;中更改。&lt;/p&gt;&lt;p&gt;让我们打开设置并更改其中一个。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Keyboard shortcuts page</source>
+        <translation>“键盘快捷键”页面</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Keyboard shortcuts&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;键盘快捷键&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>One row per command</source>
+        <translation>每个命令一行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each row shows a command and its shortcut. &lt;strong&gt;Not set&lt;/strong&gt; means the command has no shortcut.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每行显示一个命令及其快捷键。&lt;strong&gt;未设置&lt;/strong&gt;表示该命令没有快捷键。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Record a shortcut</source>
+        <translation>录入快捷键</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the &lt;strong&gt;Find&lt;/strong&gt; box and press the new combination, for example &lt;kbd&gt;Ctrl+Alt+F&lt;/kbd&gt;. Press &lt;kbd&gt;Backspace&lt;/kbd&gt; to remove the shortcut.&lt;/p&gt;&lt;p&gt;If another command already uses the combination, the row says it &lt;strong&gt;is already in use&lt;/strong&gt; and keeps the old shortcut.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;查找&lt;/strong&gt;框并按下新的组合键，例如 &lt;kbd&gt;Ctrl+Alt+F&lt;/kbd&gt;。按 &lt;kbd&gt;Backspace&lt;/kbd&gt; 可移除快捷键。&lt;/p&gt;&lt;p&gt;如果其他命令已使用该组合键，该行会提示其&lt;strong&gt;已被使用&lt;/strong&gt;，并保留旧的快捷键。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to the defaults</source>
+        <translation>恢复默认值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Reset page to defaults&lt;/strong&gt; brings back every default shortcut on this page. Nothing changes until you save.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;将页面重置为默认值&lt;/strong&gt;会恢复此页面上的所有默认快捷键。在您保存之前不会有任何更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt;. Open editors use the new shortcuts right away.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;。已打开的编辑器会立即使用新的快捷键。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>More shortcuts</source>
+        <translation>更多快捷键</translation>
+    </message>
+    <message>
+        <source>&lt;ul&gt;&lt;li&gt;Menus show each command's shortcut next to its name.&lt;/li&gt;&lt;li&gt;Hover over a side panel's icon to see its &lt;kbd&gt;Ctrl&lt;/kbd&gt; + number shortcut.&lt;/li&gt;&lt;li&gt;In &lt;strong&gt;Web&lt;/strong&gt;, &lt;kbd&gt;Ctrl+L&lt;/kbd&gt; jumps to the address bar.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Next, try &lt;strong&gt;Customize your theme and accent color&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;ul&gt;&lt;li&gt;菜单会在每个命令的名称旁显示其快捷键。&lt;/li&gt;&lt;li&gt;将鼠标悬停在侧边面板的图标上，可查看其 &lt;kbd&gt;Ctrl&lt;/kbd&gt; + 数字快捷键。&lt;/li&gt;&lt;li&gt;在&lt;strong&gt;网页&lt;/strong&gt;中，&lt;kbd&gt;Ctrl+L&lt;/kbd&gt; 会跳转到地址栏。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;自定义主题和强调色&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>LCD custom characters</source>
+        <translation>LCD 自定义字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Character LCDs (HD44780 type) can show up to eight characters of your own, such as a battery or a degree sign.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;LCD custom character&lt;/strong&gt; tool lets you draw one and gives you the code that loads and prints it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;字符 LCD（HD44780 类型）最多可显示八个您自己的字符，例如电池或度数符号。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LCD 自定义字符&lt;/strong&gt;工具可让您绘制字符，并提供加载和打印该字符的代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;LCD custom character is one of the NECTO tools. The &lt;strong&gt;Tools&lt;/strong&gt; menu opens it too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;LCD 自定义字符是 NECTO 工具之一。您也可以从&lt;strong&gt;工具&lt;/strong&gt;菜单打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open LCD custom character</source>
+        <translation>打开 LCD 自定义字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;LCD custom character&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;LCD 自定义字符&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Draw the character</source>
+        <translation>绘制字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each square is one pixel of the 5 x 8 character. Click a square to turn it on or off.&lt;/p&gt;&lt;p&gt;Try it: draw a small shape.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个方格是 5 x 8 字符中的一个像素。点击方格可将其点亮或熄灭。&lt;/p&gt;&lt;p&gt;试一试：绘制一个小图形。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Quick edits</source>
+        <translation>快速编辑</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Clear&lt;/strong&gt; turns every pixel off, &lt;strong&gt;Fill all&lt;/strong&gt; turns every pixel on, and &lt;strong&gt;Invert&lt;/strong&gt; swaps on and off pixels.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;清除&lt;/strong&gt;会熄灭所有像素，&lt;strong&gt;全部填充&lt;/strong&gt;会点亮所有像素，&lt;strong&gt;反转&lt;/strong&gt;则会互换点亮和熄灭的像素。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name it</source>
+        <translation>为字符命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Alias&lt;/strong&gt; names the character and the C array in the code, so it must be a C identifier: letters, digits and underscores, not starting with a digit.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;别名&lt;/strong&gt;用于命名字符以及代码中的 C 数组，因此必须是有效的 C 标识符：只能包含字母、数字和下划线，且不能以数字开头。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save to library</source>
+        <translation>保存到库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Save to library&lt;/strong&gt; keeps the character under its alias, for every project. A character with the same alias is replaced.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;保存到库&lt;/strong&gt;会以别名保存字符，供所有项目使用。别名相同的字符会被替换。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your library</source>
+        <translation>您的字符库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Saved characters are listed here. Search them by alias, select one and click &lt;strong&gt;Load from library&lt;/strong&gt; (or double-click it) to edit it again. &lt;strong&gt;Delete from library&lt;/strong&gt; removes the selected one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已保存的字符列在此处。可按别名搜索，选中一个字符并点击&lt;strong&gt;从库加载&lt;/strong&gt;（或双击它）即可再次编辑。&lt;strong&gt;从库删除&lt;/strong&gt;会移除所选字符。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The code follows your drawing: an array with one byte per pixel row, and a &lt;code&gt;CustomChar&lt;/code&gt; function that loads the character into the LCD and prints it at a row and column.&lt;/p&gt;&lt;p&gt;It is written for the open project's SDK (mikroSDK 2 or mikroC PRO); with no project open, pick one under &lt;strong&gt;Library&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Copy&lt;/strong&gt; button in the code's heading copies it; paste it into your source file.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;代码会随您的绘制同步更新：一个每像素行占一个字节的数组，以及一个将字符加载到 LCD 并在指定行列打印的 &lt;code&gt;CustomChar&lt;/code&gt; 函数。&lt;/p&gt;&lt;p&gt;代码针对已打开项目的 SDK（mikroSDK 2 或 mikroC PRO）编写；如果没有打开项目，请在&lt;strong&gt;库&lt;/strong&gt;下选择一个。&lt;/p&gt;&lt;p&gt;代码标题中的&lt;strong&gt;复制&lt;/strong&gt;按钮可复制代码；请将其粘贴到您的源文件中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Show it on the LCD</source>
+        <translation>在 LCD 上显示</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Initialize the LCD first, then call &lt;code&gt;CustomChar(lcd, LCD_ROW_1, 0)&lt;/code&gt; (mikroSDK 2) or &lt;code&gt;CustomChar(1, 1)&lt;/code&gt; (mikroC PRO) to print the character in the first row and column.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;先初始化 LCD，然后调用 &lt;code&gt;CustomChar(lcd, LCD_ROW_1, 0)&lt;/code&gt;（mikroSDK 2）或 &lt;code&gt;CustomChar(1, 1)&lt;/code&gt;（mikroC PRO），即可在第一行第一列打印该字符。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Library manager</source>
+        <translation>库管理器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Library manager&lt;/strong&gt; lists the libraries your active project can use: mikroSDK, board and Click board libraries.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;库管理器&lt;/strong&gt;列出活动项目可以使用的库：mikroSDK、开发板和 Click 板的库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add and remove libraries</source>
+        <translation>添加和移除库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Libraries are grouped by kind. Check a library to add it to the active project; uncheck it to remove it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;库按类型分组。勾选某个库可将其添加到活动项目；取消勾选可将其移除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a library's name, for example &lt;code&gt;uart&lt;/code&gt;, to find it quickly.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入库名称的一部分，例如 &lt;code&gt;uart&lt;/code&gt;，即可快速找到它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Filters</source>
+        <translation>筛选器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the filters button.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击筛选器按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Selected only&lt;/strong&gt; shows just the libraries the project uses.&lt;/p&gt;&lt;p&gt;Under &lt;strong&gt;mikroSDK&lt;/strong&gt;, pick a &lt;strong&gt;Layer&lt;/strong&gt; or a &lt;strong&gt;Peripheral&lt;/strong&gt; to narrow the list, for example to the UART libraries.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;仅所选项&lt;/strong&gt;只显示项目使用的库。&lt;/p&gt;&lt;p&gt;在 &lt;strong&gt;mikroSDK&lt;/strong&gt; 下，选择&lt;strong&gt;层&lt;/strong&gt;或&lt;strong&gt;外设&lt;/strong&gt;以缩小列表范围，例如只显示 UART 库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the filters button again to see the filtered list. The filters that are on show as chips under the search; a chip's &lt;strong&gt;x&lt;/strong&gt; turns its filter off.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;再次点击筛选器按钮以查看筛选后的列表。已启用的筛选器会以标签形式显示在搜索框下方；点击标签上的 &lt;strong&gt;x&lt;/strong&gt; 可关闭该筛选器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Copy include directive</source>
+        <translation>复制 include 指令</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a library and choose &lt;strong&gt;Copy include directive&lt;/strong&gt;. Paste the &lt;code&gt;#include&lt;/code&gt; line at the top of your source file.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击某个库并选择&lt;strong&gt;复制 include 指令&lt;/strong&gt;。将 &lt;code&gt;#include&lt;/code&gt; 行粘贴到源文件的顶部。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open Click example</source>
+        <translation>打开 Click 示例</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;For a library under &lt;strong&gt;Click board libraries&lt;/strong&gt;, right-click it and choose &lt;strong&gt;Open Click example&lt;/strong&gt; to open a ready-made example project for that Click board.&lt;/p&gt;&lt;p&gt;These actions also show as icons when you hover a library.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;对于 &lt;strong&gt;Click board 库&lt;/strong&gt;下的库，右键单击并选择&lt;strong&gt;打开 Click 示例&lt;/strong&gt;，即可打开该 Click 板的现成示例项目。&lt;/p&gt;&lt;p&gt;将鼠标悬停在库上时，这些操作也会以图标形式显示。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Need a library that is not listed? Install its package first: try &lt;strong&gt;Install and update packages&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;需要的库不在列表中？请先安装其软件包：尝试&lt;strong&gt;安装和更新软件包&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>LVGL designer</source>
+        <translation>LVGL 设计器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Design rich user interfaces with the LVGL graphics library and let NECTO generate the code when you build.&lt;/p&gt;&lt;p&gt;The designer belongs to projects of the &lt;strong&gt;Complex designer project&lt;/strong&gt; or &lt;strong&gt;FreeRTOS LVGL designer project&lt;/strong&gt; type, made with a configuration that has a display. They need a 32-bit MCU above 64 MHz with more than 180 kB of flash (200 kB for FreeRTOS) and 48 kB of RAM. Projects on LVGL 8 must be migrated to LVGL 9 first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用 LVGL 图形库设计丰富的用户界面，并让 NECTO 在构建时生成代码。&lt;/p&gt;&lt;p&gt;设计器适用于&lt;strong&gt;复杂设计器项目&lt;/strong&gt;或 &lt;strong&gt;FreeRTOS LVGL 设计器项目&lt;/strong&gt;类型的项目，且其配置必须包含显示屏。这些项目需要主频高于 64 MHz 的 32 位 MCU，Flash 大于 180 kB（FreeRTOS 为 200 kB），RAM 大于 48 kB。使用 LVGL 8 的项目必须先迁移到 LVGL 9。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Complex designer project&lt;/strong&gt; with your default configuration, so every step works on a clean slate.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个&lt;strong&gt;复杂设计器项目&lt;/strong&gt;，让每个步骤都从干净的状态开始。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the designer</source>
+        <translation>打开设计器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Design&lt;/strong&gt;. It is available while an LVGL designer project is active.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;设计&lt;/strong&gt;。当活动项目为 LVGL 设计器项目时可用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Screens</source>
+        <translation>屏幕</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch between the project's screens here. The size next to it is your display's resolution.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处切换项目的屏幕。旁边的尺寸是显示屏的分辨率。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a screen</source>
+        <translation>添加屏幕</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Add screen&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;添加屏幕&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the screen</source>
+        <translation>为屏幕命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The name becomes a C identifier and the names of the screen's files, so use letters, digits and &lt;code&gt;_&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Add screen&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;该名称会成为 C 标识符以及屏幕文件的名称，因此请使用字母、数字和 &lt;code&gt;_&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;添加屏幕&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Widgets</source>
+        <translation>控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;LVGL's widgets grouped by kind: buttons, labels, sliders, switches, charts, rollers and more. Widgets you save yourself appear under &lt;strong&gt;User components&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Hierarchy&lt;/strong&gt; below shows how the widgets on the screen nest.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;LVGL 的控件按类型分组：按钮、标签、滑块、开关、图表、滚轮等。您自己保存的控件显示在&lt;strong&gt;用户组件&lt;/strong&gt;下。&lt;/p&gt;&lt;p&gt;下方的&lt;strong&gt;层级&lt;/strong&gt;显示屏幕上控件的嵌套关系。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a widget</source>
+        <translation>查找控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name, for example &lt;code&gt;Slider&lt;/code&gt;. &lt;strong&gt;Ctrl+Shift+A&lt;/strong&gt; jumps here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称，例如 &lt;code&gt;Slider&lt;/code&gt;。按 &lt;strong&gt;Ctrl+Shift+A&lt;/strong&gt; 可跳转到此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a widget</source>
+        <translation>选择控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a widget tile, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击一个控件图块，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Place it</source>
+        <translation>放置控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click on the screen to place the widget, or drag a tile here. Drag it to move it and its handles to resize it. Drop a widget onto a container to nest it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在屏幕上点击以放置控件，或将图块拖到此处。拖动控件可移动它，拖动其控制柄可调整大小。将控件放到容器上即可嵌套。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Properties and styles</source>
+        <translation>属性和样式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The selected widget's object properties come first, then its styles: colors, borders, padding and fonts, per state such as pressed or checked.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Events&lt;/strong&gt; below connect user input to a function in your code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;首先显示所选控件的对象属性，然后是其样式：颜色、边框、内边距和字体，可按“按下”或“选中”等状态分别设置。&lt;/p&gt;&lt;p&gt;下方的&lt;strong&gt;事件&lt;/strong&gt;用于将用户输入连接到代码中的函数。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Arrange</source>
+        <translation>排列</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Undo and redo, duplicate and delete, and align or distribute several selected widgets.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;撤销和重做、复制和删除，以及对齐或分布多个所选控件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Zoom and grid</source>
+        <translation>缩放和网格</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Zoom, fit the screen to the view, and show snap guides, rulers and a grid.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;缩放、使屏幕适应视图，以及显示对齐参考线、标尺和网格。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Generate the code</source>
+        <translation>生成代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;, then click &lt;strong&gt;Build&lt;/strong&gt;. The build generates the LVGL code for every screen and compiles it with your project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存，然后点击&lt;strong&gt;构建&lt;/strong&gt;。构建会为每个屏幕生成 LVGL 代码，并与项目一起编译。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The screens are being turned into code and compiled. The tutorial continues when the build is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;屏幕正在转换为代码并进行编译。构建完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your UI is code</source>
+        <translation>您的界面已成为代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Write your event handlers in the screen's &lt;code&gt;.c&lt;/code&gt; file; the designer keeps the generated code separate from yours.&lt;/p&gt;&lt;p&gt;For small 8-bit and 16-bit MCUs, see &lt;strong&gt;Design a screen with Visual TFT&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;请在屏幕的 &lt;code&gt;.c&lt;/code&gt; 文件中编写事件处理程序；设计器会将生成的代码与您的代码分开保存。&lt;/p&gt;&lt;p&gt;对于小型 8 位和 16 位 MCU，请参阅&lt;strong&gt;使用 Visual TFT 设计界面&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your configurations</source>
+        <translation>您的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every configuration you create is kept in &lt;strong&gt;Configurations&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Let's look at what you can do with them: rename, clone, edit, repair, delete, and switch the one your project uses.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您创建的每个配置都保存在&lt;strong&gt;配置&lt;/strong&gt;中。&lt;/p&gt;&lt;p&gt;让我们看看可以对它们执行哪些操作：重命名、克隆、编辑、修复、删除，以及切换项目所使用的配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration cards</source>
+        <translation>配置卡片</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each card shows one configuration: &lt;strong&gt;MCU&lt;/strong&gt; and clock, &lt;strong&gt;board&lt;/strong&gt;, &lt;strong&gt;display&lt;/strong&gt;, &lt;strong&gt;programmer&lt;/strong&gt;, &lt;strong&gt;compiler&lt;/strong&gt; and &lt;strong&gt;SDK&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Click a value on a card to change just that part.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每张卡片显示一个配置：&lt;strong&gt;MCU&lt;/strong&gt; 及其时钟、&lt;strong&gt;开发板&lt;/strong&gt;、&lt;strong&gt;显示屏&lt;/strong&gt;、&lt;strong&gt;编程器&lt;/strong&gt;、&lt;strong&gt;编译器&lt;/strong&gt;和 &lt;strong&gt;SDK&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;点击卡片上的某个值，即可只更改该部分。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation>重命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Rename configuration&lt;/strong&gt;, type the new name in place and press &lt;kbd&gt;Enter&lt;/kbd&gt;. &lt;kbd&gt;Esc&lt;/kbd&gt; keeps the old name.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;重命名配置&lt;/strong&gt;，在原位置输入新名称并按 &lt;kbd&gt;Enter&lt;/kbd&gt;。按 &lt;kbd&gt;Esc&lt;/kbd&gt; 可保留旧名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clone</source>
+        <translation>克隆</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Duplicate configuration&lt;/strong&gt; makes a copy. Use it to try another compiler or SDK without touching the original.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;复制配置&lt;/strong&gt;会创建一个副本。您可以用它尝试其他编译器或 SDK，而不影响原配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>编辑</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Edit&lt;/strong&gt; opens the whole configuration: change the MCU, board, compiler, programmer or SDK and click &lt;strong&gt;Save configuration&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Projects that use it keep their own copy until you accept the change.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;编辑&lt;/strong&gt;会打开整个配置：更改 MCU、开发板、编译器、编程器或 SDK，然后点击&lt;strong&gt;保存配置&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;使用该配置的项目会保留各自的副本，直到您接受更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Repair</source>
+        <translation>修复</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This configuration needs packages that are not installed. Click &lt;strong&gt;Repair&lt;/strong&gt; to install them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此配置需要尚未安装的软件包。点击&lt;strong&gt;修复&lt;/strong&gt;即可安装。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>删除</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Delete configuration&lt;/strong&gt; removes it after you confirm. The default configuration cannot be deleted.&lt;/p&gt;&lt;p&gt;Projects that used it keep their own copy and can install it again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;删除配置&lt;/strong&gt;会在您确认后将其移除。默认配置无法删除。&lt;/p&gt;&lt;p&gt;曾使用该配置的项目会保留各自的副本，并可重新安装该配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Switch the project's configuration</source>
+        <translation>切换项目的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With a project open, its configuration shows here in the status bar. Click it to choose another one.&lt;/p&gt;&lt;p&gt;Switching changes the MCU, compiler and SDK the project builds with: NECTO copies the new configuration into the project, builds into a new &lt;code&gt;build-&amp;lt;configuration&amp;gt;&lt;/code&gt; folder and parses the project again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开项目后，其配置会显示在此处的状态栏中。点击它可选择其他配置。&lt;/p&gt;&lt;p&gt;切换会更改项目构建时使用的 MCU、编译器和 SDK：NECTO 会将新配置复制到项目中，构建到新的 &lt;code&gt;build-&amp;lt;configuration&amp;gt;&lt;/code&gt; 文件夹，并重新解析项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's it</source>
+        <translation>就是这样</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next, try &lt;strong&gt;Change the project configuration&lt;/strong&gt; to switch an open project step by step, or &lt;strong&gt;Create a configuration&lt;/strong&gt; to add a new one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接下来，请尝试&lt;strong&gt;更改项目配置&lt;/strong&gt;，逐步切换已打开项目的配置；或尝试&lt;strong&gt;创建配置&lt;/strong&gt;以添加新配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Memory usage</source>
+        <translation>内存使用情况</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After a build, NECTO shows how much of the MCU's flash and RAM your application takes.&lt;/p&gt;&lt;p&gt;We'll build it now.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建后，NECTO 会显示您的应用程序占用了多少 MCU Flash 和 RAM。&lt;/p&gt;&lt;p&gt;现在让我们构建它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt; to compile the project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;以编译项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Memory at a glance</source>
+        <translation>内存概览</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The status bar shows the flash and RAM used, for example &lt;strong&gt;FLASH 12.5% &amp;bull; RAM 4.1%&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Click it for the details.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;状态栏显示已使用的 Flash 和 RAM，例如 &lt;strong&gt;FLASH 12.5% &amp;bull; RAM 4.1%&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;点击它可查看详细信息。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Breakdown per region</source>
+        <translation>各区域明细</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each card is one memory region of the MCU: the share used, the bytes used of the total, and a bar.&lt;/p&gt;&lt;p&gt;Flash holds your code and constants; RAM holds variables and the stack.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每张卡片代表 MCU 的一个内存区域：使用比例、已用字节数与总字节数，以及一个进度条。&lt;/p&gt;&lt;p&gt;Flash 存放代码和常量；RAM 存放变量和堆栈。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the close button. The numbers update after every build.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击关闭按钮。每次构建后，这些数字都会更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Keep an eye on these numbers as your application grows.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Build and fix errors&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;随着应用程序不断增大，请留意这些数字。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;构建并修复错误&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>From LVGL 8 to LVGL 9</source>
+        <translation>从 LVGL 8 到 LVGL 9</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;LVGL 8 designer projects can no longer be designed or built in NECTO. NECTO can migrate them to LVGL 9 for you.&lt;/p&gt;&lt;p&gt;The project is backed up first. Screens, the LVGL sources, your &lt;code&gt;lv_conf.h&lt;/code&gt; settings and unchanged template files are updated.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在 NECTO 中已无法再设计或构建 LVGL 8 设计器项目。NECTO 可以为您将其迁移到 LVGL 9。&lt;/p&gt;&lt;p&gt;系统会先备份项目，然后更新屏幕、LVGL 源代码、您的 &lt;code&gt;lv_conf.h&lt;/code&gt; 设置以及未更改的模板文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the LVGL 8 project</source>
+        <translation>打开 LVGL 8 项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Open project&lt;/strong&gt; and choose the project's &lt;code&gt;CMakeLists.txt&lt;/code&gt;. You can also open it from the recent projects list.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;打开项目&lt;/strong&gt;并选择该项目的 &lt;code&gt;CMakeLists.txt&lt;/code&gt;。您也可以从最近项目列表中打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose the project</source>
+        <translation>选择项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Select the project in the file dialog.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Next&lt;/strong&gt; becomes available once the project is open.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在文件对话框中选择项目。&lt;/p&gt;&lt;p&gt;项目打开后，&lt;strong&gt;下一步&lt;/strong&gt;即可使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Migrate to LVGL 9?</source>
+        <translation>迁移到 LVGL 9？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After the project is parsed, NECTO asks whether to migrate it.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Migrate to LVGL 9&lt;/strong&gt;: saves your open files, backs up the project and converts it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Edit code only&lt;/strong&gt;: leaves the project on LVGL 8. You can edit code, but the designer stays off. NECTO asks again the next time you start it.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Choose &lt;strong&gt;Migrate to LVGL 9&lt;/strong&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;解析项目后，NECTO 会询问是否进行迁移。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;迁移到 LVGL 9&lt;/strong&gt;：保存已打开的文件，备份项目并进行转换。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;仅编辑代码&lt;/strong&gt;：项目保持使用 LVGL 8。您可以编辑代码，但设计器不可用。下次启动 NECTO 时会再次询问。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;选择&lt;strong&gt;迁移到 LVGL 9&lt;/strong&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Migrating</source>
+        <translation>正在迁移</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO is migrating the project and parsing it again. The tutorial continues when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 正在迁移项目并重新解析。完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The migration report</source>
+        <translation>迁移报告</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;code&gt;LVGL9_MIGRATION.md&lt;/code&gt; opens in the editor. It lists what changed and what needs your attention.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;code&gt;LVGL9_MIGRATION.md&lt;/code&gt; 会在编辑器中打开。其中列出了已更改的内容和需要您注意的事项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code to update</source>
+        <translation>需要更新的代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Calls that do not exist in LVGL 9 are listed as &lt;strong&gt;Not available in LVGL 9&lt;/strong&gt; warnings. Double-click one to jump to the line.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;LVGL 9 中不存在的调用会列为&lt;strong&gt;在 LVGL 9 中不可用&lt;/strong&gt;警告。双击其中一项可跳转到相应的行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Design again</source>
+        <translation>重新开始设计</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The LVGL designer works with the migrated screens again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;LVGL 设计器可以再次处理迁移后的屏幕。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Fix the reported code, then click &lt;strong&gt;Build&lt;/strong&gt; to check the migrated project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;修复所报告的代码，然后点击&lt;strong&gt;构建&lt;/strong&gt;以检查迁移后的项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project migrated</source>
+        <translation>项目已迁移</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The ZIP backup NECTO saved in the project folder still has the LVGL 8 version.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Choose the right project type&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 保存在项目文件夹中的 ZIP 备份仍包含 LVGL 8 版本。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;选择合适的项目类型&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Tell the AI what your hardware is instead of describing it in words: a board, the Click boards on its mikroBUS sockets and where the data should show.&lt;/p&gt;&lt;p&gt;The Visual Code Generator then generates the code, or a complete project with the packages it needs. You need to be signed in.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;无需用文字描述硬件，直接告诉 AI 您的硬件配置：开发板、其 mikroBUS 插座上的 Click 板，以及数据的显示位置。&lt;/p&gt;&lt;p&gt;随后，可视化代码生成器会生成代码，或生成包含所需软件包的完整项目。您需要先登录。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Visual Code Generator</source>
+        <translation>打开可视化代码生成器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Visual Code Generator opens from &lt;strong&gt;Home&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Generate with NECTO Assistant&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;可视化代码生成器从&lt;strong&gt;主页&lt;/strong&gt;打开。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;使用 NECTO 助手生成&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Select configuration</source>
+        <translation>选择配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick the configuration to generate code for. Its board needs mikroBUS sockets and the configuration a mikroSDK.&lt;/p&gt;&lt;p&gt;Click one, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择要为其生成代码的配置。其开发板需要有 mikroBUS 插座，且配置需要包含 mikroSDK。&lt;/p&gt;&lt;p&gt;点击一个配置，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to assign Click boards.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以分配 Click 板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>mikroBUS sockets</source>
+        <translation>mikroBUS 插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;One tile for each mikroBUS socket of the board. The code is generated for the Click boards you put on them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;开发板的每个 mikroBUS 插座对应一个图块。系统会为您放置在其上的 Click 板生成代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Free a socket</source>
+        <translation>腾出插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会记住您上次放置在插座上的 Click 板。现在每个插座上都有一块。&lt;/p&gt;&lt;p&gt;点击插座上的 &lt;strong&gt;×&lt;/strong&gt; 可将其腾出。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose a Click board</source>
+        <translation>选择 Click 板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose Click board&lt;/strong&gt; on a socket.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击插座上的&lt;strong&gt;选择 Click 板&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a Click board</source>
+        <translation>查找 Click 板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a name, such as &lt;code&gt;Thermo&lt;/code&gt; or &lt;code&gt;Relay&lt;/code&gt;. The filter button next to it narrows the list by category.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称的一部分，例如 &lt;code&gt;Thermo&lt;/code&gt; 或 &lt;code&gt;Relay&lt;/code&gt;。旁边的筛选器按钮可按类别缩小列表范围。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick it</source>
+        <translation>选取 Click 板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the Click board you want on this socket.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击您想放置在此插座上的 Click 板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose&lt;/strong&gt; to put it on the socket.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择&lt;/strong&gt;，将其放置到插座上。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Assigned</source>
+        <translation>已分配</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The socket now shows the Click board. Fill the other sockets the same way, or remove one with the remove button on its tile.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;插座上现在显示该 Click 板。请以同样的方式填充其他插座，或使用图块上的移除按钮移除某块 Click 板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Saved combinations</source>
+        <translation>已保存的组合</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Use &lt;strong&gt;Save combination&lt;/strong&gt; to keep this set of Click boards for the board. &lt;strong&gt;Apply combination&lt;/strong&gt; on a saved one fills the sockets again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用&lt;strong&gt;保存组合&lt;/strong&gt;可为该开发板保留这组 Click 板。对已保存的组合使用&lt;strong&gt;应用组合&lt;/strong&gt;即可再次填充插座。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose the output.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以选择输出。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose output</source>
+        <translation>选择输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Where the generated code shows its data: the board's display, a Click board display, an LCD, or &lt;strong&gt;Plot Tool&lt;/strong&gt; to chart values in NECTO.&lt;/p&gt;&lt;p&gt;Click one, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;生成的代码显示数据的位置：开发板的显示屏、Click 板显示屏、LCD，或使用&lt;strong&gt;绘图工具&lt;/strong&gt;在 NECTO 中以图表显示数值。&lt;/p&gt;&lt;p&gt;点击其中一项，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose what the Visual Code Generator delivers.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;，选择可视化代码生成器要提供的内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose prompt</source>
+        <translation>选择提示</translation>
+    </message>
+    <message>
+        <source>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Code only&lt;/strong&gt; generates the code without touching your projects.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Create project&lt;/strong&gt; also creates a new project and installs the packages and libraries it needs.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The &lt;strong&gt;FreeRTOS&lt;/strong&gt; variants do the same with FreeRTOS tasks. Click one, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;仅代码&lt;/strong&gt;只生成代码，不会改动您的项目。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;新建项目&lt;/strong&gt;还会创建新项目，并安装其所需的软件包和库。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;FreeRTOS&lt;/strong&gt; 变体执行相同的操作，但使用 FreeRTOS 任务。点击其中一项，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Generate</source>
+        <translation>生成</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Generate code&lt;/strong&gt; or, if you chose to create a project, &lt;strong&gt;Create project&lt;/strong&gt; to send the prompt.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;生成代码&lt;/strong&gt;以发送提示；如果您选择了创建项目，则点击&lt;strong&gt;新建项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The result</source>
+        <translation>结果</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The generated code arrives in the &lt;strong&gt;NECTO Assistant&lt;/strong&gt; panel. With &lt;strong&gt;Create project&lt;/strong&gt;, NECTO also creates the project and opens it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;生成的代码会显示在 &lt;strong&gt;NECTO 助手&lt;/strong&gt;面板中。使用&lt;strong&gt;新建项目&lt;/strong&gt;时，NECTO 还会创建并打开项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Ask follow-up questions in the same panel: see &lt;strong&gt;Ask the NECTO Assistant&lt;/strong&gt;. Chose the &lt;strong&gt;Plot Tool&lt;/strong&gt; output? &lt;strong&gt;Plot your application's data&lt;/strong&gt; shows how to watch the values.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在同一面板中继续追问：请参阅&lt;strong&gt;向 NECTO 助手提问&lt;/strong&gt;。选择了&lt;strong&gt;绘图工具&lt;/strong&gt;输出？&lt;strong&gt;绘制应用程序的数据&lt;/strong&gt;介绍了如何查看数值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Network and privacy</source>
+        <translation>网络和隐私</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO Studio goes online to sign you in and to download packages, examples and documentation.&lt;/p&gt;&lt;p&gt;Let's set up a proxy and look at the privacy settings.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO Studio 需要联网来为您登录，以及下载软件包、示例和文档。&lt;/p&gt;&lt;p&gt;让我们设置代理并查看隐私设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>网络</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Network&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;网络&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>System proxy</source>
+        <translation>系统代理</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;By default, NECTO uses the same proxy as your operating system. Most users can leave it like this.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;默认情况下，NECTO 使用与操作系统相同的代理。大多数用户可以保持此设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Manual proxy</source>
+        <translation>手动代理</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;On a company network with its own proxy, click &lt;strong&gt;Configure the proxy manually&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在使用自有代理的公司网络中，请点击&lt;strong&gt;手动配置代理&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Proxy server</source>
+        <translation>代理服务器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Enter the &lt;strong&gt;Host name or IP address&lt;/strong&gt; and the &lt;strong&gt;Port&lt;/strong&gt; your IT department gave you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入 IT 部门提供给您的&lt;strong&gt;主机名或 IP 地址&lt;/strong&gt;和&lt;strong&gt;端口&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Authentication</source>
+        <translation>身份验证</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn this on if the proxy asks for a username and password, then fill them in.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果代理要求输入用户名和密码，请启用此选项，然后填写用户名和密码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Privacy and data</source>
+        <translation>隐私和数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Privacy and data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;隐私和数据&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>NECTO Chat</source>
+        <translation>NECTO 聊天</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the NECTO Chat panel. When it is off, no chat account is created. Takes effect after a restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏 NECTO 聊天面板。关闭时，不会创建聊天账户。重启后生效。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Telemetry</source>
+        <translation>遥测</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Send usage events that help us see how NECTO Studio performs and which features need work.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;发送使用事件，帮助我们了解 NECTO Studio 的运行表现以及哪些功能需要改进。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clear cache</source>
+        <translation>清除缓存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;If downloaded content looks out of date, &lt;strong&gt;Clear cache&lt;/strong&gt; deletes NECTO's downloaded cache files. It asks first, then restarts NECTO Studio.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果下载的内容看起来已过时，&lt;strong&gt;清除缓存&lt;/strong&gt;会删除 NECTO 下载的缓存文件。系统会先征求确认，然后重启 NECTO Studio。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connection trouble?</source>
+        <translation>连接遇到问题？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When NECTO can't reach the internet, the &lt;strong&gt;No internet connection&lt;/strong&gt; dialog offers &lt;strong&gt;Open proxy settings…&lt;/strong&gt; to bring you back here, or &lt;strong&gt;Work offline&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Appearance and debugging settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当 NECTO 无法访问互联网时，&lt;strong&gt;无互联网连接&lt;/strong&gt;对话框会提供&lt;strong&gt;打开代理设置…&lt;/strong&gt;带您回到此处，或选择&lt;strong&gt;离线工作&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;外观和调试设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What is a configuration?</source>
+        <translation>什么是配置？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A configuration ties together the &lt;strong&gt;MCU&lt;/strong&gt;, &lt;strong&gt;board&lt;/strong&gt;, &lt;strong&gt;display&lt;/strong&gt;, &lt;strong&gt;compiler&lt;/strong&gt;, &lt;strong&gt;programmer&lt;/strong&gt; and &lt;strong&gt;SDK&lt;/strong&gt; a project builds and flashes with.&lt;/p&gt;&lt;p&gt;Let's create one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;配置将项目构建和烧录所使用的 &lt;strong&gt;MCU&lt;/strong&gt;、&lt;strong&gt;开发板&lt;/strong&gt;、&lt;strong&gt;显示屏&lt;/strong&gt;、&lt;strong&gt;编译器&lt;/strong&gt;、&lt;strong&gt;编程器&lt;/strong&gt;和 &lt;strong&gt;SDK&lt;/strong&gt; 组合在一起。&lt;/p&gt;&lt;p&gt;让我们创建一个。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your configurations are listed here.&lt;/p&gt;&lt;p&gt;Click the &lt;strong&gt;Create new configuration&lt;/strong&gt; card.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的配置列在此处。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;新建配置&lt;/strong&gt;卡片。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO suggests a name. Type your own, for example after the board you use.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会建议一个名称。您可以输入自己的名称，例如以所用的开发板命名。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose a starting point</source>
+        <translation>选择起点</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Start with an &lt;strong&gt;MCU&lt;/strong&gt; or with a &lt;strong&gt;development board&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Starting with a board fills in its MCU for you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;从 &lt;strong&gt;MCU&lt;/strong&gt; 或&lt;strong&gt;开发板&lt;/strong&gt;开始。&lt;/p&gt;&lt;p&gt;如果从开发板开始，系统会自动填入其 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Start with an MCU</source>
+        <translation>从 MCU 开始</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose an MCU&lt;/strong&gt; to pick the MCU. (You can also start with &lt;strong&gt;Choose a development board&lt;/strong&gt; instead.)&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择 MCU&lt;/strong&gt; 以选取 MCU。（您也可以改为从&lt;strong&gt;选择开发板&lt;/strong&gt;开始。）&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick the MCU</source>
+        <translation>选取 MCU</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Search by name and select your MCU. Its card opens with the details.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Choose&lt;/strong&gt; uses it; &lt;strong&gt;Advanced&lt;/strong&gt; shows its options first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;按名称搜索并选择您的 MCU。其卡片会展开并显示详细信息。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;选择&lt;/strong&gt;会使用该 MCU；&lt;strong&gt;高级&lt;/strong&gt;会先显示其选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose it</source>
+        <translation>确认选择</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose&lt;/strong&gt; to use the selected MCU (or double-click its card).&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择&lt;/strong&gt;以使用所选 MCU（或双击其卡片）。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Review the components</source>
+        <translation>检查各组件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO selects a compatible compiler, programmer and SDK automatically.&lt;/p&gt;&lt;p&gt;Use &lt;strong&gt;Change&lt;/strong&gt; on a row to pick another one, and &lt;strong&gt;Settings&lt;/strong&gt;, where a row has it, for its options (clock, debugger, standard output).&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会自动选择兼容的编译器、编程器和 SDK。&lt;/p&gt;&lt;p&gt;使用某一行上的&lt;strong&gt;更改&lt;/strong&gt;可选择其他组件；如果该行有&lt;strong&gt;设置&lt;/strong&gt;，则可用它打开相应选项（时钟、调试器、标准输出）。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Create configuration&lt;/strong&gt;. NECTO installs any missing packages for it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;创建配置&lt;/strong&gt;。NECTO 会为其安装所有缺少的软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Installing packages</source>
+        <translation>正在安装软件包</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO installs the packages the configuration needs. The tutorial continues when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 正在安装配置所需的软件包。完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration created</source>
+        <translation>配置已创建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose it in the &lt;strong&gt;New project&lt;/strong&gt; wizard, or switch the active project to it from the status bar.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;新建项目&lt;/strong&gt;向导中选择它，或从状态栏将活动项目切换到该配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create a new project</source>
+        <translation>新建项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial walks you through the &lt;strong&gt;New project&lt;/strong&gt; wizard.&lt;/p&gt;&lt;p&gt;You will name the project, choose where it is saved, pick a project type and a configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程将带您逐步完成&lt;strong&gt;新建项目&lt;/strong&gt;向导。&lt;/p&gt;&lt;p&gt;您将为项目命名、选择保存位置、选取项目类型和配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the New project wizard</source>
+        <translation>打开新建项目向导</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every project starts here on the Home page.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;New project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个项目都从主页上的这里开始。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;新建项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the project</source>
+        <translation>为项目命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name for your project. It also names the project folder.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入项目的名称。项目文件夹也会使用该名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose where it is saved</source>
+        <translation>选择保存位置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Projects go to the default NECTO projects folder.&lt;/p&gt;&lt;p&gt;Type another path or use the browse button to change it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目会保存到默认的 NECTO 项目文件夹。&lt;/p&gt;&lt;p&gt;如需更改，请输入其他路径或使用浏览按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose the project type.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以选择项目类型。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a project type</source>
+        <translation>选择项目类型</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The type decides the starting files and libraries.&lt;/p&gt;&lt;p&gt;For a first project, choose &lt;strong&gt;Standard project&lt;/strong&gt;: click it, then press &lt;strong&gt;Next&lt;/strong&gt; here. The other types are there when you need them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目类型决定了初始文件和库。&lt;/p&gt;&lt;p&gt;如果是第一个项目，请选择&lt;strong&gt;标准项目&lt;/strong&gt;：点击它，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。其他类型可在您需要时使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose a configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以选择配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A configuration is the hardware and tools the project builds for: MCU, board, compiler, programmer and SDK.&lt;/p&gt;&lt;p&gt;Click the &lt;strong&gt;Default Configuration&lt;/strong&gt;, then press &lt;strong&gt;Next&lt;/strong&gt; here. Any of your configurations works the same way.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;配置是项目构建所针对的硬件和工具：MCU、开发板、编译器、编程器和 SDK。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;默认配置&lt;/strong&gt;，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。您的任何配置都可以同样使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create the project</source>
+        <translation>创建项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Create project&lt;/strong&gt;. NECTO creates the project and opens it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;新建项目&lt;/strong&gt;。NECTO 会创建并打开项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Setting up the project</source>
+        <translation>正在设置项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO is configuring the project. The first project for a configuration also prepares its SDK, which can take a few minutes.&lt;/p&gt;&lt;p&gt;Progress shows at the top of the window. The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 正在配置项目。某个配置的首个项目还会准备其 SDK，这可能需要几分钟。&lt;/p&gt;&lt;p&gt;进度显示在窗口顶部。完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project is ready. Click &lt;strong&gt;Build&lt;/strong&gt; to compile it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目已就绪。点击&lt;strong&gt;构建&lt;/strong&gt;进行编译。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Compiler messages appear here. Errors and warnings are also listed under &lt;strong&gt;Issues&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编译器消息显示在此处。错误和警告还会列在&lt;strong&gt;问题&lt;/strong&gt;中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your project is ready</source>
+        <translation>您的项目已就绪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Project explorer&lt;/strong&gt; shows the project's files. Open &lt;code&gt;main.c&lt;/code&gt; to start coding.&lt;/p&gt;&lt;p&gt;Next, try the &lt;strong&gt;Get to know NECTO Studio&lt;/strong&gt; tutorial.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;项目资源管理器&lt;/strong&gt;显示项目的文件。打开 &lt;code&gt;main.c&lt;/code&gt; 即可开始编写代码。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;了解 NECTO Studio&lt;/strong&gt; 教程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Package manager</source>
+        <translation>包管理器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Packages add SDKs, boards, MCUs and libraries, such as Click board libraries, to NECTO.&lt;/p&gt;&lt;p&gt;Let's find, install and manage one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;软件包可为 NECTO 添加 SDK、开发板、MCU 和库，例如 Click 板的库。&lt;/p&gt;&lt;p&gt;让我们查找、安装并管理一个软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Search packages</source>
+        <translation>搜索软件包</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name, for example the Click board you use, to find its package.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称，例如您所用的 Click 板，以查找其软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The filters narrow the list by &lt;strong&gt;Status&lt;/strong&gt; (installed, with an update, your own), &lt;strong&gt;Package&lt;/strong&gt; type and category, and &lt;strong&gt;Author&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Try them, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;筛选器可按&lt;strong&gt;状态&lt;/strong&gt;（已安装、有更新、您自己的）、&lt;strong&gt;软件包&lt;/strong&gt;类型和类别以及&lt;strong&gt;作者&lt;/strong&gt;缩小列表范围。&lt;/p&gt;&lt;p&gt;请试用筛选器，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Install</source>
+        <translation>安装</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Install&lt;/strong&gt; on a package. Its row shows the progress: downloading, then installing.&lt;/p&gt;&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt; when you are ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击软件包上的&lt;strong&gt;安装&lt;/strong&gt;。其所在行会显示进度：先下载，再安装。&lt;/p&gt;&lt;p&gt;准备好后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Read the description</source>
+        <translation>阅读说明</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Hover over the description link of a package for a preview of its readme. Click it to open the full description in a &lt;strong&gt;Web&lt;/strong&gt; tab. Click board packages do not have this link.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将鼠标悬停在软件包的说明链接上，可预览其自述文件。点击该链接可在&lt;strong&gt;网页&lt;/strong&gt;标签页中打开完整说明。Click 板软件包没有此链接。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When an installed package has a new version, it shows here. Double-click a package to show it in the Package manager, or click &lt;strong&gt;Update all&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;In the list, an installed package with an update shows an &lt;strong&gt;Update&lt;/strong&gt; button.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当已安装的软件包有新版本时，会显示在此处。双击软件包可在包管理器中显示它，或点击&lt;strong&gt;全部更新&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;在列表中，有更新的已安装软件包会显示&lt;strong&gt;更新&lt;/strong&gt;按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>移除</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;To uninstall a package, click its &lt;strong&gt;Remove&lt;/strong&gt; button and confirm. Some packages show &lt;strong&gt;Always installed&lt;/strong&gt; and cannot be removed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如需卸载软件包，请点击其&lt;strong&gt;移除&lt;/strong&gt;按钮并确认。部分软件包显示&lt;strong&gt;始终安装&lt;/strong&gt;，无法移除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Installed libraries show up in the Library manager. Next, try &lt;strong&gt;Add libraries and packages to a project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已安装的库会显示在库管理器中。接下来，请尝试&lt;strong&gt;向项目添加库和软件包&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Remote Board Farm&lt;/strong&gt; gives you real boards over the network. You program and debug them from NECTO and watch them through a live camera.&lt;/p&gt;&lt;p&gt;You need to be signed in to your NECTO account.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;远程板卡农场&lt;/strong&gt;让您可以通过网络使用真实的开发板。您可以在 NECTO 中对其进行编程和调试，并通过实时摄像头进行观察。&lt;/p&gt;&lt;p&gt;您需要登录 NECTO 账户。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every card in this panel is a real board on the farm.&lt;/p&gt;&lt;p&gt;The refresh button in the panel heading reloads the list.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此面板中的每张卡片都是农场中的一块真实开发板。&lt;/p&gt;&lt;p&gt;面板标题中的刷新按钮可重新加载列表。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Search boards</source>
+        <translation>搜索开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a board or MCU name. The list updates when you stop typing.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入开发板或 MCU 名称的一部分。停止输入后，列表会更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Filters&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;筛选器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Narrow the list</source>
+        <translation>缩小列表范围</translation>
+    </message>
+    <message>
+        <source>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Availability&lt;/strong&gt;: &lt;strong&gt;Free&lt;/strong&gt; or &lt;strong&gt;Reserved&lt;/strong&gt; boards&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Requirements&lt;/strong&gt;: &lt;strong&gt;Compatible with active project&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hardware&lt;/strong&gt;: vendor, architecture, MCU, board, Click boards and displays&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Click &lt;strong&gt;Filters&lt;/strong&gt; again to close them. The filters you turned on show as chips under the search.&lt;/p&gt;</source>
+        <translation>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;可用性&lt;/strong&gt;：&lt;strong&gt;空闲&lt;/strong&gt;或&lt;strong&gt;已预约&lt;/strong&gt;的开发板&lt;/li&gt;&lt;li&gt;&lt;strong&gt;要求&lt;/strong&gt;：&lt;strong&gt;与活动项目兼容&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;硬件&lt;/strong&gt;：供应商、架构、MCU、开发板、Click 板和显示屏&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;再次点击&lt;strong&gt;筛选器&lt;/strong&gt;可将其关闭。已启用的筛选器会以标签形式显示在搜索框下方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to the boards</source>
+        <translation>返回开发板列表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Filters&lt;/strong&gt; again to close them and see the boards that match.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;再次点击&lt;strong&gt;筛选器&lt;/strong&gt;将其关闭，并查看符合条件的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Board cards</source>
+        <translation>开发板卡片</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A card shows the board, its MCU, the Click boards and display fitted to it, and whether it is &lt;strong&gt;Free&lt;/strong&gt;, reserved or in use.&lt;/p&gt;&lt;p&gt;Double-click a Click board picture to open it in the Package manager. The &lt;strong&gt;More&lt;/strong&gt; button copies the board name or serial number.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;卡片显示开发板、其 MCU、所装的 Click 板和显示屏，以及开发板是&lt;strong&gt;空闲&lt;/strong&gt;、已预约还是使用中。&lt;/p&gt;&lt;p&gt;双击 Click 板图片可在包管理器中打开它。&lt;strong&gt;更多&lt;/strong&gt;按钮可复制开发板名称或序列号。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connect or reserve</source>
+        <translation>连接或预约</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Connect&lt;/strong&gt; starts a session on a free board right away. The board is yours until you release it.&lt;/p&gt;&lt;p&gt;Boards you manage also have &lt;strong&gt;Reserve&lt;/strong&gt;: book the board for a period with your name and email. When you connect to a reserved board, NECTO asks for its reservation key. &lt;strong&gt;Remove reservation&lt;/strong&gt; frees it again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;连接&lt;/strong&gt;会立即在空闲的开发板上启动会话。在您释放之前，该开发板由您专用。&lt;/p&gt;&lt;p&gt;您管理的开发板还有&lt;strong&gt;预约&lt;/strong&gt;选项：使用您的姓名和电子邮箱预约开发板的一段使用时间。连接到已预约的开发板时，NECTO 会要求输入其预约密钥。&lt;strong&gt;取消预约&lt;/strong&gt;可再次释放该开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Connect&lt;/strong&gt; on a free board. NECTO sets the project up for it and shows the board's camera.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在空闲的开发板上点击&lt;strong&gt;连接&lt;/strong&gt;。NECTO 会为其设置项目并显示开发板的摄像头画面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;You are connected. The live camera shows your board on the farm, so you can see LEDs and displays react to your program.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您已连接。实时摄像头正在显示农场中您的开发板，您可以看到 LED 和显示屏对程序的反应。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Camera toolbar</source>
+        <translation>摄像头工具栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The buttons on the camera:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Remote board info&lt;/strong&gt;: name, serial number, MCU and location&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Zoom in&lt;/strong&gt;, &lt;strong&gt;Zoom out&lt;/strong&gt; and &lt;strong&gt;Fit to window&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Reload&lt;/strong&gt; restarts the video stream&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Start Red Pitaya&lt;/strong&gt;, on boards wired to a Red Pitaya, opens its instruments in their own window&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;摄像头画面上的按钮：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;远程开发板信息&lt;/strong&gt;：名称、序列号、MCU 和位置&lt;/li&gt;&lt;li&gt;&lt;strong&gt;放大&lt;/strong&gt;、&lt;strong&gt;缩小&lt;/strong&gt;和&lt;strong&gt;适应窗口&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;重新加载&lt;/strong&gt;：重新启动视频流&lt;/li&gt;&lt;li&gt;&lt;strong&gt;启动 Red Pitaya&lt;/strong&gt;：适用于连接了 Red Pitaya 的开发板，会在单独的窗口中打开其仪器&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO sets the active project up for this board: MCU, CODEGRIP programmer, compiler and SDK. Your project's own configuration is kept and comes back when you release the board.&lt;/p&gt;&lt;p&gt;The first time can take a few minutes. The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会为此开发板设置活动项目：MCU、CODEGRIP 编程器、编译器和 SDK。项目自身的配置会被保留，并在您释放开发板时恢复。&lt;/p&gt;&lt;p&gt;首次设置可能需要几分钟。完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your remote board</source>
+        <translation>您的远程开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While connected, this button shows the remote board's name. Click it any time to come back to the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; panel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;连接期间，此按钮显示远程开发板的名称。随时点击它可返回&lt;strong&gt;远程板卡农场&lt;/strong&gt;面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Detach the camera</source>
+        <translation>分离摄像头画面</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Detach&lt;/strong&gt; in the camera toolbar to give the camera its own window, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击摄像头工具栏中的&lt;strong&gt;分离&lt;/strong&gt;，让摄像头画面在单独的窗口中显示，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Camera window</source>
+        <translation>摄像头窗口</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Move and resize this window as you like. &lt;strong&gt;Stay on top&lt;/strong&gt; keeps it above NECTO while you code.&lt;/p&gt;&lt;p&gt;Close the window to put the camera back in the panel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您可以随意移动此窗口并调整其大小。&lt;strong&gt;置顶&lt;/strong&gt;可让它在您编写代码时保持在 NECTO 上方。&lt;/p&gt;&lt;p&gt;关闭该窗口即可将摄像头画面放回面板中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Release the board</source>
+        <translation>释放开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Done with the board? Click the red &lt;strong&gt;Release board&lt;/strong&gt; button in the camera toolbar.&lt;/p&gt;&lt;p&gt;NECTO ends the session, frees the board for others and restores your project's own configuration. Closing NECTO also ends the session.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;用完开发板了？点击摄像头工具栏中红色的&lt;strong&gt;释放开发板&lt;/strong&gt;按钮。&lt;/p&gt;&lt;p&gt;NECTO 会结束会话，释放开发板供他人使用，并恢复项目自身的配置。关闭 NECTO 也会结束会话。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>You're ready for real hardware</source>
+        <translation>您已准备好使用真实硬件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Connect to a board whenever you need one. Next, try &lt;strong&gt;Flash a program to a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;需要时随时连接开发板。接下来，请尝试&lt;strong&gt;将程序烧录到远程开发板&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Plot tool&lt;/strong&gt; charts values your application sends while it runs under the debugger: sensor readings, counters, any number.&lt;/p&gt;&lt;p&gt;You need a board. Reserve one first with the &lt;strong&gt;Reserve a remote board in the Remote Board Farm&lt;/strong&gt; tutorial.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;绘图工具&lt;/strong&gt;以图表显示应用程序在调试器下运行时发送的数值：传感器读数、计数器或任意数字。&lt;/p&gt;&lt;p&gt;您需要一块开发板。请先通过&lt;strong&gt;在远程板卡农场中预约远程开发板&lt;/strong&gt;教程预约一块。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial opens a copy of the &lt;strong&gt;Plot Demo&lt;/strong&gt; project as your practice project, installing its package first when it is missing. It sends values to the Plot tool.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会将 &lt;strong&gt;Plot Demo&lt;/strong&gt; 项目的副本作为您的练习项目打开；如果缺少其软件包，会先进行安装。该项目会向绘图工具发送数值。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>One line of code</source>
+        <translation>只需一行代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Plot Demo's &lt;code&gt;main.c&lt;/code&gt; includes mikroSDK's plotter and sends values with a name:&lt;/p&gt;&lt;p&gt;&lt;code&gt;#include "plot.h"&lt;/code&gt;&lt;br&gt;&lt;code&gt;plot("temperature", temperature);&lt;/code&gt;&lt;/p&gt;&lt;p&gt;Do the same in your own code: call &lt;code&gt;plot()&lt;/code&gt; in your main loop. Each name becomes its own data source. Names can be up to 35 characters.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;Plot Demo 的 &lt;code&gt;main.c&lt;/code&gt; 包含 mikroSDK 的绘图库，并发送带名称的数值：&lt;/p&gt;&lt;p&gt;&lt;code&gt;#include "plot.h"&lt;/code&gt;&lt;br&gt;&lt;code&gt;plot("temperature", temperature);&lt;/code&gt;&lt;/p&gt;&lt;p&gt;在您自己的代码中也可以这样做：在主循环中调用 &lt;code&gt;plot()&lt;/code&gt;。每个名称都会成为单独的数据源。名称最长为 35 个字符。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Values reach NECTO through the debugger. Click &lt;strong&gt;Debug&lt;/strong&gt;: NECTO builds the project and loads it to the remote board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;数值通过调试器传送到 NECTO。点击&lt;strong&gt;调试&lt;/strong&gt;：NECTO 会构建项目并将其加载到远程开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Starting the debugger</source>
+        <translation>正在启动调试器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Building and loading to the remote board takes a moment. The debugger then stops at the start of &lt;code&gt;main&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;The tutorial continues by itself when it has stopped.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建并加载到远程开发板需要稍等片刻。随后，调试器会在 &lt;code&gt;main&lt;/code&gt; 的开头停止。&lt;/p&gt;&lt;p&gt;停止后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Let it run</source>
+        <translation>让程序运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Continue debug&lt;/strong&gt; (&lt;strong&gt;F6&lt;/strong&gt;) so the application runs and starts sending values.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;继续调试&lt;/strong&gt;（&lt;strong&gt;F6&lt;/strong&gt;），使应用程序运行并开始发送数值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Plot tool</source>
+        <translation>绘图工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This is the Plot tool. It is also under &lt;strong&gt;Tools &amp;gt; Plot tool&lt;/strong&gt; and in the &lt;strong&gt;Tools&lt;/strong&gt; panel.&lt;/p&gt;&lt;p&gt;Once values arrive it shows them as charts.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;这是绘图工具。您也可以在&lt;strong&gt;工具 &amp;gt; 绘图工具&lt;/strong&gt;和&lt;strong&gt;工具&lt;/strong&gt;面板中找到它。&lt;/p&gt;&lt;p&gt;数值到达后，它会以图表形式显示。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>One chart or many</source>
+        <translation>一个或多个图表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn on &lt;strong&gt;Combine&lt;/strong&gt; to compare all sources in one chart. Turn it off for a chart per source.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;启用&lt;strong&gt;合并&lt;/strong&gt;可在一个图表中比较所有数据源。关闭后，每个数据源各有一个图表。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a chart</source>
+        <translation>添加图表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add&lt;/strong&gt; creates a chart and lets you pick which sources it shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加&lt;/strong&gt;会创建一个图表，并让您选择要显示的数据源。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Show or hide the values</source>
+        <translation>显示或隐藏数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This button shows or hides the table of values with the charts. The tutorial shows it for the next steps.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此按钮用于显示或隐藏图表旁的数值表。本教程会显示它，以便进行后续步骤。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every name you send gets a column. New values are added at the bottom.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您发送的每个名称对应一列。新数值会添加到底部。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a value</source>
+        <translation>查找数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a value and press &lt;strong&gt;Enter&lt;/strong&gt; to jump to the next cell that contains it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一个数值并按 &lt;strong&gt;Enter&lt;/strong&gt;，即可跳转到下一个包含该值的单元格。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Start over</source>
+        <translation>重新开始</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Clears the collected values and their charts, for example before a new measurement.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;清除已收集的数值及其图表，例如在开始新的测量之前。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Plot it</source>
+        <translation>绘制数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Want the plotting code written for you? In &lt;strong&gt;Generate code with the Visual Code Generator&lt;/strong&gt;, choose the &lt;strong&gt;Draw data in Plot tool&lt;/strong&gt; output.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;希望由工具为您编写绘图代码？在&lt;strong&gt;使用可视化代码生成器生成代码&lt;/strong&gt;中，选择&lt;strong&gt;在 Plot 工具中绘制数据&lt;/strong&gt;输出。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project types</source>
+        <translation>项目类型</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project type decides which files, libraries and tools a new project starts with.&lt;/p&gt;&lt;p&gt;Let's open the &lt;strong&gt;New project&lt;/strong&gt; wizard and compare them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目类型决定了新项目包含哪些初始文件、库和工具。&lt;/p&gt;&lt;p&gt;让我们打开&lt;strong&gt;新建项目&lt;/strong&gt;向导并进行比较。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the wizard</source>
+        <translation>打开向导</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;New project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;新建项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type any name; you can cancel the wizard at the end.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入任意名称；您可以在最后取消向导。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Standard project</source>
+        <translation>标准项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A C project with &lt;code&gt;main.c&lt;/code&gt; and mikroSDK. The right choice for most applications.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;包含 &lt;code&gt;main.c&lt;/code&gt; 和 mikroSDK 的 C 项目。适合大多数应用程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>App with library</source>
+        <translation>带库的应用</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;An application plus a library of your own, with a usage example. Good when the code will grow into reusable parts.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;一个应用程序加上一个您自己的库，并附带使用示例。适合代码将来会扩展为可复用部分的情况。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Static library</source>
+        <translation>静态库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A reusable static library for mikroSDK, with no application of its own. Link it into other projects.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;适用于 mikroSDK 的可复用静态库，自身不包含应用程序。可将其链接到其他项目中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Simple designer</source>
+        <translation>简单设计器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A graphical UI drawn on the &lt;strong&gt;Design&lt;/strong&gt; page, with a small memory footprint. Works on 8-, 16- and 32-bit MCUs. Needs a configuration with a TFT display.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;设计&lt;/strong&gt;页面上绘制的图形用户界面，内存占用较小。适用于 8 位、16 位和 32 位 MCU。需要带 TFT 显示屏的配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A rich UI built with the LVGL library on the &lt;strong&gt;Design&lt;/strong&gt; page. Needs a 32-bit MCU and a TFT display.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;设计&lt;/strong&gt;页面上使用 LVGL 库构建的丰富用户界面。需要 32 位 MCU 和 TFT 显示屏。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Dual-core MCU</source>
+        <translation>双核 MCU</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;One application per core, for dual-core MCUs such as Cortex-M7/M4 parts. Needs a dual-core MCU in the configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个内核一个应用程序，适用于双核 MCU，例如 Cortex-M7/M4 器件。配置中需要有双核 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>FreeRTOS projects</source>
+        <translation>FreeRTOS 项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;FreeRTOS blinky&lt;/strong&gt; starts an RTOS project with one blinking-LED task. &lt;strong&gt;FreeRTOS LVGL designer&lt;/strong&gt; drives an LVGL UI from a FreeRTOS task.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;FreeRTOS 闪灯&lt;/strong&gt;会创建一个带有 LED 闪烁任务的 RTOS 项目。&lt;strong&gt;FreeRTOS LVGL 设计器&lt;/strong&gt;则由 FreeRTOS 任务驱动 LVGL 界面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a type</source>
+        <translation>选择类型</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the type you want.&lt;/p&gt;&lt;p&gt;The next page checks your configurations against it. If one lacks something the type needs (a display, a dual-core MCU, a supported compiler), it is marked with the reason.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击您想要的类型。&lt;/p&gt;&lt;p&gt;下一页会根据该类型检查您的配置。如果某个配置缺少该类型所需的内容（显示屏、双核 MCU 或受支持的编译器），则会标出原因。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Now you know the types</source>
+        <translation>您已了解这些类型</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt; in the wizard to continue, or &lt;strong&gt;Cancel&lt;/strong&gt; to leave it.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Create your first project&lt;/strong&gt; tutorial walks through the rest of the wizard.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在向导中按&lt;strong&gt;下一步&lt;/strong&gt;继续，或按&lt;strong&gt;取消&lt;/strong&gt;退出。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;创建您的第一个项目&lt;/strong&gt;教程会介绍向导的其余部分。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Settings live under &lt;strong&gt;File &amp;gt; Settings…&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Let's open them and look at the most commonly used settings.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设置位于&lt;strong&gt;文件 &amp;gt; 设置…&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;让我们打开设置，看看最常用的选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Settings categories</source>
+        <translation>设置类别</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Settings are grouped into pages: &lt;strong&gt;Appearance&lt;/strong&gt;, &lt;strong&gt;Layout&lt;/strong&gt;, &lt;strong&gt;General&lt;/strong&gt;, &lt;strong&gt;Configurations&lt;/strong&gt;, &lt;strong&gt;Editor&lt;/strong&gt;, &lt;strong&gt;Debugging&lt;/strong&gt;, &lt;strong&gt;Terminal&lt;/strong&gt;, &lt;strong&gt;Keyboard shortcuts&lt;/strong&gt;, &lt;strong&gt;Network&lt;/strong&gt; and &lt;strong&gt;Privacy and data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设置按页面分组：&lt;strong&gt;外观&lt;/strong&gt;、&lt;strong&gt;布局&lt;/strong&gt;、&lt;strong&gt;一般&lt;/strong&gt;、&lt;strong&gt;配置&lt;/strong&gt;、&lt;strong&gt;编辑器&lt;/strong&gt;、&lt;strong&gt;调试&lt;/strong&gt;、&lt;strong&gt;终端&lt;/strong&gt;、&lt;strong&gt;键盘快捷键&lt;/strong&gt;、&lt;strong&gt;网络&lt;/strong&gt;以及&lt;strong&gt;隐私和数据&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Theme</source>
+        <translation>主题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick a color theme: NECTO Dark, NECTO Light, NECTO Graphite, Dracula, GitHub Dark and more, each with a preview. It is applied when you save the settings, without a restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择颜色主题：NECTO Dark、NECTO Light、NECTO Graphite、Dracula、GitHub Dark 等，每个主题都有预览。保存设置时即会应用，无需重启。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>一般</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;General&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;一般&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>语言</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose the language of NECTO's interface. It applies after a restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择 NECTO 界面的语言。重启后生效。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Default project folder</source>
+        <translation>默认项目文件夹</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;New projects are created here unless you choose another folder in the wizard.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;除非您在向导中选择其他文件夹，否则新项目会创建在此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Editor font size</source>
+        <translation>编辑器字体大小</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Make code larger or smaller. The font family is right above.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;放大或缩小代码。字体系列设置就在其上方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Minimap</source>
+        <translation>迷你地图</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the code overview at the side of the editor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏编辑器侧边的代码概览。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to apply your changes, or &lt;strong&gt;Cancel&lt;/strong&gt; to discard them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以应用更改，或点击&lt;strong&gt;取消&lt;/strong&gt;以放弃更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Come back to &lt;strong&gt;File &amp;gt; Settings…&lt;/strong&gt; any time. Keyboard shortcuts and proxy settings are there too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您可以随时返回&lt;strong&gt;文件 &amp;gt; 设置…&lt;/strong&gt;。键盘快捷键和代理设置也在其中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Theme and accent</source>
+        <translation>主题和强调色</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A color theme sets the colors of NECTO Studio and its code editor. The accent color marks primary buttons, selection, focus and links.&lt;/p&gt;&lt;p&gt;Let's preview a few themes and pick an accent.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;颜色主题决定 NECTO Studio 及其代码编辑器的颜色。强调色用于标记主要按钮、所选项、焦点和链接。&lt;/p&gt;&lt;p&gt;让我们预览几个主题并选择一种强调色。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Current theme</source>
+        <translation>当前主题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This is the theme you use now.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;这是您当前使用的主题。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Change theme</source>
+        <translation>更改主题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Change theme…&lt;/strong&gt; to open the theme picker.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;更改主题…&lt;/strong&gt;以打开主题选择器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Dark and light themes</source>
+        <translation>深色和浅色主题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Themes are grouped into &lt;strong&gt;Dark&lt;/strong&gt; and &lt;strong&gt;Light&lt;/strong&gt;. Click a tile once to preview it.&lt;/p&gt;&lt;p&gt;A double-click picks the theme and closes the picker.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;主题分为&lt;strong&gt;深色&lt;/strong&gt;和&lt;strong&gt;浅色&lt;/strong&gt;两组。单击某个图块可进行预览。&lt;/p&gt;&lt;p&gt;双击则会选择该主题并关闭选择器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Preview</source>
+        <translation>预览</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A small NECTO window in the selected theme's colors: project tree, editor tabs and code. Check it before you use the theme. Its name and type are shown above.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;以所选主题的颜色显示的小型 NECTO 窗口：项目树、编辑器标签页和代码。使用主题前可先在此查看效果。其名称和类型显示在上方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose&lt;/strong&gt; to use the selected theme.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择&lt;/strong&gt;以使用所选主题。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Accent color</source>
+        <translation>强调色</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the swatch to open the color picker. Choose a color, then click &lt;strong&gt;Choose&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;A new theme brings its own accent, so pick the theme first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击色块以打开颜色选择器。选择一种颜色，然后点击&lt;strong&gt;选择&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;新主题会带有自己的强调色，因此请先选择主题。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to the theme's accent</source>
+        <translation>恢复主题的强调色</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Reset&lt;/strong&gt; drops your accent color and uses the theme's own again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;重置&lt;/strong&gt;会取消您的强调色，并重新使用主题自带的强调色。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to apply the theme and accent color. No restart is needed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以应用主题和强调色。无需重启。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Looking good</source>
+        <translation>效果不错</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Change the theme any time in &lt;strong&gt;File &amp;gt; Settings… &amp;gt; Appearance&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Flat style, animations and shadows are on the same page. See &lt;strong&gt;Appearance and debugging settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;随时可在&lt;strong&gt;文件 &amp;gt; 设置… &amp;gt; 外观&lt;/strong&gt;中更改主题。&lt;/p&gt;&lt;p&gt;扁平样式、动画和阴影也在同一页面上。请参阅&lt;strong&gt;外观和调试设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Timer calculator</source>
+        <translation>定时器计算器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A timer that fires an interrupt every millisecond needs the right prescaler and preload values for your clock.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Timer calculator&lt;/strong&gt; works them out and writes the timer's setup code and interrupt routine.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;要让定时器每毫秒触发一次中断，需要为您的时钟设置正确的预分频值和预装载值。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;定时器计算器&lt;/strong&gt;会计算出这些值，并编写定时器的设置代码和中断例程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Timer calculator is one of the NECTO tools. The &lt;strong&gt;Tools&lt;/strong&gt; menu opens it too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;定时器计算器是 NECTO 工具之一。您也可以从&lt;strong&gt;工具&lt;/strong&gt;菜单打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Timer calculator</source>
+        <translation>打开定时器计算器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Timer calculator&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;定时器计算器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Device</source>
+        <translation>设备</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick your MCU family. NECTO selects the family of the active project's MCU when it recognizes it; check it and change it if needed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择您的 MCU 系列。如果 NECTO 能识别活动项目的 MCU，会自动选择其系列；请进行核对，并在需要时更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Timer</source>
+        <translation>定时器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick one of the timers of that family.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择该系列的一个定时器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>MCU clock</source>
+        <translation>MCU 时钟</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type the clock your MCU runs at, in &lt;strong&gt;MHz&lt;/strong&gt;, as set in your project's configuration or code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入 MCU 运行的时钟频率，单位为 &lt;strong&gt;MHz&lt;/strong&gt;，与项目配置或代码中的设置一致。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clock divider</source>
+        <translation>时钟分频器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;On this device the timer clock passes through a divider (the bus prescaler on STM32). Pick the value your clock setup uses.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此设备上，定时器时钟会经过一个分频器（在 STM32 上为总线预分频器）。请选择您的时钟设置所使用的值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Interrupt time</source>
+        <translation>中断时间</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How often the interrupt should fire, with its unit: ns, us, ms or s.&lt;/p&gt;&lt;p&gt;The code updates as you type.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;中断触发的时间间隔及其单位：ns、us、ms 或 s。&lt;/p&gt;&lt;p&gt;代码会随输入同步更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The comments at the top show the prescaler, the preload and the &lt;strong&gt;actual interrupt time&lt;/strong&gt;, which can differ a little from the one you asked for.&lt;/p&gt;&lt;p&gt;Below it are the timer's init function, to call once from &lt;code&gt;main()&lt;/code&gt;, and the interrupt routine. The &lt;strong&gt;Copy&lt;/strong&gt; button in the code's heading copies it all.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;顶部的注释显示预分频值、预装载值和&lt;strong&gt;实际中断时间&lt;/strong&gt;，后者可能与您要求的时间略有差异。&lt;/p&gt;&lt;p&gt;其下方是定时器的初始化函数（在 &lt;code&gt;main()&lt;/code&gt; 中调用一次）和中断例程。代码标题中的&lt;strong&gt;复制&lt;/strong&gt;按钮可复制全部代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Presets</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Keep settings you use often: type a name and click &lt;strong&gt;Save preset&lt;/strong&gt;. Pick a preset from the list to load it again, or delete it with &lt;strong&gt;Delete preset&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;保留您常用的设置：输入名称并点击&lt;strong&gt;保存预设&lt;/strong&gt;。从列表中选择预设可再次加载，使用&lt;strong&gt;删除预设&lt;/strong&gt;可将其删除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your timer is ready</source>
+        <translation>您的定时器已就绪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Paste the code into your project, call the init function, and put your periodic work in the interrupt routine.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将代码粘贴到项目中，调用初始化函数，并将周期性工作放入中断例程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>NECTO tools</source>
+        <translation>NECTO 工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Terminals, bootloaders and code generators that help you talk to your board and write the fiddly parts of your code.&lt;/p&gt;&lt;p&gt;Here is a quick look at each of them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;终端、引导加载器和代码生成器，可帮助您与开发板通信，并编写代码中较为繁琐的部分。&lt;/p&gt;&lt;p&gt;下面快速了解每个工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;All tools are listed here. The &lt;strong&gt;Tools&lt;/strong&gt; menu opens them too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所有工具都列在此处。您也可以从&lt;strong&gt;工具&lt;/strong&gt;菜单打开它们。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Search tools</source>
+        <translation>搜索工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a name to find a tool quickly.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称的一部分，即可快速找到工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>UART terminal</source>
+        <translation>UART 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Send and receive data over a serial port: watch what your firmware prints and type commands back.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;通过串口收发数据：查看固件打印的内容，并输入命令进行回应。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Send and receive reports to and from USB HID devices.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;与 USB HID 设备互相收发报告。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>UDP terminal</source>
+        <translation>UDP 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Send and receive UDP packets over the network, for boards with Ethernet or Wi-Fi.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;通过网络收发 UDP 数据包，适用于带有以太网或 Wi-Fi 的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Upload a HEX file to a device running the USB HID bootloader, without a programmer.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将 HEX 文件上传到运行 USB HID 引导加载程序的设备，无需编程器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>UART bootloader</source>
+        <translation>UART 引导加载器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Upload a HEX file to a device running the UART bootloader.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将 HEX 文件上传到运行 UART 引导加载程序的设备。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick a device, clock and interrupt time, and get the timer's initialization code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择设备、时钟和中断时间，即可获得定时器的初始化代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Generates an interrupt routine for the MCU and compiler of the active configuration. It is enabled once a configuration is active.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为活动配置的 MCU 和编译器生成中断例程。有活动配置后即可使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>LCD custom character</source>
+        <translation>LCD 自定义字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Draw your own characters for character LCDs and generate the code that loads them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为字符 LCD 绘制您自己的字符，并生成加载这些字符的代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Convert numbers between decimal, hexadecimal, binary and IEEE floating point.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在十进制、十六进制、二进制和 IEEE 浮点数之间转换数值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open and place tools</source>
+        <translation>打开和放置工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a tool to open it in this panel. Its &lt;strong&gt;Detach&lt;/strong&gt; button moves it to a window of its own.&lt;/p&gt;&lt;p&gt;Drag a tool from the list to the output panel to keep it open there while you work.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某个工具可在此面板中打开它。其&lt;strong&gt;分离&lt;/strong&gt;按钮会将其移到单独的窗口中。&lt;/p&gt;&lt;p&gt;将工具从列表拖到输出面板，即可在工作时让它在那里保持打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a tool</source>
+        <translation>选择工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every tool opens from this list whenever you need it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;需要时，随时可从此列表打开任意工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Compare two runs</source>
+        <translation>比较两次运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Record a run that works first (see &lt;strong&gt;Record and replay a trace&lt;/strong&gt;). Then run the firmware again, for example with a fault from &lt;strong&gt;Inject faults with Trace&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Trace puts the recording under the live lanes and marks what differs. The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;请先录制一次正常的运行（参阅&lt;strong&gt;录制和回放跟踪&lt;/strong&gt;）。然后再次运行固件，例如加入&lt;strong&gt;使用跟踪注入故障&lt;/strong&gt;中的故障。&lt;/p&gt;&lt;p&gt;跟踪工具会将录制内容放在实时通道下方，并标记出不同之处。本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial connects to a free board of the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; that has an &lt;strong&gt;IPS Display 2 Click&lt;/strong&gt; fitted and is set up for the &lt;strong&gt;GCC for ARM&lt;/strong&gt; compiler, an &lt;strong&gt;STM32F407ZG&lt;/strong&gt; when one is free.&lt;/p&gt;&lt;p&gt;It continues once the board's camera shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会连接到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中一块空闲的开发板，该开发板装有 &lt;strong&gt;IPS Display 2 Click&lt;/strong&gt; 并已针对 &lt;strong&gt;GCC for ARM&lt;/strong&gt; 编译器进行设置；如果有空闲的 &lt;strong&gt;STM32F407ZG&lt;/strong&gt;，则优先使用。&lt;/p&gt;&lt;p&gt;开发板的摄像头画面显示后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial opens a copy of the &lt;strong&gt;IPS Display 2 Click&lt;/strong&gt; example as a new project, installing its package first when it is missing. The display traffic gives the trace plenty to show.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会将 &lt;strong&gt;IPS Display 2 Click&lt;/strong&gt; 示例的副本作为新项目打开；如果缺少其软件包，会先进行安装。显示屏的通信会为跟踪提供丰富的内容。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Trace tool</source>
+        <translation>跟踪工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial opens the Trace tool for the practice project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会为练习项目打开跟踪工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Enable trace</source>
+        <translation>启用跟踪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Enable trace&lt;/strong&gt; to add the trace library to the practice project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;启用跟踪&lt;/strong&gt;，将跟踪库添加到练习项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Start debugging&lt;/strong&gt;, the green play button at the left of the toolbar. NECTO builds the project with the trace, programs the remote board and starts a debug session.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击工具栏左侧的绿色播放按钮&lt;strong&gt;开始调试&lt;/strong&gt;。NECTO 会构建带有跟踪功能的项目，对远程开发板进行编程，然后启动调试会话。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The debugger stops at the start of &lt;code&gt;main()&lt;/code&gt;. Click &lt;strong&gt;Continue&lt;/strong&gt; so the firmware runs: trace data only arrives while it runs.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试器会在 &lt;code&gt;main()&lt;/code&gt; 的开头停止。点击&lt;strong&gt;继续&lt;/strong&gt;让固件运行：只有在固件运行时才会收到跟踪数据。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Waiting for the first data</source>
+        <translation>正在等待首批数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The first trace data takes a moment to arrive.&lt;/p&gt;&lt;p&gt;This step moves on by itself when it does.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;首批跟踪数据需要稍等片刻才会到达。&lt;/p&gt;&lt;p&gt;数据到达后，此步骤会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Compare with a recording</source>
+        <translation>与录制对比</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open the folder button, choose &lt;strong&gt;Compare with recording…&lt;/strong&gt; and pick the recording of the run that worked.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; when the comparison shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开文件夹按钮，选择&lt;strong&gt;与录制对比…&lt;/strong&gt;，然后选取正常运行时的录制。&lt;/p&gt;&lt;p&gt;对比结果显示后，点击&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Comparing</source>
+        <translation>正在对比</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each lane now has the recording's lane under it, tagged &lt;strong&gt;REC&lt;/strong&gt;. The runs are lined up at the first transfer both have.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;现在，每个通道下方都有录制中的对应通道，并标有 &lt;strong&gt;REC&lt;/strong&gt;。两次运行以双方共有的第一个传输为基准对齐。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What differs</source>
+        <translation>有哪些不同</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The summary counts the differences, and the transfers that failed here but were OK in the recording, or the other way round.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;摘要会统计差异数量，以及在此处失败但在录制中正常的传输，或相反的情况。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Go to the differences</source>
+        <translation>转到差异处</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Jump to the first difference, where the runs part. The arrows next to it go to the previous and next one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跳转到第一处差异，即两次运行开始分叉的位置。旁边的箭头可转到上一处和下一处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>A likely cause</source>
+        <translation>可能的原因</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When a device stopped answering in this run, Trace says which one and which mikroBUS socket to check.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果某个设备在本次运行中停止应答，跟踪工具会指出是哪个设备，以及应检查哪个 mikroBUS 插座。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Differences only</source>
+        <translation>仅显示差异</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;In the transfers, &lt;strong&gt;Differences only&lt;/strong&gt; keeps just the transfers that differ or that one run has only.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在传输列表中，&lt;strong&gt;仅显示差异&lt;/strong&gt;只保留存在差异或仅在其中一次运行中出现的传输。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Line up the runs</source>
+        <translation>对齐两次运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;If the runs are offset, put marker A on an event of a live lane, B on the same event in the recording under it, and click &lt;strong&gt;Align at markers&lt;/strong&gt;. &lt;strong&gt;Reset alignment&lt;/strong&gt; undoes it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果两次运行存在偏移，请将标记 A 放在实时通道的某个事件上，将 B 放在其下方录制中的同一事件上，然后点击&lt;strong&gt;在标记处对齐&lt;/strong&gt;。&lt;strong&gt;重置对齐&lt;/strong&gt;可撤销此操作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stop comparing</source>
+        <translation>停止对比</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click this when you are done comparing. Notes work the same with or without a comparison.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;对比完成后，点击此处。无论是否进行对比，备注的使用方式都相同。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a note</source>
+        <translation>添加备注</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the ruler where something happens and choose &lt;strong&gt;Add note here…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在标尺上发生事件的位置单击右键，然后选择&lt;strong&gt;在此添加备注…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Write the note</source>
+        <translation>编写备注</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type what happened here, for example &lt;code&gt;sensor stops answering&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入此处发生的情况，例如 &lt;code&gt;sensor stops answering&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the note</source>
+        <translation>保存备注</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Add note&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;添加备注&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Edit and find notes</source>
+        <translation>编辑和查找备注</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Notes are yellow flags on the ruler. Drag one to move it, double-click it to edit it (an empty note is removed).&lt;/p&gt;&lt;p&gt;Right-click the ruler and use &lt;strong&gt;Go to note&lt;/strong&gt; to jump to one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;备注在标尺上显示为黄色旗标。拖动旗标可移动它，双击可进行编辑（空备注会被移除）。&lt;/p&gt;&lt;p&gt;右键单击标尺并使用&lt;strong&gt;转到备注&lt;/strong&gt;，可跳转到某个备注。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Notes are saved with a recording and copied with a measurement when they are between markers A and B.&lt;/p&gt;&lt;p&gt;Go back to &lt;strong&gt;Read the Trace timeline&lt;/strong&gt; for more ways to measure.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;备注会随录制一起保存；当备注位于标记 A 和 B 之间时，还会随测量结果一起复制。&lt;/p&gt;&lt;p&gt;如需了解更多测量方法，请返回&lt;strong&gt;阅读跟踪时间线&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Firmware Trace</source>
+        <translation>固件跟踪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Trace shows what your firmware does on its buses and pins, on a timeline: I2C, SPI, UART and 1-Wire transfers, pin changes and ADC reads.&lt;/p&gt;&lt;p&gt;The firmware records them itself through the mikroSDK drivers and NECTO reads them over the debugger link, so you need no logic analyzer.&lt;/p&gt;&lt;p&gt;Trace works with ARM Cortex-M, RISC-V and PIC32 MCUs built with GCC, Clang or XC32.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跟踪会在时间线上显示固件在其总线和引脚上的活动：I2C、SPI、UART 和 1-Wire 传输、引脚变化以及 ADC 读取。&lt;/p&gt;&lt;p&gt;固件通过 mikroSDK 驱动程序自行记录这些活动，NECTO 再通过调试器链接读取，因此您无需使用逻辑分析仪。&lt;/p&gt;&lt;p&gt;跟踪适用于使用 GCC、Clang 或 XC32 构建的 ARM Cortex-M、RISC-V 和 PIC32 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Use a remote board</source>
+        <translation>使用远程开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Trace needs a running board. Use a remote board from the Remote Board Farm: its data comes over the network like a local debug session.&lt;/p&gt;&lt;p&gt;No board yet? Follow the &lt;strong&gt;Reserve a remote board in the Remote Board Farm&lt;/strong&gt; tutorial first, then come back here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跟踪需要一块正在运行的开发板。请使用远程板卡农场中的远程开发板：其数据会像本地调试会话一样通过网络传送。&lt;/p&gt;&lt;p&gt;还没有开发板？请先完成&lt;strong&gt;在远程板卡农场中预约远程开发板&lt;/strong&gt;教程，然后再回到这里。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Firmware trace button</source>
+        <translation>固件跟踪按钮</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The camera view's toolbar has a &lt;strong&gt;Firmware trace&lt;/strong&gt; button. It opens the Trace tool for the project you debug on this board.&lt;/p&gt;&lt;p&gt;It is hidden when the board's MCU has no trace support.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;摄像头视图的工具栏中有一个&lt;strong&gt;固件跟踪&lt;/strong&gt;按钮。它会为您在此开发板上调试的项目打开跟踪工具。&lt;/p&gt;&lt;p&gt;如果开发板的 MCU 不支持跟踪，该按钮会隐藏。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Trace opens in the &lt;strong&gt;Tools&lt;/strong&gt; panel. You can also open it from &lt;strong&gt;Tools &amp;gt; Trace&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;It works on the active project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跟踪在&lt;strong&gt;工具&lt;/strong&gt;面板中打开。您也可以从&lt;strong&gt;工具 &amp;gt; 跟踪&lt;/strong&gt;打开它。&lt;/p&gt;&lt;p&gt;它针对活动项目工作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What you get</source>
+        <translation>功能概览</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Live&lt;/strong&gt;: the trace in real time. &lt;strong&gt;Record&lt;/strong&gt;: save it for later. &lt;strong&gt;Faults&lt;/strong&gt;: make drivers fail on purpose to test your firmware.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;实时&lt;/strong&gt;：实时查看跟踪。&lt;strong&gt;录制&lt;/strong&gt;：保存跟踪以备后用。&lt;strong&gt;故障&lt;/strong&gt;：故意让驱动程序出错，以测试您的固件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Enable trace&lt;/strong&gt;. It adds the trace library (&lt;code&gt;MikroSDK.Trace&lt;/code&gt;) to your project, as ticking it in the Library manager would.&lt;/p&gt;&lt;p&gt;No code changes are needed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;启用跟踪&lt;/strong&gt;。这会将跟踪库（&lt;code&gt;MikroSDK.Trace&lt;/code&gt;）添加到您的项目，效果与在库管理器中勾选它相同。&lt;/p&gt;&lt;p&gt;无需更改代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Trace is on</source>
+        <translation>跟踪已启用</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tool now says &lt;strong&gt;Trace is on&lt;/strong&gt; for your project. The next build links the trace into the firmware.&lt;/p&gt;&lt;p&gt;If this says the trace isn't available, the MCU, the compiler or the configuration has no trace support.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;工具现在会显示您的项目&lt;strong&gt;已启用跟踪&lt;/strong&gt;。下次构建时会将跟踪功能链接到固件中。&lt;/p&gt;&lt;p&gt;如果此处显示跟踪不可用，则表示 MCU、编译器或配置不支持跟踪。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Start debugging&lt;/strong&gt;, the green play button at the left of the toolbar. NECTO builds the project with the trace, programs the remote board and starts a debug session.&lt;/p&gt;&lt;p&gt;If a session already runs firmware built without the trace, stop it first so the next one rebuilds the project with the trace.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击工具栏左侧的绿色播放按钮&lt;strong&gt;开始调试&lt;/strong&gt;。NECTO 会构建带有跟踪功能的项目，对远程开发板进行编程，然后启动调试会话。&lt;/p&gt;&lt;p&gt;如果已有会话正在运行未带跟踪功能的固件，请先停止该会话，以便下次会话重新构建带有跟踪功能的项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Lanes</source>
+        <translation>通道</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each bus and pin your firmware uses gets a lane. On a remote board, lanes are named after the Click boards fitted on it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;固件使用的每条总线和每个引脚都有一个通道。在远程开发板上，通道以所装的 Click 板命名。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debug controls</source>
+        <translation>调试控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Continue, Pause and Stop the session from here, wherever the Trace tool is.&lt;/p&gt;&lt;p&gt;Data only arrives while the firmware runs.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;无论跟踪工具位于何处，都可以在此处继续、暂停和停止会话。&lt;/p&gt;&lt;p&gt;只有在固件运行时才会收到数据。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Trace is running</source>
+        <translation>跟踪正在运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;To turn Trace off later, untick &lt;code&gt;MikroSDK.Trace&lt;/code&gt; in the Library manager.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Record and replay a trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如需以后关闭跟踪，请在库管理器中取消勾选 &lt;code&gt;MikroSDK.Trace&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;录制和回放跟踪&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fault injection</source>
+        <translation>故障注入</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO can make your firmware's drivers fail or read fixed values on real hardware, to test how the application handles errors.&lt;/p&gt;&lt;p&gt;Only calls through the mikroSDK drivers see the faults; the hardware itself is not touched.&lt;/p&gt;&lt;p&gt;The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 可以让固件的驱动程序在真实硬件上出错或读取固定值，以测试应用程序如何处理错误。&lt;/p&gt;&lt;p&gt;只有通过 mikroSDK 驱动程序进行的调用才会受到故障影响；硬件本身不会改变。&lt;/p&gt;&lt;p&gt;本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Faults panel</source>
+        <translation>打开“故障”面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Faults&lt;/strong&gt; shows or hides the Faults panel under the lanes. The tutorial shows it if it is hidden.&lt;/p&gt;&lt;p&gt;If the button says the firmware is too old for faults, update mikroSDK.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;故障&lt;/strong&gt;用于显示或隐藏通道下方的“故障”面板。如果该面板处于隐藏状态，本教程会将其显示出来。&lt;/p&gt;&lt;p&gt;如果按钮提示固件版本过旧、不支持故障，请更新 mikroSDK。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Faults panel</source>
+        <translation>“故障”面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A one-line form: what to break, the lane it holds, a value where one is needed, and &lt;strong&gt;Inject&lt;/strong&gt;. Active faults show as chips under it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;一行式表单：要破坏的内容、所作用的通道、需要时填写的值，以及&lt;strong&gt;注入&lt;/strong&gt;。活动故障以标签形式显示在其下方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What to break</source>
+        <translation>要破坏的内容</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Only the faults your lanes can take are listed:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;I2C device not answering&lt;/strong&gt;: takes a device off the bus.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SPI MISO stuck&lt;/strong&gt;: every read gives one byte.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Input held&lt;/strong&gt;: the pin reads high or low.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ADC value forced&lt;/strong&gt;: the input reads a fixed value.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;1-Wire devices gone&lt;/strong&gt;: no device answers.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;此处仅列出您的通道可以接受的故障：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;I2C 设备无应答&lt;/strong&gt;：将某个设备从总线上移除。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SPI MISO 卡死&lt;/strong&gt;：每次读取都返回同一个字节。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;输入保持&lt;/strong&gt;：引脚读数固定为高或低。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ADC 值强制&lt;/strong&gt;：输入读取固定值。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;1-Wire 设备离线&lt;/strong&gt;：没有设备应答。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Which lane</source>
+        <translation>选择通道</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose the lane the fault holds, named after its Click board when known.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择故障所作用的通道；如果已知其 Click 板，则以该 Click 板命名。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The value</source>
+        <translation>设定值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Set what the firmware reads: &lt;strong&gt;High&lt;/strong&gt; or &lt;strong&gt;Low&lt;/strong&gt; for an input, the byte for a stuck MISO, the count or volts for an ADC.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设置固件读取到的内容：输入为&lt;strong&gt;高&lt;/strong&gt;或&lt;strong&gt;低&lt;/strong&gt;，MISO 卡死为字节值，ADC 为计数值或电压。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Inject</source>
+        <translation>注入</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Inject&lt;/strong&gt;. The firmware gets the fault at once if it is paused, otherwise at its next hand-over.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;注入&lt;/strong&gt;。如果固件处于暂停状态，会立即收到故障，否则会在下一次交接数据时收到。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Active faults</source>
+        <translation>活动故障</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each fault is a red chip with how many events it changed. &lt;strong&gt;waiting&lt;/strong&gt; means it hasn't hit yet.&lt;/p&gt;&lt;p&gt;Remove a fault with the button on its chip. Up to 8 faults can be active.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个故障显示为一个红色标签，并注明它改变了多少个事件。&lt;strong&gt;等待中&lt;/strong&gt;表示它尚未生效。&lt;/p&gt;&lt;p&gt;使用标签上的按钮可移除故障。最多可同时激活 8 个故障。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Faults from a lane</source>
+        <translation>从通道添加故障</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a lane for its faults: &lt;strong&gt;Hold high&lt;/strong&gt; or &lt;strong&gt;Hold low&lt;/strong&gt; on an input, &lt;strong&gt;Force a value…&lt;/strong&gt; on an ADC, &lt;strong&gt;Make 0x.. not answer&lt;/strong&gt; on I2C, &lt;strong&gt;Take the devices off the bus&lt;/strong&gt; on 1-Wire.&lt;/p&gt;&lt;p&gt;The same menu removes the lane's faults. A held lane shows ⚡ after its name.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击通道可查看其可用故障：输入上的&lt;strong&gt;保持高电平&lt;/strong&gt;或&lt;strong&gt;保持低电平&lt;/strong&gt;、ADC 上的&lt;strong&gt;强制设定值…&lt;/strong&gt;、I2C 上的&lt;strong&gt;使 0x.. 不应答&lt;/strong&gt;、1-Wire 上的&lt;strong&gt;将设备从总线上移除&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;同一菜单还可移除该通道的故障。被作用的通道会在名称后显示 ⚡。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>See the effect</source>
+        <translation>查看效果</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Events a fault changed are drawn in the warning color and start with ⚡. Their card has an &lt;strong&gt;Injected&lt;/strong&gt; badge.&lt;/p&gt;&lt;p&gt;Failures a fault caused are not counted as your firmware's.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;被故障改变的事件以警告颜色绘制，并以 ⚡ 开头。其卡片上带有&lt;strong&gt;已注入&lt;/strong&gt;标记。&lt;/p&gt;&lt;p&gt;由故障引起的失败不会计入固件自身的失败。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Faults badge</source>
+        <translation>故障标记</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While faults are active, the button turns red and counts them.&lt;/p&gt;&lt;p&gt;Faults stay through &lt;strong&gt;Clear&lt;/strong&gt;; a new debug session starts without any.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;存在活动故障时，该按钮会变为红色并显示故障数量。&lt;/p&gt;&lt;p&gt;使用&lt;strong&gt;清除&lt;/strong&gt;后故障仍会保留；新的调试会话开始时则没有任何故障。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Record a run with a fault and compare it with a good one: try &lt;strong&gt;Compare recordings and add notes&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;录制一次带有故障的运行，并与正常运行进行比较：请尝试&lt;strong&gt;比较录制内容并添加备注&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Record a trace</source>
+        <translation>录制跟踪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The live view keeps only the latest events. &lt;strong&gt;Record&lt;/strong&gt; saves everything to a file, for long runs or to look at later.&lt;/p&gt;&lt;p&gt;The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;实时视图仅保留最新的事件。&lt;strong&gt;录制&lt;/strong&gt;会将所有内容保存到文件，适用于长时间运行或供日后查看。&lt;/p&gt;&lt;p&gt;本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Start recording</source>
+        <translation>开始录制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Record&lt;/strong&gt;. It turns red while recording.&lt;/p&gt;&lt;p&gt;The file goes to the project's &lt;code&gt;.trace&lt;/code&gt; folder.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;录制&lt;/strong&gt;。录制期间该按钮会变为红色。&lt;/p&gt;&lt;p&gt;文件保存在项目的 &lt;code&gt;.trace&lt;/code&gt; 文件夹中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Let the firmware run for a few seconds so the recording gets some transfers.&lt;/p&gt;&lt;p&gt;The firmware hands its data over when its buffer fills or every half second, so very short recordings can be empty.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;让固件运行几秒钟，以便录制到一些传输。&lt;/p&gt;&lt;p&gt;固件会在缓冲区填满时或每隔半秒交接一次数据，因此非常短的录制可能为空。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stop recording</source>
+        <translation>停止录制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Record&lt;/strong&gt; again to stop.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;再次点击&lt;strong&gt;录制&lt;/strong&gt;即可停止。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the recording</source>
+        <translation>为录制命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The recording got an automatic name with the project and the time. Type a name you will recognize, for example &lt;code&gt;working run&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;录制已自动命名，名称中包含项目和时间。请输入一个便于识别的名称，例如 &lt;code&gt;working run&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the name</source>
+        <translation>保存名称</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Rename&lt;/strong&gt;, or &lt;strong&gt;Keep name&lt;/strong&gt; to keep the automatic name.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;重命名&lt;/strong&gt;，或点击&lt;strong&gt;保留名称&lt;/strong&gt;以保留自动名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The recording's tab</source>
+        <translation>录制的标签页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A recording you open gets its own tab next to &lt;strong&gt;Live&lt;/strong&gt;. Zoom, markers, the transfers and exports work there as in the live view.&lt;/p&gt;&lt;p&gt;Close the tab with its close button; the file stays.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您打开的录制会在&lt;strong&gt;实时&lt;/strong&gt;旁边显示为单独的标签页。其中的缩放、标记、传输和导出功能与实时视图相同。&lt;/p&gt;&lt;p&gt;使用标签页的关闭按钮可将其关闭；文件会保留。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What was recorded</source>
+        <translation>录制了什么</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;In an open recording, the banner shows the board, when it was made, how long it is and its firmware file. Hover it for the project and MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在打开的录制中，横幅会显示开发板、录制时间、时长及其固件文件。将鼠标悬停在其上可查看项目和 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open recordings again</source>
+        <translation>再次打开录制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The folder button opens a recording: &lt;strong&gt;Open trace…&lt;/strong&gt; or &lt;strong&gt;Recent recordings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;文件夹按钮用于打开录制：&lt;strong&gt;打开跟踪…&lt;/strong&gt;或&lt;strong&gt;最近的录制&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to Live</source>
+        <translation>返回实时视图</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the &lt;strong&gt;Live&lt;/strong&gt; tab at the top. It shows a dot while a session is traced.&lt;/p&gt;&lt;p&gt;Then click &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击顶部的&lt;strong&gt;实时&lt;/strong&gt;标签页。跟踪会话期间，它会显示一个圆点。&lt;/p&gt;&lt;p&gt;然后点击&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Follow the newest events</source>
+        <translation>跟随最新事件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The live view follows the newest events. Pick a time span here, from &lt;strong&gt;1 ms&lt;/strong&gt; to &lt;strong&gt;10 s&lt;/strong&gt; or &lt;strong&gt;All&lt;/strong&gt; of it, and it follows them again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;实时视图会跟随最新事件。在此处选择时间跨度（从 &lt;strong&gt;1 ms&lt;/strong&gt; 到 &lt;strong&gt;10 s&lt;/strong&gt;，或&lt;strong&gt;全部&lt;/strong&gt;），视图便会重新开始跟随。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Look back</source>
+        <translation>回看</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Scroll or zoom the timeline with the mouse wheel. Moving the view stops following, so you can look at older events while new ones arrive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;End&lt;/strong&gt; goes back to the newest, &lt;strong&gt;Home&lt;/strong&gt; to the first event.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用鼠标滚轮滚动或缩放时间线。移动视图会停止跟随，因此您可以在新事件到达的同时查看较早的事件。&lt;/p&gt;&lt;p&gt;按 &lt;strong&gt;End&lt;/strong&gt; 可返回最新事件，按 &lt;strong&gt;Home&lt;/strong&gt; 可转到第一个事件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>New data</source>
+        <translation>新数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While you look back, &lt;strong&gt;New data&lt;/strong&gt; shows when newer events arrive. Click it to follow the newest events again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当您回看时，如果有更新的事件到达，会显示&lt;strong&gt;新数据&lt;/strong&gt;。点击它可重新跟随最新事件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Recorded</source>
+        <translation>已录制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Recordings keep their markers and notes, and you can compare a new run against one.&lt;/p&gt;&lt;p&gt;Next, learn to &lt;strong&gt;Read the Trace timeline&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;录制会保留其标记和备注，您还可以将新的运行与录制进行对比。&lt;/p&gt;&lt;p&gt;接下来，请学习&lt;strong&gt;阅读跟踪时间线&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Trace timeline</source>
+        <translation>跟踪时间线</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The timeline shows when your firmware talked on each bus and changed each pin, the way a logic analyzer does.&lt;/p&gt;&lt;p&gt;The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;时间线像逻辑分析仪一样，显示固件在每条总线上通信以及改变每个引脚的时间。&lt;/p&gt;&lt;p&gt;本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;One lane per bus or pin, grouped by mikroBUS socket. The color stripe gives the kind: I2C purple, SPI blue, UART orange, 1-Wire yellow, pins green, values amber.&lt;/p&gt;&lt;p&gt;Uncheck a lane to hide it, drag it to reorder, hover it for its pins and rate.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每条总线或每个引脚对应一个通道，并按 mikroBUS 插座分组。色条表示类型：I2C 为紫色，SPI 为蓝色，UART 为橙色，1-Wire 为黄色，引脚为绿色，数值为琥珀色。&lt;/p&gt;&lt;p&gt;取消勾选通道可将其隐藏，拖动可调整顺序，将鼠标悬停在其上可查看引脚和速率。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fit lanes to height</source>
+        <translation>通道适配高度</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the lane list and choose &lt;strong&gt;Fit lanes to height&lt;/strong&gt;: every lane grows or shrinks to fill the timeline.&lt;/p&gt;&lt;p&gt;Drag a lane's bottom edge to size it alone; &lt;strong&gt;Reset lane heights&lt;/strong&gt; undoes it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击通道列表并选择&lt;strong&gt;通道适配高度&lt;/strong&gt;：所有通道都会放大或缩小以填满时间线。&lt;/p&gt;&lt;p&gt;拖动通道的下边缘可单独调整其大小；&lt;strong&gt;重置通道高度&lt;/strong&gt;可撤销此操作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Zoom and pan</source>
+        <translation>缩放和平移</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The mouse wheel zooms at the pointer; drag the scrollbar to pan.&lt;/p&gt;&lt;p&gt;Hover a transfer's chip for its bytes and result. Hover a pin's level to measure its pulse: width, period, frequency and duty.&lt;/p&gt;&lt;p&gt;Double-click a transfer to zoom onto its bits.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;鼠标滚轮以指针所在位置为中心进行缩放；拖动滚动条可平移。&lt;/p&gt;&lt;p&gt;将鼠标悬停在传输标签上可查看其字节和结果。将鼠标悬停在引脚电平上可测量其脉冲：宽度、周期、频率和占空比。&lt;/p&gt;&lt;p&gt;双击某个传输可放大到其各个位。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Time span</source>
+        <translation>时间跨度</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Jump to a fixed span, from &lt;strong&gt;1 ms&lt;/strong&gt; to &lt;strong&gt;10 s&lt;/strong&gt;, or &lt;strong&gt;All&lt;/strong&gt; of it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跳转到固定的时间跨度：从 &lt;strong&gt;1 ms&lt;/strong&gt; 到 &lt;strong&gt;10 s&lt;/strong&gt;，或&lt;strong&gt;全部&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Place markers A and B</source>
+        <translation>放置标记 A 和 B</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the ruler to place marker &lt;strong&gt;A&lt;/strong&gt;, click again to place &lt;strong&gt;B&lt;/strong&gt;. They snap to nearby edges.&lt;/p&gt;&lt;p&gt;The ruler shows the time between them and its frequency. Each lane says what it did between A and B.&lt;/p&gt;&lt;p&gt;Drag a marker's flag to move it; &lt;strong&gt;Esc&lt;/strong&gt; removes both.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击标尺以放置标记 &lt;strong&gt;A&lt;/strong&gt;，再次点击以放置 &lt;strong&gt;B&lt;/strong&gt;。它们会吸附到附近的边沿。&lt;/p&gt;&lt;p&gt;标尺会显示两者之间的时间及对应的频率。每个通道会显示它在 A 和 B 之间的活动。&lt;/p&gt;&lt;p&gt;拖动标记的旗标可移动它；按 &lt;strong&gt;Esc&lt;/strong&gt; 可移除两个标记。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Markers menu</source>
+        <translation>“标记”菜单</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With A placed, &lt;strong&gt;Markers&lt;/strong&gt; goes to A or B, zooms to A–B, exports A–B or clears the markers.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;放置 A 后，&lt;strong&gt;标记&lt;/strong&gt;菜单可转到 A 或 B、缩放到 A–B、导出 A–B 或清除标记。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Measure delay</source>
+        <translation>测量延迟</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a lane, then &lt;strong&gt;Measure delay to&lt;/strong&gt; and another lane. For a pin, pick &lt;strong&gt;From each rise&lt;/strong&gt;, &lt;strong&gt;From each fall&lt;/strong&gt; or &lt;strong&gt;From each change&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;You get the minimum, average and maximum delay. &lt;strong&gt;Show longest&lt;/strong&gt; marks it with A and B.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击一个通道，选择&lt;strong&gt;测量延迟至&lt;/strong&gt;，然后选择另一个通道。对于引脚，请选择&lt;strong&gt;从每个上升沿&lt;/strong&gt;、&lt;strong&gt;从每个下降沿&lt;/strong&gt;或&lt;strong&gt;从每次变化&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;您将得到最小、平均和最大延迟。&lt;strong&gt;显示最长&lt;/strong&gt;会用 A 和 B 标记出最长的延迟。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find the longest gap</source>
+        <translation>查找最长间隙</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a lane and choose &lt;strong&gt;Find longest gap&lt;/strong&gt;: the longest time the lane did nothing, marked A to B and zoomed to.&lt;/p&gt;&lt;p&gt;Both measurements cover A–B when placed, otherwise the whole trace.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击某个通道并选择&lt;strong&gt;查找最长间隙&lt;/strong&gt;：找出该通道无活动的最长时间，用 A 到 B 标记并放大显示。&lt;/p&gt;&lt;p&gt;如果已放置标记，这两种测量都只涵盖 A–B，否则涵盖整个跟踪。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Copy the measurement</source>
+        <translation>复制测量结果</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open &lt;strong&gt;Markers&lt;/strong&gt; and choose &lt;strong&gt;Copy measurement&lt;/strong&gt;: A, B, the time between them and what each lane did, as text you can paste into a report.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开&lt;strong&gt;标记&lt;/strong&gt;并选择&lt;strong&gt;复制测量结果&lt;/strong&gt;：以文本形式复制 A、B、两者之间的时间以及每个通道的活动，可粘贴到报告中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>You can read the timeline</source>
+        <translation>您已会阅读时间线</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The ruler's right-click also places markers and notes where you clicked.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Search and export protocol transfers&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;标尺的右键菜单还可在您点击的位置放置标记和备注。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;搜索和导出协议传输&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Protocol transfers</source>
+        <translation>协议传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every driver call on a bus is a transfer: its address, bytes, duration and whether it worked.&lt;/p&gt;&lt;p&gt;The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;总线上的每次驱动程序调用都是一个传输：包含其地址、字节、持续时间以及是否成功。&lt;/p&gt;&lt;p&gt;本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Show the transfers</source>
+        <translation>显示传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This button shows or hides the transfers next to the timeline. The tutorial shows them if they are hidden.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此按钮用于显示或隐藏时间线旁的传输列表。如果传输列表处于隐藏状态，本教程会将其显示出来。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Decoded transfers</source>
+        <translation>解码后的传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;One row per transfer: &lt;strong&gt;Time&lt;/strong&gt;, &lt;strong&gt;Interval&lt;/strong&gt;, &lt;strong&gt;Lane&lt;/strong&gt;, &lt;strong&gt;Op&lt;/strong&gt;, &lt;strong&gt;Address&lt;/strong&gt;, &lt;strong&gt;Data&lt;/strong&gt;, &lt;strong&gt;Duration&lt;/strong&gt; and &lt;strong&gt;Result&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Expand a row for its frames: start, address and ACK, each byte, stop. Register names come from the Click library when known.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个传输占一行：&lt;strong&gt;时间&lt;/strong&gt;、&lt;strong&gt;间隔&lt;/strong&gt;、&lt;strong&gt;通道&lt;/strong&gt;、&lt;strong&gt;操作&lt;/strong&gt;、&lt;strong&gt;地址&lt;/strong&gt;、&lt;strong&gt;数据&lt;/strong&gt;、&lt;strong&gt;持续时间&lt;/strong&gt;和&lt;strong&gt;结果&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;展开某一行可查看其帧：起始位、地址和 ACK、每个字节、停止位。如果已知，寄存器名称取自 Click 库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Go to a transfer</source>
+        <translation>转到某个传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a row to select its transfer on the timeline; double-click it to zoom onto its bits.&lt;/p&gt;&lt;p&gt;Right-click a row to place markers at its start and end.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某一行可在时间线上选中其传输；双击可放大到其各个位。&lt;/p&gt;&lt;p&gt;右键单击某一行可在其开始和结束处放置标记。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type to keep only matching transfers (&lt;strong&gt;Ctrl+F&lt;/strong&gt;). Every word must match, for example:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;failed&lt;/code&gt;, &lt;code&gt;ok&lt;/code&gt;, &lt;code&gt;injected&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;0x48&lt;/code&gt;: an I2C address&lt;/li&gt;&lt;li&gt;&lt;code&gt;w 05&lt;/code&gt;: writes starting with 05&lt;/li&gt;&lt;li&gt;any text in lane names or UART data&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The timeline fades the rest. The arrows or &lt;strong&gt;Enter&lt;/strong&gt; go to the next match.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入内容即可只保留匹配的传输（&lt;strong&gt;Ctrl+F&lt;/strong&gt;）。每个词都必须匹配，例如：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;failed&lt;/code&gt;、&lt;code&gt;ok&lt;/code&gt;、&lt;code&gt;injected&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;0x48&lt;/code&gt;：I2C 地址&lt;/li&gt;&lt;li&gt;&lt;code&gt;w 05&lt;/code&gt;：以 05 开头的写入&lt;/li&gt;&lt;li&gt;通道名称或 UART 数据中的任意文本&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;时间线会淡化其余内容。使用箭头或 &lt;strong&gt;Enter&lt;/strong&gt; 可转到下一个匹配项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Failed transfers</source>
+        <translation>失败的传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When transfers fail, the toolbar counts them and offers arrows to jump to the previous or next failed one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当有传输失败时，工具栏会显示失败数量，并提供箭头用于跳转到上一个或下一个失败的传输。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>导出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open the folder button and choose &lt;strong&gt;Export transfers as CSV…&lt;/strong&gt;: every transfer with its recorded bytes and real length, for a spreadsheet or a script.&lt;/p&gt;&lt;p&gt;With markers A and B placed, you can also export only the span between them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开文件夹按钮并选择&lt;strong&gt;将传输导出为 CSV…&lt;/strong&gt;：导出每个传输及其录制的字节和实际长度，可用于电子表格或脚本。&lt;/p&gt;&lt;p&gt;放置标记 A 和 B 后，还可以只导出两者之间的部分。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Now see how your firmware copes when a device misbehaves: try &lt;strong&gt;Inject faults with Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;现在来看看当设备行为异常时，固件如何应对：请尝试&lt;strong&gt;使用跟踪注入故障&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The UART bootloader tool uploads a HEX file over a serial port to a device that runs the MIKROE UART bootloader. No programmer or debugger is needed.&lt;/p&gt;&lt;p&gt;Let's open it and go through an upload.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;UART 引导加载器工具通过串口将 HEX 文件上传到运行 MIKROE UART 引导加载程序的设备。无需编程器或调试器。&lt;/p&gt;&lt;p&gt;让我们打开它并完成一次上传。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the UART bootloader</source>
+        <translation>打开 UART 引导加载器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;UART bootloader&lt;/strong&gt; to open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;UART 引导加载器&lt;/strong&gt;将其打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Port and baud rate</source>
+        <translation>端口和波特率</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;gear&lt;/strong&gt; button opens the connection options: the serial &lt;strong&gt;Port&lt;/strong&gt; the device is on and the &lt;strong&gt;Baud rate&lt;/strong&gt; (115200 bps by default), plus data bits, parity, stop bits and flow control. They must match what the bootloader on the device uses.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Device name&lt;/strong&gt; is used only for older devices that do not report which MCU they are.&lt;/p&gt;&lt;p&gt;Open it now if you want to change something, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;齿轮&lt;/strong&gt;按钮用于打开连接选项：设备所在的串行&lt;strong&gt;端口&lt;/strong&gt;和&lt;strong&gt;波特率&lt;/strong&gt;（默认为 115200 bps），以及数据位、校验、停止位和流控制。这些设置必须与设备上的引导加载程序所用的设置一致。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;设备名称&lt;/strong&gt;仅用于不会报告自身 MCU 型号的较旧设备。&lt;/p&gt;&lt;p&gt;如需更改设置，请立即打开它，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tool listens on the selected port. When the device starts its bootloader (after a reset or power-up), it announces itself: the status turns to &lt;strong&gt;Connected&lt;/strong&gt; and shows the MCU name.&lt;/p&gt;&lt;p&gt;The bootloader waits only a short time before it starts the program already in flash, so the status may go back to &lt;strong&gt;Disconnected&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;该工具会在所选端口上监听。当设备启动其引导加载程序时（复位或上电后），它会发出通告：状态变为&lt;strong&gt;已连接&lt;/strong&gt;并显示 MCU 名称。&lt;/p&gt;&lt;p&gt;引导加载程序只会短暂等待，随后便启动 Flash 中已有的程序，因此状态可能会恢复为&lt;strong&gt;已断开连接&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With a file chosen, click &lt;strong&gt;Upload&lt;/strong&gt;.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;If the device is connected, the upload starts right away.&lt;/li&gt;&lt;li&gt;Otherwise the tool says &lt;strong&gt;Waiting for device&lt;/strong&gt;: reset the device and the upload starts when its bootloader answers. &lt;strong&gt;Cancel&lt;/strong&gt; stops waiting.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A progress bar shows the upload; &lt;strong&gt;Cancel&lt;/strong&gt; stops it. When it is complete, reset the device to start your program.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择文件后，点击&lt;strong&gt;上传&lt;/strong&gt;。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;如果设备已连接，上传会立即开始。&lt;/li&gt;&lt;li&gt;否则，该工具会显示&lt;strong&gt;正在等待设备&lt;/strong&gt;：复位设备，其引导加载程序应答后就会开始上传。&lt;strong&gt;取消&lt;/strong&gt;可停止等待。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;进度条会显示上传进度；&lt;strong&gt;取消&lt;/strong&gt;可将其停止。上传完成后，请复位设备以启动您的程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Set the port, choose the HEX file, click &lt;strong&gt;Upload&lt;/strong&gt; and reset the device when asked.&lt;/p&gt;&lt;p&gt;For devices with the USB HID bootloader, use the &lt;strong&gt;HID bootloader&lt;/strong&gt; tool instead.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设置端口，选择 HEX 文件，点击&lt;strong&gt;上传&lt;/strong&gt;，并在提示时复位设备。&lt;/p&gt;&lt;p&gt;对于使用 USB HID 引导加载程序的设备，请改用 &lt;strong&gt;HID 引导加载器&lt;/strong&gt;工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;UART terminal&lt;/strong&gt; talks to your board over a serial port: a USB-UART bridge, a programmer's virtual COM port or a USB-serial cable.&lt;/p&gt;&lt;p&gt;Use it to read what your firmware prints and to type commands back.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;UART 终端&lt;/strong&gt;通过串口与您的开发板通信：USB-UART 桥接器、编程器的虚拟 COM 端口或 USB 转串口线。&lt;/p&gt;&lt;p&gt;使用它可读取固件打印的内容，并输入命令进行回应。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the UART terminal</source>
+        <translation>打开 UART 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;UART terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;UART 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The port and its settings are in the options. Click the &lt;strong&gt;gear&lt;/strong&gt; button.&lt;/p&gt;&lt;p&gt;The options can be changed only while the terminal is disconnected.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;端口及其设置位于选项中。点击&lt;strong&gt;齿轮&lt;/strong&gt;按钮。&lt;/p&gt;&lt;p&gt;只有在终端断开连接时才能更改选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Port</source>
+        <translation>端口</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The serial port of your board, such as &lt;code&gt;COM5&lt;/code&gt; or &lt;code&gt;ttyUSB0&lt;/code&gt;. The list is read again each time you open it, so plug the board in first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;开发板的串口，例如 &lt;code&gt;COM5&lt;/code&gt; 或 &lt;code&gt;ttyUSB0&lt;/code&gt;。每次打开时都会重新读取该列表，因此请先插入开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Baud rate</source>
+        <translation>波特率</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Must match the baud rate your firmware sets for its UART, for example &lt;code&gt;9600&lt;/code&gt; or &lt;code&gt;115200&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;You can also type a rate that is not in the list.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;必须与固件为其 UART 设置的波特率一致，例如 &lt;code&gt;9600&lt;/code&gt; 或 &lt;code&gt;115200&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;您也可以输入列表中没有的波特率。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Frame format</source>
+        <translation>帧格式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Data bits&lt;/strong&gt;, &lt;strong&gt;Parity&lt;/strong&gt; and &lt;strong&gt;Stop bits&lt;/strong&gt; describe each character on the wire. Most firmware uses 8 data bits, no parity and 1 stop bit (&lt;code&gt;8N1&lt;/code&gt;), which is the default.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;数据位&lt;/strong&gt;、&lt;strong&gt;校验&lt;/strong&gt;和&lt;strong&gt;停止位&lt;/strong&gt;描述线路上每个字符的格式。大多数固件使用 8 个数据位、无校验和 1 个停止位（&lt;code&gt;8N1&lt;/code&gt;），这也是默认设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flow control</source>
+        <translation>流控制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Leave it at &lt;strong&gt;None&lt;/strong&gt; unless your device uses &lt;strong&gt;Hardware&lt;/strong&gt; (RTS/CTS) or &lt;strong&gt;Software&lt;/strong&gt; (XON/XOFF) handshaking.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;除非您的设备使用&lt;strong&gt;硬件&lt;/strong&gt;（RTS/CTS）或&lt;strong&gt;软件&lt;/strong&gt;（XON/XOFF）握手，否则请保持为&lt;strong&gt;无&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Buffer size</source>
+        <translation>缓冲区大小</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How many received bytes the port can hold before NECTO reads them, from &lt;code&gt;1024&lt;/code&gt; to &lt;code&gt;65536&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在 NECTO 读取之前，端口最多可保存多少个已接收的字节，范围为 &lt;code&gt;1024&lt;/code&gt; 到 &lt;code&gt;65536&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your choices, or &lt;strong&gt;Cancel&lt;/strong&gt; to leave them as they were.&lt;/p&gt;&lt;p&gt;NECTO remembers the saved options for next time.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留您的选择，或点击&lt;strong&gt;取消&lt;/strong&gt;以保持原样。&lt;/p&gt;&lt;p&gt;NECTO 会记住已保存的选项，供下次使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Connect&lt;/strong&gt; opens the port. The status next to it turns to &lt;strong&gt;Connected&lt;/strong&gt; and shows the port and baud rate; click &lt;strong&gt;Disconnect&lt;/strong&gt; to close it again.&lt;/p&gt;&lt;p&gt;If the port cannot be opened, the reason appears in red in &lt;strong&gt;Received data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;连接&lt;/strong&gt;会打开端口。旁边的状态会变为&lt;strong&gt;已连接&lt;/strong&gt;，并显示端口和波特率；点击&lt;strong&gt;断开连接&lt;/strong&gt;可再次关闭端口。&lt;/p&gt;&lt;p&gt;如果无法打开端口，&lt;strong&gt;接收的数据&lt;/strong&gt;中会以红色显示原因。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Line ending</source>
+        <translation>行尾</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;CR&lt;/strong&gt; and &lt;strong&gt;LF&lt;/strong&gt; add a carriage return and a line feed after each line you send. Turn on what your firmware waits for at the end of a command.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;CR&lt;/strong&gt; 和 &lt;strong&gt;LF&lt;/strong&gt; 会在您发送的每一行后添加回车符和换行符。请启用固件在命令末尾所等待的字符。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Send mode</source>
+        <translation>发送模式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Manual&lt;/strong&gt; sends the line when you click &lt;strong&gt;Send&lt;/strong&gt;. &lt;strong&gt;Instant&lt;/strong&gt; sends each character as you type it. &lt;strong&gt;Loop&lt;/strong&gt; sends the line again every &lt;strong&gt;Loop interval&lt;/strong&gt; until you click &lt;strong&gt;Stop&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;手动&lt;/strong&gt;会在您点击&lt;strong&gt;发送&lt;/strong&gt;时发送该行。&lt;strong&gt;即时&lt;/strong&gt;会在您输入每个字符时立即发送。&lt;strong&gt;循环&lt;/strong&gt;会按&lt;strong&gt;循环间隔&lt;/strong&gt;重复发送该行，直到您点击&lt;strong&gt;停止&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type here and press &lt;strong&gt;Enter&lt;/strong&gt; or click &lt;strong&gt;Send&lt;/strong&gt;. The line is not cleared, so you can send it again.&lt;/p&gt;&lt;p&gt;Switch &lt;strong&gt;ASCII&lt;/strong&gt; to &lt;strong&gt;HEX&lt;/strong&gt; to send raw bytes: type hex digits and NECTO groups them as &lt;code&gt;0A-FF-13&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处输入，然后按 &lt;strong&gt;Enter&lt;/strong&gt; 或点击&lt;strong&gt;发送&lt;/strong&gt;。该行不会被清除，因此您可以再次发送。&lt;/p&gt;&lt;p&gt;将 &lt;strong&gt;ASCII&lt;/strong&gt; 切换为 &lt;strong&gt;HEX&lt;/strong&gt; 可发送原始字节：输入十六进制数字，NECTO 会将其分组为 &lt;code&gt;0A-FF-13&lt;/code&gt; 的形式。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Send a file</source>
+        <translation>发送文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Send file…&lt;/strong&gt; sends the whole content of a file, byte for byte, without a line ending.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;发送文件…&lt;/strong&gt;会逐字节发送文件的全部内容，且不添加行尾。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Display format</source>
+        <translation>显示格式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How received bytes are shown: as text (&lt;strong&gt;ASCII&lt;/strong&gt;) or as numbers in &lt;strong&gt;DEC&lt;/strong&gt;, &lt;strong&gt;HEX&lt;/strong&gt; or &lt;strong&gt;BIN&lt;/strong&gt;. The choice applies to data that arrives from now on.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接收字节的显示方式：以文本（&lt;strong&gt;ASCII&lt;/strong&gt;）显示，或以 &lt;strong&gt;DEC&lt;/strong&gt;、&lt;strong&gt;HEX&lt;/strong&gt; 或 &lt;strong&gt;BIN&lt;/strong&gt; 数字显示。所选格式适用于此后到达的数据。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Timestamps</source>
+        <translation>时间戳</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn on to see the time each chunk of data arrived, to the millisecond.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;启用后可查看每块数据的到达时间，精确到毫秒。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation>清除</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Clears &lt;strong&gt;Received data&lt;/strong&gt;. The connection stays open.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;清除&lt;strong&gt;接收的数据&lt;/strong&gt;。连接会保持打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ready to talk</source>
+        <translation>可以开始通信了</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick the port, match the baud rate, &lt;strong&gt;Connect&lt;/strong&gt; and watch your board's output.&lt;/p&gt;&lt;p&gt;Next, try the &lt;strong&gt;UDP terminal&lt;/strong&gt; for boards on the network.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择端口，使波特率一致，点击&lt;strong&gt;连接&lt;/strong&gt;，然后查看开发板的输出。&lt;/p&gt;&lt;p&gt;接下来，请为网络上的开发板尝试 &lt;strong&gt;UDP 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;UDP terminal&lt;/strong&gt; exchanges UDP packets with a board on the network, over Ethernet or Wi-Fi.&lt;/p&gt;&lt;p&gt;NECTO listens on a local address and port, and sends what you type to the board's address and port.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;UDP 终端&lt;/strong&gt;通过以太网或 Wi-Fi 与网络上的开发板交换 UDP 数据包。&lt;/p&gt;&lt;p&gt;NECTO 会在本地地址和端口上监听，并将您输入的内容发送到开发板的地址和端口。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the UDP terminal</source>
+        <translation>打开 UDP 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;UDP terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;UDP 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The addresses and ports are in the options. Click the &lt;strong&gt;gear&lt;/strong&gt; button.&lt;/p&gt;&lt;p&gt;The options can be changed only while the terminal is disconnected.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;地址和端口位于选项中。点击&lt;strong&gt;齿轮&lt;/strong&gt;按钮。&lt;/p&gt;&lt;p&gt;只有在终端断开连接时才能更改选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source IP</source>
+        <translation>源 IP</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The address of &lt;strong&gt;your computer&lt;/strong&gt; that NECTO listens on. It starts as the IPv4 address of your first active network adapter, skipping Docker and virtual machine bridges; if there is none, the field is empty and you type the address.&lt;/p&gt;&lt;p&gt;Use the adapter that is on the same network as the board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 监听的&lt;strong&gt;您的计算机&lt;/strong&gt;的地址。初始值为第一个活动网络适配器的 IPv4 地址，并会跳过 Docker 和虚拟机网桥；如果没有，该字段为空，需要您自行输入地址。&lt;/p&gt;&lt;p&gt;请使用与开发板处于同一网络的适配器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source port</source>
+        <translation>源端口</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The local port NECTO receives on. Packets sent to this address and port appear in &lt;strong&gt;Received data&lt;/strong&gt;. Your board should send its packets here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 用于接收的本地端口。发送到此地址和端口的数据包会显示在&lt;strong&gt;接收的数据&lt;/strong&gt;中。您的开发板应将数据包发送到此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Destination IP</source>
+        <translation>目标 IP</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The address of &lt;strong&gt;your board&lt;/strong&gt;: where the data you send goes. IPv4 and IPv6 addresses are accepted.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;您的开发板&lt;/strong&gt;的地址：您发送的数据将发往此处。支持 IPv4 和 IPv6 地址。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Destination port</source>
+        <translation>目标端口</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The port your firmware listens on. Both ports start at &lt;code&gt;10000&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的固件监听的端口。两个端口的初始值均为 &lt;code&gt;10000&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your choices, or &lt;strong&gt;Cancel&lt;/strong&gt; to leave them as they were.&lt;/p&gt;&lt;p&gt;An address that is not valid is marked in red, and &lt;strong&gt;Save&lt;/strong&gt; stays off until both addresses are valid.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留您的选择，或点击&lt;strong&gt;取消&lt;/strong&gt;以保持原样。&lt;/p&gt;&lt;p&gt;无效的地址会标为红色；在两个地址均有效之前，&lt;strong&gt;保存&lt;/strong&gt;不可用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Connect&lt;/strong&gt; starts listening on the source address and port; the status shows the destination you send to. &lt;strong&gt;Disconnect&lt;/strong&gt; stops it.&lt;/p&gt;&lt;p&gt;If the port is already used by another program, the reason appears in red in &lt;strong&gt;Received data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;连接&lt;/strong&gt;会开始在源地址和源端口上监听；状态中会显示您发送到的目标。&lt;strong&gt;断开连接&lt;/strong&gt;可停止监听。&lt;/p&gt;&lt;p&gt;如果端口已被其他程序占用，&lt;strong&gt;接收的数据&lt;/strong&gt;中会以红色显示原因。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a line and press &lt;strong&gt;Enter&lt;/strong&gt; or click &lt;strong&gt;Send&lt;/strong&gt;; each send is one UDP packet. &lt;strong&gt;CR&lt;/strong&gt; and &lt;strong&gt;LF&lt;/strong&gt; add a line ending, &lt;strong&gt;HEX&lt;/strong&gt; sends raw bytes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Instant&lt;/strong&gt; sends every character as its own packet; &lt;strong&gt;Loop&lt;/strong&gt; repeats the line every &lt;strong&gt;Loop interval&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一行内容，然后按 &lt;strong&gt;Enter&lt;/strong&gt; 或点击&lt;strong&gt;发送&lt;/strong&gt;；每次发送都是一个 UDP 数据包。&lt;strong&gt;CR&lt;/strong&gt; 和 &lt;strong&gt;LF&lt;/strong&gt; 会添加行尾，&lt;strong&gt;HEX&lt;/strong&gt; 发送原始字节。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;即时&lt;/strong&gt;会将每个字符作为单独的数据包发送；&lt;strong&gt;循环&lt;/strong&gt;会按&lt;strong&gt;循环间隔&lt;/strong&gt;重复发送该行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every packet that reaches the source port, from any sender. Show it as &lt;strong&gt;ASCII&lt;/strong&gt;, &lt;strong&gt;DEC&lt;/strong&gt;, &lt;strong&gt;HEX&lt;/strong&gt; or &lt;strong&gt;BIN&lt;/strong&gt;, add &lt;strong&gt;Timestamps&lt;/strong&gt;, and clear it with the eraser.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示到达源端口的所有数据包，不限发送方。可以将其显示为 &lt;strong&gt;ASCII&lt;/strong&gt;、&lt;strong&gt;DEC&lt;/strong&gt;、&lt;strong&gt;HEX&lt;/strong&gt; 或 &lt;strong&gt;BIN&lt;/strong&gt;，添加&lt;strong&gt;时间戳&lt;/strong&gt;，并使用橡皮擦清除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>On the network</source>
+        <translation>已接入网络</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Point the destination at your board, have the board send to your source port, and &lt;strong&gt;Connect&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try the &lt;strong&gt;HID terminal&lt;/strong&gt; for USB HID devices.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将目标指向您的开发板，让开发板向您的源端口发送数据，然后点击&lt;strong&gt;连接&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;接下来，请为 USB HID 设备尝试 &lt;strong&gt;HID 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Share a project as a package</source>
+        <translation>将项目作为软件包共享</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;An uploaded project becomes a package: others find it in the &lt;strong&gt;Package manager&lt;/strong&gt; and install it from there. It also records the hardware the project needs.&lt;/p&gt;&lt;p&gt;An upload is private until you publish it. This tutorial walks through the form; it does not upload anything.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;上传的项目会成为软件包：其他人可以在&lt;strong&gt;包管理器&lt;/strong&gt;中找到并安装它。软件包还会记录项目所需的硬件。&lt;/p&gt;&lt;p&gt;在您发布之前，上传的内容是私有的。本教程仅介绍表单，不会上传任何内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Standard project&lt;/strong&gt; to fill the form with.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会新建一个&lt;strong&gt;标准项目&lt;/strong&gt;，用于填写表单。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a project</source>
+        <translation>选择项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a project to see its quick buttons.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某个项目可查看其快捷按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Upload project</source>
+        <translation>上传项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Upload project&lt;/strong&gt;. It makes this project the active one and opens the upload form.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;上传项目&lt;/strong&gt;。这会将该项目设为活动项目，并打开上传表单。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Display name</source>
+        <translation>显示名称</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The name the Package manager shows. To update the package later, upload again with the &lt;strong&gt;same name&lt;/strong&gt; and a higher version.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;包管理器中显示的名称。以后如需更新软件包，请使用&lt;strong&gt;相同的名称&lt;/strong&gt;和更高的版本再次上传。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>版本</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A version such as &lt;code&gt;1.0.0&lt;/code&gt;. Raise it for every new upload of the same package: a version that already exists is refused.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;版本号，例如 &lt;code&gt;1.0.0&lt;/code&gt;。每次重新上传同一软件包时都要提高版本号：已存在的版本会被拒绝。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration</source>
+        <translation>配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;MCU, board, display, compiler, programmer and SDK come from the project's configuration. The package is uploaded with this configuration.&lt;/p&gt;&lt;p&gt;To change it, cancel, change the project's configuration and upload again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;MCU、开发板、显示屏、编译器、编程器和 SDK 来自项目的配置。软件包会连同此配置一起上传。&lt;/p&gt;&lt;p&gt;如需更改，请取消上传，更改项目的配置，然后重新上传。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Click boards</source>
+        <translation>Click 板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When the board has mikroBUS sockets, choose the Click board in each socket. The suggestions come from the project's libraries, so check them.&lt;/p&gt;&lt;p&gt;If the project uses Click board libraries, &lt;strong&gt;Upload&lt;/strong&gt; stays disabled until at least one Click board is assigned.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果开发板有 mikroBUS 插座，请选择每个插座中的 Click 板。建议内容根据项目的库得出，因此请进行核对。&lt;/p&gt;&lt;p&gt;如果项目使用 Click 板的库，在至少分配一块 Click 板之前，&lt;strong&gt;上传&lt;/strong&gt;会保持禁用状态。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project description</source>
+        <translation>项目描述</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Describe the project in Markdown. It is uploaded as &lt;code&gt;README.md&lt;/code&gt; and shown in the Package manager. If the project has its own &lt;code&gt;README.md&lt;/code&gt;, the form starts with it. Otherwise it starts with a template that already lists the hardware and software: fill in what the project does and how to use it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用 Markdown 描述项目。描述会作为 &lt;code&gt;README.md&lt;/code&gt; 上传，并显示在包管理器中。如果项目有自己的 &lt;code&gt;README.md&lt;/code&gt;，表单会以其内容作为初始内容。否则，表单会以一个已列出硬件和软件的模板开始：请填写项目的功能和使用方法。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Unedited description</source>
+        <translation>未编辑的描述</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While the description is still the unedited template, no &lt;code&gt;README.md&lt;/code&gt; is uploaded. Edit it so people know what they install.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果描述仍是未经编辑的模板，则不会上传 &lt;code&gt;README.md&lt;/code&gt;。请进行编辑，以便他人了解所安装的内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Upload&lt;/strong&gt; packs the project and sends it. If the upload fails, for example because the version exists, you come back to this form to fix it.&lt;/p&gt;&lt;p&gt;Click it when you are ready, or &lt;strong&gt;Cancel&lt;/strong&gt; to close the form.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;上传&lt;/strong&gt;会打包项目并发送。如果上传失败，例如版本已存在，您会返回此表单进行修正。&lt;/p&gt;&lt;p&gt;准备好后点击它，或点击&lt;strong&gt;取消&lt;/strong&gt;关闭表单。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Publish</source>
+        <translation>发布</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After a successful upload the Package manager opens with your package selected under your own packages, still unpublished.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Publish&lt;/strong&gt; there to make it available to everyone.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;上传成功后，包管理器会打开，并在您自己的软件包下选中该软件包，此时它尚未发布。&lt;/p&gt;&lt;p&gt;在那里点击&lt;strong&gt;发布&lt;/strong&gt;，即可向所有人提供该软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Look inside your program</source>
+        <translation>查看程序内部</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial needs a paused debug session.&lt;/p&gt;&lt;p&gt;Not sure how to start one? Take &lt;strong&gt;Debug a program on a remote board&lt;/strong&gt; first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程需要一个已暂停的调试会话。&lt;/p&gt;&lt;p&gt;不确定如何启动？请先学习&lt;strong&gt;在远程开发板上调试程序&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debug&lt;/strong&gt; (&lt;strong&gt;F9&lt;/strong&gt;): NECTO builds the Click board example, flashes it to the remote board and starts the debugger.&lt;/p&gt;&lt;p&gt;Already debugging? Just press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试&lt;/strong&gt;（&lt;strong&gt;F9&lt;/strong&gt;）：NECTO 会构建 Click 板示例，将其烧录到远程开发板，然后启动调试器。&lt;/p&gt;&lt;p&gt;已经在调试了？直接按&lt;strong&gt;下一步&lt;/strong&gt;即可。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pause the program</source>
+        <translation>暂停程序</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Values show only while the program is paused. If it runs, click this button (&lt;strong&gt;F6&lt;/strong&gt;) to pause it, or let it stop on a breakpoint.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;只有在程序暂停时才会显示数值。如果程序正在运行，请点击此按钮（&lt;strong&gt;F6&lt;/strong&gt;）将其暂停，或让其在断点处停止。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Locals</source>
+        <translation>局部变量</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Locals&lt;/strong&gt; lists the variables of the current function. If the list below this header is hidden, click the header to expand it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;局部变量&lt;/strong&gt;列出当前函数的变量。如果此标题下方的列表处于隐藏状态，请点击标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Read and change values</source>
+        <translation>读取和更改数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Expand arrays and structures with their arrow.&lt;/p&gt;&lt;p&gt;Double-click a value to change it. The new value is written to the program right away.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用箭头展开数组和结构体。&lt;/p&gt;&lt;p&gt;双击某个值可进行更改。新值会立即写入程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Number formats</source>
+        <translation>数值格式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a variable to show values as &lt;strong&gt;Hex&lt;/strong&gt;, &lt;strong&gt;Binary&lt;/strong&gt;, &lt;strong&gt;Decimal&lt;/strong&gt; and more, or to &lt;strong&gt;Add to expressions&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击某个变量，可将数值显示为&lt;strong&gt;十六进制&lt;/strong&gt;、&lt;strong&gt;二进制&lt;/strong&gt;、&lt;strong&gt;十进制&lt;/strong&gt;等格式，或将其&lt;strong&gt;添加到表达式&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Watch values change</source>
+        <translation>观察数值变化</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Step over&lt;/strong&gt; (&lt;strong&gt;F8&lt;/strong&gt;) and watch &lt;strong&gt;Locals&lt;/strong&gt; update as the line runs.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;单步越过&lt;/strong&gt;（&lt;strong&gt;F8&lt;/strong&gt;），观察代码行运行时&lt;strong&gt;局部变量&lt;/strong&gt;的更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Expressions</source>
+        <translation>表达式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Expressions&lt;/strong&gt; keeps the values you choose in view, from any scope. If the list below this header is hidden, click the header to expand it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;表达式&lt;/strong&gt;会让您选择的数值始终可见，不受作用域限制。如果此标题下方的列表处于隐藏状态，请点击标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add an expression</source>
+        <translation>添加表达式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Add new expression&lt;/strong&gt; (&lt;strong&gt;Ctrl+Insert&lt;/strong&gt;).&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;添加新表达式&lt;/strong&gt;（&lt;strong&gt;Ctrl+Insert&lt;/strong&gt;）。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Type what to watch</source>
+        <translation>输入要监视的内容</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a variable name or an expression such as &lt;code&gt;counter * 2&lt;/code&gt; and press &lt;strong&gt;Enter&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Double-click an expression to edit it, press &lt;strong&gt;Delete&lt;/strong&gt; to remove it. In the editor, &lt;strong&gt;Add to expressions&lt;/strong&gt; (&lt;strong&gt;Ctrl+I&lt;/strong&gt;) adds the word under the cursor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入变量名或表达式，例如 &lt;code&gt;counter * 2&lt;/code&gt;，然后按 &lt;strong&gt;Enter&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;双击表达式可进行编辑，按 &lt;strong&gt;Delete&lt;/strong&gt; 可将其移除。在编辑器中，&lt;strong&gt;添加到表达式&lt;/strong&gt;（&lt;strong&gt;Ctrl+I&lt;/strong&gt;）会添加光标处的字词。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Call stack</source>
+        <translation>调用堆栈</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Call stack&lt;/strong&gt; shows the calls that led to the current line. If the list below this header is hidden, click the header to expand it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;调用堆栈&lt;/strong&gt;显示到达当前行所经过的调用。如果此标题下方的列表处于隐藏状态，请点击标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Follow the calls</source>
+        <translation>跟踪调用关系</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The current function is on top, its callers below.&lt;/p&gt;&lt;p&gt;Click a frame to open its line in the editor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当前函数位于顶部，其调用者在下方。&lt;/p&gt;&lt;p&gt;点击某个帧可在编辑器中打开其所在行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Registers</source>
+        <translation>寄存器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When the debugger can read them, &lt;strong&gt;Registers&lt;/strong&gt; shows the CPU registers, grouped as the debugger reports them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当调试器能够读取时，&lt;strong&gt;寄存器&lt;/strong&gt;会显示 CPU 寄存器，并按调试器报告的方式分组。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Stop the session with &lt;strong&gt;Stop debugger&lt;/strong&gt; (&lt;strong&gt;Ctrl+F2&lt;/strong&gt;) when you are done.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Read the debugger output&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;完成后，使用&lt;strong&gt;停止调试器&lt;/strong&gt;（&lt;strong&gt;Ctrl+F2&lt;/strong&gt;）停止会话。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;阅读调试器输出&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Visual TFT designer</source>
+        <translation>Visual TFT 设计器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Draw your application's screens instead of coding them. NECTO turns them into C code when you build.&lt;/p&gt;&lt;p&gt;The designer belongs to projects of the &lt;strong&gt;Simple designer project&lt;/strong&gt; type, made with a configuration that has a display.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;无需编写代码，直接绘制应用程序的屏幕。NECTO 会在构建时将其转换为 C 代码。&lt;/p&gt;&lt;p&gt;设计器适用于&lt;strong&gt;简单设计器项目&lt;/strong&gt;类型的项目，且其配置必须包含显示屏。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Simple designer project&lt;/strong&gt; with your default configuration, so every step works on a clean slate.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个&lt;strong&gt;简单设计器项目&lt;/strong&gt;，让每个步骤都从干净的状态开始。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Design&lt;/strong&gt;. It is available only while a Simple designer project is active.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;设计&lt;/strong&gt;。仅当活动项目为简单设计器项目时可用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A project can have many screens. Switch between them here. The size next to it is your display's resolution.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;一个项目可以有多个屏幕。在此处进行切换。旁边的尺寸是显示屏的分辨率。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Components</source>
+        <translation>组件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Buttons, labels, shapes, images, check boxes, progress bars and more. Components you save yourself appear under &lt;strong&gt;User components&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;按钮、标签、形状、图片、复选框、进度条等。您自己保存的组件显示在&lt;strong&gt;用户组件&lt;/strong&gt;下。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a component</source>
+        <translation>查找组件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name, for example &lt;code&gt;Button&lt;/code&gt;. &lt;strong&gt;Ctrl+Shift+A&lt;/strong&gt; jumps here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称，例如 &lt;code&gt;Button&lt;/code&gt;。按 &lt;strong&gt;Ctrl+Shift+A&lt;/strong&gt; 可跳转到此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a component</source>
+        <translation>选择组件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a component tile, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击一个组件图块，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click on the screen to place the component, or drag a tile here. Drag a component to move it and its handles to resize it. Guides help you line it up.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在屏幕上点击以放置组件，或将图块拖到此处。拖动组件可移动它，拖动其控制柄可调整大小。参考线会帮助您对齐。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Properties</source>
+        <translation>属性</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The selected component's &lt;strong&gt;Properties&lt;/strong&gt;: position and size, caption, colors, font and more. Search them at the top.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Events&lt;/strong&gt; below connect a touch, such as &lt;strong&gt;On click&lt;/strong&gt; or &lt;strong&gt;On press&lt;/strong&gt;, to a function in your code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所选组件的&lt;strong&gt;属性&lt;/strong&gt;：位置和大小、标题、颜色、字体等。可在顶部进行搜索。&lt;/p&gt;&lt;p&gt;下方的&lt;strong&gt;事件&lt;/strong&gt;用于将触摸操作（例如&lt;strong&gt;单击时&lt;/strong&gt;或&lt;strong&gt;按压时&lt;/strong&gt;）连接到代码中的函数。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Undo and redo, duplicate and delete, and align or distribute several selected components.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;撤销和重做、复制和删除，以及对齐或分布多个所选组件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;, then click &lt;strong&gt;Build&lt;/strong&gt;. The build generates C code for every screen and compiles it with your project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存，然后点击&lt;strong&gt;构建&lt;/strong&gt;。构建会为每个屏幕生成 C 代码，并与项目一起编译。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your screen is code</source>
+        <translation>您的屏幕已成为代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Write your event handlers in the screen's &lt;code&gt;.c&lt;/code&gt; file; the designer keeps the generated code separate from yours.&lt;/p&gt;&lt;p&gt;Need richer graphics for a 32-bit MCU? See &lt;strong&gt;Design a screen with LVGL&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;请在屏幕的 &lt;code&gt;.c&lt;/code&gt; 文件中编写事件处理程序；设计器会将生成的代码与您的代码分开保存。&lt;/p&gt;&lt;p&gt;需要为 32 位 MCU 设计更丰富的图形？请参阅&lt;strong&gt;使用 LVGL 设计界面&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Several projects at once</source>
+        <translation>同时处理多个项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;You can keep several projects open, for example an application and a library it uses.&lt;/p&gt;&lt;p&gt;One of them is the &lt;strong&gt;active project&lt;/strong&gt;: Build, Flash and Debug work on it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您可以同时打开多个项目，例如一个应用程序和它所使用的库。&lt;/p&gt;&lt;p&gt;其中一个是&lt;strong&gt;活动项目&lt;/strong&gt;：构建、烧录和调试都针对该项目进行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open projects</source>
+        <translation>已打开的项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every open project is a top-level item here. The active one is highlighted. Open another one with &lt;strong&gt;Open&lt;/strong&gt; in this panel's heading.&lt;/p&gt;&lt;p&gt;Click a project to see its quick buttons.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个已打开的项目在此处都是一个顶层项。活动项目会高亮显示。使用此面板标题中的&lt;strong&gt;打开&lt;/strong&gt;可再打开一个项目。&lt;/p&gt;&lt;p&gt;点击某个项目可查看其快捷按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Set the active project</source>
+        <translation>设置活动项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each project row has quick buttons. Click &lt;strong&gt;Set active project&lt;/strong&gt; on the project you want to work on.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个项目行都有快捷按钮。在您要处理的项目上点击&lt;strong&gt;设为活动项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Its configuration</source>
+        <translation>活动项目的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The active project's configuration shows here. Each project keeps its own.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示活动项目的配置。每个项目都保留各自的配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build the active project</source>
+        <translation>构建活动项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Build&lt;/strong&gt; compiles the active project. To build another one, right-click it and choose &lt;strong&gt;Build project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;构建&lt;/strong&gt;会编译活动项目。如需构建其他项目，请右键单击该项目并选择&lt;strong&gt;构建项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project actions</source>
+        <translation>项目操作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a project for more:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Clean project&lt;/strong&gt; removes its build output, so the next build starts from scratch.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Parse project&lt;/strong&gt; re-reads &lt;code&gt;CMakeLists.txt&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Open build folder&lt;/strong&gt; shows the build output in your file manager.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;右键单击项目可查看更多操作：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;清理项目&lt;/strong&gt;会移除其构建输出，使下一次构建从头开始。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;解析项目&lt;/strong&gt;会重新读取 &lt;code&gt;CMakeLists.txt&lt;/code&gt;。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;打开构建文件夹&lt;/strong&gt;会在文件管理器中显示构建输出。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Open the project folder</source>
+        <translation>打开项目文件夹</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Open file location&lt;/strong&gt; shows the project's folder in your file manager.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;打开文件位置&lt;/strong&gt;会在文件管理器中显示项目的文件夹。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Close a project</source>
+        <translation>关闭项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Close project&lt;/strong&gt; closes it. NECTO asks first if it has unsaved files.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;关闭项目&lt;/strong&gt;会将其关闭。如果有未保存的文件，NECTO 会先询问您。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Close them all</source>
+        <translation>关闭全部项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Close all projects&lt;/strong&gt; is in the Project explorer's context menu. &lt;strong&gt;Close active project&lt;/strong&gt; (&lt;kbd&gt;Ctrl+Shift+C&lt;/kbd&gt;) closes only the active one.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Change the build system settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;关闭所有项目&lt;/strong&gt;位于项目资源管理器的上下文菜单中。&lt;strong&gt;关闭活动项目&lt;/strong&gt;（&lt;kbd&gt;Ctrl+Shift+C&lt;/kbd&gt;）仅关闭活动项目。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;更改构建系统设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Make room for your work</source>
+        <translation>为工作腾出空间</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The workspace has a left sidebar, a right sidebar and a bottom panel around the editor.&lt;/p&gt;&lt;p&gt;Let's move a panel, toggle the panels and look at the layout settings.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;工作区在编辑器周围有左侧边栏、右侧边栏和底部面板。&lt;/p&gt;&lt;p&gt;让我们移动一个面板、切换各面板的显示，并查看布局设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch pages here. Panels in the left sidebar also have an icon here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处切换页面。左侧边栏中的面板在此处也有图标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Move a panel to the left</source>
+        <translation>将面板移到左侧</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The right sidebar holds panels such as &lt;strong&gt;Search&lt;/strong&gt;, &lt;strong&gt;Package manager&lt;/strong&gt; and &lt;strong&gt;Remote Board Farm&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Right-clicking the &lt;strong&gt;Search&lt;/strong&gt; tab (or its icon, when the right sidebar shows icons) opens its menu. Let's open it. You can also drag the tab or icon to the other side.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右侧边栏包含&lt;strong&gt;搜索&lt;/strong&gt;、&lt;strong&gt;包管理器&lt;/strong&gt;和&lt;strong&gt;远程板卡农场&lt;/strong&gt;等面板。&lt;/p&gt;&lt;p&gt;右键单击&lt;strong&gt;搜索&lt;/strong&gt;标签页（如果右侧边栏显示图标，则为其图标）可打开其菜单。让我们打开它。您也可以将标签页或图标拖到另一侧。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Move to left sidebar</source>
+        <translation>移至左侧边栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Move to left sidebar&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;移至左侧边栏&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Now on the left</source>
+        <translation>现在位于左侧</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The panel's icon is now in the left navigation bar. Click it to open or close the panel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;该面板的图标现在位于左侧导航栏中。点击它可打开或关闭面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Toggle the left sidebar</source>
+        <translation>切换左侧边栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the left sidebar. It needs at least one panel on the left; &lt;strong&gt;Project explorer&lt;/strong&gt; is there by default.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏左侧边栏。左侧至少需要有一个面板；默认情况下，&lt;strong&gt;项目资源管理器&lt;/strong&gt;位于该处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Toggle the right sidebar</source>
+        <translation>切换右侧边栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the right sidebar to give the editor the full width.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏右侧边栏，让编辑器使用全部宽度。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Toggle the bottom panel</source>
+        <translation>切换底部面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click to show or hide the bottom panel with build output, issues and the terminal.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击可显示或隐藏包含构建输出、问题和终端的底部面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Bottom panel tabs</source>
+        <translation>底部面板标签页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch between &lt;strong&gt;Compile output&lt;/strong&gt;, &lt;strong&gt;Issues&lt;/strong&gt;, the terminal and the other logs. Drag the edge above the tabs to resize the panel.&lt;/p&gt;&lt;p&gt;A tool opened in the bottom panel has a &lt;strong&gt;Detach&lt;/strong&gt; button that moves it to its own window.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;编译输出&lt;/strong&gt;、&lt;strong&gt;问题&lt;/strong&gt;、终端和其他日志之间切换。拖动标签页上方的边缘可调整面板大小。&lt;/p&gt;&lt;p&gt;在底部面板中打开的工具带有&lt;strong&gt;分离&lt;/strong&gt;按钮，可将其移到单独的窗口中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Move it back</source>
+        <translation>移回原处</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-clicking the icon opens its menu again. Let's open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击图标可再次打开其菜单。让我们打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Move to right sidebar</source>
+        <translation>移至右侧边栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Move to right sidebar&lt;/strong&gt;. The panel is back where it was.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;移至右侧边栏&lt;/strong&gt;。面板已回到原来的位置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Floating debug toolbar</source>
+        <translation>悬浮调试工具栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While you debug, the debug toolbar floats over the editor. Drag it by the grip at its right end to move it out of the way.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试时，调试工具栏会悬浮在编辑器上方。拖动其右端的手柄可将其移开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Layout settings</source>
+        <translation>布局设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;More layout choices are in &lt;strong&gt;File &amp;gt; Settings…&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Layout&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更多布局选项位于&lt;strong&gt;文件 &amp;gt; 设置…&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;布局&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Title bar</source>
+        <translation>标题栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Custom&lt;/strong&gt; puts the menus in NECTO's own title bar. &lt;strong&gt;Native&lt;/strong&gt; uses your operating system's title bar. This takes effect after a restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;自定义&lt;/strong&gt;会将菜单放在 NECTO 自己的标题栏中。&lt;strong&gt;原生&lt;/strong&gt;使用操作系统的标题栏。此设置在重启后生效。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Right sidebar navigation</source>
+        <translation>右侧边栏导航</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Tabs&lt;/strong&gt; shows the right panels as tabs at the top of the sidebar. &lt;strong&gt;Navigation bar&lt;/strong&gt; shows them as icons along the right edge of the window.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;标签页&lt;/strong&gt;会将右侧面板显示为侧边栏顶部的标签页。&lt;strong&gt;导航栏&lt;/strong&gt;会将其显示为沿窗口右边缘排列的图标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your layout</source>
+        <translation>您的布局</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO remembers where your panels are and restores them the next time you start it.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Find and change keyboard shortcuts&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会记住各面板的位置，并在下次启动时恢复。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;查找和更改键盘快捷键&lt;/strong&gt;。&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -20611,7 +26476,12 @@ Do you want to update now?</source>
         <translation>有新的 mikroSDK 更新可用。
 是否立即更新？</translation>
     </message>
-<message><source>NECTO Studio update available</source><translation>NECTO Studio 有可用更新</translation></message><message><source>Update now</source><translation>立即更新</translation></message><message><source>You have the latest version, NECTO Studio v%1.</source><translation>您使用的是最新版本 NECTO Studio v%1。</translation></message><message><source>Later</source><translation>稍后</translation></message><message><source>Update</source><translation>更新</translation></message><message><source>A new version of NECTO Studio is ready. NECTO Studio closes while it updates.</source><translation>NECTO Studio 新版本已就绪。更新期间 NECTO Studio 将关闭。</translation></message><message><source>NECTO Studio is up to date</source><translation>NECTO Studio 已是最新版本</translation></message><message><source>A new version of mikroSDK is ready to install.</source><translation>mikroSDK 新版本已可安装。</translation></message><message><source>mikroSDK update available</source><translation>mikroSDK 有可用更新</translation></message></context>
+<message><source>NECTO Studio update available</source><translation>NECTO Studio 有可用更新</translation></message><message><source>Update now</source><translation>立即更新</translation></message><message><source>You have the latest version, NECTO Studio v%1.</source><translation>您使用的是最新版本 NECTO Studio v%1。</translation></message><message><source>Later</source><translation>稍后</translation></message><message><source>Update</source><translation>更新</translation></message><message><source>A new version of NECTO Studio is ready. NECTO Studio closes while it updates.</source><translation>NECTO Studio 新版本已就绪。更新期间 NECTO Studio 将关闭。</translation></message><message><source>NECTO Studio is up to date</source><translation>NECTO Studio 已是最新版本</translation></message><message><source>A new version of mikroSDK is ready to install.</source><translation>mikroSDK 新版本已可安装。</translation></message><message><source>mikroSDK update available</source><translation>mikroSDK 有可用更新</translation></message>
+    <message>
+        <source>Don't show again</source>
+        <translation>不再显示</translation>
+    </message>
+</context>
 <context>
     <name>Necto::AuthorCommitterDate</name>
     <message>
@@ -24613,6 +30483,14 @@ Tick: kernel ticks counted since the scheduler started.</source>
         <source>The screen has unsaved changes</source>
         <translation>屏幕有未保存的更改</translation>
     </message>
+    <message>
+        <source>Fit</source>
+        <translation>适配</translation>
+    </message>
+    <message>
+        <source>Zoom (%)</source>
+        <translation>缩放 (%)</translation>
+    </message>
 </context>
 <context>
     <name>Necto::DesignerComponentPalette</name>
@@ -27045,7 +32923,20 @@ Click to show all filters; the cross removes these</source><translation>%1
         <source>Changes will be visible after you restart NECTO Studio.</source>
         <translation>重启 NECTO Studio 后更改将生效。</translation>
     </message>
-<message><source>Browse…</source><translation>浏览</translation></message><message><source>Default project location</source><translation>默认项目位置</translation></message><message><source>Restore last session</source><translation>恢复上一次会话</translation></message><message><source>Files</source><translation>文件</translation></message><message><source>Save without asking</source><translation>保存时不询问</translation></message><message><source>Language</source><translation>语言</translation></message><message><source>Startup</source><translation>启动</translation></message><message><source>Where new projects are created.</source><translation>创建新项目的位置。</translation></message><message><source>Open the projects of the last session when NECTO Studio starts.</source><translation>NECTO Studio 启动时打开上一次会话的项目。</translation></message><message><source>General settings</source><translation>常规设置</translation></message><message><source>The NECTO Studio interface language. Takes effect after restart.</source><translation>NECTO Studio 的界面语言。重启后生效。</translation></message><message><source>Save all modified files instead of asking which ones to save.</source><translation>保存所有已修改的文件，而不询问要保存哪些文件。</translation></message><message><source>Select folder</source><translation>选择文件夹</translation></message></context>
+<message><source>Browse…</source><translation>浏览</translation></message><message><source>Default project location</source><translation>默认项目位置</translation></message><message><source>Restore last session</source><translation>恢复上一次会话</translation></message><message><source>Files</source><translation>文件</translation></message><message><source>Save without asking</source><translation>保存时不询问</translation></message><message><source>Language</source><translation>语言</translation></message><message><source>Startup</source><translation>启动</translation></message><message><source>Where new projects are created.</source><translation>创建新项目的位置。</translation></message><message><source>Open the projects of the last session when NECTO Studio starts.</source><translation>NECTO Studio 启动时打开上一次会话的项目。</translation></message><message><source>General settings</source><translation>常规设置</translation></message><message><source>The NECTO Studio interface language. Takes effect after restart.</source><translation>NECTO Studio 的界面语言。重启后生效。</translation></message><message><source>Save all modified files instead of asking which ones to save.</source><translation>保存所有已修改的文件，而不询问要保存哪些文件。</translation></message><message><source>Select folder</source><translation>选择文件夹</translation></message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Don't show update notices</source>
+        <translation>不显示更新通知</translation>
+    </message>
+    <message>
+        <source>Don't tell about new versions of NECTO Studio and mikroSDK at startup. Help &gt; Check for updates still does.</source>
+        <translation>启动时不提示 NECTO Studio 和 mikroSDK 的新版本。“帮助 &gt; 检查更新”仍会显示。</translation>
+    </message>
+</context>
 <context>
     <name>Necto::GeneralPanel</name>
     <message>
@@ -27425,6 +33316,5850 @@ Click to show all filters; the cross removes these</source><translation>%1
     <message>
         <source>Build your project</source>
         <translation>构建项目</translation>
+    </message>
+    <message>
+        <source>Editor</source>
+        <translation>编辑器</translation>
+    </message>
+    <message>
+        <source>Libraries and packages</source>
+        <translation>库和软件包</translation>
+    </message>
+    <message>
+        <source>Build and output</source>
+        <translation>构建和输出</translation>
+    </message>
+    <message>
+        <source>Configurations</source>
+        <translation>配置</translation>
+    </message>
+    <message>
+        <source>Debugging</source>
+        <translation>调试</translation>
+    </message>
+    <message>
+        <source>Projects</source>
+        <translation>项目</translation>
+    </message>
+    <message>
+        <source>Build with AI</source>
+        <translation>使用 AI 构建</translation>
+    </message>
+    <message>
+        <source>Remote Board Farm</source>
+        <translation>远程板卡农场</translation>
+    </message>
+    <message>
+        <source>Trace</source>
+        <translation>跟踪</translation>
+    </message>
+    <message>
+        <source>Getting started</source>
+        <translation>入门</translation>
+    </message>
+    <message>
+        <source>Visual designers</source>
+        <translation>可视化设计器</translation>
+    </message>
+    <message>
+        <source>Source control</source>
+        <translation>版本控制</translation>
+    </message>
+    <message>
+        <source>Add and manage project files</source>
+        <translation>添加和管理项目文件</translation>
+    </message>
+    <message>
+        <source>Create source and header files, add existing files, and remove, rename, copy the path of or locate files from the Project explorer.</source>
+        <translation>创建源文件和头文件、添加现有文件，并在项目资源管理器中移除、重命名、定位文件或复制文件路径。</translation>
+    </message>
+    <message>
+        <source>Add libraries and packages to a project</source>
+        <translation>向项目添加库和软件包</translation>
+    </message>
+    <message>
+        <source>Choose the libraries your project uses with Manage project libraries, install a missing package, include it in your code and build.</source>
+        <translation>通过“管理项目库”选择项目使用的库，安装缺少的软件包，将其包含到代码中并构建。</translation>
+    </message>
+    <message>
+        <source>Ask the NECTO Assistant</source>
+        <translation>向 NECTO 助手提问</translation>
+    </message>
+    <message>
+        <source>Ask the AI about your code, MCUs and Click boards in the NECTO Assistant panel, and let it explain build errors.</source>
+        <translation>在 NECTO 助手面板中就您的代码、MCU 和 Click 板向 AI 提问，并让它解释构建错误。</translation>
+    </message>
+    <message>
+        <source>Turn on TabNine code completion</source>
+        <translation>启用 TabNine 代码补全</translation>
+    </message>
+    <message>
+        <source>Enable TabNine in the editor settings and get AI suggestions next to the language server's completions.</source>
+        <translation>在编辑器设置中启用 TabNine，在语言服务器的补全项之外获得 AI 建议。</translation>
+    </message>
+    <message>
+        <source>Print debug messages with printf</source>
+        <translation>使用 printf 打印调试消息</translation>
+    </message>
+    <message>
+        <source>Add printf calls to your code, run it on a remote board and read the messages in Application output.</source>
+        <translation>在代码中添加 printf 调用，在远程开发板上运行，并在“应用程序输出”中查看消息。</translation>
+    </message>
+    <message>
+        <source>Build and fix errors</source>
+        <translation>构建并修复错误</translation>
+    </message>
+    <message>
+        <source>Build a project, read the compiler output, jump from Issues to the line with the error, fix it and build again.</source>
+        <translation>构建项目，阅读编译器输出，从“问题”跳转到出错的代码行，修复后重新构建。</translation>
+    </message>
+    <message>
+        <source>Change the project configuration</source>
+        <translation>更改项目配置</translation>
+    </message>
+    <message>
+        <source>Switch an open project to another configuration and review what changes when you do.</source>
+        <translation>将已打开的项目切换到另一个配置，并查看切换后发生的变化。</translation>
+    </message>
+    <message>
+        <source>Choose a compiler</source>
+        <translation>选择编译器</translation>
+    </message>
+    <message>
+        <source>Pick the compiler a configuration builds with, mikroC AI, GCC, Clang or Microchip XC, and open its settings.</source>
+        <translation>选择配置构建时使用的编译器（mikroC AI、GCC、Clang 或 Microchip XC），并打开其设置。</translation>
+    </message>
+    <message>
+        <source>Change the build system settings</source>
+        <translation>更改构建系统设置</translation>
+    </message>
+    <message>
+        <source>Set the active target and build output folder, edit CMake cache entries and add build and clean steps.</source>
+        <translation>设置活动目标和构建输出文件夹，编辑 CMake 缓存条目，并添加构建和清理步骤。</translation>
+    </message>
+    <message>
+        <source>Navigate and complete code</source>
+        <translation>代码导航与补全</translation>
+    </message>
+    <message>
+        <source>Use the language server: code completion, go to definition, references and symbols, and where to look when it stops working.</source>
+        <translation>使用语言服务器：代码补全、转到定义、查找引用和符号，以及它停止工作时的排查方法。</translation>
+    </message>
+    <message>
+        <source>CODEGRIP programmer settings</source>
+        <translation>CODEGRIP 编程器设置</translation>
+    </message>
+    <message>
+        <source>Where CODEGRIP's devices, Wi-Fi, GDB server and target options live, and what NECTO sets for you on Remote Board Farm boards.</source>
+        <translation>了解 CODEGRIP 的设备、Wi-Fi、GDB 服务器和目标选项的位置，以及 NECTO 为远程板卡农场的开发板自动设置的内容。</translation>
+    </message>
+    <message>
+        <source>Set the MCU clock and configuration registers</source>
+        <translation>设置 MCU 时钟和配置寄存器</translation>
+    </message>
+    <message>
+        <source>Open the MCU settings of a configuration to set the clock in MHz, apply a config scheme and review the configuration registers.</source>
+        <translation>打开配置的 MCU 设置，以 MHz 为单位设置时钟，应用配置方案并查看配置寄存器。</translation>
+    </message>
+    <message>
+        <source>Convert numbers with the Converter</source>
+        <translation>使用转换器转换数值</translation>
+    </message>
+    <message>
+        <source>Convert integers between decimal, hex, binary and character, and floating-point values to IEEE 754, Microchip and radix 1.15 bit patterns.</source>
+        <translation>在十进制、十六进制、二进制和字符之间转换整数，并将浮点值转换为 IEEE 754、Microchip 和 radix 1.15 位模式。</translation>
+    </message>
+    <message>
+        <source>Define a custom board</source>
+        <translation>定义自定义开发板</translation>
+    </message>
+    <message>
+        <source>Describe your own board with the Custom board tool: name, SDK, image, MCU and mikroBUS sockets with their pin mapping.</source>
+        <translation>使用自定义开发板工具描述您自己的开发板：名称、SDK、图片、MCU，以及 mikroBUS 插座及其引脚映射。</translation>
+    </message>
+    <message>
+        <source>Read the debugger output</source>
+        <translation>阅读调试器输出</translation>
+    </message>
+    <message>
+        <source>Find what your program prints in Application output, and turn on Debugger output to see what the debugger itself does.</source>
+        <translation>在“应用程序输出”中查看程序打印的内容，并启用“调试器输出”以了解调试器自身的操作。</translation>
+    </message>
+    <message>
+        <source>Work with files in the code editor</source>
+        <translation>在代码编辑器中处理文件</translation>
+    </message>
+    <message>
+        <source>Open files in tabs, save and close them from the File menu, and split the editor to see two files side by side.</source>
+        <translation>在标签页中打开文件，通过“文件”菜单保存和关闭文件，并拆分编辑器以并排查看两个文件。</translation>
+    </message>
+    <message>
+        <source>Appearance and debugging settings</source>
+        <translation>外观和调试设置</translation>
+    </message>
+    <message>
+        <source>Fine-tune how NECTO Studio looks and moves, and how debug sessions show values and wait for remote boards.</source>
+        <translation>微调 NECTO Studio 的外观和动画效果，以及调试会话显示值和等待远程开发板的方式。</translation>
+    </message>
+    <message>
+        <source>Flash a program to a remote board</source>
+        <translation>将程序烧录到远程开发板</translation>
+    </message>
+    <message>
+        <source>Build your project, flash it to a Remote Board Farm board and watch it run through the live camera.</source>
+        <translation>构建项目，将其烧录到远程板卡农场的开发板，并通过实时摄像头观看运行情况。</translation>
+    </message>
+    <message>
+        <source>Inspect FreeRTOS tasks and queues</source>
+        <translation>检查 FreeRTOS 任务和队列</translation>
+    </message>
+    <message>
+        <source>Debug a FreeRTOS project on a Remote Board Farm board and read its scheduler, tasks, queues and heap.</source>
+        <translation>在远程板卡农场的开发板上调试 FreeRTOS 项目，并查看其调度器、任务、队列和堆。</translation>
+    </message>
+    <message>
+        <source>Branches, merges and conflicts</source>
+        <translation>分支、合并与冲突</translation>
+    </message>
+    <message>
+        <source>Create and switch branches, merge, rebase and cherry-pick, keep work aside in a stash, tag releases and resolve merge conflicts.</source>
+        <translation>创建和切换分支，进行合并、变基和拣选，将工作暂时保存到贮藏区，为发布版本添加标签并解决合并冲突。</translation>
+    </message>
+    <message>
+        <source>Commit and sync your changes</source>
+        <translation>提交并同步更改</translation>
+    </message>
+    <message>
+        <source>Review your changes in the diff view, stage, discard or ignore files, then commit, push and sync with the remote.</source>
+        <translation>在差异视图中查看更改，暂存、放弃或忽略文件，然后提交、推送并与远程仓库同步。</translation>
+    </message>
+    <message>
+        <source>Set up source control with Git</source>
+        <translation>使用 Git 设置版本控制</translation>
+    </message>
+    <message>
+        <source>Start a Git repository for your project or clone one, then set up HTTPS credentials or an SSH key and add it to GitHub.</source>
+        <translation>为项目创建 Git 仓库或克隆现有仓库，然后设置 HTTPS 凭据或 SSH 密钥并将其添加到 GitHub。</translation>
+    </message>
+    <message>
+        <source>Debug a program on a remote board</source>
+        <translation>在远程开发板上调试程序</translation>
+    </message>
+    <message>
+        <source>Run your first hardware debug session on a Remote Board Farm board: step through code, continue and stop.</source>
+        <translation>在远程板卡农场的开发板上运行您的首次硬件调试会话：单步执行代码、继续运行和停止。</translation>
+    </message>
+    <message>
+        <source>Get help and browse the web</source>
+        <translation>获取帮助和浏览网页</translation>
+    </message>
+    <message>
+        <source>Read the NECTO Studio documentation and open web pages in the built-in browser without leaving the IDE.</source>
+        <translation>无需离开 IDE，即可在内置浏览器中阅读 NECTO Studio 文档和打开网页。</translation>
+    </message>
+    <message>
+        <source>Upload with the HID bootloader</source>
+        <translation>使用 HID 引导加载器上传</translation>
+    </message>
+    <message>
+        <source>Choose a HEX file and upload it over USB to a device running the MIKROE USB HID bootloader, without a programmer.</source>
+        <translation>选择 HEX 文件，通过 USB 将其上传到运行 MIKROE USB HID 引导加载程序的设备，无需编程器。</translation>
+    </message>
+    <message>
+        <source>Exchange reports with a USB HID device</source>
+        <translation>与 USB HID 设备交换报告</translation>
+    </message>
+    <message>
+        <source>Choose a USB HID device, set the report size and fill character, connect, and send and receive reports.</source>
+        <translation>选择 USB HID 设备，设置报告大小和填充字符，建立连接，然后发送和接收报告。</translation>
+    </message>
+    <message>
+        <source>Get to know NECTO Studio</source>
+        <translation>了解 NECTO Studio</translation>
+    </message>
+    <message>
+        <source>A short tour of the main window: navigation, build, flash and debug, the active configuration and the output panel.</source>
+        <translation>快速浏览主窗口：导航、构建、烧录和调试、活动配置以及输出面板。</translation>
+    </message>
+    <message>
+        <source>Import a legacy mikroC project</source>
+        <translation>导入旧版 mikroC 项目</translation>
+    </message>
+    <message>
+        <source>Open a mikroC PRO project (.mcpar, .mcppi, .mcp32, .mcpds, .mcpav); NECTO converts it to CMake and builds it with a configuration.</source>
+        <translation>打开 mikroC PRO 项目（.mcpar、.mcppi、.mcp32、.mcpds、.mcpav）；NECTO 会将其转换为 CMake 项目，并使用配置进行构建。</translation>
+    </message>
+    <message>
+        <source>Use the integrated terminal</source>
+        <translation>使用集成终端</translation>
+    </message>
+    <message>
+        <source>Show the Terminal page of the output panel and run shell commands in your project's folder without leaving NECTO.</source>
+        <translation>显示输出面板的“终端”页面，无需离开 NECTO 即可在项目文件夹中运行 shell 命令。</translation>
+    </message>
+    <message>
+        <source>Write an interrupt routine with the Interrupt assistant</source>
+        <translation>使用中断助手编写中断例程</translation>
+    </message>
+    <message>
+        <source>Pick an interrupt of your MCU and get a ready interrupt routine for the compiler of the active configuration.</source>
+        <translation>选择 MCU 的一个中断，即可获得适用于活动配置编译器的现成中断例程。</translation>
+    </message>
+    <message>
+        <source>Find and change keyboard shortcuts</source>
+        <translation>查找和更改键盘快捷键</translation>
+    </message>
+    <message>
+        <source>See the editor's keyboard shortcuts and give a command the key combination you want.</source>
+        <translation>查看编辑器的键盘快捷键，并为命令指定您想要的组合键。</translation>
+    </message>
+    <message>
+        <source>Draw an LCD custom character</source>
+        <translation>绘制 LCD 自定义字符</translation>
+    </message>
+    <message>
+        <source>Draw a 5x8 character for a character LCD, keep it in your library, and get the code that shows it.</source>
+        <translation>为字符 LCD 绘制 5x8 字符，将其保存到您的字符库，并获取显示该字符的代码。</translation>
+    </message>
+    <message>
+        <source>Explore the Library manager</source>
+        <translation>探索库管理器</translation>
+    </message>
+    <message>
+        <source>Add and remove project libraries, filter them by layer and peripheral, copy include directives and open Click board examples.</source>
+        <translation>添加和移除项目库，按层和外设筛选，复制 include 指令并打开 Click 板示例。</translation>
+    </message>
+    <message>
+        <source>Design a screen with LVGL</source>
+        <translation>使用 LVGL 设计界面</translation>
+    </message>
+    <message>
+        <source>Build an LVGL 9 user interface visually: add a screen, place widgets, style them and build to generate the code.</source>
+        <translation>以可视化方式构建 LVGL 9 用户界面：添加屏幕、放置控件、设置样式，然后构建以生成代码。</translation>
+    </message>
+    <message>
+        <source>Manage your configurations</source>
+        <translation>管理您的配置</translation>
+    </message>
+    <message>
+        <source>Rename, clone, edit, repair and delete configurations, and switch the configuration the open project builds with.</source>
+        <translation>重命名、克隆、编辑、修复和删除配置，并切换已打开项目构建时使用的配置。</translation>
+    </message>
+    <message>
+        <source>Check memory usage</source>
+        <translation>查看内存使用情况</translation>
+    </message>
+    <message>
+        <source>See how much flash and RAM your built application uses, and the breakdown per memory region.</source>
+        <translation>查看构建后的应用程序占用多少 Flash 和 RAM，以及各内存区域的明细。</translation>
+    </message>
+    <message>
+        <source>Migrate an LVGL 8 project to LVGL 9</source>
+        <translation>将 LVGL 8 项目迁移到 LVGL 9</translation>
+    </message>
+    <message>
+        <source>Open an LVGL 8 designer project and let NECTO move it to LVGL 9, then review the migration report and warnings.</source>
+        <translation>打开 LVGL 8 设计器项目，让 NECTO 将其迁移到 LVGL 9，然后查看迁移报告和警告。</translation>
+    </message>
+    <message>
+        <source>Generate code with the Visual Code Generator</source>
+        <translation>使用可视化代码生成器生成代码</translation>
+    </message>
+    <message>
+        <source>Pick a configuration, put Click boards on mikroBUS sockets, choose an output and let the Visual Code Generator write the code or a whole project.</source>
+        <translation>选择配置，将 Click 板放到 mikroBUS 插座上，选择输出方式，然后让可视化代码生成器编写代码或整个项目。</translation>
+    </message>
+    <message>
+        <source>Network, proxy and privacy</source>
+        <translation>网络、代理和隐私</translation>
+    </message>
+    <message>
+        <source>Connect through a proxy server, choose which online services NECTO Studio uses and clear its download cache.</source>
+        <translation>通过代理服务器连接，选择 NECTO Studio 使用哪些在线服务，并清除其下载缓存。</translation>
+    </message>
+    <message>
+        <source>Create a configuration</source>
+        <translation>创建配置</translation>
+    </message>
+    <message>
+        <source>Set up the hardware and tools a project builds for: start from an MCU or a board, review the compiler, programmer and SDK, and save.</source>
+        <translation>设置项目构建所针对的硬件和工具：从 MCU 或开发板开始，检查编译器、编程器和 SDK，然后保存。</translation>
+    </message>
+    <message>
+        <source>Create your first project</source>
+        <translation>创建您的第一个项目</translation>
+    </message>
+    <message>
+        <source>Walks through the New project wizard: name, location, project type and configuration, then builds the project.</source>
+        <translation>逐步完成新建项目向导：名称、位置、项目类型和配置，然后构建项目。</translation>
+    </message>
+    <message>
+        <source>Install and update packages</source>
+        <translation>安装和更新软件包</translation>
+    </message>
+    <message>
+        <source>Browse the Package manager, install, update and remove packages, and read a package's description.</source>
+        <translation>浏览包管理器，安装、更新和移除软件包，并阅读软件包说明。</translation>
+    </message>
+    <message>
+        <source>Reserve a remote board in the Remote Board Farm</source>
+        <translation>在远程板卡农场中预约远程开发板</translation>
+    </message>
+    <message>
+        <source>Find a board on the Remote Board Farm, connect to it, watch it through the live camera and release it when you are done.</source>
+        <translation>在远程板卡农场中查找开发板并连接，通过实时摄像头观看，使用完毕后将其释放。</translation>
+    </message>
+    <message>
+        <source>Plot your application's data</source>
+        <translation>绘制应用程序的数据</translation>
+    </message>
+    <message>
+        <source>Send values from your code with one line and watch them as a live table and chart in NECTO's Plot tool, on a remote board.</source>
+        <translation>只需一行代码即可发送数值，并在 NECTO 的绘图工具中以实时表格和图表的形式查看远程开发板上的数据。</translation>
+    </message>
+    <message>
+        <source>Choose the right project type</source>
+        <translation>选择合适的项目类型</translation>
+    </message>
+    <message>
+        <source>Compare the project types in the New project wizard: standard, library, designer, dual-core and FreeRTOS projects.</source>
+        <translation>比较新建项目向导中的项目类型：标准、库、设计器、双核和 FreeRTOS 项目。</translation>
+    </message>
+    <message>
+        <source>Make NECTO Studio yours</source>
+        <translation>个性化您的 NECTO Studio</translation>
+    </message>
+    <message>
+        <source>Change the theme and language, the editor font and the default project folder in Settings.</source>
+        <translation>在“设置”中更改主题和语言、编辑器字体以及默认项目文件夹。</translation>
+    </message>
+    <message>
+        <source>Customize your theme and accent color</source>
+        <translation>自定义主题和强调色</translation>
+    </message>
+    <message>
+        <source>Preview the color themes side by side, choose one and give NECTO Studio your own accent color.</source>
+        <translation>并排预览颜色主题，选择其中一个，并为 NECTO Studio 设置您自己的强调色。</translation>
+    </message>
+    <message>
+        <source>Calculate a timer with the Timer calculator</source>
+        <translation>使用定时器计算器计算定时器</translation>
+    </message>
+    <message>
+        <source>Pick a device, timer, clock and interrupt time, and get the code that sets up the timer and its interrupt.</source>
+        <translation>选择器件、定时器、时钟和中断时间，并获取用于设置定时器及其中断的代码。</translation>
+    </message>
+    <message>
+        <source>Tour the NECTO tools</source>
+        <translation>NECTO 工具导览</translation>
+    </message>
+    <message>
+        <source>A quick look at the Tools panel and each tool: terminals, bootloaders, the timer calculator, the interrupt assistant and more.</source>
+        <translation>快速了解工具面板及各个工具：终端、引导加载器、定时器计算器、中断助手等。</translation>
+    </message>
+    <message>
+        <source>Compare recordings and add notes</source>
+        <translation>比较录制内容并添加备注</translation>
+    </message>
+    <message>
+        <source>Compare a failing run with a recording that worked to find where they part, and mark moments with notes.</source>
+        <translation>将运行失败的录制与正常运行的录制进行比较，找出二者开始出现差异的位置，并用备注标记关键时刻。</translation>
+    </message>
+    <message>
+        <source>Turn on firmware Trace</source>
+        <translation>启用固件跟踪</translation>
+    </message>
+    <message>
+        <source>Add the trace library to your project and see your firmware's I2C, SPI, UART and pin activity live from a remote board.</source>
+        <translation>将跟踪库添加到项目中，实时查看远程开发板上固件的 I2C、SPI、UART 和引脚活动。</translation>
+    </message>
+    <message>
+        <source>Inject faults with Trace</source>
+        <translation>使用跟踪注入故障</translation>
+    </message>
+    <message>
+        <source>Make a device stop answering, hold an input high or low, or force an ADC value, and watch how your firmware copes.</source>
+        <translation>让器件停止响应、将输入保持为高电平或低电平，或强制设定 ADC 值，并观察固件如何应对。</translation>
+    </message>
+    <message>
+        <source>Record and replay a trace</source>
+        <translation>录制和回放跟踪</translation>
+    </message>
+    <message>
+        <source>Record your firmware's trace to a file, name it, open it again in its own tab, and follow the newest events live.</source>
+        <translation>将固件的跟踪录制到文件并命名，在单独的标签页中重新打开，并实时跟随最新事件。</translation>
+    </message>
+    <message>
+        <source>Read the Trace timeline</source>
+        <translation>阅读跟踪时间线</translation>
+    </message>
+    <message>
+        <source>Lanes, zoom and lane heights, markers A and B, delays between lanes, the longest gap, and copying a measurement.</source>
+        <translation>了解通道、缩放和通道高度、标记 A 和 B、通道之间的延迟、最长间隔以及复制测量值。</translation>
+    </message>
+    <message>
+        <source>Search and export protocol transfers</source>
+        <translation>搜索和导出协议传输</translation>
+    </message>
+    <message>
+        <source>Read decoded I2C, SPI, UART and 1-Wire transfers, find the ones you need, and export them as CSV.</source>
+        <translation>阅读解码后的 I2C、SPI、UART 和 1-Wire 传输，找到所需内容并导出为 CSV。</translation>
+    </message>
+    <message>
+        <source>Upload with the UART bootloader</source>
+        <translation>使用 UART 引导加载器上传</translation>
+    </message>
+    <message>
+        <source>Set the serial port, choose a HEX file and upload it to a device running the MIKROE UART bootloader, without a programmer.</source>
+        <translation>设置串口，选择 HEX 文件，并将其上传到运行 MIKROE UART 引导加载程序的设备，无需编程器。</translation>
+    </message>
+    <message>
+        <source>Talk to your board with the UART terminal</source>
+        <translation>使用 UART 终端与开发板通信</translation>
+    </message>
+    <message>
+        <source>Pick a serial port and baud rate, connect, send text or hex bytes and read what your firmware prints.</source>
+        <translation>选择串口和波特率，建立连接，发送文本或十六进制字节，并读取固件打印的内容。</translation>
+    </message>
+    <message>
+        <source>Send and receive UDP packets</source>
+        <translation>发送和接收 UDP 数据包</translation>
+    </message>
+    <message>
+        <source>Set the local and remote address and port, connect, and exchange UDP packets with a board on Ethernet or Wi-Fi.</source>
+        <translation>设置本地和远程地址及端口，建立连接，并通过以太网或 Wi-Fi 与开发板交换 UDP 数据包。</translation>
+    </message>
+    <message>
+        <source>Publish a project in the Package manager</source>
+        <translation>在包管理器中发布项目</translation>
+    </message>
+    <message>
+        <source>Upload a project as a package, describe it, and publish it so others can install it from the Package manager.</source>
+        <translation>将项目作为软件包上传，添加说明并发布，以便其他人从包管理器安装。</translation>
+    </message>
+    <message>
+        <source>Inspect variables, expressions and the call stack</source>
+        <translation>检查变量、表达式和调用堆栈</translation>
+    </message>
+    <message>
+        <source>While the program is paused, read and change local variables, watch your own expressions and follow the call stack.</source>
+        <translation>程序暂停时，读取和更改局部变量，监视您自己的表达式，并跟踪调用堆栈。</translation>
+    </message>
+    <message>
+        <source>Design a screen with Visual TFT</source>
+        <translation>使用 Visual TFT 设计界面</translation>
+    </message>
+    <message>
+        <source>Add a screen, place components on it, set their properties and build to turn the design into code.</source>
+        <translation>添加屏幕，在其上放置组件，设置组件属性，然后构建以将设计转换为代码。</translation>
+    </message>
+    <message>
+        <source>Work with several projects</source>
+        <translation>处理多个项目</translation>
+    </message>
+    <message>
+        <source>Keep several projects open, choose the active one, and clean, locate and close projects.</source>
+        <translation>同时打开多个项目，选择活动项目，并清理、定位和关闭项目。</translation>
+    </message>
+    <message>
+        <source>Arrange your workspace</source>
+        <translation>布置您的工作区</translation>
+    </message>
+    <message>
+        <source>Move panels between the left and right sidebars, show or hide the sidebars and the bottom panel, and choose a layout in Settings.</source>
+        <translation>在左右侧边栏之间移动面板，显示或隐藏侧边栏和底部面板，并在“设置”中选择布局。</translation>
+    </message>
+    <message>
+        <source>Project files</source>
+        <translation>项目文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Project explorer&lt;/strong&gt; is where you add files to a project and manage them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;项目资源管理器&lt;/strong&gt;是向项目添加文件并管理文件的地方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your practice project</source>
+        <translation>您的练习项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Standard project&lt;/strong&gt; with your default configuration, so every step works on a clean slate.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个&lt;strong&gt;标准项目&lt;/strong&gt;，让每个步骤都从干净的状态开始。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Right-click for actions</source>
+        <translation>右键单击以执行操作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every item has a context menu. What it offers depends on the item: a project, a target, the &lt;strong&gt;Sources&lt;/strong&gt; or &lt;strong&gt;Headers&lt;/strong&gt; folder, or a file.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个项都有上下文菜单。菜单内容取决于具体的项：项目、目标、&lt;strong&gt;源文件&lt;/strong&gt;或&lt;strong&gt;头文件&lt;/strong&gt;文件夹，或单个文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create a source file</source>
+        <translation>创建源文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-clicking the &lt;strong&gt;Sources&lt;/strong&gt; folder (or a project's target) opens its menu. Let's open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击&lt;strong&gt;源文件&lt;/strong&gt;文件夹（或项目的目标）可打开其菜单。让我们打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>New</source>
+        <translation>新建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Point to &lt;strong&gt;New&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;指向&lt;strong&gt;新建&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source</source>
+        <translation>源</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Source&lt;/strong&gt;. A prompt asks for the file's name.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;源&lt;/strong&gt;。系统会提示您输入文件名。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the file</source>
+        <translation>为文件命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name such as &lt;code&gt;sensor.c&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一个名称，例如 &lt;code&gt;sensor.c&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create it</source>
+        <translation>创建文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Create&lt;/strong&gt;. NECTO creates the file on disk and adds it to the project. &lt;strong&gt;Cancel&lt;/strong&gt; leaves everything as it was.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;新建&lt;/strong&gt;。NECTO 会在磁盘上创建该文件并将其添加到项目中。&lt;strong&gt;取消&lt;/strong&gt;则保持一切不变。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Headers and other files</source>
+        <translation>头文件和其他文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;New &amp;gt; Header&lt;/strong&gt; creates a &lt;code&gt;.h&lt;/code&gt; file the same way. &lt;strong&gt;New &amp;gt; Other&lt;/strong&gt; creates a file of any other type.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;新建 &amp;gt; 头文件&lt;/strong&gt;以同样的方式创建 &lt;code&gt;.h&lt;/code&gt; 文件。&lt;strong&gt;新建 &amp;gt; 其他&lt;/strong&gt;可创建任意其他类型的文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add an existing file</source>
+        <translation>添加现有文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add &amp;gt; Existing file&lt;/strong&gt; picks a file from disk, such as a &lt;code&gt;.c&lt;/code&gt; or &lt;code&gt;.h&lt;/code&gt; file, and adds it to the target.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加 &amp;gt; 现有文件&lt;/strong&gt;用于从磁盘选择文件（例如 &lt;code&gt;.c&lt;/code&gt; 或 &lt;code&gt;.h&lt;/code&gt; 文件）并将其添加到目标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Remove or rename</source>
+        <translation>移除或重命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a file: &lt;strong&gt;Remove&lt;/strong&gt; takes it out of the project (the file stays on disk), &lt;strong&gt;Rename…&lt;/strong&gt; renames it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击文件：&lt;strong&gt;移除&lt;/strong&gt;会将其从项目中移出（文件仍保留在磁盘上），&lt;strong&gt;重命名…&lt;/strong&gt;可更改其名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Copy the path, open the folder</source>
+        <translation>复制路径、打开文件夹</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Copy absolute path&lt;/strong&gt; puts the file's full path on the clipboard. &lt;strong&gt;Open &amp;gt; Open file location&lt;/strong&gt; shows it in your file manager.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;复制绝对路径&lt;/strong&gt;会将文件的完整路径放入剪贴板。&lt;strong&gt;打开 &amp;gt; 打开文件位置&lt;/strong&gt;会在文件管理器中显示该文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a file</source>
+        <translation>查找文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a file name to filter the tree.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入文件名的一部分即可筛选文件树。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Files under control</source>
+        <translation>文件尽在掌控</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next, try &lt;strong&gt;Work with several projects&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接下来，请尝试&lt;strong&gt;处理多个项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project libraries</source>
+        <translation>项目库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A project builds with the libraries checked for it in the &lt;strong&gt;Library manager&lt;/strong&gt;. Libraries come from the SDK and from the packages you install.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目在构建时会使用在&lt;strong&gt;库管理器&lt;/strong&gt;中为其勾选的库。这些库来自 SDK 以及您安装的软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Manage project libraries</source>
+        <translation>管理项目库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click your project and choose &lt;strong&gt;Manage project libraries&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击您的项目，然后选择&lt;strong&gt;管理项目库&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Check the libraries you need</source>
+        <translation>勾选所需的库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Check a library to add it to the project, for example a mikroSDK driver for the peripheral you use. Uncheck it to remove it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;勾选某个库即可将其添加到项目，例如您所用外设的 mikroSDK 驱动程序。取消勾选即可将其移除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>See what the project uses</source>
+        <translation>查看项目使用的库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open the filters and turn on &lt;strong&gt;Selected only&lt;/strong&gt; to list just the project's libraries. Close the filters again when you are done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开筛选器并启用&lt;strong&gt;仅所选项&lt;/strong&gt;，即可只列出项目的库。完成后请再次关闭筛选器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Missing a library?</source>
+        <translation>缺少某个库？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A Click board library comes in its own package. Search for your Click board here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个 Click 板的库都有单独的软件包。请在此处搜索您的 Click 板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Install the package</source>
+        <translation>安装软件包</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Install&lt;/strong&gt; on the package and wait until it is installed, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击软件包上的&lt;strong&gt;安装&lt;/strong&gt;并等待安装完成，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add the new library</source>
+        <translation>添加新库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The new library is listed under &lt;strong&gt;Click board libraries&lt;/strong&gt;. Check it to add it to the project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;新库列在&lt;strong&gt;Click board 库&lt;/strong&gt;下。勾选它即可将其添加到项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Include it in your code</source>
+        <translation>在代码中包含该库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the library and choose &lt;strong&gt;Copy include directive&lt;/strong&gt;, then paste the line at the top of &lt;code&gt;main.c&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击该库并选择&lt;strong&gt;复制 include 指令&lt;/strong&gt;，然后将该行粘贴到 &lt;code&gt;main.c&lt;/code&gt; 的顶部。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build</source>
+        <translation>构建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt; to compile the project with its new libraries.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;，使用新添加的库编译项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Building</source>
+        <translation>正在构建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project is being compiled. The tutorial continues when the build is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目正在编译。构建完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your project now uses the new library. If the build failed, try &lt;strong&gt;Build and fix errors&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的项目现在已使用新库。如果构建失败，请尝试&lt;strong&gt;构建并修复错误&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>NECTO Assistant</source>
+        <translation>NECTO 助手</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;An AI assistant that knows mikroSDK, MIKROE boards and Click boards. Ask it how to do something, or to write and explain code.&lt;/p&gt;&lt;p&gt;It needs an internet connection and is not available in offline mode.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;一个熟悉 mikroSDK、MIKROE 开发板和 Click 板的 AI 助手。您可以询问它如何完成某项任务，或让它编写和解释代码。&lt;/p&gt;&lt;p&gt;它需要互联网连接，在离线模式下不可用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The NECTO Assistant panel</source>
+        <translation>NECTO 助手面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The assistant lives in this side panel, next to your code. &lt;strong&gt;Show &amp;gt; NECTO Assistant&lt;/strong&gt; opens it too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;助手位于此侧边面板中，就在您的代码旁边。您也可以通过&lt;strong&gt;显示 &amp;gt; NECTO 助手&lt;/strong&gt;打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ask a question</source>
+        <translation>提出问题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Sign in if the panel asks you to, then type a question, for example &lt;em&gt;How do I read a temperature over I2C with mikroSDK?&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Answers can include code you copy straight into your project. Ask follow-up questions in the same conversation.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果面板要求登录，请先登录，然后输入问题，例如&lt;em&gt;如何使用 mikroSDK 通过 I2C 读取温度？&lt;/em&gt;&lt;/p&gt;&lt;p&gt;回答中可能包含可直接复制到项目中的代码。您可以在同一对话中继续追问。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Visual Code Generator</source>
+        <translation>可视化代码生成器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Rather show than tell? &lt;strong&gt;Generate&lt;/strong&gt; opens the step-by-step code generator: pick a board and Click boards, and the assistant writes the code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更愿意直观操作而不是文字描述？&lt;strong&gt;生成&lt;/strong&gt;会打开分步代码生成器：选择开发板和 Click 板，助手就会编写代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Explain build errors</source>
+        <translation>解释构建错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After a build with errors, &lt;strong&gt;Explain all&lt;/strong&gt; in &lt;strong&gt;Issues&lt;/strong&gt; sends them to the assistant, which explains them and suggests fixes.&lt;/p&gt;&lt;p&gt;Hover an issue for &lt;strong&gt;Ask AI to explain this issue&lt;/strong&gt; on just that one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建出现错误后，&lt;strong&gt;问题&lt;/strong&gt;中的&lt;strong&gt;全部解释&lt;/strong&gt;会将错误发送给助手，由它解释原因并提出修复建议。&lt;/p&gt;&lt;p&gt;将鼠标悬停在某个问题上，可以使用&lt;strong&gt;请求 AI 解释此问题&lt;/strong&gt;仅解释该问题。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ask away</source>
+        <translation>尽管提问</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Build errors land in &lt;strong&gt;Issues&lt;/strong&gt;, below the editor, where the assistant can explain them.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Generate code with the Visual Code Generator&lt;/strong&gt; to generate code for your hardware.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建错误会显示在编辑器下方的&lt;strong&gt;问题&lt;/strong&gt;中，助手可以在那里为您解释。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;使用可视化代码生成器生成代码&lt;/strong&gt;，为您的硬件生成代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>TabNine code completion</source>
+        <translation>TabNine 代码补全</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;TabNine adds AI suggestions to the editor's completion list, next to the language server's.&lt;/p&gt;&lt;p&gt;It is off by default. Let's turn it on in &lt;strong&gt;Settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;TabNine 会在编辑器的补全列表中加入 AI 建议，与语言服务器的建议一同显示。&lt;/p&gt;&lt;p&gt;它默认处于关闭状态。让我们在&lt;strong&gt;设置&lt;/strong&gt;中启用它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Editor&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;编辑器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Turn on TabNine</source>
+        <translation>启用 TabNine</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch on &lt;strong&gt;TabNine code completion&lt;/strong&gt;. Scroll down if you don't see it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开&lt;strong&gt;TabNine 代码补全&lt;/strong&gt;。如果没有看到它，请向下滚动。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt;. Open editors pick up the change right away.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;。已打开的编辑器会立即应用此更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open a source file</source>
+        <translation>打开源文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Double-click a source file of your project, for example &lt;code&gt;main.c&lt;/code&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;双击项目中的一个源文件，例如 &lt;code&gt;main.c&lt;/code&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Try it</source>
+        <translation>试一试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Start typing code. TabNine's suggestions appear in the completion list; press &lt;kbd&gt;Ctrl+Space&lt;/kbd&gt; to open it yourself.&lt;/p&gt;&lt;p&gt;Pick a suggestion and press &lt;kbd&gt;Enter&lt;/kbd&gt;. The first suggestions can take a moment while TabNine starts.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;开始输入代码。TabNine 的建议会出现在补全列表中；按 &lt;kbd&gt;Ctrl+Space&lt;/kbd&gt; 可手动打开该列表。&lt;/p&gt;&lt;p&gt;选择一条建议并按 &lt;kbd&gt;Enter&lt;/kbd&gt;。TabNine 启动期间，首批建议可能需要稍等片刻。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>TabNine is on</source>
+        <translation>TabNine 已启用</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn it off again under &lt;strong&gt;File &amp;gt; Settings… &amp;gt; Editor&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Navigate and complete code&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;可在&lt;strong&gt;文件 &amp;gt; 设置… &amp;gt; 编辑器&lt;/strong&gt;中将其关闭。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;代码导航与补全&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>printf debugging</source>
+        <translation>printf 调试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Text your program prints with &lt;code&gt;printf&lt;/code&gt; shows in NECTO's &lt;strong&gt;Application output&lt;/strong&gt; while you debug it.&lt;/p&gt;&lt;p&gt;You need a board: reserve a remote one first with the &lt;strong&gt;Reserve a remote board in the Remote Board Farm&lt;/strong&gt; tutorial, then come back.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在您调试程序时，程序使用 &lt;code&gt;printf&lt;/code&gt; 打印的文本会显示在 NECTO 的&lt;strong&gt;应用程序输出&lt;/strong&gt;中。&lt;/p&gt;&lt;p&gt;您需要一块开发板：请先通过&lt;strong&gt;在远程板卡农场中预约远程开发板&lt;/strong&gt;教程预约一块远程开发板，然后再回到这里。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connect to a remote board</source>
+        <translation>连接到远程开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial connects to a free board of the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; that has a Click board fitted and is set up for the &lt;strong&gt;GCC for ARM&lt;/strong&gt; compiler, an &lt;strong&gt;STM32F407ZG&lt;/strong&gt; when one is free.&lt;/p&gt;&lt;p&gt;It continues once the board's camera shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会连接到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中一块空闲的开发板，该开发板装有 Click 板并已针对 &lt;strong&gt;GCC for ARM&lt;/strong&gt; 编译器进行设置；如果有空闲的 &lt;strong&gt;STM32F407ZG&lt;/strong&gt;，则优先使用。&lt;/p&gt;&lt;p&gt;开发板的摄像头画面显示后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connected</source>
+        <translation>已连接</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;You are connected. The live camera shows your board on the farm.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您已连接。实时摄像头正在显示农场中您的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial opens a copy of the &lt;strong&gt;Click board example&lt;/strong&gt; for the Click board on your board as a new project, installing the Click board's package first when it is missing.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会将与开发板上所装 Click 板对应的 &lt;strong&gt;Click 板示例&lt;/strong&gt;副本作为新项目打开；如果缺少该 Click 板的软件包，会先进行安装。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Preparing the board's configuration</source>
+        <translation>正在准备开发板的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO sets the practice project up for this board: MCU, CODEGRIP programmer, GCC for ARM compiler and SDK. The first time can take a few minutes.&lt;/p&gt;&lt;p&gt;The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会为此开发板设置练习项目：MCU、CODEGRIP 编程器、GCC for ARM 编译器和 SDK。首次设置可能需要几分钟。&lt;/p&gt;&lt;p&gt;完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open main.c</source>
+        <translation>打开 main.c</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Double-click &lt;code&gt;main.c&lt;/code&gt; in your project, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;双击项目中的 &lt;code&gt;main.c&lt;/code&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a printf</source>
+        <translation>添加 printf</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;In &lt;code&gt;main()&lt;/code&gt;, add a line such as &lt;code&gt;printf("Hello from NECTO\n");&lt;/code&gt; and save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt; when done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在 &lt;code&gt;main()&lt;/code&gt; 中添加一行代码，例如 &lt;code&gt;printf("Hello from NECTO\n");&lt;/code&gt;，并使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存。&lt;/p&gt;&lt;p&gt;完成后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Start debugging</source>
+        <translation>开始调试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debug&lt;/strong&gt; to start a debug session on the remote board. Let the program run.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试&lt;/strong&gt;，在远程开发板上启动调试会话。让程序运行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Show the output panel</source>
+        <translation>显示输出面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;If the output panel at the bottom is hidden, click here to show it, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果底部的输出面板处于隐藏状态，请点击此处显示它，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your program's messages appear here as it runs; NECTO brings this tab to the front when new text arrives.&lt;/p&gt;&lt;p&gt;Use the search field to find a message, and the clear button to start over.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;程序运行时，其消息会显示在此处；有新文本到达时，NECTO 会将此标签页切换到最前面。&lt;/p&gt;&lt;p&gt;使用搜索框查找消息，使用清除按钮重新开始。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Stop the debug session from the debugger toolbar when you are finished.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Use the integrated terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;完成后，请从调试器工具栏停止调试会话。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;使用集成终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every project hits a compiler error sooner or later. This tutorial shows how to find and fix one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个项目迟早都会遇到编译错误。本教程介绍如何找到并修复错误。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Make a mistake</source>
+        <translation>制造一个错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial deletes the semicolon &lt;code&gt;;&lt;/code&gt; after &lt;code&gt;return 0&lt;/code&gt;, the kind of typo that stops a build. In your own code, delete one at the end of a line and save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会删除 &lt;code&gt;return 0&lt;/code&gt; 后面的分号 &lt;code&gt;;&lt;/code&gt;，这正是会导致构建中断的那类笔误。在您自己的代码中，请删除某行末尾的分号，并使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存。&lt;/p&gt;&lt;p&gt;按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt; to compile the active project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;，编译活动项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Everything the compiler printed is in &lt;strong&gt;Compile output&lt;/strong&gt;. Use its search field to find a word in a long log.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编译器打印的所有内容都在&lt;strong&gt;编译输出&lt;/strong&gt;中。使用其搜索框可在较长的日志中查找字词。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Jump to the error</source>
+        <translation>跳转到错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Issues&lt;/strong&gt; lists the errors and warnings, each with its file and line.&lt;/p&gt;&lt;p&gt;Double-click the error to open the file at that line.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;问题&lt;/strong&gt;列出了错误和警告，并注明各自所在的文件和行。&lt;/p&gt;&lt;p&gt;双击错误即可打开文件并定位到该行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Filter the list</source>
+        <translation>筛选列表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn errors, warnings and hints on or off with these buttons to focus on what matters.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用这些按钮打开或关闭错误、警告和提示的显示，以便专注于重要内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Explain the errors</source>
+        <translation>解释错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Stuck on an error? &lt;strong&gt;Explain all&lt;/strong&gt; asks the AI for an explanation and a suggested fix.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;被某个错误难住了？&lt;strong&gt;全部解释&lt;/strong&gt;会请求 AI 给出解释和修复建议。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fix it</source>
+        <translation>修复错误</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Put the semicolon back and save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将分号放回原处，使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build again</source>
+        <translation>重新构建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial continues when the build is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fixed</source>
+        <translation>已修复</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;No errors this time: &lt;strong&gt;Issues&lt;/strong&gt; says &lt;strong&gt;No issues found&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Check memory usage&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;这次没有错误：&lt;strong&gt;问题&lt;/strong&gt;中显示&lt;strong&gt;未发现问题&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;查看内存使用情况&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Change the configuration of a project</source>
+        <translation>更改项目的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A project builds with one configuration: its MCU, board, compiler, programmer and SDK.&lt;/p&gt;&lt;p&gt;Let's switch it to another configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目使用一个配置进行构建：其 MCU、开发板、编译器、编程器和 SDK。&lt;/p&gt;&lt;p&gt;让我们将其切换到另一个配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The active configuration</source>
+        <translation>活动配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The configuration of the active project shows here.&lt;/p&gt;&lt;p&gt;Click it. You can also right-click a project in the &lt;strong&gt;Project explorer&lt;/strong&gt; and choose &lt;strong&gt;Change project configuration&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;活动项目的配置显示在此处。&lt;/p&gt;&lt;p&gt;点击它。您也可以在&lt;strong&gt;项目资源管理器&lt;/strong&gt;中右键单击项目，然后选择&lt;strong&gt;更改项目配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose a configuration</source>
+        <translation>选择配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your configurations are listed and the current one is selected. Those that do not fit this project type are grayed out.&lt;/p&gt;&lt;p&gt;Click the configuration you want. Missing a suitable one? Use the &lt;strong&gt;Create new configuration&lt;/strong&gt; card.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处列出了您的所有配置，并选中了当前配置。不适合此项目类型的配置显示为灰色。&lt;/p&gt;&lt;p&gt;点击您想要的配置。没有合适的？请使用&lt;strong&gt;新建配置&lt;/strong&gt;卡片。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Apply it</source>
+        <translation>应用配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Apply configuration&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO copies the configuration into the project's &lt;code&gt;.meproject&lt;/code&gt; folder, uses a new &lt;code&gt;build-&amp;lt;configuration&amp;gt;&lt;/code&gt; output folder, deletes the previous build output and parses the project again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;应用配置&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;NECTO 会将该配置复制到项目的 &lt;code&gt;.meproject&lt;/code&gt; 文件夹，使用新的 &lt;code&gt;build-&amp;lt;configuration&amp;gt;&lt;/code&gt; 输出文件夹，删除之前的构建输出，并重新解析项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Reconfiguring</source>
+        <translation>正在重新配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO installs any missing packages and parses the project. The tutorial continues when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会安装所有缺少的软件包并解析项目。完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>New configuration in use</source>
+        <translation>新配置已生效</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project now builds with the configuration shown here. Hover over it to see the details.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目现在使用此处显示的配置进行构建。将鼠标悬停在其上可查看详细信息。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration notices</source>
+        <translation>配置通知</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This icon appears when the project's configuration was edited elsewhere, or is not installed on this computer.&lt;/p&gt;&lt;p&gt;Click it, then choose &lt;strong&gt;Use updated configuration&lt;/strong&gt; or &lt;strong&gt;Keep project configuration&lt;/strong&gt;, or &lt;strong&gt;Install configuration&lt;/strong&gt; if it is missing.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当项目的配置在其他位置被编辑，或未安装在此计算机上时，会出现此图标。&lt;/p&gt;&lt;p&gt;点击它，然后选择&lt;strong&gt;使用更新后的配置&lt;/strong&gt;或&lt;strong&gt;保留项目配置&lt;/strong&gt;；如果缺少该配置，则选择&lt;strong&gt;安装配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Build the project to check it with the new configuration.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Set the MCU clock and configuration registers&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建项目，以使用新配置进行检查。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;设置 MCU 时钟和配置寄存器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Which compiler?</source>
+        <translation>选择哪种编译器？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The compiler is part of the configuration. NECTO offers the compilers that support your MCU:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;mikroC AI&lt;/strong&gt;: MIKROE's compilers for ARM, PIC, PIC32, dsPIC and AVR.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;GCC&lt;/strong&gt; and &lt;strong&gt;Clang&lt;/strong&gt;: open-source toolchains for ARM, RISC-V, RX and RL78.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Microchip XC8, XC16, XC32&lt;/strong&gt;: for PIC, dsPIC and PIC32.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;编译器是配置的一部分。NECTO 会提供支持您的 MCU 的编译器：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;mikroC AI&lt;/strong&gt;：MIKROE 面向 ARM、PIC、PIC32、dsPIC 和 AVR 的编译器。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;GCC&lt;/strong&gt; 和 &lt;strong&gt;Clang&lt;/strong&gt;：面向 ARM、RISC-V、RX 和 RL78 的开源工具链。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Microchip XC8, XC16, XC32&lt;/strong&gt;：面向 PIC、dsPIC 和 PIC32。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Edit a configuration</source>
+        <translation>编辑配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Edit&lt;/strong&gt; on the configuration whose compiler you want to change. (When you create a configuration, the same &lt;strong&gt;Compiler&lt;/strong&gt; row is there.)&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在要更改编译器的配置上点击&lt;strong&gt;编辑&lt;/strong&gt;。（创建配置时，也会有相同的&lt;strong&gt;编译器&lt;/strong&gt;行。）&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Compiler row</source>
+        <translation>“编译器”行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The selected compiler and its version are shown here. NECTO picks a compatible one when you choose the MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示所选编译器及其版本。选择 MCU 时，NECTO 会自动选用兼容的编译器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Change the compiler</source>
+        <translation>更换编译器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Change&lt;/strong&gt; to see every compiler available for this MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;更改&lt;/strong&gt;，查看适用于此 MCU 的所有编译器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick one</source>
+        <translation>选择一个编译器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a compiler to select it.&lt;/p&gt;&lt;p&gt;The SDK must support it too. If it does not, NECTO asks you to change the SDK next.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某个编译器即可将其选中。&lt;/p&gt;&lt;p&gt;SDK 也必须支持该编译器。如果不支持，NECTO 随后会要求您更换 SDK。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose&lt;/strong&gt; to use the selected compiler. The tutorial continues when the list closes.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择&lt;/strong&gt;以使用所选编译器。列表关闭后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Compiler settings</source>
+        <translation>编译器设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Settings&lt;/strong&gt; opens the compiler's options, for example the debugger it uses. The Microchip XC compilers have no settings here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;设置&lt;/strong&gt;用于打开编译器的选项，例如它使用的调试器。Microchip XC 编译器在此处没有设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save configuration&lt;/strong&gt;. NECTO installs the compiler if it is missing.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存配置&lt;/strong&gt;。如果缺少该编译器，NECTO 会进行安装。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Compiler chosen</source>
+        <translation>编译器已选定</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Projects that use this configuration keep their own copy. A notice icon in the status bar offers &lt;strong&gt;Use updated configuration&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Change the project configuration&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用此配置的项目会保留各自的副本。状态栏中的通知图标会提供&lt;strong&gt;使用更新后的配置&lt;/strong&gt;选项。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;更改项目配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build settings</source>
+        <translation>构建设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO projects are CMake projects. Their build settings are per project: the target that is built, where the output goes, CMake cache entries and the build steps.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 项目是 CMake 项目。每个项目都有自己的构建设置：要构建的目标、输出位置、CMake 缓存条目以及构建步骤。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the build settings</source>
+        <translation>打开构建设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click your project in the &lt;strong&gt;Project explorer&lt;/strong&gt;: its menu has &lt;strong&gt;Build settings…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;项目资源管理器&lt;/strong&gt;中右键单击您的项目：其菜单中有&lt;strong&gt;构建设置…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build settings…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建设置…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Active target</source>
+        <translation>活动目标</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The target that &lt;strong&gt;Build&lt;/strong&gt;, &lt;strong&gt;Run&lt;/strong&gt; and &lt;strong&gt;Debug&lt;/strong&gt; use, when the project has more than one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当项目有多个目标时，&lt;strong&gt;构建&lt;/strong&gt;、&lt;strong&gt;运行&lt;/strong&gt;和&lt;strong&gt;调试&lt;/strong&gt;所使用的目标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build output path</source>
+        <translation>构建输出路径</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The folder for the generated build files. Type a path or use &lt;strong&gt;Browse…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;存放所生成构建文件的文件夹。输入路径或使用&lt;strong&gt;浏览…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Cache entries</source>
+        <translation>缓存条目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;CMake variables passed to the build, such as &lt;code&gt;CMAKE_BUILD_TYPE&lt;/code&gt;. Search them, or select one and click &lt;strong&gt;Remove&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;传递给构建过程的 CMake 变量，例如 &lt;code&gt;CMAKE_BUILD_TYPE&lt;/code&gt;。您可以搜索条目，或选中一个条目并点击&lt;strong&gt;移除&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add an entry</source>
+        <translation>添加条目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add&lt;/strong&gt; asks for the key, its type and the value.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加&lt;/strong&gt;会要求输入键、键的类型和值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build steps</source>
+        <translation>构建步骤</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;What a build and a clean run. By default a build runs &lt;code&gt;cmake --build&lt;/code&gt; and a clean runs the CMake &lt;code&gt;clean&lt;/code&gt; target.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建和清理时运行的内容。默认情况下，构建会运行 &lt;code&gt;cmake --build&lt;/code&gt;，清理会运行 CMake 的 &lt;code&gt;clean&lt;/code&gt; 目标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a step</source>
+        <translation>添加步骤</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add step&lt;/strong&gt; adds to the list. With an install step, a build also builds the &lt;code&gt;install&lt;/code&gt; target when the active target has one. A custom step runs a program of your own before or after CMake's step.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加步骤&lt;/strong&gt;会在列表中新增一项。使用安装步骤时，如果活动目标有 &lt;code&gt;install&lt;/code&gt; 目标，构建也会一并构建它。自定义步骤会在 CMake 的步骤之前或之后运行您自己的程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to apply the settings, or &lt;strong&gt;Cancel&lt;/strong&gt; to discard them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以应用设置，或点击&lt;strong&gt;取消&lt;/strong&gt;以放弃更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Settings saved</source>
+        <translation>设置已保存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The next build uses them.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Build and fix errors&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;下次构建会使用这些设置。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;构建并修复错误&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code intelligence</source>
+        <translation>代码智能</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO's language server reads your project and its SDK, so the editor can complete code, jump to definitions and find references.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 的语言服务器会读取您的项目及其 SDK，因此编辑器可以补全代码、跳转到定义和查找引用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Double-click a source file, for example &lt;code&gt;main.c&lt;/code&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;双击一个源文件，例如 &lt;code&gt;main.c&lt;/code&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code completion</source>
+        <translation>代码补全</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Start typing a function or variable name: suggestions appear as you type. Press &lt;kbd&gt;Ctrl+Space&lt;/kbd&gt; to ask for them at any time.&lt;/p&gt;&lt;p&gt;Pick one with the arrow keys and press &lt;kbd&gt;Enter&lt;/kbd&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;开始输入函数名或变量名：建议会随着输入出现。随时按 &lt;kbd&gt;Ctrl+Space&lt;/kbd&gt; 即可主动调出建议。&lt;/p&gt;&lt;p&gt;使用方向键选择一项，然后按 &lt;kbd&gt;Enter&lt;/kbd&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Go to definition</source>
+        <translation>转到定义</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Hold &lt;kbd&gt;Ctrl&lt;/kbd&gt; and click a function name, or put the cursor on it and press &lt;kbd&gt;F12&lt;/kbd&gt;, to open where it is defined.&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Alt+Left&lt;/kbd&gt; brings you back.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;按住 &lt;kbd&gt;Ctrl&lt;/kbd&gt; 并点击函数名，或将光标置于函数名上并按 &lt;kbd&gt;F12&lt;/kbd&gt;，即可打开其定义位置。&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Alt+Left&lt;/kbd&gt; 可返回原处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>References and header files</source>
+        <translation>引用和头文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a name for &lt;strong&gt;Go to Definition&lt;/strong&gt;, its references and more.&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Shift+F4&lt;/kbd&gt; switches between a source file and its header (&lt;strong&gt;Switch Header/Source&lt;/strong&gt;).&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击某个名称，可使用&lt;strong&gt;转到定义&lt;/strong&gt;、查看其引用等功能。&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Shift+F4&lt;/kbd&gt; 可在源文件与其头文件之间切换（&lt;strong&gt;切换头文件/源文件&lt;/strong&gt;）。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Go to a symbol</source>
+        <translation>转到符号</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Press &lt;kbd&gt;Ctrl+T&lt;/kbd&gt; (&lt;strong&gt;Go to Workspace Symbol...&lt;/strong&gt;) and type part of a name to jump to any function, type or variable in the project.&lt;/p&gt;&lt;p&gt;Underlined code marks problems the language server found; hover it to read them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;按 &lt;kbd&gt;Ctrl+T&lt;/kbd&gt;（&lt;strong&gt;转到工作区符号...&lt;/strong&gt;）并输入名称的一部分，即可跳转到项目中的任意函数、类型或变量。&lt;/p&gt;&lt;p&gt;带下划线的代码表示语言服务器发现的问题；将鼠标悬停在其上即可查看。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code model status</source>
+        <translation>代码模型状态</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Issues&lt;/strong&gt; shows messages from the language server, for example while it indexes the project. Completion and navigation work fully once indexing is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;问题&lt;/strong&gt;会显示来自语言服务器的消息，例如在它为项目建立索引时。索引完成后，补全和导航功能才能完全正常工作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Language server log</source>
+        <translation>语言服务器日志</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the output tabs: the menu turns pages such as &lt;strong&gt;Language server&lt;/strong&gt; on and off.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击输出标签页：该菜单可打开或关闭&lt;strong&gt;语言服务器&lt;/strong&gt;等页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Language server</source>
+        <translation>语言服务器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Language server&lt;/strong&gt; to show its page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;语言服务器&lt;/strong&gt;以显示其页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>When something stops working</source>
+        <translation>当某些功能停止工作时</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The language server's own messages and errors appear here. Look here first if completion or navigation stops working.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;语言服务器自身的消息和错误显示在此处。如果补全或导航停止工作，请先查看这里。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next, try &lt;strong&gt;Explore the Library manager&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接下来，请尝试&lt;strong&gt;探索库管理器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>CODEGRIP</source>
+        <translation>CODEGRIP</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;CODEGRIP is MIKROE's programmer and debugger. Every board on the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; is programmed and debugged through its own CODEGRIP, over the network.&lt;/p&gt;&lt;p&gt;When you connect to a remote board, NECTO sets CODEGRIP up for you: device address, ports, link password and target options. This tutorial shows where those settings live.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;CODEGRIP 是 MIKROE 的编程器和调试器。&lt;strong&gt;远程板卡农场&lt;/strong&gt;中的每块开发板都通过各自的 CODEGRIP 经由网络进行编程和调试。&lt;/p&gt;&lt;p&gt;当您连接到远程开发板时，NECTO 会为您设置好 CODEGRIP：设备地址、端口、链接密码和目标选项。本教程介绍这些设置所在的位置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Before you start</source>
+        <translation>开始之前</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open a project whose configuration uses CODEGRIP, with no remote board connected.&lt;/p&gt;&lt;p&gt;During a Remote Board Farm session NECTO manages CODEGRIP itself, and the programmer button takes you to the board instead.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开一个配置中使用 CODEGRIP 的项目，并且不要连接远程开发板。&lt;/p&gt;&lt;p&gt;在远程板卡农场会话期间，NECTO 会自行管理 CODEGRIP，此时点击编程器按钮会转到开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Programmer button</source>
+        <translation>编程器按钮</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This button shows the programmer device of the active project.&lt;/p&gt;&lt;p&gt;Click it to open &lt;strong&gt;Programmer settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此按钮显示活动项目的编程器设备。&lt;/p&gt;&lt;p&gt;点击它可打开&lt;strong&gt;编程器设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Available devices</source>
+        <translation>可用设备</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The CODEGRIPs NECTO found, with their serial number and IP address. Select the one the project should use.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 找到的 CODEGRIP 及其序列号和 IP 地址。选择项目要使用的设备。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Scan</source>
+        <translation>扫描</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Scan&lt;/strong&gt; looks for CODEGRIPs again, including at the Wi-Fi addresses set under &lt;strong&gt;Scan settings&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Remote Board Farm boards need no scan: NECTO picks the farm's CODEGRIP when you connect.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;扫描&lt;/strong&gt;会再次查找 CODEGRIP，包括在&lt;strong&gt;扫描设置&lt;/strong&gt;中设置的 Wi-Fi 地址。&lt;/p&gt;&lt;p&gt;远程板卡农场的开发板无需扫描：您连接时，NECTO 会自动选用农场的 CODEGRIP。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Scan settings</source>
+        <translation>扫描设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Scan settings…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;扫描设置…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Wi-Fi options</source>
+        <translation>Wi-Fi 选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A CODEGRIP reachable over the network: its &lt;strong&gt;Address&lt;/strong&gt;, &lt;strong&gt;Scan port&lt;/strong&gt;, &lt;strong&gt;Communication port&lt;/strong&gt; and &lt;strong&gt;Link password&lt;/strong&gt;. &lt;strong&gt;Add&lt;/strong&gt; puts the address on the &lt;strong&gt;Remote scan addresses&lt;/strong&gt; list.&lt;/p&gt;&lt;p&gt;For a remote board, NECTO fills these in from the farm.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;可通过网络访问的 CODEGRIP：其&lt;strong&gt;地址&lt;/strong&gt;、&lt;strong&gt;扫描端口&lt;/strong&gt;、&lt;strong&gt;通信端口&lt;/strong&gt;和&lt;strong&gt;链接密码&lt;/strong&gt;。&lt;strong&gt;添加&lt;/strong&gt;会将地址放入&lt;strong&gt;远程扫描地址&lt;/strong&gt;列表。&lt;/p&gt;&lt;p&gt;对于远程开发板，NECTO 会根据农场信息自动填写这些内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>GDB server options</source>
+        <translation>GDB 服务器选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Debugging goes through the CODEGRIP GDB server. &lt;strong&gt;Auto-start local GDB server&lt;/strong&gt; starts it for you; &lt;strong&gt;Connect to remote GDB server&lt;/strong&gt; uses one already running at &lt;strong&gt;Address&lt;/strong&gt;, &lt;strong&gt;Control port&lt;/strong&gt; and &lt;strong&gt;GDB port&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;For a remote board, NECTO sets the server up as the farm needs.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试通过 CODEGRIP GDB 服务器进行。&lt;strong&gt;自动启动本地 GDB 服务器&lt;/strong&gt;会为您启动该服务器；&lt;strong&gt;连接到远程 GDB 服务器&lt;/strong&gt;则使用已在&lt;strong&gt;地址&lt;/strong&gt;、&lt;strong&gt;控制端口&lt;/strong&gt;和 &lt;strong&gt;GDB 端口&lt;/strong&gt;上运行的服务器。&lt;/p&gt;&lt;p&gt;对于远程开发板，NECTO 会按农场的要求设置服务器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Target options</source>
+        <translation>目标选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Options CODEGRIP offers for the project's MCU. They load from CODEGRIP, so they can take a moment to appear.&lt;/p&gt;&lt;p&gt;For a remote board, NECTO applies the options the farm set for that board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;CODEGRIP 为项目的 MCU 提供的选项。这些选项从 CODEGRIP 加载，因此可能需要稍等片刻才会出现。&lt;/p&gt;&lt;p&gt;对于远程开发板，NECTO 会应用农场为该开发板设置的选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Close the settings</source>
+        <translation>关闭设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Cancel&lt;/strong&gt; to go back to the device list, then &lt;strong&gt;Cancel&lt;/strong&gt; again to close. To keep your changes, click &lt;strong&gt;Apply and rescan&lt;/strong&gt; here, then &lt;strong&gt;Save&lt;/strong&gt; in the device list.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;取消&lt;/strong&gt;返回设备列表，再次点击&lt;strong&gt;取消&lt;/strong&gt;即可关闭。如要保留更改，请在此处点击&lt;strong&gt;应用并重新扫描&lt;/strong&gt;，然后在设备列表中点击&lt;strong&gt;保存&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's CODEGRIP</source>
+        <translation>以上就是 CODEGRIP</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With a remote board you can leave all of this to NECTO.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Flash a program to a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用远程开发板时，这一切都可以交给 NECTO 处理。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;将程序烧录到远程开发板&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>MCU settings</source>
+        <translation>MCU 设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each configuration stores the MCU clock and its configuration registers (oscillator, watchdog, protection bits).&lt;/p&gt;&lt;p&gt;Let's open them from &lt;strong&gt;Configurations&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个配置都会存储 MCU 时钟及其配置寄存器（振荡器、看门狗、保护位）。&lt;/p&gt;&lt;p&gt;让我们从&lt;strong&gt;配置&lt;/strong&gt;中打开它们。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Edit&lt;/strong&gt; on the configuration you want to change.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在要更改的配置上点击&lt;strong&gt;编辑&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the MCU settings</source>
+        <translation>打开 MCU 设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Settings&lt;/strong&gt; in the &lt;strong&gt;MCU&lt;/strong&gt; row.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;MCU&lt;/strong&gt; 行中的&lt;strong&gt;设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clock (MHz)</source>
+        <translation>时钟 (MHz)</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type the frequency the MCU runs at, in megahertz. Delays and baud rates in the SDK are computed from it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入 MCU 的运行频率，以兆赫兹为单位。SDK 中的延时和波特率均据此计算。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Config scheme</source>
+        <translation>配置方案</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick a predefined &lt;strong&gt;Config scheme&lt;/strong&gt; for this MCU and board. It sets the clock and every configuration register at once.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为此 MCU 和开发板选择一个预定义的&lt;strong&gt;配置方案&lt;/strong&gt;。它会一次性设置时钟和所有配置寄存器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration registers</source>
+        <translation>配置寄存器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each register field has its own list of values. Change only the ones you need.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Careful:&lt;/strong&gt; wrong oscillator, protection or debug pin settings can stop the MCU from running or being programmed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个寄存器字段都有自己的取值列表。请仅更改所需的字段。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;注意：&lt;/strong&gt;错误的振荡器、保护或调试引脚设置可能导致 MCU 无法运行或无法编程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the settings</source>
+        <translation>保存设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your changes, or &lt;strong&gt;Cancel&lt;/strong&gt; to discard them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留更改，或点击&lt;strong&gt;取消&lt;/strong&gt;以放弃更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the configuration</source>
+        <translation>保存配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save configuration&lt;/strong&gt; to store it. NECTO builds mikroSDK again with the new values.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存配置&lt;/strong&gt;进行存储。NECTO 会使用新的值重新构建 mikroSDK。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clock and registers set</source>
+        <translation>时钟和寄存器已设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;For the open project, the MCU name in the status bar opens the same settings.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Choose a compiler&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;对于已打开的项目，点击状态栏中的 MCU 名称可打开相同的设置。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;选择编译器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Converter</source>
+        <translation>转换器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Converter shows one value in every form you meet in embedded code: decimal, hex, binary, a character, and the bit patterns of floating-point numbers.&lt;/p&gt;&lt;p&gt;Type in any field and the others follow.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;转换器以嵌入式代码中常见的各种形式显示同一个值：十进制、十六进制、二进制、字符，以及浮点数的位模式。&lt;/p&gt;&lt;p&gt;在任意字段中输入，其他字段会随之更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tools panel</source>
+        <translation>工具面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Converter lives in the &lt;strong&gt;Tools&lt;/strong&gt; panel, with the other tools.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;转换器与其他工具一起位于&lt;strong&gt;工具&lt;/strong&gt;面板中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to the list</source>
+        <translation>返回列表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A tool is open in the panel. Click &lt;strong&gt;Close&lt;/strong&gt; to get back to the list of tools.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;面板中已打开一个工具。点击&lt;strong&gt;关闭&lt;/strong&gt;可返回工具列表。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Converter</source>
+        <translation>打开转换器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Converter&lt;/strong&gt; to open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;转换器&lt;/strong&gt;将其打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Integer conversion</source>
+        <translation>整数转换</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This section converts whole numbers, such as register values and constants. Click its header to expand it if it is collapsed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此部分用于转换整数，例如寄存器值和常量。如果该部分已折叠，请点击其标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Integer width</source>
+        <translation>整数宽度</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick the width of the variable: 8, 16, 32 or 64 bits. Hex and binary show exactly that many bits.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择变量的宽度：8、16、32 或 64 位。十六进制和二进制会按该位数显示。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Signed or unsigned</source>
+        <translation>有符号或无符号</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Signed&lt;/strong&gt; reads the bits as two's complement, so &lt;code&gt;FF&lt;/code&gt; in 8 bits is &lt;code&gt;-1&lt;/code&gt;; &lt;strong&gt;Unsigned&lt;/strong&gt; reads it as &lt;code&gt;255&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;A value that does not fit the width and sign is marked as out of range.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;有符号&lt;/strong&gt;按二进制补码读取各位，因此 8 位的 &lt;code&gt;FF&lt;/code&gt; 为 &lt;code&gt;-1&lt;/code&gt;；&lt;strong&gt;无符号&lt;/strong&gt;则将其读作 &lt;code&gt;255&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;不符合所选宽度和符号的值会被标记为超出范围。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Decimal</source>
+        <translation>十进制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a whole number here, for example &lt;code&gt;200&lt;/code&gt;. Hex, binary and character update as you type.&lt;/p&gt;&lt;p&gt;Try it, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处输入一个整数，例如 &lt;code&gt;200&lt;/code&gt;。十六进制、二进制和字符会随输入同步更新。&lt;/p&gt;&lt;p&gt;试一试，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Hex</source>
+        <translation>十六进制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The hex field keeps a fixed number of digits. Typing overwrites the digit at the caret, &lt;strong&gt;Backspace&lt;/strong&gt; and &lt;strong&gt;Delete&lt;/strong&gt; write a zero, and typing at the end shifts the value left.&lt;/p&gt;&lt;p&gt;The copy button at the right copies the value.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;十六进制字段保持固定的位数。输入会覆盖光标处的数字，&lt;strong&gt;Backspace&lt;/strong&gt; 和 &lt;strong&gt;Delete&lt;/strong&gt; 会写入零，在末尾输入则会使数值左移。&lt;/p&gt;&lt;p&gt;右侧的复制按钮可复制该值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Binary</source>
+        <translation>二进制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The bits in groups of four, sixteen per line. Edit them the same way as hex: type &lt;code&gt;0&lt;/code&gt; or &lt;code&gt;1&lt;/code&gt; to overwrite a bit.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;各位按四位一组显示，每行十六位。编辑方式与十六进制相同：输入 &lt;code&gt;0&lt;/code&gt; 或 &lt;code&gt;1&lt;/code&gt; 可覆盖一位。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Character</source>
+        <translation>字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The character whose code is the lowest byte of the value. Type a single character to see its code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编码等于该值最低字节的字符。输入单个字符即可查看其编码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Floating-point conversion</source>
+        <translation>浮点转换</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This section shows how a real number is stored. Click its header to expand it if it is collapsed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此部分显示实数的存储方式。如果该部分已折叠，请点击其标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Precision</source>
+        <translation>精度</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;32-bit&lt;/strong&gt; is a C &lt;code&gt;float&lt;/code&gt;, &lt;strong&gt;64-bit&lt;/strong&gt; a &lt;code&gt;double&lt;/code&gt;. The Microchip and radix 1.15 forms exist only in 32-bit.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;32 位&lt;/strong&gt;对应 C 语言的 &lt;code&gt;float&lt;/code&gt;，&lt;strong&gt;64 位&lt;/strong&gt;对应 &lt;code&gt;double&lt;/code&gt;。Microchip 和 radix 1.15 形式仅支持 32 位。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Binary or hex</source>
+        <translation>二进制或十六进制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Shows the bit patterns below in binary or in hex. Switching keeps the value.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;以二进制或十六进制显示下方的位模式。切换时数值保持不变。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Decimal value</source>
+        <translation>十进制值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a number such as &lt;code&gt;3.14&lt;/code&gt; or &lt;code&gt;-0.5&lt;/code&gt;. The bit patterns below fill in.&lt;/p&gt;&lt;p&gt;Try it, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一个数，例如 &lt;code&gt;3.14&lt;/code&gt; 或 &lt;code&gt;-0.5&lt;/code&gt;。下方的位模式会自动填充。&lt;/p&gt;&lt;p&gt;试一试，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>IEEE 754</source>
+        <translation>IEEE 754</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The standard float layout most compilers use: sign, exponent and fraction. You can also type a bit pattern here, for example one read from memory, to see its value.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;大多数编译器使用的标准浮点格式：符号、指数和尾数。您也可以在此处输入位模式（例如从内存中读取的位模式）来查看其数值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Microchip</source>
+        <translation>Microchip</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The 32-bit Microchip float format, used by some 8-bit PIC compilers and older libraries. It stores the same value with the exponent first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;32 位 Microchip 浮点格式，由部分 8 位 PIC 编译器和较旧的库使用。它存储相同的数值，但指数在最前面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Radix 1.15</source>
+        <translation>Radix 1.15</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The 16-bit fixed-point (Q15) form used by dsPIC DSP code. It holds values from &lt;code&gt;-1&lt;/code&gt; to just under &lt;code&gt;1&lt;/code&gt;; anything outside is marked as out of range.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;dsPIC DSP 代码使用的 16 位定点（Q15）形式。它可表示从 &lt;code&gt;-1&lt;/code&gt; 到略小于 &lt;code&gt;1&lt;/code&gt; 的数值；超出此范围的值会被标记为超出范围。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Convert anything</source>
+        <translation>转换任意数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type in any field and copy the form you need with its copy button.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在任意字段中输入，然后使用复制按钮复制所需的形式。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your own board</source>
+        <translation>您自己的开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Built your own hardware? Describe it once with the &lt;strong&gt;Custom board tool&lt;/strong&gt; and choose it like any other board when you create a configuration.&lt;/p&gt;&lt;p&gt;You will name the board, pick its MCU and add its mikroBUS sockets.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;制作了自己的硬件？使用&lt;strong&gt;自定义开发板工具&lt;/strong&gt;描述一次，创建配置时即可像选择其他开发板一样选择它。&lt;/p&gt;&lt;p&gt;您将为开发板命名、选择其 MCU 并添加 mikroBUS 插座。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Import or create</source>
+        <translation>导入或创建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Have a board ZIP exported from NECTO? Drop it here or click &lt;strong&gt;Browse…&lt;/strong&gt; to import it.&lt;/p&gt;&lt;p&gt;Otherwise, create the board manually below.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;有从 NECTO 导出的开发板 ZIP 文件？将其拖放到此处，或点击&lt;strong&gt;浏览…&lt;/strong&gt;进行导入。&lt;/p&gt;&lt;p&gt;否则，请在下方手动创建开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Board name</source>
+        <translation>开发板名称</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name for your board. It is how the board is listed in the board choice.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入开发板的名称。选择开发板时，列表中会显示此名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>SDK version</source>
+        <translation>SDK 版本</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose the SDK the board is generated for. Its MCU must be supported by this SDK.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择为哪个 SDK 生成该开发板。此 SDK 必须支持开发板的 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Board image</source>
+        <translation>开发板图片</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Optionally add a picture of the board: PNG, JPG or BMP, up to 2 MB.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;可选择添加开发板的图片：PNG、JPG 或 BMP，最大 2 MB。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose the MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以选择 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose the MCU</source>
+        <translation>选择 MCU</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Search for and click the MCU on your board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;搜索并点击您开发板上的 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to define the sockets.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以定义插座。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a mikroBUS socket</source>
+        <translation>添加 mikroBUS 插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Add mikroBUS socket&lt;/strong&gt; for each mikroBUS socket on the board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;针对开发板上的每个 mikroBUS 插座，分别点击一次&lt;strong&gt;添加 mikroBUS 插座&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Map the pins</source>
+        <translation>映射引脚</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;For each socket signal (AN, RST, CS, SCK, MISO, MOSI, PWM, INT, RX, TX, SCL, SDA) choose the MCU pin it is wired to.&lt;/p&gt;&lt;p&gt;The count at the bottom shows how many pins are assigned.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为插座的每个信号（AN、RST、CS、SCK、MISO、MOSI、PWM、INT、RX、TX、SCL、SDA）选择其所连接的 MCU 引脚。&lt;/p&gt;&lt;p&gt;底部的计数显示已分配的引脚数。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the socket</source>
+        <translation>保存插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to add the socket to the board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;，将插座添加到开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Edit or remove a socket</source>
+        <translation>编辑或移除插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Edit pin mapping&lt;/strong&gt; reopens the socket's pins; the trash icon removes the socket. &lt;strong&gt;Add mikroBUS socket&lt;/strong&gt; adds another one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;编辑引脚映射&lt;/strong&gt;可重新打开该插座的引脚；点击垃圾桶图标可移除插座。&lt;strong&gt;添加 mikroBUS 插座&lt;/strong&gt;可再添加一个。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create the board</source>
+        <translation>创建开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Create board&lt;/strong&gt;. NECTO generates the board files and installs the board in the SDK.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;创建开发板&lt;/strong&gt;。NECTO 会生成开发板文件，并将开发板安装到 SDK 中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Board created</source>
+        <translation>开发板已创建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your board is listed when you choose a board in a configuration. Run the tool again from &lt;strong&gt;Tools&lt;/strong&gt; to create more.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Create a configuration&lt;/strong&gt; with your new board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在配置中选择开发板时，会列出您的开发板。如需创建更多开发板，请从&lt;strong&gt;工具&lt;/strong&gt;中再次运行此工具。&lt;/p&gt;&lt;p&gt;接下来，请使用您的新开发板尝试&lt;strong&gt;创建配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Two pages for debugging</source>
+        <translation>两个调试页面</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The output panel has two pages for debug sessions:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Application output&lt;/strong&gt;: what your program prints.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Debugger output&lt;/strong&gt;: what the debugger does behind the scenes.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;输出面板中有两个用于调试会话的页面：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;应用程序输出&lt;/strong&gt;：程序打印的内容。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;调试器输出&lt;/strong&gt;：调试器在后台执行的操作。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Text your program prints while it is debugged on a board appears here. The page comes forward by itself when the program prints.&lt;/p&gt;&lt;p&gt;It needs &lt;strong&gt;Standard output&lt;/strong&gt; set to &lt;strong&gt;Application output&lt;/strong&gt; in the SDK settings of the project's configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在开发板上调试程序时，程序打印的文本会显示在此处。程序打印内容时，此页面会自动切换到最前面。&lt;/p&gt;&lt;p&gt;这需要在项目配置的 SDK 设置中将&lt;strong&gt;标准输出&lt;/strong&gt;设为&lt;strong&gt;应用程序输出&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Turn on Debugger output</source>
+        <translation>启用调试器输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the output tabs: the menu turns pages such as &lt;strong&gt;Debugger output&lt;/strong&gt; on and off.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击输出标签页：该菜单可打开或关闭&lt;strong&gt;调试器输出&lt;/strong&gt;等页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debugger output</source>
+        <translation>调试器输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debugger output&lt;/strong&gt; to show its page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试器输出&lt;/strong&gt;以显示其页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The debug adapter's messages, the gdb commands NECTO sends and the remote packets show here.&lt;/p&gt;&lt;p&gt;It fills from the next debug session on.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示调试适配器的消息、NECTO 发送的 gdb 命令以及远程数据包。&lt;/p&gt;&lt;p&gt;从下一次调试会话开始，此处会填充内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>When to look where</source>
+        <translation>何时查看何处</translation>
+    </message>
+    <message>
+        <source>&lt;ul&gt;&lt;li&gt;The session does not start, a breakpoint is never hit, or stepping looks wrong: check &lt;strong&gt;Debugger output&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;Your &lt;code&gt;printf&lt;/code&gt; text or UART log: &lt;strong&gt;Application output&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;The build failed before the session: &lt;strong&gt;Compile output&lt;/strong&gt; and &lt;strong&gt;Issues&lt;/strong&gt;.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;ul&gt;&lt;li&gt;会话无法启动、断点从未命中或单步执行看起来不正常：请查看&lt;strong&gt;调试器输出&lt;/strong&gt;。&lt;/li&gt;&lt;li&gt;您的 &lt;code&gt;printf&lt;/code&gt; 文本或 UART 日志：请查看&lt;strong&gt;应用程序输出&lt;/strong&gt;。&lt;/li&gt;&lt;li&gt;会话开始前构建失败：请查看&lt;strong&gt;编译输出&lt;/strong&gt;和&lt;strong&gt;问题&lt;/strong&gt;。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Build messages land in &lt;strong&gt;Compile output&lt;/strong&gt;. Errors and warnings are also listed under &lt;strong&gt;Issues&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建消息显示在&lt;strong&gt;编译输出&lt;/strong&gt;中。错误和警告还会列在&lt;strong&gt;问题&lt;/strong&gt;中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>You know where to look</source>
+        <translation>您已知道该查看哪里</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Debugger output is noisy: turn it off the same way when you no longer need it.&lt;/p&gt;&lt;p&gt;Back to the basics? Try &lt;strong&gt;Debug a program on a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试器输出的内容较多：不再需要时，请以同样的方式将其关闭。&lt;/p&gt;&lt;p&gt;想回到基础内容？请尝试&lt;strong&gt;在远程开发板上调试程序&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The code editor</source>
+        <translation>代码编辑器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial shows the everyday editor tasks: opening files in tabs, saving, closing and splitting the editor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程介绍日常的编辑器操作：在标签页中打开文件、保存、关闭以及拆分编辑器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open a file</source>
+        <translation>打开文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Expand your project and double-click a source file, for example &lt;code&gt;main.c&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt; when it is open.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;展开您的项目并双击一个源文件，例如 &lt;code&gt;main.c&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;打开后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tabs</source>
+        <translation>标签页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every file opens in its own tab at the top of the editor. Click a tab to switch to it, or press &lt;kbd&gt;Ctrl+Tab&lt;/kbd&gt; for the next one.&lt;/p&gt;&lt;p&gt;Close a tab with its &lt;strong&gt;x&lt;/strong&gt; or &lt;kbd&gt;Ctrl+W&lt;/kbd&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个文件都会在编辑器顶部的单独标签页中打开。点击标签页即可切换到该文件，或按 &lt;kbd&gt;Ctrl+Tab&lt;/kbd&gt; 切换到下一个。&lt;/p&gt;&lt;p&gt;使用标签页的 &lt;strong&gt;x&lt;/strong&gt; 或 &lt;kbd&gt;Ctrl+W&lt;/kbd&gt; 可将其关闭。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Edit and save</source>
+        <translation>编辑和保存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a change in the file, then press &lt;kbd&gt;Ctrl+S&lt;/kbd&gt; to save it.&lt;/p&gt;&lt;p&gt;If you close a file with unsaved changes, NECTO asks whether to save them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在文件中输入更改，然后按 &lt;kbd&gt;Ctrl+S&lt;/kbd&gt; 保存。&lt;/p&gt;&lt;p&gt;如果关闭含有未保存更改的文件，NECTO 会询问是否保存。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The File menu</source>
+        <translation>“文件”菜单</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open &lt;strong&gt;File&lt;/strong&gt; to find:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Save&lt;/strong&gt;: the active file&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Save all&lt;/strong&gt;: every open file (&lt;kbd&gt;Ctrl+Shift+Alt+S&lt;/kbd&gt;)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Close&lt;/strong&gt;: the active file&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Close all&lt;/strong&gt;: every open file (&lt;kbd&gt;Ctrl+Shift+W&lt;/kbd&gt;)&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;打开&lt;strong&gt;文件&lt;/strong&gt;菜单可找到：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;保存&lt;/strong&gt;：活动文件&lt;/li&gt;&lt;li&gt;&lt;strong&gt;全部保存&lt;/strong&gt;：所有打开的文件（&lt;kbd&gt;Ctrl+Shift+Alt+S&lt;/kbd&gt;）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;关闭&lt;/strong&gt;：活动文件&lt;/li&gt;&lt;li&gt;&lt;strong&gt;全部关闭&lt;/strong&gt;：所有打开的文件（&lt;kbd&gt;Ctrl+Shift+W&lt;/kbd&gt;）&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Split the editor</source>
+        <translation>拆分编辑器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The buttons at the right end of the tab bar split the editor: &lt;strong&gt;Split vertical&lt;/strong&gt; puts a copy of the active file beside it, &lt;strong&gt;Split horizontal&lt;/strong&gt; below it.&lt;/p&gt;&lt;p&gt;Try one, then open another file in the new half.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;标签栏右端的按钮用于拆分编辑器：&lt;strong&gt;垂直拆分&lt;/strong&gt;会将活动文件的副本放在其旁边，&lt;strong&gt;水平拆分&lt;/strong&gt;则放在其下方。&lt;/p&gt;&lt;p&gt;试用其中一个，然后在新的区域中打开另一个文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Jump back</source>
+        <translation>跳回原处</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After jumping around your code, &lt;kbd&gt;Alt+Left&lt;/kbd&gt; takes you back to where you were and &lt;kbd&gt;Alt+Right&lt;/kbd&gt; forward again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在代码中多次跳转后，&lt;kbd&gt;Alt+Left&lt;/kbd&gt; 会带您返回之前的位置，&lt;kbd&gt;Alt+Right&lt;/kbd&gt; 则再次前进。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>You know the basics</source>
+        <translation>您已掌握基础操作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Use &lt;strong&gt;File &amp;gt; Close all&lt;/strong&gt; to start fresh at any time.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Navigate and complete code&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;随时可使用&lt;strong&gt;文件 &amp;gt; 全部关闭&lt;/strong&gt;重新开始。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;代码导航与补全&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Appearance and debugging</source>
+        <translation>外观和调试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Appearance&lt;/strong&gt; and &lt;strong&gt;Debugging&lt;/strong&gt; pages of Settings control how the IDE looks and how debug sessions behave.&lt;/p&gt;&lt;p&gt;For the color theme, see &lt;strong&gt;Customize your theme and accent color&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;“设置”中的&lt;strong&gt;外观&lt;/strong&gt;和&lt;strong&gt;调试&lt;/strong&gt;页面用于控制 IDE 的外观以及调试会话的行为。&lt;/p&gt;&lt;p&gt;有关颜色主题，请参阅&lt;strong&gt;自定义主题和强调色&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Appearance</source>
+        <translation>外观</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Appearance&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;外观&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flat style</source>
+        <translation>扁平样式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show panels, lists, settings and filters without cards. Lines divide sections and rows, and only the selected item keeps its card.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;不使用卡片显示面板、列表、设置和筛选器。各部分和各行以线条分隔，只有所选项保留卡片。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Generic images only</source>
+        <translation>仅使用通用图片</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show generic icons instead of pictures of Click boards, boards, MCU cards, displays and programmers. The pictures are not downloaded either, which helps on slow connections.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示通用图标，而不是 Click 板、开发板、MCU 卡、显示屏和编程器的图片。这些图片也不会下载，在网速较慢时很有帮助。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Icon panels in lists</source>
+        <translation>列表中的图标底板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Put the icons on Home and in the Tools, Package manager and Remote Board Farm lists on a panel instead of directly on the row.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将主页以及工具、包管理器和远程板卡农场列表中的图标放在底板上，而不是直接放在行上。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Further down the page</source>
+        <translation>页面下方的更多选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Scroll down the Appearance page for:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Indent guides&lt;/strong&gt;: lines at each nesting level of the Project explorer tree&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Animations&lt;/strong&gt;: turn them off to shorten transitions and stop decorative motion&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Shadows&lt;/strong&gt; under dialogs and popups&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;在“外观”页面向下滚动可看到：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;缩进参考线&lt;/strong&gt;：项目资源管理器树中每个嵌套层级的线条&lt;/li&gt;&lt;li&gt;&lt;strong&gt;动画&lt;/strong&gt;：将其关闭可缩短过渡效果并停止装饰性动画&lt;/li&gt;&lt;li&gt;对话框和弹出窗口下的&lt;strong&gt;阴影&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debugging&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Inline debug values</source>
+        <translation>内联调试值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While you debug, show the values of local variables at the end of the lines that use them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试时，在使用局部变量的代码行末尾显示这些变量的值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Remote debugging timeout</source>
+        <translation>远程调试超时</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How many seconds NECTO waits for the remote debugger and the target to respond. Raise it for slow targets or slow networks, for example with a &lt;strong&gt;Remote Board Farm&lt;/strong&gt; board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 等待远程调试器和目标响应的秒数。对于较慢的目标或网络（例如使用&lt;strong&gt;远程板卡农场&lt;/strong&gt;的开发板时），请增大此值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Reset a page</source>
+        <translation>重置页面</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Reset page to defaults&lt;/strong&gt; restores the current page only. Nothing changes until you save.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;将页面重置为默认值&lt;/strong&gt;仅恢复当前页面。在您保存之前不会有任何更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to apply your changes.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以应用更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>All set</source>
+        <translation>一切就绪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next, see &lt;strong&gt;Get help and browse the web&lt;/strong&gt; to find the documentation without leaving NECTO.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接下来，请参阅&lt;strong&gt;获取帮助和浏览网页&lt;/strong&gt;，无需离开 NECTO 即可查找文档。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flash to a remote board</source>
+        <translation>烧录到远程开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial flashes the active project to a board on the &lt;strong&gt;Remote Board Farm&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会将活动项目烧录到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial connects to a free board of the &lt;strong&gt;Remote Board Farm&lt;/strong&gt;; NECTO sets the project up for it.&lt;/p&gt;&lt;p&gt;It continues once the board's camera shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会连接到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中一块空闲的开发板；NECTO 会为其设置项目。&lt;/p&gt;&lt;p&gt;开发板的摄像头画面显示后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO sets the active project up for this board: MCU, CODEGRIP programmer, compiler and SDK. The first time can take a few minutes.&lt;/p&gt;&lt;p&gt;The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会为此开发板设置活动项目：MCU、CODEGRIP 编程器、编译器和 SDK。首次设置可能需要几分钟。&lt;/p&gt;&lt;p&gt;完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flash target</source>
+        <translation>烧录目标</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The remote board's name here tells you where &lt;strong&gt;Flash&lt;/strong&gt; goes. Each farm board is programmed through its own CODEGRIP, over the network.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示的远程开发板名称表明&lt;strong&gt;烧录&lt;/strong&gt;的目标位置。农场中的每块开发板都通过各自的 CODEGRIP 经由网络进行编程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flash</source>
+        <translation>烧录</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Flash&lt;/strong&gt; (Ctrl+P). NECTO builds the project first, then programs the board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;烧录&lt;/strong&gt;（Ctrl+P）。NECTO 会先构建项目，然后对开发板进行编程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Programmer output</source>
+        <translation>编程器输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The programmer's own messages show here while flashing: tool, probe, erase and verify.&lt;/p&gt;&lt;p&gt;The tutorial continues when flashing is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;烧录时，编程器自身的消息会显示在此处：工具、探针、擦除和校验。&lt;/p&gt;&lt;p&gt;烧录完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Watch it run</source>
+        <translation>观看运行情况</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your program is running on the board. Watch its LEDs and display in the camera.&lt;/p&gt;&lt;p&gt;While flashing, the &lt;strong&gt;Flash&lt;/strong&gt; button is a &lt;strong&gt;Stop&lt;/strong&gt; button, in case you need to cancel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的程序正在开发板上运行。请通过摄像头观察其 LED 和显示屏。&lt;/p&gt;&lt;p&gt;烧录期间，&lt;strong&gt;烧录&lt;/strong&gt;按钮会变为&lt;strong&gt;停止&lt;/strong&gt;按钮，以便您在需要时取消。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Something went wrong?</source>
+        <translation>出现问题了？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Build errors and connection warnings are listed under &lt;strong&gt;Issues&lt;/strong&gt;. If you turned off &lt;strong&gt;Automatically apply board configuration&lt;/strong&gt;, a warning here also tells you when the project's MCU differs from the one on the remote board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建错误和连接警告列在&lt;strong&gt;问题&lt;/strong&gt;中。如果您关闭了&lt;strong&gt;自动应用开发板配置&lt;/strong&gt;，当项目的 MCU 与远程开发板上的 MCU 不同时，此处也会显示警告。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flashed</source>
+        <translation>烧录完成</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Change your code and press &lt;strong&gt;Flash&lt;/strong&gt; again to see the new version on the board.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Debug a program on a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更改代码后再次按&lt;strong&gt;烧录&lt;/strong&gt;，即可在开发板上查看新版本。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;在远程开发板上调试程序&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>FreeRTOS awareness</source>
+        <translation>FreeRTOS 感知</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While you debug a FreeRTOS project, NECTO reads the kernel's state from the board: scheduler, tasks, queues and heap.&lt;/p&gt;&lt;p&gt;You need a FreeRTOS project open. No project yet? Create one with the &lt;strong&gt;New project&lt;/strong&gt; wizard and pick the &lt;strong&gt;FreeRTOS Blinky&lt;/strong&gt; project type; &lt;strong&gt;Create your first project&lt;/strong&gt; shows the wizard.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试 FreeRTOS 项目时，NECTO 会从开发板读取内核状态：调度器、任务、队列和堆。&lt;/p&gt;&lt;p&gt;您需要打开一个 FreeRTOS 项目。还没有项目？请使用&lt;strong&gt;新建项目&lt;/strong&gt;向导创建一个，并选择 &lt;strong&gt;FreeRTOS 闪灯&lt;/strong&gt;项目类型；&lt;strong&gt;创建您的第一个项目&lt;/strong&gt;介绍了该向导。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;FreeRTOS Blinky project&lt;/strong&gt; with your default configuration, so every step works on a clean slate.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个 &lt;strong&gt;FreeRTOS 闪灯项目&lt;/strong&gt;，让每个步骤都从干净的状态开始。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial connects to a free board of the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; that has a Click board fitted and is set up for the &lt;strong&gt;GCC for ARM&lt;/strong&gt; compiler, an &lt;strong&gt;STM32F407ZG&lt;/strong&gt; when one is free.&lt;/p&gt;&lt;p&gt;NECTO sets the project up for it. It continues once the board's camera shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会连接到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中一块空闲的开发板，该开发板装有 Click 板并已针对 &lt;strong&gt;GCC for ARM&lt;/strong&gt; 编译器进行设置；如果有空闲的 &lt;strong&gt;STM32F407ZG&lt;/strong&gt;，则优先使用。&lt;/p&gt;&lt;p&gt;NECTO 会为其设置项目。开发板的摄像头画面显示后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO sets the active project up for this board: MCU, CODEGRIP programmer, GCC for ARM compiler and SDK. The first time can take a few minutes.&lt;/p&gt;&lt;p&gt;The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会为此开发板设置活动项目：MCU、CODEGRIP 编程器、GCC for ARM 编译器和 SDK。首次设置可能需要几分钟。&lt;/p&gt;&lt;p&gt;完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>FreeRTOS panel</source>
+        <translation>FreeRTOS 面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;FreeRTOS projects get this &lt;strong&gt;FreeRTOS&lt;/strong&gt; panel. It fills in once a debug session halts the target.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;FreeRTOS 项目会显示此 &lt;strong&gt;FreeRTOS&lt;/strong&gt; 面板。调试会话使目标暂停后，面板中会填充内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debug&lt;/strong&gt; (F9). NECTO builds the project, flashes it through the board's CODEGRIP and starts the debugger.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试&lt;/strong&gt;（F9）。NECTO 会构建项目，通过开发板的 CODEGRIP 进行烧录，然后启动调试器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Building and flashing</source>
+        <translation>正在构建和烧录</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project is being built and flashed. The tutorial continues when the debug session starts.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目正在构建和烧录。调试会话启动后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Let the scheduler run</source>
+        <translation>让调度器运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The program stops at the start of &lt;code&gt;main()&lt;/code&gt;, before any task exists.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Continue&lt;/strong&gt; (F6), wait a second or two, then click the same button again to pause. Then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;程序会在 &lt;code&gt;main()&lt;/code&gt; 的开头停止，此时还没有任何任务。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;继续&lt;/strong&gt;（F6），等待一两秒，然后再次点击同一按钮以暂停。随后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Scheduler and tick</source>
+        <translation>调度器和节拍</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Scheduler&lt;/strong&gt; says whether the scheduler is running, suspended or not started yet. &lt;strong&gt;Tick&lt;/strong&gt; is the kernel tick count.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;调度器&lt;/strong&gt;显示调度器是正在运行、已挂起还是尚未启动。&lt;strong&gt;节拍&lt;/strong&gt;是内核的节拍计数。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tasks</source>
+        <translation>任务</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every task with its &lt;strong&gt;State&lt;/strong&gt;, &lt;strong&gt;Priority&lt;/strong&gt; and &lt;strong&gt;Stack usage&lt;/strong&gt;. A stack close to full is how many FreeRTOS crashes start.&lt;/p&gt;&lt;p&gt;Double-click a task to open the code where it is.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示每个任务及其&lt;strong&gt;状态&lt;/strong&gt;、&lt;strong&gt;优先级&lt;/strong&gt;和&lt;strong&gt;堆栈使用量&lt;/strong&gt;。许多 FreeRTOS 崩溃都始于接近用满的堆栈。&lt;/p&gt;&lt;p&gt;双击任务可打开其当前所在的代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Queues</source>
+        <translation>队列</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Queues, semaphores and mutexes with their &lt;strong&gt;Fill level&lt;/strong&gt;, and which task a mutex is &lt;strong&gt;Held by&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Only objects added to the queue registry appear here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示队列、信号量和互斥量及其&lt;strong&gt;填充程度&lt;/strong&gt;，以及互斥量的&lt;strong&gt;持有者&lt;/strong&gt;是哪个任务。&lt;/p&gt;&lt;p&gt;只有添加到队列注册表的对象才会显示在此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Heap</source>
+        <translation>堆</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How much of the FreeRTOS heap is used and how much is free.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示 FreeRTOS 堆的已用量和可用量。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fresh on every stop</source>
+        <translation>每次停止时刷新</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The panel refreshes each time the target halts: a step, a breakpoint or a pause.&lt;/p&gt;&lt;p&gt;The panel's menu moves it to a sidebar, and it can also be detached into its own window.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每当目标暂停时，面板都会刷新：单步执行、遇到断点或手动暂停。&lt;/p&gt;&lt;p&gt;可通过面板的菜单将其移至侧边栏，也可以将其分离到单独的窗口中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Stop debugger&lt;/strong&gt; (Ctrl+F2) to end the session.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;停止调试器&lt;/strong&gt;（Ctrl+F2）以结束会话。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's FreeRTOS awareness</source>
+        <translation>以上就是 FreeRTOS 感知</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Use these panes whenever a task misbehaves. Release the board with &lt;strong&gt;Release board&lt;/strong&gt; in the camera when you are done.&lt;/p&gt;&lt;p&gt;For the basics of stepping, see &lt;strong&gt;Debug a program on a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当某个任务行为异常时，请使用这些窗格。完成后，请在摄像头画面中使用&lt;strong&gt;释放开发板&lt;/strong&gt;释放开发板。&lt;/p&gt;&lt;p&gt;有关单步执行的基础知识，请参阅&lt;strong&gt;在远程开发板上调试程序&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Branches</source>
+        <translation>分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A branch is a separate line of work: try a feature or a fix without touching the code that already works, then merge it back.&lt;/p&gt;&lt;p&gt;You practice on a repository the tutorial makes for you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;分支是一条独立的工作线：您可以尝试新功能或修复，而不影响已正常工作的代码，然后再将其合并回来。&lt;/p&gt;&lt;p&gt;您将在本教程为您创建的仓库中进行练习。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your practice repository</source>
+        <translation>您的练习仓库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Standard project&lt;/strong&gt; and makes it a small Git repository with a sample history: two commits on &lt;strong&gt;main&lt;/strong&gt;, a &lt;strong&gt;feature/button&lt;/strong&gt; branch and a few uncommitted changes.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会新建一个&lt;strong&gt;标准项目&lt;/strong&gt;，并将其变为一个带有示例历史记录的小型 Git 仓库：&lt;strong&gt;main&lt;/strong&gt; 上有两次提交、一个 &lt;strong&gt;feature/button&lt;/strong&gt; 分支以及一些未提交的更改。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Branch commands</source>
+        <translation>分支命令</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;More actions&lt;/strong&gt; (…) menu has a &lt;strong&gt;Branch&lt;/strong&gt; submenu: &lt;strong&gt;Check out…&lt;/strong&gt;, &lt;strong&gt;Merge branch…&lt;/strong&gt;, &lt;strong&gt;Rebase branch…&lt;/strong&gt;, &lt;strong&gt;Create branch…&lt;/strong&gt;, &lt;strong&gt;Rename branch…&lt;/strong&gt;, &lt;strong&gt;Delete branch…&lt;/strong&gt; and &lt;strong&gt;Publish branch…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;更多操作&lt;/strong&gt;（…）菜单中有一个&lt;strong&gt;分支&lt;/strong&gt;子菜单：&lt;strong&gt;检出…&lt;/strong&gt;、&lt;strong&gt;合并分支…&lt;/strong&gt;、&lt;strong&gt;变基分支…&lt;/strong&gt;、&lt;strong&gt;创建分支…&lt;/strong&gt;、&lt;strong&gt;重命名分支…&lt;/strong&gt;、&lt;strong&gt;删除分支…&lt;/strong&gt;和&lt;strong&gt;发布分支…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create a branch</source>
+        <translation>创建分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;More actions&lt;/strong&gt; (…) to open the menu.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;更多操作&lt;/strong&gt;（…）以打开菜单。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Branch</source>
+        <translation>分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Point to &lt;strong&gt;Branch&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;指向&lt;strong&gt;分支&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create branch</source>
+        <translation>创建分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose &lt;strong&gt;Create branch…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择&lt;strong&gt;创建分支…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the branch</source>
+        <translation>为分支命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name such as &lt;code&gt;feature/led&lt;/code&gt; and click &lt;strong&gt;Create and check out&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO switches to the new branch; your uncommitted changes come along.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一个名称，例如 &lt;code&gt;feature/led&lt;/code&gt;，然后点击&lt;strong&gt;创建并检出&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;NECTO 会切换到新分支；未提交的更改会一并带过去。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Current branch</source>
+        <translation>当前分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The repository and the branch you are on.&lt;/p&gt;&lt;p&gt;To switch, choose &lt;strong&gt;Branch &amp;gt; Check out…&lt;/strong&gt; from the &lt;strong&gt;More actions&lt;/strong&gt; (…) menu and pick a branch or tag. Commit or stash your changes first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示仓库以及您当前所在的分支。&lt;/p&gt;&lt;p&gt;如需切换，请从&lt;strong&gt;更多操作&lt;/strong&gt;（…）菜单中选择&lt;strong&gt;分支 &amp;gt; 检出…&lt;/strong&gt;，然后选择分支或标签。请先提交或贮藏您的更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge a branch</source>
+        <translation>合并分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Check out the branch that receives the work (for example &lt;code&gt;main&lt;/code&gt;).&lt;/p&gt;&lt;p&gt;Then click &lt;strong&gt;More actions&lt;/strong&gt; (…) to open the menu.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;检出要接收更改的分支（例如 &lt;code&gt;main&lt;/code&gt;）。&lt;/p&gt;&lt;p&gt;然后点击&lt;strong&gt;更多操作&lt;/strong&gt;（…）以打开菜单。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge branch</source>
+        <translation>合并分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose &lt;strong&gt;Merge branch…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择&lt;strong&gt;合并分支…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick the branch</source>
+        <translation>选择分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type to filter, select the branch to merge from and click &lt;strong&gt;Merge&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入文字进行筛选，选择要合并的来源分支，然后点击&lt;strong&gt;合并&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Rebase</source>
+        <translation>变基</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Branch &amp;gt; Rebase branch…&lt;/strong&gt; replays your commits on top of another branch, for a straight history.&lt;/p&gt;&lt;p&gt;If it stops on a conflict, resolve it, stage it and click &lt;strong&gt;Continue rebase&lt;/strong&gt;. &lt;strong&gt;Pull (rebase)&lt;/strong&gt; does the same with the remote's commits.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;分支 &amp;gt; 变基分支…&lt;/strong&gt;会将您的提交重新应用到另一个分支之上，从而得到线性的历史记录。&lt;/p&gt;&lt;p&gt;如果因冲突而停止，请解决冲突、暂存文件，然后点击&lt;strong&gt;继续变基&lt;/strong&gt;。&lt;strong&gt;拉取（变基）&lt;/strong&gt;会对远程仓库的提交执行同样的操作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Cherry-pick a commit</source>
+        <translation>拣选提交</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a commit in the &lt;strong&gt;Graph&lt;/strong&gt; and choose &lt;strong&gt;Cherry-pick&lt;/strong&gt; to copy just that commit to your branch.&lt;/p&gt;&lt;p&gt;The same menu has &lt;strong&gt;Create branch…&lt;/strong&gt;, &lt;strong&gt;Create tag…&lt;/strong&gt; and &lt;strong&gt;Revert commit&lt;/strong&gt;. The filter in the &lt;strong&gt;Graph&lt;/strong&gt; heading shows all branches.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;图形&lt;/strong&gt;中右键单击某个提交并选择&lt;strong&gt;拣选&lt;/strong&gt;，即可仅将该提交复制到您的分支。&lt;/p&gt;&lt;p&gt;同一菜单中还有&lt;strong&gt;创建分支…&lt;/strong&gt;、&lt;strong&gt;创建标签…&lt;/strong&gt;和&lt;strong&gt;还原提交&lt;/strong&gt;。使用&lt;strong&gt;图形&lt;/strong&gt;标题中的筛选器可显示所有分支。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stash</source>
+        <translation>贮藏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Need a clean tree for a moment? &lt;strong&gt;Stash &amp;gt; Stash&lt;/strong&gt; puts your changes aside (&lt;strong&gt;Stash (include untracked)&lt;/strong&gt; takes new files too).&lt;/p&gt;&lt;p&gt;Bring them back with &lt;strong&gt;Pop latest stash&lt;/strong&gt;, or pick one with &lt;strong&gt;Apply stash…&lt;/strong&gt; or &lt;strong&gt;Pop stash…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;暂时需要一个干净的工作树？&lt;strong&gt;贮藏 &amp;gt; 贮藏&lt;/strong&gt;会将您的更改暂放一旁（&lt;strong&gt;贮藏（包含未跟踪的文件）&lt;/strong&gt;还会包括新文件）。&lt;/p&gt;&lt;p&gt;使用&lt;strong&gt;弹出最新贮藏&lt;/strong&gt;可恢复更改，或使用&lt;strong&gt;应用贮藏…&lt;/strong&gt;或&lt;strong&gt;弹出贮藏…&lt;/strong&gt;选择其中一个。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tags</source>
+        <translation>标签</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Mark a release with &lt;strong&gt;Tags &amp;gt; Create tag…&lt;/strong&gt;. A message makes it an annotated tag.&lt;/p&gt;&lt;p&gt;Tags are not pushed with your commits: use &lt;strong&gt;Pull, push &amp;gt; Push tags&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用&lt;strong&gt;标签 &amp;gt; 创建标签…&lt;/strong&gt;标记发布版本。填写消息后，它会成为附注标签。&lt;/p&gt;&lt;p&gt;标签不会随提交一起推送：请使用&lt;strong&gt;拉取、推送 &amp;gt; 推送标签&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge conflicts</source>
+        <translation>合并冲突</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When both branches changed the same lines, Git can't merge them alone and stops with conflicts.&lt;/p&gt;&lt;p&gt;The next steps show where to resolve them. They appear when a merge is in progress.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当两个分支更改了相同的行时，Git 无法自行合并，会因冲突而停止。&lt;/p&gt;&lt;p&gt;接下来的步骤介绍在何处解决冲突。这些内容会在合并进行时出现。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge in progress</source>
+        <translation>合并进行中</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This bar says a merge (or rebase) is in progress.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abort&lt;/strong&gt; goes back to how things were before it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此栏表示正在进行合并（或变基）。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;中止&lt;/strong&gt;会恢复到操作之前的状态。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge changes</source>
+        <translation>合并更改</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Conflicted files are listed under &lt;strong&gt;Merge changes&lt;/strong&gt;. Right-click one:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Accept current (ours)&lt;/strong&gt; keeps your side.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Accept incoming (theirs)&lt;/strong&gt; takes the other branch's side.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Stage changes (mark resolved)&lt;/strong&gt; once you fixed it by hand.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Click a file to resolve it in the merge editor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;存在冲突的文件列在&lt;strong&gt;合并更改&lt;/strong&gt;下。右键单击其中一个：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;接受当前更改（我们的）&lt;/strong&gt;保留您这一侧的内容。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;接受传入更改（他们的）&lt;/strong&gt;采用另一分支的内容。&lt;/li&gt;&lt;li&gt;手动修复后，使用&lt;strong&gt;暂存更改（标记为已解决）&lt;/strong&gt;。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;点击文件可在合并编辑器中解决冲突。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Merge editor</source>
+        <translation>合并编辑器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Edit the result until it is right. Its toolbar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Accept all current&lt;/strong&gt; or &lt;strong&gt;Accept all incoming&lt;/strong&gt; for the whole file.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Previous conflict&lt;/strong&gt; and &lt;strong&gt;Next conflict&lt;/strong&gt; jump between them.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Show incoming and current&lt;/strong&gt; shows both sides.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Complete merge&lt;/strong&gt; saves and stages the file.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;编辑结果，直到其正确无误。其工具栏包括：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;接受所有当前更改&lt;/strong&gt;或&lt;strong&gt;接受所有传入更改&lt;/strong&gt;：应用于整个文件。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;上一个冲突&lt;/strong&gt;和&lt;strong&gt;下一个冲突&lt;/strong&gt;：在冲突之间跳转。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;显示传入和当前更改&lt;/strong&gt;：显示双方的内容。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;完成合并&lt;/strong&gt;：保存并暂存文件。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Finish the merge</source>
+        <translation>完成合并</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When every file is resolved and staged, click &lt;strong&gt;Commit&lt;/strong&gt;; the merge message is filled in for you. During a rebase the button says &lt;strong&gt;Continue rebase&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所有文件都已解决并暂存后，点击&lt;strong&gt;提交&lt;/strong&gt;；合并消息已为您填好。变基期间，该按钮显示为&lt;strong&gt;继续变基&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Branch out</source>
+        <translation>善用分支</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Keep &lt;code&gt;main&lt;/code&gt; working, and do new work on branches.&lt;/p&gt;&lt;p&gt;For committing and syncing, see &lt;strong&gt;Commit and sync your changes&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;让 &lt;code&gt;main&lt;/code&gt; 始终保持可用，并在分支上进行新的工作。&lt;/p&gt;&lt;p&gt;有关提交和同步，请参阅&lt;strong&gt;提交并同步更改&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your everyday Git loop</source>
+        <translation>日常 Git 工作流程</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Change some code, review it, stage it, commit it and share it.&lt;/p&gt;&lt;p&gt;You practice on a repository the tutorial makes for you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更改代码、查看更改、暂存、提交并共享。&lt;/p&gt;&lt;p&gt;您将在本教程为您创建的仓库中进行练习。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your changes</source>
+        <translation>您的更改</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Changed files are grouped in &lt;strong&gt;Staged changes&lt;/strong&gt; and &lt;strong&gt;Changes&lt;/strong&gt;, each with a letter for its status: &lt;code&gt;M&lt;/code&gt; modified, &lt;code&gt;A&lt;/code&gt; added, &lt;code&gt;D&lt;/code&gt; deleted, &lt;code&gt;U&lt;/code&gt; untracked.&lt;/p&gt;&lt;p&gt;Hover a file for its buttons: open file, discard and stage.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已更改的文件按&lt;strong&gt;已暂存的更改&lt;/strong&gt;和&lt;strong&gt;更改&lt;/strong&gt;分组，每个文件都带有表示状态的字母：&lt;code&gt;M&lt;/code&gt; 已修改、&lt;code&gt;A&lt;/code&gt; 已添加、&lt;code&gt;D&lt;/code&gt; 已删除、&lt;code&gt;U&lt;/code&gt; 未跟踪。&lt;/p&gt;&lt;p&gt;将鼠标悬停在文件上可看到其按钮：打开文件、放弃和暂存。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Review a change</source>
+        <translation>查看更改</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a file to open its changes in a diff tab, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某个文件，在差异标签页中打开其更改，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Diff view</source>
+        <translation>差异视图</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The old version is on the left, yours on the right. Its toolbar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Inline view&lt;/strong&gt; switches between side by side and one column.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Collapse unchanged regions&lt;/strong&gt; shows only what changed.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ignore trim whitespace&lt;/strong&gt; hides indentation-only edits.&lt;/li&gt;&lt;li&gt;The arrows jump to the previous (&lt;kbd&gt;Shift+Alt+F5&lt;/kbd&gt;) or next (&lt;kbd&gt;Alt+F5&lt;/kbd&gt;) change.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;You can edit the right side, and stage or revert selected lines from the right-click menu.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;左侧是旧版本，右侧是您的版本。其工具栏包括：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;内联视图&lt;/strong&gt;：在并排显示和单列显示之间切换。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;折叠未更改的区域&lt;/strong&gt;：仅显示已更改的内容。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;忽略行首和行尾空格&lt;/strong&gt;：隐藏仅涉及缩进的更改。&lt;/li&gt;&lt;li&gt;箭头：跳转到上一处（&lt;kbd&gt;Shift+Alt+F5&lt;/kbd&gt;）或下一处（&lt;kbd&gt;Alt+F5&lt;/kbd&gt;）更改。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;您可以编辑右侧内容，并通过右键菜单暂存或还原所选行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stage</source>
+        <translation>暂存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Staged files go into the next commit. Hover a file and click &lt;strong&gt;+&lt;/strong&gt; (&lt;strong&gt;Stage changes&lt;/strong&gt;), or the &lt;strong&gt;+&lt;/strong&gt; on the &lt;strong&gt;Changes&lt;/strong&gt; group to stage all of them.&lt;/p&gt;&lt;p&gt;Stage only what belongs together; the rest waits for another commit.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已暂存的文件会进入下一次提交。将鼠标悬停在文件上并点击 &lt;strong&gt;+&lt;/strong&gt;（&lt;strong&gt;暂存更改&lt;/strong&gt;），或点击&lt;strong&gt;更改&lt;/strong&gt;组上的 &lt;strong&gt;+&lt;/strong&gt; 以暂存全部文件。&lt;/p&gt;&lt;p&gt;请仅暂存彼此相关的内容；其余的留待下一次提交。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Discard or ignore</source>
+        <translation>放弃或忽略</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a file:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Discard changes&lt;/strong&gt; throws your edits away. It cannot be undone.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Add to .gitignore&lt;/strong&gt; (new files and folders) stops Git from listing build output and other generated files.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;右键单击文件：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;放弃更改&lt;/strong&gt;会丢弃您的编辑内容。此操作无法撤销。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;添加到 .gitignore&lt;/strong&gt;（新文件和文件夹）可让 Git 不再列出构建输出和其他生成的文件。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Commit message</source>
+        <translation>提交消息</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Describe the change: a short first line, then details if needed.&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Ctrl+Enter&lt;/kbd&gt; commits.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;描述更改内容：第一行简明扼要，如有需要再补充详细信息。&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Ctrl+Enter&lt;/kbd&gt; 可执行提交。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Commit</source>
+        <translation>提交</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Commit&lt;/strong&gt; to record the staged changes. With nothing staged, NECTO offers to commit all changes.&lt;/p&gt;&lt;p&gt;The arrow has more: &lt;strong&gt;Commit &amp;amp; push&lt;/strong&gt; and &lt;strong&gt;Commit &amp;amp; sync&lt;/strong&gt; share the commit right away.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;提交&lt;/strong&gt;以记录已暂存的更改。如果没有暂存任何内容，NECTO 会询问是否提交所有更改。&lt;/p&gt;&lt;p&gt;箭头中还有更多选项：&lt;strong&gt;提交并推送&lt;/strong&gt;和&lt;strong&gt;提交并同步&lt;/strong&gt;会在提交后立即共享。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fix the last commit</source>
+        <translation>修正上一次提交</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Forgot a file or made a typo? Stage the fix and choose &lt;strong&gt;Commit (amend)&lt;/strong&gt; from the arrow: it replaces the last commit.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Undo last commit&lt;/strong&gt; brings its changes back to the list. Avoid both once the commit is pushed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;漏了文件或有笔误？暂存修正内容，然后从箭头菜单中选择&lt;strong&gt;提交（修改）&lt;/strong&gt;：它会替换上一次提交。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;撤销上次提交&lt;/strong&gt;会将其更改放回列表。提交推送之后，请避免使用这两项操作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Push and sync</source>
+        <translation>推送和同步</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With nothing left to commit, this button shares your work:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Sync changes&lt;/strong&gt; pulls the remote's new commits, then pushes yours. The numbers count commits to pull and to push.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Publish branch&lt;/strong&gt; pushes a branch the remote doesn't have yet.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;没有内容可提交时，此按钮用于共享您的工作：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;同步更改&lt;/strong&gt;会先拉取远程仓库的新提交，然后推送您的提交。数字表示要拉取和要推送的提交数。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;发布分支&lt;/strong&gt;会推送远程仓库中尚不存在的分支。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Pull, push and fetch</source>
+        <translation>拉取、推送和获取</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;More actions&lt;/strong&gt; (…) menu has &lt;strong&gt;Pull&lt;/strong&gt;, &lt;strong&gt;Push&lt;/strong&gt;, &lt;strong&gt;Fetch&lt;/strong&gt; and &lt;strong&gt;Sync&lt;/strong&gt;, and under &lt;strong&gt;Pull, push&lt;/strong&gt; variants like &lt;strong&gt;Pull (rebase)&lt;/strong&gt; and &lt;strong&gt;Push tags&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;更多操作&lt;/strong&gt;（…）菜单中有&lt;strong&gt;拉取&lt;/strong&gt;、&lt;strong&gt;推送&lt;/strong&gt;、&lt;strong&gt;获取&lt;/strong&gt;和&lt;strong&gt;同步&lt;/strong&gt;，在&lt;strong&gt;拉取、推送&lt;/strong&gt;下还有&lt;strong&gt;拉取（变基）&lt;/strong&gt;和&lt;strong&gt;推送标签&lt;/strong&gt;等变体。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Graph</source>
+        <translation>图形</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The commits of your branch. Click one to see its files, and a file to see what that commit changed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示您分支上的提交。点击某个提交可查看其文件，点击文件可查看该提交更改了什么。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's the loop</source>
+        <translation>以上就是工作流程</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Change, review, stage, commit, sync. Repeat.&lt;/p&gt;&lt;p&gt;Working on several things at once? Try &lt;strong&gt;Branches, merges and conflicts&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更改、查看、暂存、提交、同步，然后重复。&lt;/p&gt;&lt;p&gt;需要同时处理多项工作？请尝试&lt;strong&gt;分支、合并与冲突&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source control with Git</source>
+        <translation>使用 Git 进行版本控制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO has Git built in: track every change of your project, go back to any version and share your work through GitHub or another host.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 内置了 Git：跟踪项目的每次更改，回到任意版本，并通过 GitHub 或其他托管平台共享您的工作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source control panel</source>
+        <translation>版本控制面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Everything Git lives here: the &lt;strong&gt;Repositories&lt;/strong&gt; of your project, the &lt;strong&gt;Commit&lt;/strong&gt; section with your changes, the commit &lt;strong&gt;Graph&lt;/strong&gt; and the Git &lt;strong&gt;Output&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;It follows the active project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所有 Git 功能都在这里：项目的&lt;strong&gt;仓库&lt;/strong&gt;、包含您更改内容的&lt;strong&gt;提交&lt;/strong&gt;部分、提交&lt;strong&gt;图形&lt;/strong&gt;以及 Git &lt;strong&gt;输出&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;它会跟随活动项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Initialize a repository</source>
+        <translation>初始化仓库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project's folder has no repository yet.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Initialize repository&lt;/strong&gt; to start tracking it, or press &lt;strong&gt;Next&lt;/strong&gt; to clone an existing one instead.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目的文件夹中还没有仓库。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;初始化仓库&lt;/strong&gt;开始跟踪，或按&lt;strong&gt;下一步&lt;/strong&gt;改为克隆现有仓库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clone a repository</source>
+        <translation>克隆仓库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Clone repository…&lt;/strong&gt; asks for the repository URL, then for a folder to clone into.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Open repository…&lt;/strong&gt; opens a repository that is already on your computer.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;克隆仓库…&lt;/strong&gt;会先询问仓库 URL，然后询问要克隆到的文件夹。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;打开仓库…&lt;/strong&gt;用于打开已在您计算机上的仓库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>More actions</source>
+        <translation>更多操作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;More actions&lt;/strong&gt; (…) menu has the Git commands: &lt;strong&gt;Clone repository…&lt;/strong&gt;, &lt;strong&gt;Open repository…&lt;/strong&gt; and &lt;strong&gt;Initialize repository…&lt;/strong&gt; too, plus pull, push, branches, stashes and tags.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;更多操作&lt;/strong&gt;（…）菜单包含各种 Git 命令：同样有&lt;strong&gt;克隆仓库…&lt;/strong&gt;、&lt;strong&gt;打开仓库…&lt;/strong&gt;和&lt;strong&gt;初始化仓库…&lt;/strong&gt;，此外还有拉取、推送、分支、贮藏和标签。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>HTTPS or SSH</source>
+        <translation>HTTPS 或 SSH</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A remote is reached over HTTPS or SSH.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;HTTPS&lt;/strong&gt; (&lt;code&gt;https://github.com/user/repo.git&lt;/code&gt;): the first push or pull asks for your &lt;strong&gt;Username&lt;/strong&gt; and &lt;strong&gt;Password&lt;/strong&gt;. GitHub wants a personal access token as the password. Tick &lt;strong&gt;Remember credentials&lt;/strong&gt; to be asked once.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SSH&lt;/strong&gt; (&lt;code&gt;git@github.com:user/repo.git&lt;/code&gt;): uses a key pair instead of a password. Let's create a key.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;远程仓库通过 HTTPS 或 SSH 访问。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;HTTPS&lt;/strong&gt;（&lt;code&gt;https://github.com/user/repo.git&lt;/code&gt;）：首次推送或拉取时会要求输入&lt;strong&gt;用户名&lt;/strong&gt;和&lt;strong&gt;密码&lt;/strong&gt;。GitHub 要求使用个人访问令牌作为密码。勾选&lt;strong&gt;保存凭证&lt;/strong&gt;后只需输入一次。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SSH&lt;/strong&gt;（&lt;code&gt;git@github.com:user/repo.git&lt;/code&gt;）：使用密钥对代替密码。让我们创建一个密钥。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Source control settings</source>
+        <translation>版本控制设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose &lt;strong&gt;Source control settings…&lt;/strong&gt; at the bottom of the menu.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择菜单底部的&lt;strong&gt;版本控制设置…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Credentials and SSH</source>
+        <translation>凭证和 SSH</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Scroll down to &lt;strong&gt;Credentials and SSH&lt;/strong&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;向下滚动到&lt;strong&gt;凭证和 SSH&lt;/strong&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Saved passwords and tokens</source>
+        <translation>已保存的密码和令牌</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Shows where remembered HTTPS credentials are kept and whether they are &lt;strong&gt;Encrypted&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示已记住的 HTTPS 凭证的保存位置，以及它们是否&lt;strong&gt;已加密&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create an SSH key</source>
+        <translation>创建 SSH 密钥</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;No key yet? Click &lt;strong&gt;Generate…&lt;/strong&gt; to create an ed25519 key in your &lt;code&gt;.ssh&lt;/code&gt; folder.&lt;/p&gt;&lt;p&gt;A passphrase is recommended: it protects the key if someone copies it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;还没有密钥？点击&lt;strong&gt;生成…&lt;/strong&gt;，在您的 &lt;code&gt;.ssh&lt;/code&gt; 文件夹中创建 ed25519 密钥。&lt;/p&gt;&lt;p&gt;建议设置密码短语：即使有人复制了密钥，密码短语也能保护它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add the key to GitHub</source>
+        <translation>将密钥添加到 GitHub</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add to GitHub…&lt;/strong&gt; copies your public key and opens GitHub's &lt;strong&gt;Add new SSH key&lt;/strong&gt; page: paste it there and save.&lt;/p&gt;&lt;p&gt;For another host, use &lt;strong&gt;Copy&lt;/strong&gt; and paste the key in its settings.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加到 GitHub…&lt;/strong&gt;会复制您的公钥并打开 GitHub 的 &lt;strong&gt;Add new SSH key&lt;/strong&gt; 页面：将公钥粘贴到该页面并保存。&lt;/p&gt;&lt;p&gt;对于其他托管平台，请使用&lt;strong&gt;复制&lt;/strong&gt;，然后将密钥粘贴到该平台的设置中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Use an existing key</source>
+        <translation>使用现有密钥</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Already have a key? &lt;strong&gt;Choose…&lt;/strong&gt; picks its private key file. &lt;strong&gt;Use default&lt;/strong&gt; goes back to the default key.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已有密钥？&lt;strong&gt;选择…&lt;/strong&gt;用于选取其私钥文件。&lt;strong&gt;使用默认值&lt;/strong&gt;可恢复为默认密钥。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your settings, or &lt;strong&gt;Cancel&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留设置，或点击&lt;strong&gt;取消&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ready to go</source>
+        <translation>准备就绪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your project is under source control. With SSH, use remote URLs like &lt;code&gt;git@github.com:user/repo.git&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Commit and sync your changes&lt;/strong&gt; from the Tutorials page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的项目已纳入版本控制。使用 SSH 时，请使用 &lt;code&gt;git@github.com:user/repo.git&lt;/code&gt; 这样的远程 URL。&lt;/p&gt;&lt;p&gt;接下来，请从“教程”页面尝试&lt;strong&gt;提交并同步更改&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debug on real hardware</source>
+        <translation>在真实硬件上调试</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial runs a debug session on a board on the &lt;strong&gt;Remote Board Farm&lt;/strong&gt;: the code really runs on the MCU while you step through it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会在&lt;strong&gt;远程板卡农场&lt;/strong&gt;的开发板上运行调试会话：您单步执行代码时，代码确实在 MCU 上运行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debug toolbar</source>
+        <translation>调试工具栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The program stops at the start of &lt;code&gt;main()&lt;/code&gt;, highlighted in the editor.&lt;/p&gt;&lt;p&gt;This toolbar floats over the editor while you debug: continue, stop, step, run to line and restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;程序会在 &lt;code&gt;main()&lt;/code&gt; 的开头停止，并在编辑器中高亮显示。&lt;/p&gt;&lt;p&gt;调试时，此工具栏会悬浮在编辑器上方：继续、停止、单步执行、运行到指定行和重启。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Step over</source>
+        <translation>单步越过</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Step over&lt;/strong&gt; (F8) to run the current line and stop at the next one. Function calls run in one go.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;单步越过&lt;/strong&gt;（F8）可运行当前行并停在下一行。函数调用会一次性执行完毕。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Step into</source>
+        <translation>单步进入</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;On a line that calls one of your functions, click &lt;strong&gt;Step into&lt;/strong&gt; (F7) to stop inside that function.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在调用您自己函数的代码行上，点击&lt;strong&gt;单步进入&lt;/strong&gt;（F7）可停在该函数内部。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Step out</source>
+        <translation>单步跳出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Step out&lt;/strong&gt; (Ctrl+F8) to finish the current function and stop back in its caller.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;单步跳出&lt;/strong&gt;（Ctrl+F8）可执行完当前函数，并停在其调用者处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debugger panel</source>
+        <translation>调试器面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Locals&lt;/strong&gt;, &lt;strong&gt;Expressions&lt;/strong&gt;, &lt;strong&gt;Breakpoints&lt;/strong&gt;, &lt;strong&gt;Call stack&lt;/strong&gt;, &lt;strong&gt;Registers&lt;/strong&gt; and &lt;strong&gt;Memory&lt;/strong&gt; update every time the program stops.&lt;/p&gt;&lt;p&gt;With a remote board, NECTO keeps the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; panel open when debugging starts, so open this panel from the right bar.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每次程序停止时，&lt;strong&gt;局部变量&lt;/strong&gt;、&lt;strong&gt;表达式&lt;/strong&gt;、&lt;strong&gt;断点&lt;/strong&gt;、&lt;strong&gt;调用堆栈&lt;/strong&gt;、&lt;strong&gt;寄存器&lt;/strong&gt;和&lt;strong&gt;内存&lt;/strong&gt;都会更新。&lt;/p&gt;&lt;p&gt;使用远程开发板时，NECTO 会在调试开始后保持&lt;strong&gt;远程板卡农场&lt;/strong&gt;面板打开，因此请从右侧栏打开此面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Breakpoints</source>
+        <translation>断点</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click left of a line number in the editor to set a breakpoint there. &lt;strong&gt;Continue&lt;/strong&gt; runs the program until it reaches one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在编辑器中点击行号左侧即可在该处设置断点。&lt;strong&gt;继续&lt;/strong&gt;会运行程序，直到到达断点。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Continue&lt;/strong&gt; (F6) to let the program run. While it runs, the same button pauses it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;继续&lt;/strong&gt;（F6）让程序运行。程序运行期间，同一按钮用于暂停程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Watch the board</source>
+        <translation>观察开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The camera shows the board running your program, live.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;摄像头会实时显示正在运行您程序的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Stop debugger&lt;/strong&gt; (Ctrl+F2) to end the session. The board stays connected for your next run.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;停止调试器&lt;/strong&gt;（Ctrl+F2）以结束会话。开发板会保持连接，供您下次运行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debug session done</source>
+        <translation>调试会话完成</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Release the board with &lt;strong&gt;Release board&lt;/strong&gt; in the camera when you no longer need it.&lt;/p&gt;&lt;p&gt;Working with FreeRTOS? Try &lt;strong&gt;Inspect FreeRTOS tasks and queues&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;不再需要开发板时，请在摄像头画面中使用&lt;strong&gt;释放开发板&lt;/strong&gt;将其释放。&lt;/p&gt;&lt;p&gt;正在使用 FreeRTOS？请尝试&lt;strong&gt;检查 FreeRTOS 任务和队列&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Help without leaving NECTO</source>
+        <translation>无需离开 NECTO 即可获取帮助</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO Studio has its own documentation page and a built-in web browser.&lt;/p&gt;&lt;p&gt;Let's open both.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO Studio 有自己的文档页面和内置网页浏览器。&lt;/p&gt;&lt;p&gt;让我们打开这两者。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open Help</source>
+        <translation>打开帮助</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The help buttons are at the bottom of &lt;strong&gt;Home&lt;/strong&gt;. Click &lt;strong&gt;Help&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;帮助按钮位于&lt;strong&gt;主页&lt;/strong&gt;底部。点击&lt;strong&gt;帮助&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>NECTO Studio documentation</source>
+        <translation>NECTO Studio 文档</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Guides and reference for NECTO Studio. Links open here, just like in a browser.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO Studio 的指南和参考资料。链接会在此处打开，就像在浏览器中一样。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find your way</source>
+        <translation>浏览文档</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Use &lt;strong&gt;Back&lt;/strong&gt; and &lt;strong&gt;Forward&lt;/strong&gt; to move between pages you visited. &lt;strong&gt;Help home&lt;/strong&gt; brings you back to the start page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用&lt;strong&gt;返回&lt;/strong&gt;和&lt;strong&gt;前进&lt;/strong&gt;在您访问过的页面之间移动。&lt;strong&gt;帮助主页&lt;/strong&gt;会带您回到起始页。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to work</source>
+        <translation>返回工作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Close&lt;/strong&gt; puts Help away and returns you to what you were doing, such as Home or the code editor. Help opens over the window, so your work stays where it was.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;关闭&lt;/strong&gt;会收起帮助并返回您之前所在的位置，例如主页或代码编辑器。帮助会在窗口上方打开，因此您的工作内容保持原位。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Web</source>
+        <translation>网页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The built-in browser, for mikroe.com, datasheets and the forum. Open it any time from &lt;strong&gt;Show &amp;gt; Web browser&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;内置浏览器，可用于访问 mikroe.com、数据手册和论坛。随时可从&lt;strong&gt;显示 &amp;gt; 网页浏览器&lt;/strong&gt;打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Address bar</source>
+        <translation>地址栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type an address and press &lt;kbd&gt;Enter&lt;/kbd&gt;. &lt;kbd&gt;Ctrl+L&lt;/kbd&gt; jumps here from anywhere on the page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入地址并按 &lt;kbd&gt;Enter&lt;/kbd&gt;。在页面的任意位置按 &lt;kbd&gt;Ctrl+L&lt;/kbd&gt; 均可跳转到此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;+&lt;/strong&gt; for a new tab, and drag tabs to reorder them. Right-click a tab to duplicate, reload or close it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;+&lt;/strong&gt; 可新建标签页，拖动标签页可调整顺序。右键单击标签页可复制、重新加载或关闭它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Home</source>
+        <translation>主页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Go back to the MIKROE home page in the current tab.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在当前标签页中返回 MIKROE 主页。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Product links</source>
+        <translation>产品链接</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Product links in the &lt;strong&gt;Package manager&lt;/strong&gt; open in a new &lt;strong&gt;Web&lt;/strong&gt; tab. To use your own browser instead, right-click the link and choose &lt;strong&gt;Open in external browser&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;包管理器&lt;/strong&gt;中的产品链接会在新的&lt;strong&gt;网页&lt;/strong&gt;标签页中打开。如需改用您自己的浏览器，请右键单击链接并选择&lt;strong&gt;在外部浏览器中打开&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>More help</source>
+        <translation>更多帮助</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next to &lt;strong&gt;Help&lt;/strong&gt; on Home, &lt;strong&gt;Send feedback&lt;/strong&gt; opens the feedback page in Web. For guided tours like this one, click &lt;strong&gt;View all tutorials&lt;/strong&gt; on Home or choose &lt;strong&gt;Help &amp;gt; Tutorials&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;主页上&lt;strong&gt;帮助&lt;/strong&gt;旁边的&lt;strong&gt;发送反馈&lt;/strong&gt;会在网页中打开反馈页面。如需查看类似本教程的分步指引，请点击主页上的&lt;strong&gt;查看所有教程&lt;/strong&gt;，或选择&lt;strong&gt;帮助 &amp;gt; 教程&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Help, Web and the Tutorials page are one click away whenever you need them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;需要时，只需点击一下即可打开帮助、网页和“教程”页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>HID bootloader</source>
+        <translation>HID 引导加载器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The HID bootloader tool uploads a HEX file over USB to a device that runs the MIKROE USB HID bootloader. No programmer or debugger is needed, and no driver: the device shows up as a USB HID device.&lt;/p&gt;&lt;p&gt;Let's open it and go through an upload.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;HID 引导加载器工具通过 USB 将 HEX 文件上传到运行 MIKROE USB HID 引导加载程序的设备。无需编程器或调试器，也无需驱动程序：设备会显示为 USB HID 设备。&lt;/p&gt;&lt;p&gt;让我们打开它并完成一次上传。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The bootloaders live in the &lt;strong&gt;Tools&lt;/strong&gt; panel, with the other tools.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;引导加载器与其他工具一起位于&lt;strong&gt;工具&lt;/strong&gt;面板中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the HID bootloader</source>
+        <translation>打开 HID 引导加载器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;HID bootloader&lt;/strong&gt; to open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;HID 引导加载器&lt;/strong&gt;将其打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Device status</source>
+        <translation>设备状态</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;There is nothing to set up: the tool watches USB for a device named &lt;strong&gt;USB HID Bootloader&lt;/strong&gt;. When the device starts its bootloader (after a reset or when you plug it in), the status turns to &lt;strong&gt;Connected&lt;/strong&gt; and shows the MCU name the device reports.&lt;/p&gt;&lt;p&gt;The bootloader waits only a short time before it starts the program already in flash, so the status may go back to &lt;strong&gt;Disconnected&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;无需进行任何设置：该工具会监视 USB，查找名为 &lt;strong&gt;USB HID Bootloader&lt;/strong&gt; 的设备。当设备启动其引导加载程序时（复位后或插入时），状态会变为&lt;strong&gt;已连接&lt;/strong&gt;，并显示设备报告的 MCU 名称。&lt;/p&gt;&lt;p&gt;引导加载程序只会短暂等待，随后便启动 Flash 中已有的程序，因此状态可能会恢复为&lt;strong&gt;已断开连接&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose the HEX file</source>
+        <translation>选择 HEX 文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Drop the &lt;code&gt;.hex&lt;/code&gt; file of your program here, or click &lt;strong&gt;Choose file…&lt;/strong&gt; to pick it. Build your project first; the HEX file is in its build output.&lt;/p&gt;&lt;p&gt;Choose one now if you like, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将程序的 &lt;code&gt;.hex&lt;/code&gt; 文件拖放到此处，或点击&lt;strong&gt;选择文件…&lt;/strong&gt;进行选取。请先构建项目；HEX 文件位于其构建输出中。&lt;/p&gt;&lt;p&gt;如果需要，现在就可以选择一个，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Messages</source>
+        <translation>消息</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This bar shows the selected file, then what the upload is doing and how it ended.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此栏会显示所选文件，随后显示上传的进度和结果。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Upload</source>
+        <translation>上传</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With a file chosen, click &lt;strong&gt;Upload&lt;/strong&gt;.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;If the device is connected, the upload starts right away.&lt;/li&gt;&lt;li&gt;Otherwise the tool says &lt;strong&gt;Waiting for device&lt;/strong&gt;: reset or plug in the device and the upload starts as soon as it shows up. &lt;strong&gt;Cancel&lt;/strong&gt; stops waiting.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A progress bar shows the upload; &lt;strong&gt;Cancel&lt;/strong&gt; stops it. When it is complete, the tool tells the device to restart and run your program.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择文件后，点击&lt;strong&gt;上传&lt;/strong&gt;。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;如果设备已连接，上传会立即开始。&lt;/li&gt;&lt;li&gt;否则，该工具会显示&lt;strong&gt;正在等待设备&lt;/strong&gt;：复位或插入设备，设备一出现就会开始上传。&lt;strong&gt;取消&lt;/strong&gt;可停止等待。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;进度条会显示上传进度；&lt;strong&gt;取消&lt;/strong&gt;可将其停止。上传完成后，该工具会通知设备重新启动并运行您的程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ready to upload</source>
+        <translation>可以上传了</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose the HEX file, click &lt;strong&gt;Upload&lt;/strong&gt; and reset the device when asked.&lt;/p&gt;&lt;p&gt;For devices with the UART bootloader, use the &lt;strong&gt;UART bootloader&lt;/strong&gt; tool instead.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择 HEX 文件，点击&lt;strong&gt;上传&lt;/strong&gt;，并在提示时复位设备。&lt;/p&gt;&lt;p&gt;对于使用 UART 引导加载程序的设备，请改用 &lt;strong&gt;UART 引导加载器&lt;/strong&gt;工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>HID terminal</source>
+        <translation>HID 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;HID terminal&lt;/strong&gt; talks to a USB HID device, such as a board whose firmware uses the USB HID class.&lt;/p&gt;&lt;p&gt;Data goes out and comes in as fixed-size reports, with no driver to install.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;HID 终端&lt;/strong&gt;用于与 USB HID 设备通信，例如固件使用 USB HID 类的开发板。&lt;/p&gt;&lt;p&gt;数据以固定大小的报告形式收发，无需安装驱动程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The terminals live in the &lt;strong&gt;Tools&lt;/strong&gt; panel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;各种终端位于&lt;strong&gt;工具&lt;/strong&gt;面板中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the HID terminal</source>
+        <translation>打开 HID 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;HID terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;HID 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Terminal options</source>
+        <translation>终端选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The device and report settings are in the options. Click the &lt;strong&gt;gear&lt;/strong&gt; button.&lt;/p&gt;&lt;p&gt;The options can be changed only while the terminal is disconnected.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设备和报告设置位于选项中。点击&lt;strong&gt;齿轮&lt;/strong&gt;按钮。&lt;/p&gt;&lt;p&gt;只有在终端断开连接时才能更改选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>HID device</source>
+        <translation>HID 设备</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The USB HID devices plugged in now, by manufacturer and product name. The list is read again each time you open it, so plug the device in first. With no HID device plugged in, the list is empty and &lt;strong&gt;Save&lt;/strong&gt; stays off.&lt;/p&gt;&lt;p&gt;Keyboards and mice are HID devices too: pick your board, not them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当前插入的 USB HID 设备，以制造商和产品名称显示。每次打开时都会重新读取该列表，因此请先插入设备。如果没有插入 HID 设备，列表为空，且&lt;strong&gt;保存&lt;/strong&gt;不可用。&lt;/p&gt;&lt;p&gt;键盘和鼠标也是 HID 设备：请选择您的开发板，而不是它们。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Report size</source>
+        <translation>报告大小</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The number of data bytes in each report your device expects, from 1 to 1024. Full-speed HID devices mostly use &lt;code&gt;64&lt;/code&gt;, the default.&lt;/p&gt;&lt;p&gt;Longer data is split into several reports.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的设备所期望的每个报告中的数据字节数，范围为 1 到 1024。全速 HID 设备大多使用默认值 &lt;code&gt;64&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;较长的数据会拆分为多个报告。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fill character</source>
+        <translation>填充字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pads the last report up to the report size. Type one character, such as &lt;code&gt;.&lt;/code&gt;; leave it empty to pad with zero bytes.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将最后一个报告填充到报告大小。输入一个字符，例如 &lt;code&gt;.&lt;/code&gt;；留空则使用零字节填充。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the options</source>
+        <translation>保存选项</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your choices, or &lt;strong&gt;Cancel&lt;/strong&gt; to leave them as they were.&lt;/p&gt;&lt;p&gt;NECTO remembers the device by its name, so it finds it again next time you start NECTO.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留您的选择，或点击&lt;strong&gt;取消&lt;/strong&gt;以保持原样。&lt;/p&gt;&lt;p&gt;NECTO 会按名称记住设备，因此下次启动 NECTO 时会再次找到它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connect</source>
+        <translation>连接</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Connect&lt;/strong&gt; opens the device and starts reading its reports; the status shows the product and manufacturer. &lt;strong&gt;Disconnect&lt;/strong&gt; closes it.&lt;/p&gt;&lt;p&gt;If the device cannot be opened, &lt;strong&gt;Failed to connect&lt;/strong&gt; appears in red in &lt;strong&gt;Received data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;连接&lt;/strong&gt;会打开设备并开始读取其报告；状态中会显示产品和制造商。&lt;strong&gt;断开连接&lt;/strong&gt;会将其关闭。&lt;/p&gt;&lt;p&gt;如果无法打开设备，&lt;strong&gt;接收的数据&lt;/strong&gt;中会以红色显示&lt;strong&gt;连接失败&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Send data</source>
+        <translation>发送数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a line and press &lt;strong&gt;Enter&lt;/strong&gt; or click &lt;strong&gt;Send&lt;/strong&gt;. &lt;strong&gt;CR&lt;/strong&gt; and &lt;strong&gt;LF&lt;/strong&gt; add a line ending, &lt;strong&gt;HEX&lt;/strong&gt; sends raw bytes, and &lt;strong&gt;Send file…&lt;/strong&gt; sends a whole file.&lt;/p&gt;&lt;p&gt;In &lt;strong&gt;Instant&lt;/strong&gt; mode every character goes out as its own report.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一行内容，然后按 &lt;strong&gt;Enter&lt;/strong&gt; 或点击&lt;strong&gt;发送&lt;/strong&gt;。&lt;strong&gt;CR&lt;/strong&gt; 和 &lt;strong&gt;LF&lt;/strong&gt; 会添加行尾，&lt;strong&gt;HEX&lt;/strong&gt; 发送原始字节，&lt;strong&gt;发送文件…&lt;/strong&gt;则发送整个文件。&lt;/p&gt;&lt;p&gt;在&lt;strong&gt;即时&lt;/strong&gt;模式下，每个字符都作为单独的报告发送。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Received data</source>
+        <translation>接收的数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The reports the device sends. Show them as &lt;strong&gt;ASCII&lt;/strong&gt;, &lt;strong&gt;DEC&lt;/strong&gt;, &lt;strong&gt;HEX&lt;/strong&gt; or &lt;strong&gt;BIN&lt;/strong&gt;, add &lt;strong&gt;Timestamps&lt;/strong&gt;, and clear the view with the eraser.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设备发送的报告。可以将其显示为 &lt;strong&gt;ASCII&lt;/strong&gt;、&lt;strong&gt;DEC&lt;/strong&gt;、&lt;strong&gt;HEX&lt;/strong&gt; 或 &lt;strong&gt;BIN&lt;/strong&gt;，添加&lt;strong&gt;时间戳&lt;/strong&gt;，并使用橡皮擦清除视图。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ready for USB</source>
+        <translation>已准备好使用 USB</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick your device, match the report size to its firmware and &lt;strong&gt;Connect&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;For serial ports, see the &lt;strong&gt;UART terminal&lt;/strong&gt; tutorial.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择您的设备，使报告大小与其固件一致，然后点击&lt;strong&gt;连接&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;有关串口，请参阅 &lt;strong&gt;UART 终端&lt;/strong&gt;教程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Go from idea to a working embedded application in minutes.&lt;/p&gt;&lt;p&gt;Here is a one-minute tour of the main window.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;只需几分钟，即可将创意转化为可运行的嵌入式应用。&lt;/p&gt;&lt;p&gt;下面用一分钟带您浏览主窗口。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Navigation bar</source>
+        <translation>导航栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch between the main pages of NECTO here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处切换 NECTO 的主要页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Create or open projects, and find examples and news.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;创建或打开项目，查找示例和新闻。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code editor</source>
+        <translation>代码编辑器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Write and navigate your code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编写和浏览代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Manage the MCU, board, compiler, programmer and SDK combinations your projects use.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;管理项目所使用的 MCU、开发板、编译器、编程器和 SDK 组合。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Compile the active project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编译活动项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Program the built application to your MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将构建好的应用程序写入 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Start a debug session: breakpoints, stepping, variables and registers.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;启动调试会话：断点、单步执行、变量和寄存器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Tutorials</source>
+        <translation>教程</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Interactive tutorials like this one. Open them from &lt;strong&gt;Help &amp;gt; Tutorials&lt;/strong&gt; or from &lt;strong&gt;Home&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;类似本教程的交互式教程。可从&lt;strong&gt;帮助 &amp;gt; 教程&lt;/strong&gt;或&lt;strong&gt;主页&lt;/strong&gt;打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Active configuration</source>
+        <translation>活动配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The configuration the open project builds with. Click it to switch.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当前打开的项目构建时使用的配置。点击它可进行切换。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project explorer</source>
+        <translation>项目资源管理器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The files and folders of your projects. The icons at the edges of the window open the other side panels: search, packages, debugger and more.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您项目中的文件和文件夹。窗口边缘的图标用于打开其他侧边面板：搜索、软件包、调试器等。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;New packages and updates for installed ones appear here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;新软件包以及已安装软件包的更新会显示在此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Output</source>
+        <translation>输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the output panel: build messages, issues and application output.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏输出面板：构建消息、问题和应用程序输出。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's the tour</source>
+        <translation>导览到此结束</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Ready to start? Try &lt;strong&gt;Create your first project&lt;/strong&gt; from the Tutorials page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;准备好开始了吗？请从“教程”页面尝试&lt;strong&gt;创建您的第一个项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Bring an older project</source>
+        <translation>导入较旧的项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO opens projects from the classic mikroC PRO compilers: &lt;code&gt;.mcpar&lt;/code&gt; (ARM), &lt;code&gt;.mcppi&lt;/code&gt; (PIC), &lt;code&gt;.mcp32&lt;/code&gt; (PIC32), &lt;code&gt;.mcpds&lt;/code&gt; (dsPIC) and &lt;code&gt;.mcpav&lt;/code&gt; (AVR).&lt;/p&gt;&lt;p&gt;It converts the project to CMake and keeps your sources where they are.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 可以打开经典 mikroC PRO 编译器的项目：&lt;code&gt;.mcpar&lt;/code&gt;（ARM）、&lt;code&gt;.mcppi&lt;/code&gt;（PIC）、&lt;code&gt;.mcp32&lt;/code&gt;（PIC32）、&lt;code&gt;.mcpds&lt;/code&gt;（dsPIC）和 &lt;code&gt;.mcpav&lt;/code&gt;（AVR）。&lt;/p&gt;&lt;p&gt;它会将项目转换为 CMake 项目，并保留源文件的原有位置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the project</source>
+        <translation>打开项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Open project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;打开项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose the legacy project file</source>
+        <translation>选择旧版项目文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;In the file dialog, select the &lt;code&gt;.mcpar&lt;/code&gt;, &lt;code&gt;.mcppi&lt;/code&gt;, &lt;code&gt;.mcp32&lt;/code&gt;, &lt;code&gt;.mcpds&lt;/code&gt; or &lt;code&gt;.mcpav&lt;/code&gt; file and open it.&lt;/p&gt;&lt;p&gt;NECTO writes a &lt;code&gt;CMakeLists.txt&lt;/code&gt; next to it. If the folder already has one, confirm &lt;strong&gt;Overwrite&lt;/strong&gt; to convert again.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Next&lt;/strong&gt; becomes available once the project is open.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在文件对话框中，选择 &lt;code&gt;.mcpar&lt;/code&gt;、&lt;code&gt;.mcppi&lt;/code&gt;、&lt;code&gt;.mcp32&lt;/code&gt;、&lt;code&gt;.mcpds&lt;/code&gt; 或 &lt;code&gt;.mcpav&lt;/code&gt; 文件并将其打开。&lt;/p&gt;&lt;p&gt;NECTO 会在其旁边写入 &lt;code&gt;CMakeLists.txt&lt;/code&gt;。如果文件夹中已有该文件，请确认&lt;strong&gt;覆盖&lt;/strong&gt;以重新转换。&lt;/p&gt;&lt;p&gt;项目打开后，&lt;strong&gt;下一步&lt;/strong&gt;即可使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Opening the project</source>
+        <translation>正在打开项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO configures and parses the converted project. The tutorial continues when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会配置并解析转换后的项目。完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The converted project</source>
+        <translation>转换后的项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your source and header files are listed as in the original project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的源文件和头文件与原项目中的列表一致。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Check the configuration</source>
+        <translation>检查配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project uses your default configuration when it fits; otherwise NECTO asks you to choose one.&lt;/p&gt;&lt;p&gt;Make sure the MCU and compiler match the original project. Click here to change them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果默认配置适合该项目，则会使用默认配置；否则 NECTO 会要求您选择一个。&lt;/p&gt;&lt;p&gt;请确保 MCU 和编译器与原项目一致。点击此处可进行更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt; to compile the converted project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;，编译转换后的项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fix what the compiler reports</source>
+        <translation>修复编译器报告的问题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Code written for the old compiler may need small changes. Errors and warnings are listed here; double-click one to jump to the code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为旧编译器编写的代码可能需要少量修改。错误和警告列在此处；双击其中一项即可跳转到相应代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project imported</source>
+        <translation>项目已导入</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;From now on, open the project's &lt;code&gt;CMakeLists.txt&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Change the project configuration&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;今后请打开该项目的 &lt;code&gt;CMakeLists.txt&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;更改项目配置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The integrated terminal</source>
+        <translation>集成终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO can run your shell in a page of the output panel, starting in the active project's folder.&lt;/p&gt;&lt;p&gt;Let's open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 可以在输出面板的页面中运行您的 shell，并从活动项目的文件夹开始。&lt;/p&gt;&lt;p&gt;让我们打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click here to show the output panel at the bottom.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击此处显示底部的输出面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Turn on the terminal</source>
+        <translation>启用终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the output tabs: the menu turns pages such as &lt;strong&gt;Terminal&lt;/strong&gt; on and off.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击输出标签页：该菜单可打开或关闭&lt;strong&gt;终端&lt;/strong&gt;等页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Terminal</source>
+        <translation>终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A check mark means the page is shown, which is the default: then press &lt;strong&gt;Next&lt;/strong&gt;. If &lt;strong&gt;Terminal&lt;/strong&gt; is not checked, click it to show its page.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;勾选标记表示该页面已显示，这是默认状态：此时请按&lt;strong&gt;下一步&lt;/strong&gt;。如果&lt;strong&gt;终端&lt;/strong&gt;未勾选，请点击它以显示其页面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Run commands</source>
+        <translation>运行命令</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click inside and type a command, for example &lt;code&gt;ls&lt;/code&gt; on Linux and macOS or &lt;code&gt;dir&lt;/code&gt; on Windows, then press &lt;strong&gt;Enter&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在其中点击并输入命令，例如在 Linux 和 macOS 上输入 &lt;code&gt;ls&lt;/code&gt;，或在 Windows 上输入 &lt;code&gt;dir&lt;/code&gt;，然后按 &lt;strong&gt;Enter&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Copy, paste and restart</source>
+        <translation>复制、粘贴和重启</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the terminal to &lt;strong&gt;Copy&lt;/strong&gt;, &lt;strong&gt;Paste&lt;/strong&gt;, &lt;strong&gt;Clear&lt;/strong&gt; it, &lt;strong&gt;Restart&lt;/strong&gt; it or &lt;strong&gt;Kill terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击终端，可&lt;strong&gt;复制&lt;/strong&gt;、&lt;strong&gt;粘贴&lt;/strong&gt;、&lt;strong&gt;清除&lt;/strong&gt;、&lt;strong&gt;重启&lt;/strong&gt;或&lt;strong&gt;终止终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Hide it again</source>
+        <translation>再次隐藏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;To remove the page, right-click the tabs and uncheck &lt;strong&gt;Terminal&lt;/strong&gt;. That also stops the shell.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如需移除该页面，请右键单击标签页并取消勾选&lt;strong&gt;终端&lt;/strong&gt;。这也会停止 shell。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The same right-click menu turns other output pages on and off, such as &lt;strong&gt;Programmer output&lt;/strong&gt; and &lt;strong&gt;Language server&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Build and fix errors&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;同一右键菜单还可打开或关闭其他输出页面，例如&lt;strong&gt;编程器输出&lt;/strong&gt;和&lt;strong&gt;语言服务器&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;构建并修复错误&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Interrupt assistant</source>
+        <translation>中断助手</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Interrupt assistant&lt;/strong&gt; writes the empty interrupt routine for an interrupt of your MCU, with the right name and syntax for your compiler.&lt;/p&gt;&lt;p&gt;It works on the active project: its configuration gives the MCU and the compiler.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;中断助手&lt;/strong&gt;会为 MCU 的某个中断编写空的中断例程，并使用适合您编译器的正确名称和语法。&lt;/p&gt;&lt;p&gt;它针对活动项目工作：由项目的配置提供 MCU 和编译器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Standard project&lt;/strong&gt; with your default configuration, so the Interrupt assistant has an MCU and a compiler to work with.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个&lt;strong&gt;标准项目&lt;/strong&gt;，以便中断助手有可用的 MCU 和编译器。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Interrupt assistant is one of the NECTO tools. The &lt;strong&gt;Tools&lt;/strong&gt; menu opens it too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;中断助手是 NECTO 工具之一。您也可以从&lt;strong&gt;工具&lt;/strong&gt;菜单打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Interrupt assistant</source>
+        <translation>打开中断助手</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Interrupt assistant&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;It is grayed out while no configuration is active. Then select a configuration for the project first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;中断助手&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;没有活动配置时，它显示为灰色。这种情况下，请先为项目选择配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>MCU and compiler</source>
+        <translation>MCU 和编译器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;MCU&lt;/strong&gt; and &lt;strong&gt;Compiler&lt;/strong&gt; come from the active configuration. To write code for another MCU or compiler, change the configuration.&lt;/p&gt;&lt;p&gt;GCC for ARM, XC8, XC16, XC32 and mikroC for ARM, PIC, dsPIC and PIC32 are supported.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;MCU&lt;/strong&gt; 和&lt;strong&gt;编译器&lt;/strong&gt;来自活动配置。如需为其他 MCU 或编译器编写代码，请更改配置。&lt;/p&gt;&lt;p&gt;支持 GCC for ARM、XC8、XC16、XC32，以及适用于 ARM、PIC、dsPIC 和 PIC32 的 mikroC。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick an interrupt</source>
+        <translation>选择中断</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The list holds every interrupt of your MCU, read from the SDK files of the configuration (the vector table of the startup file for ARM, &lt;code&gt;interrupts_mcu.h&lt;/code&gt; for the others).&lt;/p&gt;&lt;p&gt;Pick the one you want to handle, for example a timer or UART interrupt.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;列表包含 MCU 的所有中断，从配置的 SDK 文件中读取（ARM 读取启动文件的向量表，其他架构读取 &lt;code&gt;interrupts_mcu.h&lt;/code&gt;）。&lt;/p&gt;&lt;p&gt;选择您要处理的中断，例如定时器或 UART 中断。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Initialize interrupt</source>
+        <translation>初始化中断</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn this on to also get the &lt;code&gt;interrupt_enable()&lt;/code&gt; line that enables the interrupt. Copy that line to your &lt;code&gt;main()&lt;/code&gt; function.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;启用此选项还会得到用于使能中断的 &lt;code&gt;interrupt_enable()&lt;/code&gt; 代码行。请将该行复制到您的 &lt;code&gt;main()&lt;/code&gt; 函数中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Generated code</source>
+        <translation>生成的代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;code&gt;#include&lt;/code&gt; and the interrupt routine for the selected interrupt. Its comments list the usual steps: check the interrupt is pending, clear its flag, then do your work.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Copy&lt;/strong&gt; button in the code's heading copies it to the clipboard; paste it into &lt;code&gt;main.c&lt;/code&gt;, outside other functions. Nothing is added to your files for you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所选中断的 &lt;code&gt;#include&lt;/code&gt; 和中断例程。其注释列出了常规步骤：检查中断是否挂起、清除其标志，然后执行您的工作。&lt;/p&gt;&lt;p&gt;代码标题中的&lt;strong&gt;复制&lt;/strong&gt;按钮会将代码复制到剪贴板；请将其粘贴到 &lt;code&gt;main.c&lt;/code&gt; 中其他函数之外的位置。系统不会自动向您的文件添加任何内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your interrupt routine</source>
+        <translation>您的中断例程</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick another interrupt any time: the code updates right away. After you change the configuration, close and reopen the tool to see the new MCU and compiler.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Calculate a timer with the Timer calculator&lt;/strong&gt; to get a timer that fires the interrupt.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您可以随时选择其他中断：代码会立即更新。更改配置后，请关闭并重新打开该工具，以显示新的 MCU 和编译器。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;使用定时器计算器计算定时器&lt;/strong&gt;，获取触发该中断的定时器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Keyboard shortcuts</source>
+        <translation>键盘快捷键</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The editor's shortcuts, such as Find, Undo and Go to line, can be changed in &lt;strong&gt;File &amp;gt; Settings…&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Let's open them and change one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编辑器的快捷键，例如“查找”、“撤销”和“转到行”，可以在&lt;strong&gt;文件 &amp;gt; 设置…&lt;/strong&gt;中更改。&lt;/p&gt;&lt;p&gt;让我们打开设置并更改其中一个。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Keyboard shortcuts page</source>
+        <translation>“键盘快捷键”页面</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Keyboard shortcuts&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;键盘快捷键&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>One row per command</source>
+        <translation>每个命令一行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each row shows a command and its shortcut. &lt;strong&gt;Not set&lt;/strong&gt; means the command has no shortcut.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每行显示一个命令及其快捷键。&lt;strong&gt;未设置&lt;/strong&gt;表示该命令没有快捷键。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Record a shortcut</source>
+        <translation>录入快捷键</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the &lt;strong&gt;Find&lt;/strong&gt; box and press the new combination, for example &lt;kbd&gt;Ctrl+Alt+F&lt;/kbd&gt;. Press &lt;kbd&gt;Backspace&lt;/kbd&gt; to remove the shortcut.&lt;/p&gt;&lt;p&gt;If another command already uses the combination, the row says it &lt;strong&gt;is already in use&lt;/strong&gt; and keeps the old shortcut.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;查找&lt;/strong&gt;框并按下新的组合键，例如 &lt;kbd&gt;Ctrl+Alt+F&lt;/kbd&gt;。按 &lt;kbd&gt;Backspace&lt;/kbd&gt; 可移除快捷键。&lt;/p&gt;&lt;p&gt;如果其他命令已使用该组合键，该行会提示其&lt;strong&gt;已被使用&lt;/strong&gt;，并保留旧的快捷键。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to the defaults</source>
+        <translation>恢复默认值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Reset page to defaults&lt;/strong&gt; brings back every default shortcut on this page. Nothing changes until you save.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;将页面重置为默认值&lt;/strong&gt;会恢复此页面上的所有默认快捷键。在您保存之前不会有任何更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt;. Open editors use the new shortcuts right away.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;。已打开的编辑器会立即使用新的快捷键。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>More shortcuts</source>
+        <translation>更多快捷键</translation>
+    </message>
+    <message>
+        <source>&lt;ul&gt;&lt;li&gt;Menus show each command's shortcut next to its name.&lt;/li&gt;&lt;li&gt;Hover over a side panel's icon to see its &lt;kbd&gt;Ctrl&lt;/kbd&gt; + number shortcut.&lt;/li&gt;&lt;li&gt;In &lt;strong&gt;Web&lt;/strong&gt;, &lt;kbd&gt;Ctrl+L&lt;/kbd&gt; jumps to the address bar.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Next, try &lt;strong&gt;Customize your theme and accent color&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;ul&gt;&lt;li&gt;菜单会在每个命令的名称旁显示其快捷键。&lt;/li&gt;&lt;li&gt;将鼠标悬停在侧边面板的图标上，可查看其 &lt;kbd&gt;Ctrl&lt;/kbd&gt; + 数字快捷键。&lt;/li&gt;&lt;li&gt;在&lt;strong&gt;网页&lt;/strong&gt;中，&lt;kbd&gt;Ctrl+L&lt;/kbd&gt; 会跳转到地址栏。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;自定义主题和强调色&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>LCD custom characters</source>
+        <translation>LCD 自定义字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Character LCDs (HD44780 type) can show up to eight characters of your own, such as a battery or a degree sign.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;LCD custom character&lt;/strong&gt; tool lets you draw one and gives you the code that loads and prints it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;字符 LCD（HD44780 类型）最多可显示八个您自己的字符，例如电池或度数符号。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LCD 自定义字符&lt;/strong&gt;工具可让您绘制字符，并提供加载和打印该字符的代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;LCD custom character is one of the NECTO tools. The &lt;strong&gt;Tools&lt;/strong&gt; menu opens it too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;LCD 自定义字符是 NECTO 工具之一。您也可以从&lt;strong&gt;工具&lt;/strong&gt;菜单打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open LCD custom character</source>
+        <translation>打开 LCD 自定义字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;LCD custom character&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;LCD 自定义字符&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Draw the character</source>
+        <translation>绘制字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each square is one pixel of the 5 x 8 character. Click a square to turn it on or off.&lt;/p&gt;&lt;p&gt;Try it: draw a small shape.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个方格是 5 x 8 字符中的一个像素。点击方格可将其点亮或熄灭。&lt;/p&gt;&lt;p&gt;试一试：绘制一个小图形。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Quick edits</source>
+        <translation>快速编辑</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Clear&lt;/strong&gt; turns every pixel off, &lt;strong&gt;Fill all&lt;/strong&gt; turns every pixel on, and &lt;strong&gt;Invert&lt;/strong&gt; swaps on and off pixels.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;清除&lt;/strong&gt;会熄灭所有像素，&lt;strong&gt;全部填充&lt;/strong&gt;会点亮所有像素，&lt;strong&gt;反转&lt;/strong&gt;则会互换点亮和熄灭的像素。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name it</source>
+        <translation>为字符命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Alias&lt;/strong&gt; names the character and the C array in the code, so it must be a C identifier: letters, digits and underscores, not starting with a digit.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;别名&lt;/strong&gt;用于命名字符以及代码中的 C 数组，因此必须是有效的 C 标识符：只能包含字母、数字和下划线，且不能以数字开头。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save to library</source>
+        <translation>保存到库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Save to library&lt;/strong&gt; keeps the character under its alias, for every project. A character with the same alias is replaced.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;保存到库&lt;/strong&gt;会以别名保存字符，供所有项目使用。别名相同的字符会被替换。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your library</source>
+        <translation>您的字符库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Saved characters are listed here. Search them by alias, select one and click &lt;strong&gt;Load from library&lt;/strong&gt; (or double-click it) to edit it again. &lt;strong&gt;Delete from library&lt;/strong&gt; removes the selected one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已保存的字符列在此处。可按别名搜索，选中一个字符并点击&lt;strong&gt;从库加载&lt;/strong&gt;（或双击它）即可再次编辑。&lt;strong&gt;从库删除&lt;/strong&gt;会移除所选字符。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The code follows your drawing: an array with one byte per pixel row, and a &lt;code&gt;CustomChar&lt;/code&gt; function that loads the character into the LCD and prints it at a row and column.&lt;/p&gt;&lt;p&gt;It is written for the open project's SDK (mikroSDK 2 or mikroC PRO); with no project open, pick one under &lt;strong&gt;Library&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Copy&lt;/strong&gt; button in the code's heading copies it; paste it into your source file.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;代码会随您的绘制同步更新：一个每像素行占一个字节的数组，以及一个将字符加载到 LCD 并在指定行列打印的 &lt;code&gt;CustomChar&lt;/code&gt; 函数。&lt;/p&gt;&lt;p&gt;代码针对已打开项目的 SDK（mikroSDK 2 或 mikroC PRO）编写；如果没有打开项目，请在&lt;strong&gt;库&lt;/strong&gt;下选择一个。&lt;/p&gt;&lt;p&gt;代码标题中的&lt;strong&gt;复制&lt;/strong&gt;按钮可复制代码；请将其粘贴到您的源文件中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Show it on the LCD</source>
+        <translation>在 LCD 上显示</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Initialize the LCD first, then call &lt;code&gt;CustomChar(lcd, LCD_ROW_1, 0)&lt;/code&gt; (mikroSDK 2) or &lt;code&gt;CustomChar(1, 1)&lt;/code&gt; (mikroC PRO) to print the character in the first row and column.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;先初始化 LCD，然后调用 &lt;code&gt;CustomChar(lcd, LCD_ROW_1, 0)&lt;/code&gt;（mikroSDK 2）或 &lt;code&gt;CustomChar(1, 1)&lt;/code&gt;（mikroC PRO），即可在第一行第一列打印该字符。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Library manager</source>
+        <translation>库管理器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Library manager&lt;/strong&gt; lists the libraries your active project can use: mikroSDK, board and Click board libraries.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;库管理器&lt;/strong&gt;列出活动项目可以使用的库：mikroSDK、开发板和 Click 板的库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add and remove libraries</source>
+        <translation>添加和移除库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Libraries are grouped by kind. Check a library to add it to the active project; uncheck it to remove it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;库按类型分组。勾选某个库可将其添加到活动项目；取消勾选可将其移除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a library's name, for example &lt;code&gt;uart&lt;/code&gt;, to find it quickly.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入库名称的一部分，例如 &lt;code&gt;uart&lt;/code&gt;，即可快速找到它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Filters</source>
+        <translation>筛选器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the filters button.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击筛选器按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Selected only&lt;/strong&gt; shows just the libraries the project uses.&lt;/p&gt;&lt;p&gt;Under &lt;strong&gt;mikroSDK&lt;/strong&gt;, pick a &lt;strong&gt;Layer&lt;/strong&gt; or a &lt;strong&gt;Peripheral&lt;/strong&gt; to narrow the list, for example to the UART libraries.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;仅所选项&lt;/strong&gt;只显示项目使用的库。&lt;/p&gt;&lt;p&gt;在 &lt;strong&gt;mikroSDK&lt;/strong&gt; 下，选择&lt;strong&gt;层&lt;/strong&gt;或&lt;strong&gt;外设&lt;/strong&gt;以缩小列表范围，例如只显示 UART 库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the filters button again to see the filtered list. The filters that are on show as chips under the search; a chip's &lt;strong&gt;x&lt;/strong&gt; turns its filter off.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;再次点击筛选器按钮以查看筛选后的列表。已启用的筛选器会以标签形式显示在搜索框下方；点击标签上的 &lt;strong&gt;x&lt;/strong&gt; 可关闭该筛选器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Copy include directive</source>
+        <translation>复制 include 指令</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a library and choose &lt;strong&gt;Copy include directive&lt;/strong&gt;. Paste the &lt;code&gt;#include&lt;/code&gt; line at the top of your source file.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击某个库并选择&lt;strong&gt;复制 include 指令&lt;/strong&gt;。将 &lt;code&gt;#include&lt;/code&gt; 行粘贴到源文件的顶部。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open Click example</source>
+        <translation>打开 Click 示例</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;For a library under &lt;strong&gt;Click board libraries&lt;/strong&gt;, right-click it and choose &lt;strong&gt;Open Click example&lt;/strong&gt; to open a ready-made example project for that Click board.&lt;/p&gt;&lt;p&gt;These actions also show as icons when you hover a library.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;对于 &lt;strong&gt;Click board 库&lt;/strong&gt;下的库，右键单击并选择&lt;strong&gt;打开 Click 示例&lt;/strong&gt;，即可打开该 Click 板的现成示例项目。&lt;/p&gt;&lt;p&gt;将鼠标悬停在库上时，这些操作也会以图标形式显示。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Need a library that is not listed? Install its package first: try &lt;strong&gt;Install and update packages&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;需要的库不在列表中？请先安装其软件包：尝试&lt;strong&gt;安装和更新软件包&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>LVGL designer</source>
+        <translation>LVGL 设计器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Design rich user interfaces with the LVGL graphics library and let NECTO generate the code when you build.&lt;/p&gt;&lt;p&gt;The designer belongs to projects of the &lt;strong&gt;Complex designer project&lt;/strong&gt; or &lt;strong&gt;FreeRTOS LVGL designer project&lt;/strong&gt; type, made with a configuration that has a display. They need a 32-bit MCU above 64 MHz with more than 180 kB of flash (200 kB for FreeRTOS) and 48 kB of RAM. Projects on LVGL 8 must be migrated to LVGL 9 first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用 LVGL 图形库设计丰富的用户界面，并让 NECTO 在构建时生成代码。&lt;/p&gt;&lt;p&gt;设计器适用于&lt;strong&gt;复杂设计器项目&lt;/strong&gt;或 &lt;strong&gt;FreeRTOS LVGL 设计器项目&lt;/strong&gt;类型的项目，且其配置必须包含显示屏。这些项目需要主频高于 64 MHz 的 32 位 MCU，Flash 大于 180 kB（FreeRTOS 为 200 kB），RAM 大于 48 kB。使用 LVGL 8 的项目必须先迁移到 LVGL 9。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Complex designer project&lt;/strong&gt; with your default configuration, so every step works on a clean slate.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个&lt;strong&gt;复杂设计器项目&lt;/strong&gt;，让每个步骤都从干净的状态开始。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the designer</source>
+        <translation>打开设计器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Design&lt;/strong&gt;. It is available while an LVGL designer project is active.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;设计&lt;/strong&gt;。当活动项目为 LVGL 设计器项目时可用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Screens</source>
+        <translation>屏幕</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch between the project's screens here. The size next to it is your display's resolution.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处切换项目的屏幕。旁边的尺寸是显示屏的分辨率。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a screen</source>
+        <translation>添加屏幕</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Add screen&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;添加屏幕&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the screen</source>
+        <translation>为屏幕命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The name becomes a C identifier and the names of the screen's files, so use letters, digits and &lt;code&gt;_&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Add screen&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;该名称会成为 C 标识符以及屏幕文件的名称，因此请使用字母、数字和 &lt;code&gt;_&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;添加屏幕&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Widgets</source>
+        <translation>控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;LVGL's widgets grouped by kind: buttons, labels, sliders, switches, charts, rollers and more. Widgets you save yourself appear under &lt;strong&gt;User components&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Hierarchy&lt;/strong&gt; below shows how the widgets on the screen nest.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;LVGL 的控件按类型分组：按钮、标签、滑块、开关、图表、滚轮等。您自己保存的控件显示在&lt;strong&gt;用户组件&lt;/strong&gt;下。&lt;/p&gt;&lt;p&gt;下方的&lt;strong&gt;层级&lt;/strong&gt;显示屏幕上控件的嵌套关系。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a widget</source>
+        <translation>查找控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name, for example &lt;code&gt;Slider&lt;/code&gt;. &lt;strong&gt;Ctrl+Shift+A&lt;/strong&gt; jumps here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称，例如 &lt;code&gt;Slider&lt;/code&gt;。按 &lt;strong&gt;Ctrl+Shift+A&lt;/strong&gt; 可跳转到此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a widget</source>
+        <translation>选择控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a widget tile, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击一个控件图块，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Place it</source>
+        <translation>放置控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click on the screen to place the widget, or drag a tile here. Drag it to move it and its handles to resize it. Drop a widget onto a container to nest it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在屏幕上点击以放置控件，或将图块拖到此处。拖动控件可移动它，拖动其控制柄可调整大小。将控件放到容器上即可嵌套。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Properties and styles</source>
+        <translation>属性和样式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The selected widget's object properties come first, then its styles: colors, borders, padding and fonts, per state such as pressed or checked.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Events&lt;/strong&gt; below connect user input to a function in your code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;首先显示所选控件的对象属性，然后是其样式：颜色、边框、内边距和字体，可按“按下”或“选中”等状态分别设置。&lt;/p&gt;&lt;p&gt;下方的&lt;strong&gt;事件&lt;/strong&gt;用于将用户输入连接到代码中的函数。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Arrange</source>
+        <translation>排列</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Undo and redo, duplicate and delete, and align or distribute several selected widgets.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;撤销和重做、复制和删除，以及对齐或分布多个所选控件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Zoom and grid</source>
+        <translation>缩放和网格</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Zoom, fit the screen to the view, and show snap guides, rulers and a grid.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;缩放、使屏幕适应视图，以及显示对齐参考线、标尺和网格。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Generate the code</source>
+        <translation>生成代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;, then click &lt;strong&gt;Build&lt;/strong&gt;. The build generates the LVGL code for every screen and compiles it with your project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存，然后点击&lt;strong&gt;构建&lt;/strong&gt;。构建会为每个屏幕生成 LVGL 代码，并与项目一起编译。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The screens are being turned into code and compiled. The tutorial continues when the build is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;屏幕正在转换为代码并进行编译。构建完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your UI is code</source>
+        <translation>您的界面已成为代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Write your event handlers in the screen's &lt;code&gt;.c&lt;/code&gt; file; the designer keeps the generated code separate from yours.&lt;/p&gt;&lt;p&gt;For small 8-bit and 16-bit MCUs, see &lt;strong&gt;Design a screen with Visual TFT&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;请在屏幕的 &lt;code&gt;.c&lt;/code&gt; 文件中编写事件处理程序；设计器会将生成的代码与您的代码分开保存。&lt;/p&gt;&lt;p&gt;对于小型 8 位和 16 位 MCU，请参阅&lt;strong&gt;使用 Visual TFT 设计界面&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your configurations</source>
+        <translation>您的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every configuration you create is kept in &lt;strong&gt;Configurations&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Let's look at what you can do with them: rename, clone, edit, repair, delete, and switch the one your project uses.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您创建的每个配置都保存在&lt;strong&gt;配置&lt;/strong&gt;中。&lt;/p&gt;&lt;p&gt;让我们看看可以对它们执行哪些操作：重命名、克隆、编辑、修复、删除，以及切换项目所使用的配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration cards</source>
+        <translation>配置卡片</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each card shows one configuration: &lt;strong&gt;MCU&lt;/strong&gt; and clock, &lt;strong&gt;board&lt;/strong&gt;, &lt;strong&gt;display&lt;/strong&gt;, &lt;strong&gt;programmer&lt;/strong&gt;, &lt;strong&gt;compiler&lt;/strong&gt; and &lt;strong&gt;SDK&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Click a value on a card to change just that part.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每张卡片显示一个配置：&lt;strong&gt;MCU&lt;/strong&gt; 及其时钟、&lt;strong&gt;开发板&lt;/strong&gt;、&lt;strong&gt;显示屏&lt;/strong&gt;、&lt;strong&gt;编程器&lt;/strong&gt;、&lt;strong&gt;编译器&lt;/strong&gt;和 &lt;strong&gt;SDK&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;点击卡片上的某个值，即可只更改该部分。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation>重命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Rename configuration&lt;/strong&gt;, type the new name in place and press &lt;kbd&gt;Enter&lt;/kbd&gt;. &lt;kbd&gt;Esc&lt;/kbd&gt; keeps the old name.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;重命名配置&lt;/strong&gt;，在原位置输入新名称并按 &lt;kbd&gt;Enter&lt;/kbd&gt;。按 &lt;kbd&gt;Esc&lt;/kbd&gt; 可保留旧名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clone</source>
+        <translation>克隆</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Duplicate configuration&lt;/strong&gt; makes a copy. Use it to try another compiler or SDK without touching the original.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;复制配置&lt;/strong&gt;会创建一个副本。您可以用它尝试其他编译器或 SDK，而不影响原配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>编辑</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Edit&lt;/strong&gt; opens the whole configuration: change the MCU, board, compiler, programmer or SDK and click &lt;strong&gt;Save configuration&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Projects that use it keep their own copy until you accept the change.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;编辑&lt;/strong&gt;会打开整个配置：更改 MCU、开发板、编译器、编程器或 SDK，然后点击&lt;strong&gt;保存配置&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;使用该配置的项目会保留各自的副本，直到您接受更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Repair</source>
+        <translation>修复</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This configuration needs packages that are not installed. Click &lt;strong&gt;Repair&lt;/strong&gt; to install them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此配置需要尚未安装的软件包。点击&lt;strong&gt;修复&lt;/strong&gt;即可安装。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>删除</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Delete configuration&lt;/strong&gt; removes it after you confirm. The default configuration cannot be deleted.&lt;/p&gt;&lt;p&gt;Projects that used it keep their own copy and can install it again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;删除配置&lt;/strong&gt;会在您确认后将其移除。默认配置无法删除。&lt;/p&gt;&lt;p&gt;曾使用该配置的项目会保留各自的副本，并可重新安装该配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Switch the project's configuration</source>
+        <translation>切换项目的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With a project open, its configuration shows here in the status bar. Click it to choose another one.&lt;/p&gt;&lt;p&gt;Switching changes the MCU, compiler and SDK the project builds with: NECTO copies the new configuration into the project, builds into a new &lt;code&gt;build-&amp;lt;configuration&amp;gt;&lt;/code&gt; folder and parses the project again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开项目后，其配置会显示在此处的状态栏中。点击它可选择其他配置。&lt;/p&gt;&lt;p&gt;切换会更改项目构建时使用的 MCU、编译器和 SDK：NECTO 会将新配置复制到项目中，构建到新的 &lt;code&gt;build-&amp;lt;configuration&amp;gt;&lt;/code&gt; 文件夹，并重新解析项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>That's it</source>
+        <translation>就是这样</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Next, try &lt;strong&gt;Change the project configuration&lt;/strong&gt; to switch an open project step by step, or &lt;strong&gt;Create a configuration&lt;/strong&gt; to add a new one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接下来，请尝试&lt;strong&gt;更改项目配置&lt;/strong&gt;，逐步切换已打开项目的配置；或尝试&lt;strong&gt;创建配置&lt;/strong&gt;以添加新配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Memory usage</source>
+        <translation>内存使用情况</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After a build, NECTO shows how much of the MCU's flash and RAM your application takes.&lt;/p&gt;&lt;p&gt;We'll build it now.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建后，NECTO 会显示您的应用程序占用了多少 MCU Flash 和 RAM。&lt;/p&gt;&lt;p&gt;现在让我们构建它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Build&lt;/strong&gt; to compile the project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;构建&lt;/strong&gt;以编译项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Memory at a glance</source>
+        <translation>内存概览</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The status bar shows the flash and RAM used, for example &lt;strong&gt;FLASH 12.5% &amp;bull; RAM 4.1%&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Click it for the details.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;状态栏显示已使用的 Flash 和 RAM，例如 &lt;strong&gt;FLASH 12.5% &amp;bull; RAM 4.1%&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;点击它可查看详细信息。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Breakdown per region</source>
+        <translation>各区域明细</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each card is one memory region of the MCU: the share used, the bytes used of the total, and a bar.&lt;/p&gt;&lt;p&gt;Flash holds your code and constants; RAM holds variables and the stack.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每张卡片代表 MCU 的一个内存区域：使用比例、已用字节数与总字节数，以及一个进度条。&lt;/p&gt;&lt;p&gt;Flash 存放代码和常量；RAM 存放变量和堆栈。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the close button. The numbers update after every build.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击关闭按钮。每次构建后，这些数字都会更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Keep an eye on these numbers as your application grows.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Build and fix errors&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;随着应用程序不断增大，请留意这些数字。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;构建并修复错误&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>From LVGL 8 to LVGL 9</source>
+        <translation>从 LVGL 8 到 LVGL 9</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;LVGL 8 designer projects can no longer be designed or built in NECTO. NECTO can migrate them to LVGL 9 for you.&lt;/p&gt;&lt;p&gt;The project is backed up first. Screens, the LVGL sources, your &lt;code&gt;lv_conf.h&lt;/code&gt; settings and unchanged template files are updated.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在 NECTO 中已无法再设计或构建 LVGL 8 设计器项目。NECTO 可以为您将其迁移到 LVGL 9。&lt;/p&gt;&lt;p&gt;系统会先备份项目，然后更新屏幕、LVGL 源代码、您的 &lt;code&gt;lv_conf.h&lt;/code&gt; 设置以及未更改的模板文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the LVGL 8 project</source>
+        <translation>打开 LVGL 8 项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Open project&lt;/strong&gt; and choose the project's &lt;code&gt;CMakeLists.txt&lt;/code&gt;. You can also open it from the recent projects list.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;打开项目&lt;/strong&gt;并选择该项目的 &lt;code&gt;CMakeLists.txt&lt;/code&gt;。您也可以从最近项目列表中打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose the project</source>
+        <translation>选择项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Select the project in the file dialog.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Next&lt;/strong&gt; becomes available once the project is open.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在文件对话框中选择项目。&lt;/p&gt;&lt;p&gt;项目打开后，&lt;strong&gt;下一步&lt;/strong&gt;即可使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Migrate to LVGL 9?</source>
+        <translation>迁移到 LVGL 9？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After the project is parsed, NECTO asks whether to migrate it.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Migrate to LVGL 9&lt;/strong&gt;: saves your open files, backs up the project and converts it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Edit code only&lt;/strong&gt;: leaves the project on LVGL 8. You can edit code, but the designer stays off. NECTO asks again the next time you start it.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Choose &lt;strong&gt;Migrate to LVGL 9&lt;/strong&gt;, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;解析项目后，NECTO 会询问是否进行迁移。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;迁移到 LVGL 9&lt;/strong&gt;：保存已打开的文件，备份项目并进行转换。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;仅编辑代码&lt;/strong&gt;：项目保持使用 LVGL 8。您可以编辑代码，但设计器不可用。下次启动 NECTO 时会再次询问。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;选择&lt;strong&gt;迁移到 LVGL 9&lt;/strong&gt;，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Migrating</source>
+        <translation>正在迁移</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO is migrating the project and parsing it again. The tutorial continues when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 正在迁移项目并重新解析。完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The migration report</source>
+        <translation>迁移报告</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;code&gt;LVGL9_MIGRATION.md&lt;/code&gt; opens in the editor. It lists what changed and what needs your attention.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;code&gt;LVGL9_MIGRATION.md&lt;/code&gt; 会在编辑器中打开。其中列出了已更改的内容和需要您注意的事项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Code to update</source>
+        <translation>需要更新的代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Calls that do not exist in LVGL 9 are listed as &lt;strong&gt;Not available in LVGL 9&lt;/strong&gt; warnings. Double-click one to jump to the line.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;LVGL 9 中不存在的调用会列为&lt;strong&gt;在 LVGL 9 中不可用&lt;/strong&gt;警告。双击其中一项可跳转到相应的行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Design again</source>
+        <translation>重新开始设计</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The LVGL designer works with the migrated screens again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;LVGL 设计器可以再次处理迁移后的屏幕。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Fix the reported code, then click &lt;strong&gt;Build&lt;/strong&gt; to check the migrated project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;修复所报告的代码，然后点击&lt;strong&gt;构建&lt;/strong&gt;以检查迁移后的项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project migrated</source>
+        <translation>项目已迁移</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The ZIP backup NECTO saved in the project folder still has the LVGL 8 version.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Choose the right project type&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 保存在项目文件夹中的 ZIP 备份仍包含 LVGL 8 版本。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;选择合适的项目类型&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Tell the AI what your hardware is instead of describing it in words: a board, the Click boards on its mikroBUS sockets and where the data should show.&lt;/p&gt;&lt;p&gt;The Visual Code Generator then generates the code, or a complete project with the packages it needs. You need to be signed in.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;无需用文字描述硬件，直接告诉 AI 您的硬件配置：开发板、其 mikroBUS 插座上的 Click 板，以及数据的显示位置。&lt;/p&gt;&lt;p&gt;随后，可视化代码生成器会生成代码，或生成包含所需软件包的完整项目。您需要先登录。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Visual Code Generator</source>
+        <translation>打开可视化代码生成器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Visual Code Generator opens from &lt;strong&gt;Home&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Generate with NECTO Assistant&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;可视化代码生成器从&lt;strong&gt;主页&lt;/strong&gt;打开。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;使用 NECTO 助手生成&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Select configuration</source>
+        <translation>选择配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick the configuration to generate code for. Its board needs mikroBUS sockets and the configuration a mikroSDK.&lt;/p&gt;&lt;p&gt;Click one, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择要为其生成代码的配置。其开发板需要有 mikroBUS 插座，且配置需要包含 mikroSDK。&lt;/p&gt;&lt;p&gt;点击一个配置，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to assign Click boards.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以分配 Click 板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>mikroBUS sockets</source>
+        <translation>mikroBUS 插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;One tile for each mikroBUS socket of the board. The code is generated for the Click boards you put on them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;开发板的每个 mikroBUS 插座对应一个图块。系统会为您放置在其上的 Click 板生成代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Free a socket</source>
+        <translation>腾出插座</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会记住您上次放置在插座上的 Click 板。现在每个插座上都有一块。&lt;/p&gt;&lt;p&gt;点击插座上的 &lt;strong&gt;×&lt;/strong&gt; 可将其腾出。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose a Click board</source>
+        <translation>选择 Click 板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose Click board&lt;/strong&gt; on a socket.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击插座上的&lt;strong&gt;选择 Click 板&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a Click board</source>
+        <translation>查找 Click 板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a name, such as &lt;code&gt;Thermo&lt;/code&gt; or &lt;code&gt;Relay&lt;/code&gt;. The filter button next to it narrows the list by category.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称的一部分，例如 &lt;code&gt;Thermo&lt;/code&gt; 或 &lt;code&gt;Relay&lt;/code&gt;。旁边的筛选器按钮可按类别缩小列表范围。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick it</source>
+        <translation>选取 Click 板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the Click board you want on this socket.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击您想放置在此插座上的 Click 板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose&lt;/strong&gt; to put it on the socket.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择&lt;/strong&gt;，将其放置到插座上。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Assigned</source>
+        <translation>已分配</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The socket now shows the Click board. Fill the other sockets the same way, or remove one with the remove button on its tile.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;插座上现在显示该 Click 板。请以同样的方式填充其他插座，或使用图块上的移除按钮移除某块 Click 板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Saved combinations</source>
+        <translation>已保存的组合</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Use &lt;strong&gt;Save combination&lt;/strong&gt; to keep this set of Click boards for the board. &lt;strong&gt;Apply combination&lt;/strong&gt; on a saved one fills the sockets again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用&lt;strong&gt;保存组合&lt;/strong&gt;可为该开发板保留这组 Click 板。对已保存的组合使用&lt;strong&gt;应用组合&lt;/strong&gt;即可再次填充插座。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose the output.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以选择输出。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose output</source>
+        <translation>选择输出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Where the generated code shows its data: the board's display, a Click board display, an LCD, or &lt;strong&gt;Plot Tool&lt;/strong&gt; to chart values in NECTO.&lt;/p&gt;&lt;p&gt;Click one, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;生成的代码显示数据的位置：开发板的显示屏、Click 板显示屏、LCD，或使用&lt;strong&gt;绘图工具&lt;/strong&gt;在 NECTO 中以图表显示数值。&lt;/p&gt;&lt;p&gt;点击其中一项，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose what the Visual Code Generator delivers.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;，选择可视化代码生成器要提供的内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose prompt</source>
+        <translation>选择提示</translation>
+    </message>
+    <message>
+        <source>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Code only&lt;/strong&gt; generates the code without touching your projects.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Create project&lt;/strong&gt; also creates a new project and installs the packages and libraries it needs.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The &lt;strong&gt;FreeRTOS&lt;/strong&gt; variants do the same with FreeRTOS tasks. Click one, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;仅代码&lt;/strong&gt;只生成代码，不会改动您的项目。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;新建项目&lt;/strong&gt;还会创建新项目，并安装其所需的软件包和库。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;FreeRTOS&lt;/strong&gt; 变体执行相同的操作，但使用 FreeRTOS 任务。点击其中一项，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Generate</source>
+        <translation>生成</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Generate code&lt;/strong&gt; or, if you chose to create a project, &lt;strong&gt;Create project&lt;/strong&gt; to send the prompt.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;生成代码&lt;/strong&gt;以发送提示；如果您选择了创建项目，则点击&lt;strong&gt;新建项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The result</source>
+        <translation>结果</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The generated code arrives in the &lt;strong&gt;NECTO Assistant&lt;/strong&gt; panel. With &lt;strong&gt;Create project&lt;/strong&gt;, NECTO also creates the project and opens it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;生成的代码会显示在 &lt;strong&gt;NECTO 助手&lt;/strong&gt;面板中。使用&lt;strong&gt;新建项目&lt;/strong&gt;时，NECTO 还会创建并打开项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Ask follow-up questions in the same panel: see &lt;strong&gt;Ask the NECTO Assistant&lt;/strong&gt;. Chose the &lt;strong&gt;Plot Tool&lt;/strong&gt; output? &lt;strong&gt;Plot your application's data&lt;/strong&gt; shows how to watch the values.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在同一面板中继续追问：请参阅&lt;strong&gt;向 NECTO 助手提问&lt;/strong&gt;。选择了&lt;strong&gt;绘图工具&lt;/strong&gt;输出？&lt;strong&gt;绘制应用程序的数据&lt;/strong&gt;介绍了如何查看数值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Network and privacy</source>
+        <translation>网络和隐私</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO Studio goes online to sign you in and to download packages, examples and documentation.&lt;/p&gt;&lt;p&gt;Let's set up a proxy and look at the privacy settings.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO Studio 需要联网来为您登录，以及下载软件包、示例和文档。&lt;/p&gt;&lt;p&gt;让我们设置代理并查看隐私设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>网络</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Network&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;网络&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>System proxy</source>
+        <translation>系统代理</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;By default, NECTO uses the same proxy as your operating system. Most users can leave it like this.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;默认情况下，NECTO 使用与操作系统相同的代理。大多数用户可以保持此设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Manual proxy</source>
+        <translation>手动代理</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;On a company network with its own proxy, click &lt;strong&gt;Configure the proxy manually&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在使用自有代理的公司网络中，请点击&lt;strong&gt;手动配置代理&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Proxy server</source>
+        <translation>代理服务器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Enter the &lt;strong&gt;Host name or IP address&lt;/strong&gt; and the &lt;strong&gt;Port&lt;/strong&gt; your IT department gave you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入 IT 部门提供给您的&lt;strong&gt;主机名或 IP 地址&lt;/strong&gt;和&lt;strong&gt;端口&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Authentication</source>
+        <translation>身份验证</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn this on if the proxy asks for a username and password, then fill them in.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果代理要求输入用户名和密码，请启用此选项，然后填写用户名和密码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Privacy and data</source>
+        <translation>隐私和数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Privacy and data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;隐私和数据&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>NECTO Chat</source>
+        <translation>NECTO 聊天</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the NECTO Chat panel. When it is off, no chat account is created. Takes effect after a restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏 NECTO 聊天面板。关闭时，不会创建聊天账户。重启后生效。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Telemetry</source>
+        <translation>遥测</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Send usage events that help us see how NECTO Studio performs and which features need work.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;发送使用事件，帮助我们了解 NECTO Studio 的运行表现以及哪些功能需要改进。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clear cache</source>
+        <translation>清除缓存</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;If downloaded content looks out of date, &lt;strong&gt;Clear cache&lt;/strong&gt; deletes NECTO's downloaded cache files. It asks first, then restarts NECTO Studio.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果下载的内容看起来已过时，&lt;strong&gt;清除缓存&lt;/strong&gt;会删除 NECTO 下载的缓存文件。系统会先征求确认，然后重启 NECTO Studio。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connection trouble?</source>
+        <translation>连接遇到问题？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When NECTO can't reach the internet, the &lt;strong&gt;No internet connection&lt;/strong&gt; dialog offers &lt;strong&gt;Open proxy settings…&lt;/strong&gt; to bring you back here, or &lt;strong&gt;Work offline&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Appearance and debugging settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当 NECTO 无法访问互联网时，&lt;strong&gt;无互联网连接&lt;/strong&gt;对话框会提供&lt;strong&gt;打开代理设置…&lt;/strong&gt;带您回到此处，或选择&lt;strong&gt;离线工作&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;外观和调试设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What is a configuration?</source>
+        <translation>什么是配置？</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A configuration ties together the &lt;strong&gt;MCU&lt;/strong&gt;, &lt;strong&gt;board&lt;/strong&gt;, &lt;strong&gt;display&lt;/strong&gt;, &lt;strong&gt;compiler&lt;/strong&gt;, &lt;strong&gt;programmer&lt;/strong&gt; and &lt;strong&gt;SDK&lt;/strong&gt; a project builds and flashes with.&lt;/p&gt;&lt;p&gt;Let's create one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;配置将项目构建和烧录所使用的 &lt;strong&gt;MCU&lt;/strong&gt;、&lt;strong&gt;开发板&lt;/strong&gt;、&lt;strong&gt;显示屏&lt;/strong&gt;、&lt;strong&gt;编译器&lt;/strong&gt;、&lt;strong&gt;编程器&lt;/strong&gt;和 &lt;strong&gt;SDK&lt;/strong&gt; 组合在一起。&lt;/p&gt;&lt;p&gt;让我们创建一个。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Your configurations are listed here.&lt;/p&gt;&lt;p&gt;Click the &lt;strong&gt;Create new configuration&lt;/strong&gt; card.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的配置列在此处。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;新建配置&lt;/strong&gt;卡片。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO suggests a name. Type your own, for example after the board you use.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会建议一个名称。您可以输入自己的名称，例如以所用的开发板命名。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose a starting point</source>
+        <translation>选择起点</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Start with an &lt;strong&gt;MCU&lt;/strong&gt; or with a &lt;strong&gt;development board&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Starting with a board fills in its MCU for you.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;从 &lt;strong&gt;MCU&lt;/strong&gt; 或&lt;strong&gt;开发板&lt;/strong&gt;开始。&lt;/p&gt;&lt;p&gt;如果从开发板开始，系统会自动填入其 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Start with an MCU</source>
+        <translation>从 MCU 开始</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose an MCU&lt;/strong&gt; to pick the MCU. (You can also start with &lt;strong&gt;Choose a development board&lt;/strong&gt; instead.)&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择 MCU&lt;/strong&gt; 以选取 MCU。（您也可以改为从&lt;strong&gt;选择开发板&lt;/strong&gt;开始。）&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick the MCU</source>
+        <translation>选取 MCU</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Search by name and select your MCU. Its card opens with the details.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Choose&lt;/strong&gt; uses it; &lt;strong&gt;Advanced&lt;/strong&gt; shows its options first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;按名称搜索并选择您的 MCU。其卡片会展开并显示详细信息。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;选择&lt;/strong&gt;会使用该 MCU；&lt;strong&gt;高级&lt;/strong&gt;会先显示其选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose it</source>
+        <translation>确认选择</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose&lt;/strong&gt; to use the selected MCU (or double-click its card).&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择&lt;/strong&gt;以使用所选 MCU（或双击其卡片）。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Review the components</source>
+        <translation>检查各组件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO selects a compatible compiler, programmer and SDK automatically.&lt;/p&gt;&lt;p&gt;Use &lt;strong&gt;Change&lt;/strong&gt; on a row to pick another one, and &lt;strong&gt;Settings&lt;/strong&gt;, where a row has it, for its options (clock, debugger, standard output).&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会自动选择兼容的编译器、编程器和 SDK。&lt;/p&gt;&lt;p&gt;使用某一行上的&lt;strong&gt;更改&lt;/strong&gt;可选择其他组件；如果该行有&lt;strong&gt;设置&lt;/strong&gt;，则可用它打开相应选项（时钟、调试器、标准输出）。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Create configuration&lt;/strong&gt;. NECTO installs any missing packages for it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;创建配置&lt;/strong&gt;。NECTO 会为其安装所有缺少的软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Installing packages</source>
+        <translation>正在安装软件包</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO installs the packages the configuration needs. The tutorial continues when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 正在安装配置所需的软件包。完成后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration created</source>
+        <translation>配置已创建</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose it in the &lt;strong&gt;New project&lt;/strong&gt; wizard, or switch the active project to it from the status bar.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;新建项目&lt;/strong&gt;向导中选择它，或从状态栏将活动项目切换到该配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create a new project</source>
+        <translation>新建项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial walks you through the &lt;strong&gt;New project&lt;/strong&gt; wizard.&lt;/p&gt;&lt;p&gt;You will name the project, choose where it is saved, pick a project type and a configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程将带您逐步完成&lt;strong&gt;新建项目&lt;/strong&gt;向导。&lt;/p&gt;&lt;p&gt;您将为项目命名、选择保存位置、选取项目类型和配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the New project wizard</source>
+        <translation>打开新建项目向导</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every project starts here on the Home page.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;New project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个项目都从主页上的这里开始。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;新建项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the project</source>
+        <translation>为项目命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name for your project. It also names the project folder.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入项目的名称。项目文件夹也会使用该名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Choose where it is saved</source>
+        <translation>选择保存位置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Projects go to the default NECTO projects folder.&lt;/p&gt;&lt;p&gt;Type another path or use the browse button to change it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目会保存到默认的 NECTO 项目文件夹。&lt;/p&gt;&lt;p&gt;如需更改，请输入其他路径或使用浏览按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose the project type.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以选择项目类型。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a project type</source>
+        <translation>选择项目类型</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The type decides the starting files and libraries.&lt;/p&gt;&lt;p&gt;For a first project, choose &lt;strong&gt;Standard project&lt;/strong&gt;: click it, then press &lt;strong&gt;Next&lt;/strong&gt; here. The other types are there when you need them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目类型决定了初始文件和库。&lt;/p&gt;&lt;p&gt;如果是第一个项目，请选择&lt;strong&gt;标准项目&lt;/strong&gt;：点击它，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。其他类型可在您需要时使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; to choose a configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;以选择配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A configuration is the hardware and tools the project builds for: MCU, board, compiler, programmer and SDK.&lt;/p&gt;&lt;p&gt;Click the &lt;strong&gt;Default Configuration&lt;/strong&gt;, then press &lt;strong&gt;Next&lt;/strong&gt; here. Any of your configurations works the same way.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;配置是项目构建所针对的硬件和工具：MCU、开发板、编译器、编程器和 SDK。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;默认配置&lt;/strong&gt;，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。您的任何配置都可以同样使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Create the project</source>
+        <translation>创建项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Create project&lt;/strong&gt;. NECTO creates the project and opens it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;新建项目&lt;/strong&gt;。NECTO 会创建并打开项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Setting up the project</source>
+        <translation>正在设置项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO is configuring the project. The first project for a configuration also prepares its SDK, which can take a few minutes.&lt;/p&gt;&lt;p&gt;Progress shows at the top of the window. The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 正在配置项目。某个配置的首个项目还会准备其 SDK，这可能需要几分钟。&lt;/p&gt;&lt;p&gt;进度显示在窗口顶部。完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project is ready. Click &lt;strong&gt;Build&lt;/strong&gt; to compile it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目已就绪。点击&lt;strong&gt;构建&lt;/strong&gt;进行编译。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Compiler messages appear here. Errors and warnings are also listed under &lt;strong&gt;Issues&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;编译器消息显示在此处。错误和警告还会列在&lt;strong&gt;问题&lt;/strong&gt;中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your project is ready</source>
+        <translation>您的项目已就绪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Project explorer&lt;/strong&gt; shows the project's files. Open &lt;code&gt;main.c&lt;/code&gt; to start coding.&lt;/p&gt;&lt;p&gt;Next, try the &lt;strong&gt;Get to know NECTO Studio&lt;/strong&gt; tutorial.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;项目资源管理器&lt;/strong&gt;显示项目的文件。打开 &lt;code&gt;main.c&lt;/code&gt; 即可开始编写代码。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;了解 NECTO Studio&lt;/strong&gt; 教程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Package manager</source>
+        <translation>包管理器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Packages add SDKs, boards, MCUs and libraries, such as Click board libraries, to NECTO.&lt;/p&gt;&lt;p&gt;Let's find, install and manage one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;软件包可为 NECTO 添加 SDK、开发板、MCU 和库，例如 Click 板的库。&lt;/p&gt;&lt;p&gt;让我们查找、安装并管理一个软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Search packages</source>
+        <translation>搜索软件包</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name, for example the Click board you use, to find its package.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称，例如您所用的 Click 板，以查找其软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The filters narrow the list by &lt;strong&gt;Status&lt;/strong&gt; (installed, with an update, your own), &lt;strong&gt;Package&lt;/strong&gt; type and category, and &lt;strong&gt;Author&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Try them, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;筛选器可按&lt;strong&gt;状态&lt;/strong&gt;（已安装、有更新、您自己的）、&lt;strong&gt;软件包&lt;/strong&gt;类型和类别以及&lt;strong&gt;作者&lt;/strong&gt;缩小列表范围。&lt;/p&gt;&lt;p&gt;请试用筛选器，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Install</source>
+        <translation>安装</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Install&lt;/strong&gt; on a package. Its row shows the progress: downloading, then installing.&lt;/p&gt;&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt; when you are ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击软件包上的&lt;strong&gt;安装&lt;/strong&gt;。其所在行会显示进度：先下载，再安装。&lt;/p&gt;&lt;p&gt;准备好后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Read the description</source>
+        <translation>阅读说明</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Hover over the description link of a package for a preview of its readme. Click it to open the full description in a &lt;strong&gt;Web&lt;/strong&gt; tab. Click board packages do not have this link.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将鼠标悬停在软件包的说明链接上，可预览其自述文件。点击该链接可在&lt;strong&gt;网页&lt;/strong&gt;标签页中打开完整说明。Click 板软件包没有此链接。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When an installed package has a new version, it shows here. Double-click a package to show it in the Package manager, or click &lt;strong&gt;Update all&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;In the list, an installed package with an update shows an &lt;strong&gt;Update&lt;/strong&gt; button.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当已安装的软件包有新版本时，会显示在此处。双击软件包可在包管理器中显示它，或点击&lt;strong&gt;全部更新&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;在列表中，有更新的已安装软件包会显示&lt;strong&gt;更新&lt;/strong&gt;按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>移除</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;To uninstall a package, click its &lt;strong&gt;Remove&lt;/strong&gt; button and confirm. Some packages show &lt;strong&gt;Always installed&lt;/strong&gt; and cannot be removed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如需卸载软件包，请点击其&lt;strong&gt;移除&lt;/strong&gt;按钮并确认。部分软件包显示&lt;strong&gt;始终安装&lt;/strong&gt;，无法移除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Installed libraries show up in the Library manager. Next, try &lt;strong&gt;Add libraries and packages to a project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;已安装的库会显示在库管理器中。接下来，请尝试&lt;strong&gt;向项目添加库和软件包&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Remote Board Farm&lt;/strong&gt; gives you real boards over the network. You program and debug them from NECTO and watch them through a live camera.&lt;/p&gt;&lt;p&gt;You need to be signed in to your NECTO account.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;远程板卡农场&lt;/strong&gt;让您可以通过网络使用真实的开发板。您可以在 NECTO 中对其进行编程和调试，并通过实时摄像头进行观察。&lt;/p&gt;&lt;p&gt;您需要登录 NECTO 账户。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every card in this panel is a real board on the farm.&lt;/p&gt;&lt;p&gt;The refresh button in the panel heading reloads the list.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此面板中的每张卡片都是农场中的一块真实开发板。&lt;/p&gt;&lt;p&gt;面板标题中的刷新按钮可重新加载列表。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Search boards</source>
+        <translation>搜索开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a board or MCU name. The list updates when you stop typing.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入开发板或 MCU 名称的一部分。停止输入后，列表会更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Filters&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;筛选器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Narrow the list</source>
+        <translation>缩小列表范围</translation>
+    </message>
+    <message>
+        <source>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Availability&lt;/strong&gt;: &lt;strong&gt;Free&lt;/strong&gt; or &lt;strong&gt;Reserved&lt;/strong&gt; boards&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Requirements&lt;/strong&gt;: &lt;strong&gt;Compatible with active project&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hardware&lt;/strong&gt;: vendor, architecture, MCU, board, Click boards and displays&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Click &lt;strong&gt;Filters&lt;/strong&gt; again to close them. The filters you turned on show as chips under the search.&lt;/p&gt;</source>
+        <translation>&lt;ul&gt;&lt;li&gt;&lt;strong&gt;可用性&lt;/strong&gt;：&lt;strong&gt;空闲&lt;/strong&gt;或&lt;strong&gt;已预约&lt;/strong&gt;的开发板&lt;/li&gt;&lt;li&gt;&lt;strong&gt;要求&lt;/strong&gt;：&lt;strong&gt;与活动项目兼容&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;硬件&lt;/strong&gt;：供应商、架构、MCU、开发板、Click 板和显示屏&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;再次点击&lt;strong&gt;筛选器&lt;/strong&gt;可将其关闭。已启用的筛选器会以标签形式显示在搜索框下方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to the boards</source>
+        <translation>返回开发板列表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Filters&lt;/strong&gt; again to close them and see the boards that match.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;再次点击&lt;strong&gt;筛选器&lt;/strong&gt;将其关闭，并查看符合条件的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Board cards</source>
+        <translation>开发板卡片</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A card shows the board, its MCU, the Click boards and display fitted to it, and whether it is &lt;strong&gt;Free&lt;/strong&gt;, reserved or in use.&lt;/p&gt;&lt;p&gt;Double-click a Click board picture to open it in the Package manager. The &lt;strong&gt;More&lt;/strong&gt; button copies the board name or serial number.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;卡片显示开发板、其 MCU、所装的 Click 板和显示屏，以及开发板是&lt;strong&gt;空闲&lt;/strong&gt;、已预约还是使用中。&lt;/p&gt;&lt;p&gt;双击 Click 板图片可在包管理器中打开它。&lt;strong&gt;更多&lt;/strong&gt;按钮可复制开发板名称或序列号。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Connect or reserve</source>
+        <translation>连接或预约</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Connect&lt;/strong&gt; starts a session on a free board right away. The board is yours until you release it.&lt;/p&gt;&lt;p&gt;Boards you manage also have &lt;strong&gt;Reserve&lt;/strong&gt;: book the board for a period with your name and email. When you connect to a reserved board, NECTO asks for its reservation key. &lt;strong&gt;Remove reservation&lt;/strong&gt; frees it again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;连接&lt;/strong&gt;会立即在空闲的开发板上启动会话。在您释放之前，该开发板由您专用。&lt;/p&gt;&lt;p&gt;您管理的开发板还有&lt;strong&gt;预约&lt;/strong&gt;选项：使用您的姓名和电子邮箱预约开发板的一段使用时间。连接到已预约的开发板时，NECTO 会要求输入其预约密钥。&lt;strong&gt;取消预约&lt;/strong&gt;可再次释放该开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Connect&lt;/strong&gt; on a free board. NECTO sets the project up for it and shows the board's camera.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在空闲的开发板上点击&lt;strong&gt;连接&lt;/strong&gt;。NECTO 会为其设置项目并显示开发板的摄像头画面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;You are connected. The live camera shows your board on the farm, so you can see LEDs and displays react to your program.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您已连接。实时摄像头正在显示农场中您的开发板，您可以看到 LED 和显示屏对程序的反应。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Camera toolbar</source>
+        <translation>摄像头工具栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The buttons on the camera:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Remote board info&lt;/strong&gt;: name, serial number, MCU and location&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Zoom in&lt;/strong&gt;, &lt;strong&gt;Zoom out&lt;/strong&gt; and &lt;strong&gt;Fit to window&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Reload&lt;/strong&gt; restarts the video stream&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Start Red Pitaya&lt;/strong&gt;, on boards wired to a Red Pitaya, opens its instruments in their own window&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;摄像头画面上的按钮：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;远程开发板信息&lt;/strong&gt;：名称、序列号、MCU 和位置&lt;/li&gt;&lt;li&gt;&lt;strong&gt;放大&lt;/strong&gt;、&lt;strong&gt;缩小&lt;/strong&gt;和&lt;strong&gt;适应窗口&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;重新加载&lt;/strong&gt;：重新启动视频流&lt;/li&gt;&lt;li&gt;&lt;strong&gt;启动 Red Pitaya&lt;/strong&gt;：适用于连接了 Red Pitaya 的开发板，会在单独的窗口中打开其仪器&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO sets the active project up for this board: MCU, CODEGRIP programmer, compiler and SDK. Your project's own configuration is kept and comes back when you release the board.&lt;/p&gt;&lt;p&gt;The first time can take a few minutes. The tutorial continues by itself when it is done.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会为此开发板设置活动项目：MCU、CODEGRIP 编程器、编译器和 SDK。项目自身的配置会被保留，并在您释放开发板时恢复。&lt;/p&gt;&lt;p&gt;首次设置可能需要几分钟。完成后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your remote board</source>
+        <translation>您的远程开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While connected, this button shows the remote board's name. Click it any time to come back to the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; panel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;连接期间，此按钮显示远程开发板的名称。随时点击它可返回&lt;strong&gt;远程板卡农场&lt;/strong&gt;面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Detach the camera</source>
+        <translation>分离摄像头画面</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Detach&lt;/strong&gt; in the camera toolbar to give the camera its own window, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击摄像头工具栏中的&lt;strong&gt;分离&lt;/strong&gt;，让摄像头画面在单独的窗口中显示，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Camera window</source>
+        <translation>摄像头窗口</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Move and resize this window as you like. &lt;strong&gt;Stay on top&lt;/strong&gt; keeps it above NECTO while you code.&lt;/p&gt;&lt;p&gt;Close the window to put the camera back in the panel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您可以随意移动此窗口并调整其大小。&lt;strong&gt;置顶&lt;/strong&gt;可让它在您编写代码时保持在 NECTO 上方。&lt;/p&gt;&lt;p&gt;关闭该窗口即可将摄像头画面放回面板中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Release the board</source>
+        <translation>释放开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Done with the board? Click the red &lt;strong&gt;Release board&lt;/strong&gt; button in the camera toolbar.&lt;/p&gt;&lt;p&gt;NECTO ends the session, frees the board for others and restores your project's own configuration. Closing NECTO also ends the session.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;用完开发板了？点击摄像头工具栏中红色的&lt;strong&gt;释放开发板&lt;/strong&gt;按钮。&lt;/p&gt;&lt;p&gt;NECTO 会结束会话，释放开发板供他人使用，并恢复项目自身的配置。关闭 NECTO 也会结束会话。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>You're ready for real hardware</source>
+        <translation>您已准备好使用真实硬件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Connect to a board whenever you need one. Next, try &lt;strong&gt;Flash a program to a remote board&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;需要时随时连接开发板。接下来，请尝试&lt;strong&gt;将程序烧录到远程开发板&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;Plot tool&lt;/strong&gt; charts values your application sends while it runs under the debugger: sensor readings, counters, any number.&lt;/p&gt;&lt;p&gt;You need a board. Reserve one first with the &lt;strong&gt;Reserve a remote board in the Remote Board Farm&lt;/strong&gt; tutorial.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;绘图工具&lt;/strong&gt;以图表显示应用程序在调试器下运行时发送的数值：传感器读数、计数器或任意数字。&lt;/p&gt;&lt;p&gt;您需要一块开发板。请先通过&lt;strong&gt;在远程板卡农场中预约远程开发板&lt;/strong&gt;教程预约一块。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial opens a copy of the &lt;strong&gt;Plot Demo&lt;/strong&gt; project as your practice project, installing its package first when it is missing. It sends values to the Plot tool.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会将 &lt;strong&gt;Plot Demo&lt;/strong&gt; 项目的副本作为您的练习项目打开；如果缺少其软件包，会先进行安装。该项目会向绘图工具发送数值。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>One line of code</source>
+        <translation>只需一行代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Plot Demo's &lt;code&gt;main.c&lt;/code&gt; includes mikroSDK's plotter and sends values with a name:&lt;/p&gt;&lt;p&gt;&lt;code&gt;#include "plot.h"&lt;/code&gt;&lt;br&gt;&lt;code&gt;plot("temperature", temperature);&lt;/code&gt;&lt;/p&gt;&lt;p&gt;Do the same in your own code: call &lt;code&gt;plot()&lt;/code&gt; in your main loop. Each name becomes its own data source. Names can be up to 35 characters.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;Plot Demo 的 &lt;code&gt;main.c&lt;/code&gt; 包含 mikroSDK 的绘图库，并发送带名称的数值：&lt;/p&gt;&lt;p&gt;&lt;code&gt;#include "plot.h"&lt;/code&gt;&lt;br&gt;&lt;code&gt;plot("temperature", temperature);&lt;/code&gt;&lt;/p&gt;&lt;p&gt;在您自己的代码中也可以这样做：在主循环中调用 &lt;code&gt;plot()&lt;/code&gt;。每个名称都会成为单独的数据源。名称最长为 35 个字符。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Values reach NECTO through the debugger. Click &lt;strong&gt;Debug&lt;/strong&gt;: NECTO builds the project and loads it to the remote board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;数值通过调试器传送到 NECTO。点击&lt;strong&gt;调试&lt;/strong&gt;：NECTO 会构建项目并将其加载到远程开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Starting the debugger</source>
+        <translation>正在启动调试器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Building and loading to the remote board takes a moment. The debugger then stops at the start of &lt;code&gt;main&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;The tutorial continues by itself when it has stopped.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;构建并加载到远程开发板需要稍等片刻。随后，调试器会在 &lt;code&gt;main&lt;/code&gt; 的开头停止。&lt;/p&gt;&lt;p&gt;停止后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Let it run</source>
+        <translation>让程序运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Continue debug&lt;/strong&gt; (&lt;strong&gt;F6&lt;/strong&gt;) so the application runs and starts sending values.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;继续调试&lt;/strong&gt;（&lt;strong&gt;F6&lt;/strong&gt;），使应用程序运行并开始发送数值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Plot tool</source>
+        <translation>绘图工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This is the Plot tool. It is also under &lt;strong&gt;Tools &amp;gt; Plot tool&lt;/strong&gt; and in the &lt;strong&gt;Tools&lt;/strong&gt; panel.&lt;/p&gt;&lt;p&gt;Once values arrive it shows them as charts.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;这是绘图工具。您也可以在&lt;strong&gt;工具 &amp;gt; 绘图工具&lt;/strong&gt;和&lt;strong&gt;工具&lt;/strong&gt;面板中找到它。&lt;/p&gt;&lt;p&gt;数值到达后，它会以图表形式显示。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>One chart or many</source>
+        <translation>一个或多个图表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn on &lt;strong&gt;Combine&lt;/strong&gt; to compare all sources in one chart. Turn it off for a chart per source.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;启用&lt;strong&gt;合并&lt;/strong&gt;可在一个图表中比较所有数据源。关闭后，每个数据源各有一个图表。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a chart</source>
+        <translation>添加图表</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Add&lt;/strong&gt; creates a chart and lets you pick which sources it shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;添加&lt;/strong&gt;会创建一个图表，并让您选择要显示的数据源。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Show or hide the values</source>
+        <translation>显示或隐藏数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This button shows or hides the table of values with the charts. The tutorial shows it for the next steps.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此按钮用于显示或隐藏图表旁的数值表。本教程会显示它，以便进行后续步骤。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every name you send gets a column. New values are added at the bottom.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您发送的每个名称对应一列。新数值会添加到底部。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a value</source>
+        <translation>查找数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a value and press &lt;strong&gt;Enter&lt;/strong&gt; to jump to the next cell that contains it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一个数值并按 &lt;strong&gt;Enter&lt;/strong&gt;，即可跳转到下一个包含该值的单元格。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Start over</source>
+        <translation>重新开始</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Clears the collected values and their charts, for example before a new measurement.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;清除已收集的数值及其图表，例如在开始新的测量之前。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Plot it</source>
+        <translation>绘制数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Want the plotting code written for you? In &lt;strong&gt;Generate code with the Visual Code Generator&lt;/strong&gt;, choose the &lt;strong&gt;Draw data in Plot tool&lt;/strong&gt; output.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;希望由工具为您编写绘图代码？在&lt;strong&gt;使用可视化代码生成器生成代码&lt;/strong&gt;中，选择&lt;strong&gt;在 Plot 工具中绘制数据&lt;/strong&gt;输出。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project types</source>
+        <translation>项目类型</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The project type decides which files, libraries and tools a new project starts with.&lt;/p&gt;&lt;p&gt;Let's open the &lt;strong&gt;New project&lt;/strong&gt; wizard and compare them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;项目类型决定了新项目包含哪些初始文件、库和工具。&lt;/p&gt;&lt;p&gt;让我们打开&lt;strong&gt;新建项目&lt;/strong&gt;向导并进行比较。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the wizard</source>
+        <translation>打开向导</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;New project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;新建项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type any name; you can cancel the wizard at the end.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入任意名称；您可以在最后取消向导。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Standard project</source>
+        <translation>标准项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A C project with &lt;code&gt;main.c&lt;/code&gt; and mikroSDK. The right choice for most applications.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;包含 &lt;code&gt;main.c&lt;/code&gt; 和 mikroSDK 的 C 项目。适合大多数应用程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>App with library</source>
+        <translation>带库的应用</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;An application plus a library of your own, with a usage example. Good when the code will grow into reusable parts.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;一个应用程序加上一个您自己的库，并附带使用示例。适合代码将来会扩展为可复用部分的情况。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Static library</source>
+        <translation>静态库</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A reusable static library for mikroSDK, with no application of its own. Link it into other projects.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;适用于 mikroSDK 的可复用静态库，自身不包含应用程序。可将其链接到其他项目中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Simple designer</source>
+        <translation>简单设计器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A graphical UI drawn on the &lt;strong&gt;Design&lt;/strong&gt; page, with a small memory footprint. Works on 8-, 16- and 32-bit MCUs. Needs a configuration with a TFT display.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;设计&lt;/strong&gt;页面上绘制的图形用户界面，内存占用较小。适用于 8 位、16 位和 32 位 MCU。需要带 TFT 显示屏的配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A rich UI built with the LVGL library on the &lt;strong&gt;Design&lt;/strong&gt; page. Needs a 32-bit MCU and a TFT display.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;设计&lt;/strong&gt;页面上使用 LVGL 库构建的丰富用户界面。需要 32 位 MCU 和 TFT 显示屏。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Dual-core MCU</source>
+        <translation>双核 MCU</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;One application per core, for dual-core MCUs such as Cortex-M7/M4 parts. Needs a dual-core MCU in the configuration.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个内核一个应用程序，适用于双核 MCU，例如 Cortex-M7/M4 器件。配置中需要有双核 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>FreeRTOS projects</source>
+        <translation>FreeRTOS 项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;FreeRTOS blinky&lt;/strong&gt; starts an RTOS project with one blinking-LED task. &lt;strong&gt;FreeRTOS LVGL designer&lt;/strong&gt; drives an LVGL UI from a FreeRTOS task.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;FreeRTOS 闪灯&lt;/strong&gt;会创建一个带有 LED 闪烁任务的 RTOS 项目。&lt;strong&gt;FreeRTOS LVGL 设计器&lt;/strong&gt;则由 FreeRTOS 任务驱动 LVGL 界面。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a type</source>
+        <translation>选择类型</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the type you want.&lt;/p&gt;&lt;p&gt;The next page checks your configurations against it. If one lacks something the type needs (a display, a dual-core MCU, a supported compiler), it is marked with the reason.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击您想要的类型。&lt;/p&gt;&lt;p&gt;下一页会根据该类型检查您的配置。如果某个配置缺少该类型所需的内容（显示屏、双核 MCU 或受支持的编译器），则会标出原因。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Now you know the types</source>
+        <translation>您已了解这些类型</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Press &lt;strong&gt;Next&lt;/strong&gt; in the wizard to continue, or &lt;strong&gt;Cancel&lt;/strong&gt; to leave it.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Create your first project&lt;/strong&gt; tutorial walks through the rest of the wizard.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在向导中按&lt;strong&gt;下一步&lt;/strong&gt;继续，或按&lt;strong&gt;取消&lt;/strong&gt;退出。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;创建您的第一个项目&lt;/strong&gt;教程会介绍向导的其余部分。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Settings live under &lt;strong&gt;File &amp;gt; Settings…&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Let's open them and look at the most commonly used settings.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设置位于&lt;strong&gt;文件 &amp;gt; 设置…&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;让我们打开设置，看看最常用的选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Settings categories</source>
+        <translation>设置类别</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Settings are grouped into pages: &lt;strong&gt;Appearance&lt;/strong&gt;, &lt;strong&gt;Layout&lt;/strong&gt;, &lt;strong&gt;General&lt;/strong&gt;, &lt;strong&gt;Configurations&lt;/strong&gt;, &lt;strong&gt;Editor&lt;/strong&gt;, &lt;strong&gt;Debugging&lt;/strong&gt;, &lt;strong&gt;Terminal&lt;/strong&gt;, &lt;strong&gt;Keyboard shortcuts&lt;/strong&gt;, &lt;strong&gt;Network&lt;/strong&gt; and &lt;strong&gt;Privacy and data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设置按页面分组：&lt;strong&gt;外观&lt;/strong&gt;、&lt;strong&gt;布局&lt;/strong&gt;、&lt;strong&gt;一般&lt;/strong&gt;、&lt;strong&gt;配置&lt;/strong&gt;、&lt;strong&gt;编辑器&lt;/strong&gt;、&lt;strong&gt;调试&lt;/strong&gt;、&lt;strong&gt;终端&lt;/strong&gt;、&lt;strong&gt;键盘快捷键&lt;/strong&gt;、&lt;strong&gt;网络&lt;/strong&gt;以及&lt;strong&gt;隐私和数据&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Theme</source>
+        <translation>主题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick a color theme: NECTO Dark, NECTO Light, NECTO Graphite, Dracula, GitHub Dark and more, each with a preview. It is applied when you save the settings, without a restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择颜色主题：NECTO Dark、NECTO Light、NECTO Graphite、Dracula、GitHub Dark 等，每个主题都有预览。保存设置时即会应用，无需重启。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>一般</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;General&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;一般&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>语言</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose the language of NECTO's interface. It applies after a restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择 NECTO 界面的语言。重启后生效。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Default project folder</source>
+        <translation>默认项目文件夹</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;New projects are created here unless you choose another folder in the wizard.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;除非您在向导中选择其他文件夹，否则新项目会创建在此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Editor font size</source>
+        <translation>编辑器字体大小</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Make code larger or smaller. The font family is right above.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;放大或缩小代码。字体系列设置就在其上方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Minimap</source>
+        <translation>迷你地图</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the code overview at the side of the editor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏编辑器侧边的代码概览。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to apply your changes, or &lt;strong&gt;Cancel&lt;/strong&gt; to discard them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以应用更改，或点击&lt;strong&gt;取消&lt;/strong&gt;以放弃更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Come back to &lt;strong&gt;File &amp;gt; Settings…&lt;/strong&gt; any time. Keyboard shortcuts and proxy settings are there too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您可以随时返回&lt;strong&gt;文件 &amp;gt; 设置…&lt;/strong&gt;。键盘快捷键和代理设置也在其中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Theme and accent</source>
+        <translation>主题和强调色</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A color theme sets the colors of NECTO Studio and its code editor. The accent color marks primary buttons, selection, focus and links.&lt;/p&gt;&lt;p&gt;Let's preview a few themes and pick an accent.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;颜色主题决定 NECTO Studio 及其代码编辑器的颜色。强调色用于标记主要按钮、所选项、焦点和链接。&lt;/p&gt;&lt;p&gt;让我们预览几个主题并选择一种强调色。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Current theme</source>
+        <translation>当前主题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This is the theme you use now.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;这是您当前使用的主题。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Change theme</source>
+        <translation>更改主题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Change theme…&lt;/strong&gt; to open the theme picker.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;更改主题…&lt;/strong&gt;以打开主题选择器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Dark and light themes</source>
+        <translation>深色和浅色主题</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Themes are grouped into &lt;strong&gt;Dark&lt;/strong&gt; and &lt;strong&gt;Light&lt;/strong&gt;. Click a tile once to preview it.&lt;/p&gt;&lt;p&gt;A double-click picks the theme and closes the picker.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;主题分为&lt;strong&gt;深色&lt;/strong&gt;和&lt;strong&gt;浅色&lt;/strong&gt;两组。单击某个图块可进行预览。&lt;/p&gt;&lt;p&gt;双击则会选择该主题并关闭选择器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Preview</source>
+        <translation>预览</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A small NECTO window in the selected theme's colors: project tree, editor tabs and code. Check it before you use the theme. Its name and type are shown above.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;以所选主题的颜色显示的小型 NECTO 窗口：项目树、编辑器标签页和代码。使用主题前可先在此查看效果。其名称和类型显示在上方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Choose&lt;/strong&gt; to use the selected theme.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;选择&lt;/strong&gt;以使用所选主题。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Accent color</source>
+        <translation>强调色</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the swatch to open the color picker. Choose a color, then click &lt;strong&gt;Choose&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;A new theme brings its own accent, so pick the theme first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击色块以打开颜色选择器。选择一种颜色，然后点击&lt;strong&gt;选择&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;新主题会带有自己的强调色，因此请先选择主题。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to the theme's accent</source>
+        <translation>恢复主题的强调色</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Reset&lt;/strong&gt; drops your accent color and uses the theme's own again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;重置&lt;/strong&gt;会取消您的强调色，并重新使用主题自带的强调色。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to apply the theme and accent color. No restart is needed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以应用主题和强调色。无需重启。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Looking good</source>
+        <translation>效果不错</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Change the theme any time in &lt;strong&gt;File &amp;gt; Settings… &amp;gt; Appearance&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Flat style, animations and shadows are on the same page. See &lt;strong&gt;Appearance and debugging settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;随时可在&lt;strong&gt;文件 &amp;gt; 设置… &amp;gt; 外观&lt;/strong&gt;中更改主题。&lt;/p&gt;&lt;p&gt;扁平样式、动画和阴影也在同一页面上。请参阅&lt;strong&gt;外观和调试设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Timer calculator</source>
+        <translation>定时器计算器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A timer that fires an interrupt every millisecond needs the right prescaler and preload values for your clock.&lt;/p&gt;&lt;p&gt;The &lt;strong&gt;Timer calculator&lt;/strong&gt; works them out and writes the timer's setup code and interrupt routine.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;要让定时器每毫秒触发一次中断，需要为您的时钟设置正确的预分频值和预装载值。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;定时器计算器&lt;/strong&gt;会计算出这些值，并编写定时器的设置代码和中断例程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The Timer calculator is one of the NECTO tools. The &lt;strong&gt;Tools&lt;/strong&gt; menu opens it too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;定时器计算器是 NECTO 工具之一。您也可以从&lt;strong&gt;工具&lt;/strong&gt;菜单打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Timer calculator</source>
+        <translation>打开定时器计算器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Timer calculator&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;定时器计算器&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Device</source>
+        <translation>设备</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick your MCU family. NECTO selects the family of the active project's MCU when it recognizes it; check it and change it if needed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择您的 MCU 系列。如果 NECTO 能识别活动项目的 MCU，会自动选择其系列；请进行核对，并在需要时更改。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Timer</source>
+        <translation>定时器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick one of the timers of that family.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择该系列的一个定时器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>MCU clock</source>
+        <translation>MCU 时钟</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type the clock your MCU runs at, in &lt;strong&gt;MHz&lt;/strong&gt;, as set in your project's configuration or code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入 MCU 运行的时钟频率，单位为 &lt;strong&gt;MHz&lt;/strong&gt;，与项目配置或代码中的设置一致。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clock divider</source>
+        <translation>时钟分频器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;On this device the timer clock passes through a divider (the bus prescaler on STM32). Pick the value your clock setup uses.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此设备上，定时器时钟会经过一个分频器（在 STM32 上为总线预分频器）。请选择您的时钟设置所使用的值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Interrupt time</source>
+        <translation>中断时间</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How often the interrupt should fire, with its unit: ns, us, ms or s.&lt;/p&gt;&lt;p&gt;The code updates as you type.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;中断触发的时间间隔及其单位：ns、us、ms 或 s。&lt;/p&gt;&lt;p&gt;代码会随输入同步更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The comments at the top show the prescaler, the preload and the &lt;strong&gt;actual interrupt time&lt;/strong&gt;, which can differ a little from the one you asked for.&lt;/p&gt;&lt;p&gt;Below it are the timer's init function, to call once from &lt;code&gt;main()&lt;/code&gt;, and the interrupt routine. The &lt;strong&gt;Copy&lt;/strong&gt; button in the code's heading copies it all.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;顶部的注释显示预分频值、预装载值和&lt;strong&gt;实际中断时间&lt;/strong&gt;，后者可能与您要求的时间略有差异。&lt;/p&gt;&lt;p&gt;其下方是定时器的初始化函数（在 &lt;code&gt;main()&lt;/code&gt; 中调用一次）和中断例程。代码标题中的&lt;strong&gt;复制&lt;/strong&gt;按钮可复制全部代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Presets</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Keep settings you use often: type a name and click &lt;strong&gt;Save preset&lt;/strong&gt;. Pick a preset from the list to load it again, or delete it with &lt;strong&gt;Delete preset&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;保留您常用的设置：输入名称并点击&lt;strong&gt;保存预设&lt;/strong&gt;。从列表中选择预设可再次加载，使用&lt;strong&gt;删除预设&lt;/strong&gt;可将其删除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your timer is ready</source>
+        <translation>您的定时器已就绪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Paste the code into your project, call the init function, and put your periodic work in the interrupt routine.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将代码粘贴到项目中，调用初始化函数，并将周期性工作放入中断例程。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>NECTO tools</source>
+        <translation>NECTO 工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Terminals, bootloaders and code generators that help you talk to your board and write the fiddly parts of your code.&lt;/p&gt;&lt;p&gt;Here is a quick look at each of them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;终端、引导加载器和代码生成器，可帮助您与开发板通信，并编写代码中较为繁琐的部分。&lt;/p&gt;&lt;p&gt;下面快速了解每个工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;All tools are listed here. The &lt;strong&gt;Tools&lt;/strong&gt; menu opens them too.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所有工具都列在此处。您也可以从&lt;strong&gt;工具&lt;/strong&gt;菜单打开它们。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Search tools</source>
+        <translation>搜索工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type part of a name to find a tool quickly.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称的一部分，即可快速找到工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>UART terminal</source>
+        <translation>UART 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Send and receive data over a serial port: watch what your firmware prints and type commands back.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;通过串口收发数据：查看固件打印的内容，并输入命令进行回应。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Send and receive reports to and from USB HID devices.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;与 USB HID 设备互相收发报告。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>UDP terminal</source>
+        <translation>UDP 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Send and receive UDP packets over the network, for boards with Ethernet or Wi-Fi.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;通过网络收发 UDP 数据包，适用于带有以太网或 Wi-Fi 的开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Upload a HEX file to a device running the USB HID bootloader, without a programmer.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将 HEX 文件上传到运行 USB HID 引导加载程序的设备，无需编程器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>UART bootloader</source>
+        <translation>UART 引导加载器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Upload a HEX file to a device running the UART bootloader.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将 HEX 文件上传到运行 UART 引导加载程序的设备。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick a device, clock and interrupt time, and get the timer's initialization code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择设备、时钟和中断时间，即可获得定时器的初始化代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Generates an interrupt routine for the MCU and compiler of the active configuration. It is enabled once a configuration is active.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为活动配置的 MCU 和编译器生成中断例程。有活动配置后即可使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>LCD custom character</source>
+        <translation>LCD 自定义字符</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Draw your own characters for character LCDs and generate the code that loads them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;为字符 LCD 绘制您自己的字符，并生成加载这些字符的代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Convert numbers between decimal, hexadecimal, binary and IEEE floating point.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在十进制、十六进制、二进制和 IEEE 浮点数之间转换数值。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open and place tools</source>
+        <translation>打开和放置工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a tool to open it in this panel. Its &lt;strong&gt;Detach&lt;/strong&gt; button moves it to a window of its own.&lt;/p&gt;&lt;p&gt;Drag a tool from the list to the output panel to keep it open there while you work.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某个工具可在此面板中打开它。其&lt;strong&gt;分离&lt;/strong&gt;按钮会将其移到单独的窗口中。&lt;/p&gt;&lt;p&gt;将工具从列表拖到输出面板，即可在工作时让它在那里保持打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a tool</source>
+        <translation>选择工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every tool opens from this list whenever you need it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;需要时，随时可从此列表打开任意工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Compare two runs</source>
+        <translation>比较两次运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Record a run that works first (see &lt;strong&gt;Record and replay a trace&lt;/strong&gt;). Then run the firmware again, for example with a fault from &lt;strong&gt;Inject faults with Trace&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Trace puts the recording under the live lanes and marks what differs. The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;请先录制一次正常的运行（参阅&lt;strong&gt;录制和回放跟踪&lt;/strong&gt;）。然后再次运行固件，例如加入&lt;strong&gt;使用跟踪注入故障&lt;/strong&gt;中的故障。&lt;/p&gt;&lt;p&gt;跟踪工具会将录制内容放在实时通道下方，并标记出不同之处。本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial connects to a free board of the &lt;strong&gt;Remote Board Farm&lt;/strong&gt; that has an &lt;strong&gt;IPS Display 2 Click&lt;/strong&gt; fitted and is set up for the &lt;strong&gt;GCC for ARM&lt;/strong&gt; compiler, an &lt;strong&gt;STM32F407ZG&lt;/strong&gt; when one is free.&lt;/p&gt;&lt;p&gt;It continues once the board's camera shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会连接到&lt;strong&gt;远程板卡农场&lt;/strong&gt;中一块空闲的开发板，该开发板装有 &lt;strong&gt;IPS Display 2 Click&lt;/strong&gt; 并已针对 &lt;strong&gt;GCC for ARM&lt;/strong&gt; 编译器进行设置；如果有空闲的 &lt;strong&gt;STM32F407ZG&lt;/strong&gt;，则优先使用。&lt;/p&gt;&lt;p&gt;开发板的摄像头画面显示后，教程会继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial opens a copy of the &lt;strong&gt;IPS Display 2 Click&lt;/strong&gt; example as a new project, installing its package first when it is missing. The display traffic gives the trace plenty to show.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会将 &lt;strong&gt;IPS Display 2 Click&lt;/strong&gt; 示例的副本作为新项目打开；如果缺少其软件包，会先进行安装。显示屏的通信会为跟踪提供丰富的内容。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Trace tool</source>
+        <translation>跟踪工具</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial opens the Trace tool for the practice project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会为练习项目打开跟踪工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Enable trace</source>
+        <translation>启用跟踪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Enable trace&lt;/strong&gt; to add the trace library to the practice project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;启用跟踪&lt;/strong&gt;，将跟踪库添加到练习项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Start debugging&lt;/strong&gt;, the green play button at the left of the toolbar. NECTO builds the project with the trace, programs the remote board and starts a debug session.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击工具栏左侧的绿色播放按钮&lt;strong&gt;开始调试&lt;/strong&gt;。NECTO 会构建带有跟踪功能的项目，对远程开发板进行编程，然后启动调试会话。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The debugger stops at the start of &lt;code&gt;main()&lt;/code&gt;. Click &lt;strong&gt;Continue&lt;/strong&gt; so the firmware runs: trace data only arrives while it runs.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试器会在 &lt;code&gt;main()&lt;/code&gt; 的开头停止。点击&lt;strong&gt;继续&lt;/strong&gt;让固件运行：只有在固件运行时才会收到跟踪数据。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Waiting for the first data</source>
+        <translation>正在等待首批数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The first trace data takes a moment to arrive.&lt;/p&gt;&lt;p&gt;This step moves on by itself when it does.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;首批跟踪数据需要稍等片刻才会到达。&lt;/p&gt;&lt;p&gt;数据到达后，此步骤会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Compare with a recording</source>
+        <translation>与录制对比</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open the folder button, choose &lt;strong&gt;Compare with recording…&lt;/strong&gt; and pick the recording of the run that worked.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Next&lt;/strong&gt; when the comparison shows.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开文件夹按钮，选择&lt;strong&gt;与录制对比…&lt;/strong&gt;，然后选取正常运行时的录制。&lt;/p&gt;&lt;p&gt;对比结果显示后，点击&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Comparing</source>
+        <translation>正在对比</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each lane now has the recording's lane under it, tagged &lt;strong&gt;REC&lt;/strong&gt;. The runs are lined up at the first transfer both have.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;现在，每个通道下方都有录制中的对应通道，并标有 &lt;strong&gt;REC&lt;/strong&gt;。两次运行以双方共有的第一个传输为基准对齐。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What differs</source>
+        <translation>有哪些不同</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The summary counts the differences, and the transfers that failed here but were OK in the recording, or the other way round.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;摘要会统计差异数量，以及在此处失败但在录制中正常的传输，或相反的情况。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Go to the differences</source>
+        <translation>转到差异处</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Jump to the first difference, where the runs part. The arrows next to it go to the previous and next one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跳转到第一处差异，即两次运行开始分叉的位置。旁边的箭头可转到上一处和下一处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>A likely cause</source>
+        <translation>可能的原因</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When a device stopped answering in this run, Trace says which one and which mikroBUS socket to check.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果某个设备在本次运行中停止应答，跟踪工具会指出是哪个设备，以及应检查哪个 mikroBUS 插座。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Differences only</source>
+        <translation>仅显示差异</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;In the transfers, &lt;strong&gt;Differences only&lt;/strong&gt; keeps just the transfers that differ or that one run has only.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在传输列表中，&lt;strong&gt;仅显示差异&lt;/strong&gt;只保留存在差异或仅在其中一次运行中出现的传输。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Line up the runs</source>
+        <translation>对齐两次运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;If the runs are offset, put marker A on an event of a live lane, B on the same event in the recording under it, and click &lt;strong&gt;Align at markers&lt;/strong&gt;. &lt;strong&gt;Reset alignment&lt;/strong&gt; undoes it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果两次运行存在偏移，请将标记 A 放在实时通道的某个事件上，将 B 放在其下方录制中的同一事件上，然后点击&lt;strong&gt;在标记处对齐&lt;/strong&gt;。&lt;strong&gt;重置对齐&lt;/strong&gt;可撤销此操作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stop comparing</source>
+        <translation>停止对比</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click this when you are done comparing. Notes work the same with or without a comparison.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;对比完成后，点击此处。无论是否进行对比，备注的使用方式都相同。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add a note</source>
+        <translation>添加备注</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the ruler where something happens and choose &lt;strong&gt;Add note here…&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在标尺上发生事件的位置单击右键，然后选择&lt;strong&gt;在此添加备注…&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Write the note</source>
+        <translation>编写备注</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type what happened here, for example &lt;code&gt;sensor stops answering&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入此处发生的情况，例如 &lt;code&gt;sensor stops answering&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the note</source>
+        <translation>保存备注</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Add note&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;添加备注&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Edit and find notes</source>
+        <translation>编辑和查找备注</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Notes are yellow flags on the ruler. Drag one to move it, double-click it to edit it (an empty note is removed).&lt;/p&gt;&lt;p&gt;Right-click the ruler and use &lt;strong&gt;Go to note&lt;/strong&gt; to jump to one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;备注在标尺上显示为黄色旗标。拖动旗标可移动它，双击可进行编辑（空备注会被移除）。&lt;/p&gt;&lt;p&gt;右键单击标尺并使用&lt;strong&gt;转到备注&lt;/strong&gt;，可跳转到某个备注。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Notes are saved with a recording and copied with a measurement when they are between markers A and B.&lt;/p&gt;&lt;p&gt;Go back to &lt;strong&gt;Read the Trace timeline&lt;/strong&gt; for more ways to measure.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;备注会随录制一起保存；当备注位于标记 A 和 B 之间时，还会随测量结果一起复制。&lt;/p&gt;&lt;p&gt;如需了解更多测量方法，请返回&lt;strong&gt;阅读跟踪时间线&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Firmware Trace</source>
+        <translation>固件跟踪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Trace shows what your firmware does on its buses and pins, on a timeline: I2C, SPI, UART and 1-Wire transfers, pin changes and ADC reads.&lt;/p&gt;&lt;p&gt;The firmware records them itself through the mikroSDK drivers and NECTO reads them over the debugger link, so you need no logic analyzer.&lt;/p&gt;&lt;p&gt;Trace works with ARM Cortex-M, RISC-V and PIC32 MCUs built with GCC, Clang or XC32.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跟踪会在时间线上显示固件在其总线和引脚上的活动：I2C、SPI、UART 和 1-Wire 传输、引脚变化以及 ADC 读取。&lt;/p&gt;&lt;p&gt;固件通过 mikroSDK 驱动程序自行记录这些活动，NECTO 再通过调试器链接读取，因此您无需使用逻辑分析仪。&lt;/p&gt;&lt;p&gt;跟踪适用于使用 GCC、Clang 或 XC32 构建的 ARM Cortex-M、RISC-V 和 PIC32 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Use a remote board</source>
+        <translation>使用远程开发板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Trace needs a running board. Use a remote board from the Remote Board Farm: its data comes over the network like a local debug session.&lt;/p&gt;&lt;p&gt;No board yet? Follow the &lt;strong&gt;Reserve a remote board in the Remote Board Farm&lt;/strong&gt; tutorial first, then come back here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跟踪需要一块正在运行的开发板。请使用远程板卡农场中的远程开发板：其数据会像本地调试会话一样通过网络传送。&lt;/p&gt;&lt;p&gt;还没有开发板？请先完成&lt;strong&gt;在远程板卡农场中预约远程开发板&lt;/strong&gt;教程，然后再回到这里。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Firmware trace button</source>
+        <translation>固件跟踪按钮</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The camera view's toolbar has a &lt;strong&gt;Firmware trace&lt;/strong&gt; button. It opens the Trace tool for the project you debug on this board.&lt;/p&gt;&lt;p&gt;It is hidden when the board's MCU has no trace support.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;摄像头视图的工具栏中有一个&lt;strong&gt;固件跟踪&lt;/strong&gt;按钮。它会为您在此开发板上调试的项目打开跟踪工具。&lt;/p&gt;&lt;p&gt;如果开发板的 MCU 不支持跟踪，该按钮会隐藏。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Trace opens in the &lt;strong&gt;Tools&lt;/strong&gt; panel. You can also open it from &lt;strong&gt;Tools &amp;gt; Trace&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;It works on the active project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跟踪在&lt;strong&gt;工具&lt;/strong&gt;面板中打开。您也可以从&lt;strong&gt;工具 &amp;gt; 跟踪&lt;/strong&gt;打开它。&lt;/p&gt;&lt;p&gt;它针对活动项目工作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What you get</source>
+        <translation>功能概览</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Live&lt;/strong&gt;: the trace in real time. &lt;strong&gt;Record&lt;/strong&gt;: save it for later. &lt;strong&gt;Faults&lt;/strong&gt;: make drivers fail on purpose to test your firmware.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;实时&lt;/strong&gt;：实时查看跟踪。&lt;strong&gt;录制&lt;/strong&gt;：保存跟踪以备后用。&lt;strong&gt;故障&lt;/strong&gt;：故意让驱动程序出错，以测试您的固件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Enable trace&lt;/strong&gt;. It adds the trace library (&lt;code&gt;MikroSDK.Trace&lt;/code&gt;) to your project, as ticking it in the Library manager would.&lt;/p&gt;&lt;p&gt;No code changes are needed.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;启用跟踪&lt;/strong&gt;。这会将跟踪库（&lt;code&gt;MikroSDK.Trace&lt;/code&gt;）添加到您的项目，效果与在库管理器中勾选它相同。&lt;/p&gt;&lt;p&gt;无需更改代码。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Trace is on</source>
+        <translation>跟踪已启用</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tool now says &lt;strong&gt;Trace is on&lt;/strong&gt; for your project. The next build links the trace into the firmware.&lt;/p&gt;&lt;p&gt;If this says the trace isn't available, the MCU, the compiler or the configuration has no trace support.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;工具现在会显示您的项目&lt;strong&gt;已启用跟踪&lt;/strong&gt;。下次构建时会将跟踪功能链接到固件中。&lt;/p&gt;&lt;p&gt;如果此处显示跟踪不可用，则表示 MCU、编译器或配置不支持跟踪。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Start debugging&lt;/strong&gt;, the green play button at the left of the toolbar. NECTO builds the project with the trace, programs the remote board and starts a debug session.&lt;/p&gt;&lt;p&gt;If a session already runs firmware built without the trace, stop it first so the next one rebuilds the project with the trace.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击工具栏左侧的绿色播放按钮&lt;strong&gt;开始调试&lt;/strong&gt;。NECTO 会构建带有跟踪功能的项目，对远程开发板进行编程，然后启动调试会话。&lt;/p&gt;&lt;p&gt;如果已有会话正在运行未带跟踪功能的固件，请先停止该会话，以便下次会话重新构建带有跟踪功能的项目。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Lanes</source>
+        <translation>通道</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each bus and pin your firmware uses gets a lane. On a remote board, lanes are named after the Click boards fitted on it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;固件使用的每条总线和每个引脚都有一个通道。在远程开发板上，通道以所装的 Click 板命名。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Debug controls</source>
+        <translation>调试控件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Continue, Pause and Stop the session from here, wherever the Trace tool is.&lt;/p&gt;&lt;p&gt;Data only arrives while the firmware runs.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;无论跟踪工具位于何处，都可以在此处继续、暂停和停止会话。&lt;/p&gt;&lt;p&gt;只有在固件运行时才会收到数据。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Trace is running</source>
+        <translation>跟踪正在运行</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;To turn Trace off later, untick &lt;code&gt;MikroSDK.Trace&lt;/code&gt; in the Library manager.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Record and replay a trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如需以后关闭跟踪，请在库管理器中取消勾选 &lt;code&gt;MikroSDK.Trace&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;录制和回放跟踪&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fault injection</source>
+        <translation>故障注入</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO can make your firmware's drivers fail or read fixed values on real hardware, to test how the application handles errors.&lt;/p&gt;&lt;p&gt;Only calls through the mikroSDK drivers see the faults; the hardware itself is not touched.&lt;/p&gt;&lt;p&gt;The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 可以让固件的驱动程序在真实硬件上出错或读取固定值，以测试应用程序如何处理错误。&lt;/p&gt;&lt;p&gt;只有通过 mikroSDK 驱动程序进行的调用才会受到故障影响；硬件本身不会改变。&lt;/p&gt;&lt;p&gt;本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the Faults panel</source>
+        <translation>打开“故障”面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Faults&lt;/strong&gt; shows or hides the Faults panel under the lanes. The tutorial shows it if it is hidden.&lt;/p&gt;&lt;p&gt;If the button says the firmware is too old for faults, update mikroSDK.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;故障&lt;/strong&gt;用于显示或隐藏通道下方的“故障”面板。如果该面板处于隐藏状态，本教程会将其显示出来。&lt;/p&gt;&lt;p&gt;如果按钮提示固件版本过旧、不支持故障，请更新 mikroSDK。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Faults panel</source>
+        <translation>“故障”面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A one-line form: what to break, the lane it holds, a value where one is needed, and &lt;strong&gt;Inject&lt;/strong&gt;. Active faults show as chips under it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;一行式表单：要破坏的内容、所作用的通道、需要时填写的值，以及&lt;strong&gt;注入&lt;/strong&gt;。活动故障以标签形式显示在其下方。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What to break</source>
+        <translation>要破坏的内容</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Only the faults your lanes can take are listed:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;I2C device not answering&lt;/strong&gt;: takes a device off the bus.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SPI MISO stuck&lt;/strong&gt;: every read gives one byte.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Input held&lt;/strong&gt;: the pin reads high or low.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ADC value forced&lt;/strong&gt;: the input reads a fixed value.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;1-Wire devices gone&lt;/strong&gt;: no device answers.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;此处仅列出您的通道可以接受的故障：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;I2C 设备无应答&lt;/strong&gt;：将某个设备从总线上移除。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SPI MISO 卡死&lt;/strong&gt;：每次读取都返回同一个字节。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;输入保持&lt;/strong&gt;：引脚读数固定为高或低。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ADC 值强制&lt;/strong&gt;：输入读取固定值。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;1-Wire 设备离线&lt;/strong&gt;：没有设备应答。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Which lane</source>
+        <translation>选择通道</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Choose the lane the fault holds, named after its Click board when known.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择故障所作用的通道；如果已知其 Click 板，则以该 Click 板命名。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The value</source>
+        <translation>设定值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Set what the firmware reads: &lt;strong&gt;High&lt;/strong&gt; or &lt;strong&gt;Low&lt;/strong&gt; for an input, the byte for a stuck MISO, the count or volts for an ADC.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设置固件读取到的内容：输入为&lt;strong&gt;高&lt;/strong&gt;或&lt;strong&gt;低&lt;/strong&gt;，MISO 卡死为字节值，ADC 为计数值或电压。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Inject</source>
+        <translation>注入</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Inject&lt;/strong&gt;. The firmware gets the fault at once if it is paused, otherwise at its next hand-over.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;注入&lt;/strong&gt;。如果固件处于暂停状态，会立即收到故障，否则会在下一次交接数据时收到。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Active faults</source>
+        <translation>活动故障</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each fault is a red chip with how many events it changed. &lt;strong&gt;waiting&lt;/strong&gt; means it hasn't hit yet.&lt;/p&gt;&lt;p&gt;Remove a fault with the button on its chip. Up to 8 faults can be active.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个故障显示为一个红色标签，并注明它改变了多少个事件。&lt;strong&gt;等待中&lt;/strong&gt;表示它尚未生效。&lt;/p&gt;&lt;p&gt;使用标签上的按钮可移除故障。最多可同时激活 8 个故障。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Faults from a lane</source>
+        <translation>从通道添加故障</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a lane for its faults: &lt;strong&gt;Hold high&lt;/strong&gt; or &lt;strong&gt;Hold low&lt;/strong&gt; on an input, &lt;strong&gt;Force a value…&lt;/strong&gt; on an ADC, &lt;strong&gt;Make 0x.. not answer&lt;/strong&gt; on I2C, &lt;strong&gt;Take the devices off the bus&lt;/strong&gt; on 1-Wire.&lt;/p&gt;&lt;p&gt;The same menu removes the lane's faults. A held lane shows ⚡ after its name.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击通道可查看其可用故障：输入上的&lt;strong&gt;保持高电平&lt;/strong&gt;或&lt;strong&gt;保持低电平&lt;/strong&gt;、ADC 上的&lt;strong&gt;强制设定值…&lt;/strong&gt;、I2C 上的&lt;strong&gt;使 0x.. 不应答&lt;/strong&gt;、1-Wire 上的&lt;strong&gt;将设备从总线上移除&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;同一菜单还可移除该通道的故障。被作用的通道会在名称后显示 ⚡。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>See the effect</source>
+        <translation>查看效果</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Events a fault changed are drawn in the warning color and start with ⚡. Their card has an &lt;strong&gt;Injected&lt;/strong&gt; badge.&lt;/p&gt;&lt;p&gt;Failures a fault caused are not counted as your firmware's.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;被故障改变的事件以警告颜色绘制，并以 ⚡ 开头。其卡片上带有&lt;strong&gt;已注入&lt;/strong&gt;标记。&lt;/p&gt;&lt;p&gt;由故障引起的失败不会计入固件自身的失败。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Faults badge</source>
+        <translation>故障标记</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While faults are active, the button turns red and counts them.&lt;/p&gt;&lt;p&gt;Faults stay through &lt;strong&gt;Clear&lt;/strong&gt;; a new debug session starts without any.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;存在活动故障时，该按钮会变为红色并显示故障数量。&lt;/p&gt;&lt;p&gt;使用&lt;strong&gt;清除&lt;/strong&gt;后故障仍会保留；新的调试会话开始时则没有任何故障。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Record a run with a fault and compare it with a good one: try &lt;strong&gt;Compare recordings and add notes&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;录制一次带有故障的运行，并与正常运行进行比较：请尝试&lt;strong&gt;比较录制内容并添加备注&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Record a trace</source>
+        <translation>录制跟踪</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The live view keeps only the latest events. &lt;strong&gt;Record&lt;/strong&gt; saves everything to a file, for long runs or to look at later.&lt;/p&gt;&lt;p&gt;The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;实时视图仅保留最新的事件。&lt;strong&gt;录制&lt;/strong&gt;会将所有内容保存到文件，适用于长时间运行或供日后查看。&lt;/p&gt;&lt;p&gt;本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Start recording</source>
+        <translation>开始录制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Record&lt;/strong&gt;. It turns red while recording.&lt;/p&gt;&lt;p&gt;The file goes to the project's &lt;code&gt;.trace&lt;/code&gt; folder.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;录制&lt;/strong&gt;。录制期间该按钮会变为红色。&lt;/p&gt;&lt;p&gt;文件保存在项目的 &lt;code&gt;.trace&lt;/code&gt; 文件夹中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Let the firmware run for a few seconds so the recording gets some transfers.&lt;/p&gt;&lt;p&gt;The firmware hands its data over when its buffer fills or every half second, so very short recordings can be empty.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;让固件运行几秒钟，以便录制到一些传输。&lt;/p&gt;&lt;p&gt;固件会在缓冲区填满时或每隔半秒交接一次数据，因此非常短的录制可能为空。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Stop recording</source>
+        <translation>停止录制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Record&lt;/strong&gt; again to stop.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;再次点击&lt;strong&gt;录制&lt;/strong&gt;即可停止。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Name the recording</source>
+        <translation>为录制命名</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The recording got an automatic name with the project and the time. Type a name you will recognize, for example &lt;code&gt;working run&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;录制已自动命名，名称中包含项目和时间。请输入一个便于识别的名称，例如 &lt;code&gt;working run&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Save the name</source>
+        <translation>保存名称</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Rename&lt;/strong&gt;, or &lt;strong&gt;Keep name&lt;/strong&gt; to keep the automatic name.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;重命名&lt;/strong&gt;，或点击&lt;strong&gt;保留名称&lt;/strong&gt;以保留自动名称。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The recording's tab</source>
+        <translation>录制的标签页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A recording you open gets its own tab next to &lt;strong&gt;Live&lt;/strong&gt;. Zoom, markers, the transfers and exports work there as in the live view.&lt;/p&gt;&lt;p&gt;Close the tab with its close button; the file stays.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您打开的录制会在&lt;strong&gt;实时&lt;/strong&gt;旁边显示为单独的标签页。其中的缩放、标记、传输和导出功能与实时视图相同。&lt;/p&gt;&lt;p&gt;使用标签页的关闭按钮可将其关闭；文件会保留。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>What was recorded</source>
+        <translation>录制了什么</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;In an open recording, the banner shows the board, when it was made, how long it is and its firmware file. Hover it for the project and MCU.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在打开的录制中，横幅会显示开发板、录制时间、时长及其固件文件。将鼠标悬停在其上可查看项目和 MCU。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open recordings again</source>
+        <translation>再次打开录制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The folder button opens a recording: &lt;strong&gt;Open trace…&lt;/strong&gt; or &lt;strong&gt;Recent recordings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;文件夹按钮用于打开录制：&lt;strong&gt;打开跟踪…&lt;/strong&gt;或&lt;strong&gt;最近的录制&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Back to Live</source>
+        <translation>返回实时视图</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the &lt;strong&gt;Live&lt;/strong&gt; tab at the top. It shows a dot while a session is traced.&lt;/p&gt;&lt;p&gt;Then click &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击顶部的&lt;strong&gt;实时&lt;/strong&gt;标签页。跟踪会话期间，它会显示一个圆点。&lt;/p&gt;&lt;p&gt;然后点击&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Follow the newest events</source>
+        <translation>跟随最新事件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The live view follows the newest events. Pick a time span here, from &lt;strong&gt;1 ms&lt;/strong&gt; to &lt;strong&gt;10 s&lt;/strong&gt; or &lt;strong&gt;All&lt;/strong&gt; of it, and it follows them again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;实时视图会跟随最新事件。在此处选择时间跨度（从 &lt;strong&gt;1 ms&lt;/strong&gt; 到 &lt;strong&gt;10 s&lt;/strong&gt;，或&lt;strong&gt;全部&lt;/strong&gt;），视图便会重新开始跟随。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Look back</source>
+        <translation>回看</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Scroll or zoom the timeline with the mouse wheel. Moving the view stops following, so you can look at older events while new ones arrive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;End&lt;/strong&gt; goes back to the newest, &lt;strong&gt;Home&lt;/strong&gt; to the first event.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用鼠标滚轮滚动或缩放时间线。移动视图会停止跟随，因此您可以在新事件到达的同时查看较早的事件。&lt;/p&gt;&lt;p&gt;按 &lt;strong&gt;End&lt;/strong&gt; 可返回最新事件，按 &lt;strong&gt;Home&lt;/strong&gt; 可转到第一个事件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>New data</source>
+        <translation>新数据</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While you look back, &lt;strong&gt;New data&lt;/strong&gt; shows when newer events arrive. Click it to follow the newest events again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当您回看时，如果有更新的事件到达，会显示&lt;strong&gt;新数据&lt;/strong&gt;。点击它可重新跟随最新事件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Recorded</source>
+        <translation>已录制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Recordings keep their markers and notes, and you can compare a new run against one.&lt;/p&gt;&lt;p&gt;Next, learn to &lt;strong&gt;Read the Trace timeline&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;录制会保留其标记和备注，您还可以将新的运行与录制进行对比。&lt;/p&gt;&lt;p&gt;接下来，请学习&lt;strong&gt;阅读跟踪时间线&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>The Trace timeline</source>
+        <translation>跟踪时间线</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The timeline shows when your firmware talked on each bus and changed each pin, the way a logic analyzer does.&lt;/p&gt;&lt;p&gt;The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;时间线像逻辑分析仪一样，显示固件在每条总线上通信以及改变每个引脚的时间。&lt;/p&gt;&lt;p&gt;本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;One lane per bus or pin, grouped by mikroBUS socket. The color stripe gives the kind: I2C purple, SPI blue, UART orange, 1-Wire yellow, pins green, values amber.&lt;/p&gt;&lt;p&gt;Uncheck a lane to hide it, drag it to reorder, hover it for its pins and rate.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每条总线或每个引脚对应一个通道，并按 mikroBUS 插座分组。色条表示类型：I2C 为紫色，SPI 为蓝色，UART 为橙色，1-Wire 为黄色，引脚为绿色，数值为琥珀色。&lt;/p&gt;&lt;p&gt;取消勾选通道可将其隐藏，拖动可调整顺序，将鼠标悬停在其上可查看引脚和速率。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Fit lanes to height</source>
+        <translation>通道适配高度</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click the lane list and choose &lt;strong&gt;Fit lanes to height&lt;/strong&gt;: every lane grows or shrinks to fill the timeline.&lt;/p&gt;&lt;p&gt;Drag a lane's bottom edge to size it alone; &lt;strong&gt;Reset lane heights&lt;/strong&gt; undoes it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击通道列表并选择&lt;strong&gt;通道适配高度&lt;/strong&gt;：所有通道都会放大或缩小以填满时间线。&lt;/p&gt;&lt;p&gt;拖动通道的下边缘可单独调整其大小；&lt;strong&gt;重置通道高度&lt;/strong&gt;可撤销此操作。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Zoom and pan</source>
+        <translation>缩放和平移</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The mouse wheel zooms at the pointer; drag the scrollbar to pan.&lt;/p&gt;&lt;p&gt;Hover a transfer's chip for its bytes and result. Hover a pin's level to measure its pulse: width, period, frequency and duty.&lt;/p&gt;&lt;p&gt;Double-click a transfer to zoom onto its bits.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;鼠标滚轮以指针所在位置为中心进行缩放；拖动滚动条可平移。&lt;/p&gt;&lt;p&gt;将鼠标悬停在传输标签上可查看其字节和结果。将鼠标悬停在引脚电平上可测量其脉冲：宽度、周期、频率和占空比。&lt;/p&gt;&lt;p&gt;双击某个传输可放大到其各个位。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Time span</source>
+        <translation>时间跨度</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Jump to a fixed span, from &lt;strong&gt;1 ms&lt;/strong&gt; to &lt;strong&gt;10 s&lt;/strong&gt;, or &lt;strong&gt;All&lt;/strong&gt; of it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;跳转到固定的时间跨度：从 &lt;strong&gt;1 ms&lt;/strong&gt; 到 &lt;strong&gt;10 s&lt;/strong&gt;，或&lt;strong&gt;全部&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Place markers A and B</source>
+        <translation>放置标记 A 和 B</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click the ruler to place marker &lt;strong&gt;A&lt;/strong&gt;, click again to place &lt;strong&gt;B&lt;/strong&gt;. They snap to nearby edges.&lt;/p&gt;&lt;p&gt;The ruler shows the time between them and its frequency. Each lane says what it did between A and B.&lt;/p&gt;&lt;p&gt;Drag a marker's flag to move it; &lt;strong&gt;Esc&lt;/strong&gt; removes both.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击标尺以放置标记 &lt;strong&gt;A&lt;/strong&gt;，再次点击以放置 &lt;strong&gt;B&lt;/strong&gt;。它们会吸附到附近的边沿。&lt;/p&gt;&lt;p&gt;标尺会显示两者之间的时间及对应的频率。每个通道会显示它在 A 和 B 之间的活动。&lt;/p&gt;&lt;p&gt;拖动标记的旗标可移动它；按 &lt;strong&gt;Esc&lt;/strong&gt; 可移除两个标记。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Markers menu</source>
+        <translation>“标记”菜单</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With A placed, &lt;strong&gt;Markers&lt;/strong&gt; goes to A or B, zooms to A–B, exports A–B or clears the markers.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;放置 A 后，&lt;strong&gt;标记&lt;/strong&gt;菜单可转到 A 或 B、缩放到 A–B、导出 A–B 或清除标记。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Measure delay</source>
+        <translation>测量延迟</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a lane, then &lt;strong&gt;Measure delay to&lt;/strong&gt; and another lane. For a pin, pick &lt;strong&gt;From each rise&lt;/strong&gt;, &lt;strong&gt;From each fall&lt;/strong&gt; or &lt;strong&gt;From each change&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;You get the minimum, average and maximum delay. &lt;strong&gt;Show longest&lt;/strong&gt; marks it with A and B.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击一个通道，选择&lt;strong&gt;测量延迟至&lt;/strong&gt;，然后选择另一个通道。对于引脚，请选择&lt;strong&gt;从每个上升沿&lt;/strong&gt;、&lt;strong&gt;从每个下降沿&lt;/strong&gt;或&lt;strong&gt;从每次变化&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;您将得到最小、平均和最大延迟。&lt;strong&gt;显示最长&lt;/strong&gt;会用 A 和 B 标记出最长的延迟。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find the longest gap</source>
+        <translation>查找最长间隙</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a lane and choose &lt;strong&gt;Find longest gap&lt;/strong&gt;: the longest time the lane did nothing, marked A to B and zoomed to.&lt;/p&gt;&lt;p&gt;Both measurements cover A–B when placed, otherwise the whole trace.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击某个通道并选择&lt;strong&gt;查找最长间隙&lt;/strong&gt;：找出该通道无活动的最长时间，用 A 到 B 标记并放大显示。&lt;/p&gt;&lt;p&gt;如果已放置标记，这两种测量都只涵盖 A–B，否则涵盖整个跟踪。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Copy the measurement</source>
+        <translation>复制测量结果</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open &lt;strong&gt;Markers&lt;/strong&gt; and choose &lt;strong&gt;Copy measurement&lt;/strong&gt;: A, B, the time between them and what each lane did, as text you can paste into a report.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开&lt;strong&gt;标记&lt;/strong&gt;并选择&lt;strong&gt;复制测量结果&lt;/strong&gt;：以文本形式复制 A、B、两者之间的时间以及每个通道的活动，可粘贴到报告中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>You can read the timeline</source>
+        <translation>您已会阅读时间线</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The ruler's right-click also places markers and notes where you clicked.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Search and export protocol transfers&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;标尺的右键菜单还可在您点击的位置放置标记和备注。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;搜索和导出协议传输&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Protocol transfers</source>
+        <translation>协议传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every driver call on a bus is a transfer: its address, bytes, duration and whether it worked.&lt;/p&gt;&lt;p&gt;The tutorial first connects to a remote board and starts a debug session with Trace on, as in &lt;strong&gt;Turn on firmware Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;总线上的每次驱动程序调用都是一个传输：包含其地址、字节、持续时间以及是否成功。&lt;/p&gt;&lt;p&gt;本教程会先连接到远程开发板，并在启用跟踪的情况下启动调试会话，如&lt;strong&gt;启用固件跟踪&lt;/strong&gt;中所述。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Show the transfers</source>
+        <translation>显示传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This button shows or hides the transfers next to the timeline. The tutorial shows them if they are hidden.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此按钮用于显示或隐藏时间线旁的传输列表。如果传输列表处于隐藏状态，本教程会将其显示出来。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Decoded transfers</source>
+        <translation>解码后的传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;One row per transfer: &lt;strong&gt;Time&lt;/strong&gt;, &lt;strong&gt;Interval&lt;/strong&gt;, &lt;strong&gt;Lane&lt;/strong&gt;, &lt;strong&gt;Op&lt;/strong&gt;, &lt;strong&gt;Address&lt;/strong&gt;, &lt;strong&gt;Data&lt;/strong&gt;, &lt;strong&gt;Duration&lt;/strong&gt; and &lt;strong&gt;Result&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Expand a row for its frames: start, address and ACK, each byte, stop. Register names come from the Click library when known.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个传输占一行：&lt;strong&gt;时间&lt;/strong&gt;、&lt;strong&gt;间隔&lt;/strong&gt;、&lt;strong&gt;通道&lt;/strong&gt;、&lt;strong&gt;操作&lt;/strong&gt;、&lt;strong&gt;地址&lt;/strong&gt;、&lt;strong&gt;数据&lt;/strong&gt;、&lt;strong&gt;持续时间&lt;/strong&gt;和&lt;strong&gt;结果&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;展开某一行可查看其帧：起始位、地址和 ACK、每个字节、停止位。如果已知，寄存器名称取自 Click 库。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Go to a transfer</source>
+        <translation>转到某个传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a row to select its transfer on the timeline; double-click it to zoom onto its bits.&lt;/p&gt;&lt;p&gt;Right-click a row to place markers at its start and end.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某一行可在时间线上选中其传输；双击可放大到其各个位。&lt;/p&gt;&lt;p&gt;右键单击某一行可在其开始和结束处放置标记。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type to keep only matching transfers (&lt;strong&gt;Ctrl+F&lt;/strong&gt;). Every word must match, for example:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;failed&lt;/code&gt;, &lt;code&gt;ok&lt;/code&gt;, &lt;code&gt;injected&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;0x48&lt;/code&gt;: an I2C address&lt;/li&gt;&lt;li&gt;&lt;code&gt;w 05&lt;/code&gt;: writes starting with 05&lt;/li&gt;&lt;li&gt;any text in lane names or UART data&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The timeline fades the rest. The arrows or &lt;strong&gt;Enter&lt;/strong&gt; go to the next match.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入内容即可只保留匹配的传输（&lt;strong&gt;Ctrl+F&lt;/strong&gt;）。每个词都必须匹配，例如：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;failed&lt;/code&gt;、&lt;code&gt;ok&lt;/code&gt;、&lt;code&gt;injected&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;0x48&lt;/code&gt;：I2C 地址&lt;/li&gt;&lt;li&gt;&lt;code&gt;w 05&lt;/code&gt;：以 05 开头的写入&lt;/li&gt;&lt;li&gt;通道名称或 UART 数据中的任意文本&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;时间线会淡化其余内容。使用箭头或 &lt;strong&gt;Enter&lt;/strong&gt; 可转到下一个匹配项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Failed transfers</source>
+        <translation>失败的传输</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When transfers fail, the toolbar counts them and offers arrows to jump to the previous or next failed one.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当有传输失败时，工具栏会显示失败数量，并提供箭头用于跳转到上一个或下一个失败的传输。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>导出</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Open the folder button and choose &lt;strong&gt;Export transfers as CSV…&lt;/strong&gt;: every transfer with its recorded bytes and real length, for a spreadsheet or a script.&lt;/p&gt;&lt;p&gt;With markers A and B placed, you can also export only the span between them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;打开文件夹按钮并选择&lt;strong&gt;将传输导出为 CSV…&lt;/strong&gt;：导出每个传输及其录制的字节和实际长度，可用于电子表格或脚本。&lt;/p&gt;&lt;p&gt;放置标记 A 和 B 后，还可以只导出两者之间的部分。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Now see how your firmware copes when a device misbehaves: try &lt;strong&gt;Inject faults with Trace&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;现在来看看当设备行为异常时，固件如何应对：请尝试&lt;strong&gt;使用跟踪注入故障&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The UART bootloader tool uploads a HEX file over a serial port to a device that runs the MIKROE UART bootloader. No programmer or debugger is needed.&lt;/p&gt;&lt;p&gt;Let's open it and go through an upload.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;UART 引导加载器工具通过串口将 HEX 文件上传到运行 MIKROE UART 引导加载程序的设备。无需编程器或调试器。&lt;/p&gt;&lt;p&gt;让我们打开它并完成一次上传。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the UART bootloader</source>
+        <translation>打开 UART 引导加载器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;UART bootloader&lt;/strong&gt; to open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;UART 引导加载器&lt;/strong&gt;将其打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Port and baud rate</source>
+        <translation>端口和波特率</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;gear&lt;/strong&gt; button opens the connection options: the serial &lt;strong&gt;Port&lt;/strong&gt; the device is on and the &lt;strong&gt;Baud rate&lt;/strong&gt; (115200 bps by default), plus data bits, parity, stop bits and flow control. They must match what the bootloader on the device uses.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Device name&lt;/strong&gt; is used only for older devices that do not report which MCU they are.&lt;/p&gt;&lt;p&gt;Open it now if you want to change something, then press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;齿轮&lt;/strong&gt;按钮用于打开连接选项：设备所在的串行&lt;strong&gt;端口&lt;/strong&gt;和&lt;strong&gt;波特率&lt;/strong&gt;（默认为 115200 bps），以及数据位、校验、停止位和流控制。这些设置必须与设备上的引导加载程序所用的设置一致。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;设备名称&lt;/strong&gt;仅用于不会报告自身 MCU 型号的较旧设备。&lt;/p&gt;&lt;p&gt;如需更改设置，请立即打开它，然后按&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tool listens on the selected port. When the device starts its bootloader (after a reset or power-up), it announces itself: the status turns to &lt;strong&gt;Connected&lt;/strong&gt; and shows the MCU name.&lt;/p&gt;&lt;p&gt;The bootloader waits only a short time before it starts the program already in flash, so the status may go back to &lt;strong&gt;Disconnected&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;该工具会在所选端口上监听。当设备启动其引导加载程序时（复位或上电后），它会发出通告：状态变为&lt;strong&gt;已连接&lt;/strong&gt;并显示 MCU 名称。&lt;/p&gt;&lt;p&gt;引导加载程序只会短暂等待，随后便启动 Flash 中已有的程序，因此状态可能会恢复为&lt;strong&gt;已断开连接&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;With a file chosen, click &lt;strong&gt;Upload&lt;/strong&gt;.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;If the device is connected, the upload starts right away.&lt;/li&gt;&lt;li&gt;Otherwise the tool says &lt;strong&gt;Waiting for device&lt;/strong&gt;: reset the device and the upload starts when its bootloader answers. &lt;strong&gt;Cancel&lt;/strong&gt; stops waiting.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A progress bar shows the upload; &lt;strong&gt;Cancel&lt;/strong&gt; stops it. When it is complete, reset the device to start your program.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择文件后，点击&lt;strong&gt;上传&lt;/strong&gt;。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;如果设备已连接，上传会立即开始。&lt;/li&gt;&lt;li&gt;否则，该工具会显示&lt;strong&gt;正在等待设备&lt;/strong&gt;：复位设备，其引导加载程序应答后就会开始上传。&lt;strong&gt;取消&lt;/strong&gt;可停止等待。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;进度条会显示上传进度；&lt;strong&gt;取消&lt;/strong&gt;可将其停止。上传完成后，请复位设备以启动您的程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Set the port, choose the HEX file, click &lt;strong&gt;Upload&lt;/strong&gt; and reset the device when asked.&lt;/p&gt;&lt;p&gt;For devices with the USB HID bootloader, use the &lt;strong&gt;HID bootloader&lt;/strong&gt; tool instead.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;设置端口，选择 HEX 文件，点击&lt;strong&gt;上传&lt;/strong&gt;，并在提示时复位设备。&lt;/p&gt;&lt;p&gt;对于使用 USB HID 引导加载程序的设备，请改用 &lt;strong&gt;HID 引导加载器&lt;/strong&gt;工具。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;UART terminal&lt;/strong&gt; talks to your board over a serial port: a USB-UART bridge, a programmer's virtual COM port or a USB-serial cable.&lt;/p&gt;&lt;p&gt;Use it to read what your firmware prints and to type commands back.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;UART 终端&lt;/strong&gt;通过串口与您的开发板通信：USB-UART 桥接器、编程器的虚拟 COM 端口或 USB 转串口线。&lt;/p&gt;&lt;p&gt;使用它可读取固件打印的内容，并输入命令进行回应。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the UART terminal</source>
+        <translation>打开 UART 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;UART terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;UART 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The port and its settings are in the options. Click the &lt;strong&gt;gear&lt;/strong&gt; button.&lt;/p&gt;&lt;p&gt;The options can be changed only while the terminal is disconnected.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;端口及其设置位于选项中。点击&lt;strong&gt;齿轮&lt;/strong&gt;按钮。&lt;/p&gt;&lt;p&gt;只有在终端断开连接时才能更改选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Port</source>
+        <translation>端口</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The serial port of your board, such as &lt;code&gt;COM5&lt;/code&gt; or &lt;code&gt;ttyUSB0&lt;/code&gt;. The list is read again each time you open it, so plug the board in first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;开发板的串口，例如 &lt;code&gt;COM5&lt;/code&gt; 或 &lt;code&gt;ttyUSB0&lt;/code&gt;。每次打开时都会重新读取该列表，因此请先插入开发板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Baud rate</source>
+        <translation>波特率</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Must match the baud rate your firmware sets for its UART, for example &lt;code&gt;9600&lt;/code&gt; or &lt;code&gt;115200&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;You can also type a rate that is not in the list.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;必须与固件为其 UART 设置的波特率一致，例如 &lt;code&gt;9600&lt;/code&gt; 或 &lt;code&gt;115200&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;您也可以输入列表中没有的波特率。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Frame format</source>
+        <translation>帧格式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Data bits&lt;/strong&gt;, &lt;strong&gt;Parity&lt;/strong&gt; and &lt;strong&gt;Stop bits&lt;/strong&gt; describe each character on the wire. Most firmware uses 8 data bits, no parity and 1 stop bit (&lt;code&gt;8N1&lt;/code&gt;), which is the default.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;数据位&lt;/strong&gt;、&lt;strong&gt;校验&lt;/strong&gt;和&lt;strong&gt;停止位&lt;/strong&gt;描述线路上每个字符的格式。大多数固件使用 8 个数据位、无校验和 1 个停止位（&lt;code&gt;8N1&lt;/code&gt;），这也是默认设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Flow control</source>
+        <translation>流控制</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Leave it at &lt;strong&gt;None&lt;/strong&gt; unless your device uses &lt;strong&gt;Hardware&lt;/strong&gt; (RTS/CTS) or &lt;strong&gt;Software&lt;/strong&gt; (XON/XOFF) handshaking.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;除非您的设备使用&lt;strong&gt;硬件&lt;/strong&gt;（RTS/CTS）或&lt;strong&gt;软件&lt;/strong&gt;（XON/XOFF）握手，否则请保持为&lt;strong&gt;无&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Buffer size</source>
+        <translation>缓冲区大小</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How many received bytes the port can hold before NECTO reads them, from &lt;code&gt;1024&lt;/code&gt; to &lt;code&gt;65536&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在 NECTO 读取之前，端口最多可保存多少个已接收的字节，范围为 &lt;code&gt;1024&lt;/code&gt; 到 &lt;code&gt;65536&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your choices, or &lt;strong&gt;Cancel&lt;/strong&gt; to leave them as they were.&lt;/p&gt;&lt;p&gt;NECTO remembers the saved options for next time.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留您的选择，或点击&lt;strong&gt;取消&lt;/strong&gt;以保持原样。&lt;/p&gt;&lt;p&gt;NECTO 会记住已保存的选项，供下次使用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Connect&lt;/strong&gt; opens the port. The status next to it turns to &lt;strong&gt;Connected&lt;/strong&gt; and shows the port and baud rate; click &lt;strong&gt;Disconnect&lt;/strong&gt; to close it again.&lt;/p&gt;&lt;p&gt;If the port cannot be opened, the reason appears in red in &lt;strong&gt;Received data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;连接&lt;/strong&gt;会打开端口。旁边的状态会变为&lt;strong&gt;已连接&lt;/strong&gt;，并显示端口和波特率；点击&lt;strong&gt;断开连接&lt;/strong&gt;可再次关闭端口。&lt;/p&gt;&lt;p&gt;如果无法打开端口，&lt;strong&gt;接收的数据&lt;/strong&gt;中会以红色显示原因。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Line ending</source>
+        <translation>行尾</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;CR&lt;/strong&gt; and &lt;strong&gt;LF&lt;/strong&gt; add a carriage return and a line feed after each line you send. Turn on what your firmware waits for at the end of a command.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;CR&lt;/strong&gt; 和 &lt;strong&gt;LF&lt;/strong&gt; 会在您发送的每一行后添加回车符和换行符。请启用固件在命令末尾所等待的字符。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Send mode</source>
+        <translation>发送模式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Manual&lt;/strong&gt; sends the line when you click &lt;strong&gt;Send&lt;/strong&gt;. &lt;strong&gt;Instant&lt;/strong&gt; sends each character as you type it. &lt;strong&gt;Loop&lt;/strong&gt; sends the line again every &lt;strong&gt;Loop interval&lt;/strong&gt; until you click &lt;strong&gt;Stop&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;手动&lt;/strong&gt;会在您点击&lt;strong&gt;发送&lt;/strong&gt;时发送该行。&lt;strong&gt;即时&lt;/strong&gt;会在您输入每个字符时立即发送。&lt;strong&gt;循环&lt;/strong&gt;会按&lt;strong&gt;循环间隔&lt;/strong&gt;重复发送该行，直到您点击&lt;strong&gt;停止&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type here and press &lt;strong&gt;Enter&lt;/strong&gt; or click &lt;strong&gt;Send&lt;/strong&gt;. The line is not cleared, so you can send it again.&lt;/p&gt;&lt;p&gt;Switch &lt;strong&gt;ASCII&lt;/strong&gt; to &lt;strong&gt;HEX&lt;/strong&gt; to send raw bytes: type hex digits and NECTO groups them as &lt;code&gt;0A-FF-13&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处输入，然后按 &lt;strong&gt;Enter&lt;/strong&gt; 或点击&lt;strong&gt;发送&lt;/strong&gt;。该行不会被清除，因此您可以再次发送。&lt;/p&gt;&lt;p&gt;将 &lt;strong&gt;ASCII&lt;/strong&gt; 切换为 &lt;strong&gt;HEX&lt;/strong&gt; 可发送原始字节：输入十六进制数字，NECTO 会将其分组为 &lt;code&gt;0A-FF-13&lt;/code&gt; 的形式。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Send a file</source>
+        <translation>发送文件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Send file…&lt;/strong&gt; sends the whole content of a file, byte for byte, without a line ending.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;发送文件…&lt;/strong&gt;会逐字节发送文件的全部内容，且不添加行尾。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Display format</source>
+        <translation>显示格式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;How received bytes are shown: as text (&lt;strong&gt;ASCII&lt;/strong&gt;) or as numbers in &lt;strong&gt;DEC&lt;/strong&gt;, &lt;strong&gt;HEX&lt;/strong&gt; or &lt;strong&gt;BIN&lt;/strong&gt;. The choice applies to data that arrives from now on.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;接收字节的显示方式：以文本（&lt;strong&gt;ASCII&lt;/strong&gt;）显示，或以 &lt;strong&gt;DEC&lt;/strong&gt;、&lt;strong&gt;HEX&lt;/strong&gt; 或 &lt;strong&gt;BIN&lt;/strong&gt; 数字显示。所选格式适用于此后到达的数据。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Timestamps</source>
+        <translation>时间戳</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Turn on to see the time each chunk of data arrived, to the millisecond.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;启用后可查看每块数据的到达时间，精确到毫秒。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation>清除</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Clears &lt;strong&gt;Received data&lt;/strong&gt;. The connection stays open.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;清除&lt;strong&gt;接收的数据&lt;/strong&gt;。连接会保持打开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Ready to talk</source>
+        <translation>可以开始通信了</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Pick the port, match the baud rate, &lt;strong&gt;Connect&lt;/strong&gt; and watch your board's output.&lt;/p&gt;&lt;p&gt;Next, try the &lt;strong&gt;UDP terminal&lt;/strong&gt; for boards on the network.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;选择端口，使波特率一致，点击&lt;strong&gt;连接&lt;/strong&gt;，然后查看开发板的输出。&lt;/p&gt;&lt;p&gt;接下来，请为网络上的开发板尝试 &lt;strong&gt;UDP 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The &lt;strong&gt;UDP terminal&lt;/strong&gt; exchanges UDP packets with a board on the network, over Ethernet or Wi-Fi.&lt;/p&gt;&lt;p&gt;NECTO listens on a local address and port, and sends what you type to the board's address and port.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;UDP 终端&lt;/strong&gt;通过以太网或 Wi-Fi 与网络上的开发板交换 UDP 数据包。&lt;/p&gt;&lt;p&gt;NECTO 会在本地地址和端口上监听，并将您输入的内容发送到开发板的地址和端口。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open the UDP terminal</source>
+        <translation>打开 UDP 终端</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;UDP terminal&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击 &lt;strong&gt;UDP 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The addresses and ports are in the options. Click the &lt;strong&gt;gear&lt;/strong&gt; button.&lt;/p&gt;&lt;p&gt;The options can be changed only while the terminal is disconnected.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;地址和端口位于选项中。点击&lt;strong&gt;齿轮&lt;/strong&gt;按钮。&lt;/p&gt;&lt;p&gt;只有在终端断开连接时才能更改选项。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source IP</source>
+        <translation>源 IP</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The address of &lt;strong&gt;your computer&lt;/strong&gt; that NECTO listens on. It starts as the IPv4 address of your first active network adapter, skipping Docker and virtual machine bridges; if there is none, the field is empty and you type the address.&lt;/p&gt;&lt;p&gt;Use the adapter that is on the same network as the board.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 监听的&lt;strong&gt;您的计算机&lt;/strong&gt;的地址。初始值为第一个活动网络适配器的 IPv4 地址，并会跳过 Docker 和虚拟机网桥；如果没有，该字段为空，需要您自行输入地址。&lt;/p&gt;&lt;p&gt;请使用与开发板处于同一网络的适配器。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Source port</source>
+        <translation>源端口</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The local port NECTO receives on. Packets sent to this address and port appear in &lt;strong&gt;Received data&lt;/strong&gt;. Your board should send its packets here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 用于接收的本地端口。发送到此地址和端口的数据包会显示在&lt;strong&gt;接收的数据&lt;/strong&gt;中。您的开发板应将数据包发送到此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Destination IP</source>
+        <translation>目标 IP</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The address of &lt;strong&gt;your board&lt;/strong&gt;: where the data you send goes. IPv4 and IPv6 addresses are accepted.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;您的开发板&lt;/strong&gt;的地址：您发送的数据将发往此处。支持 IPv4 和 IPv6 地址。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Destination port</source>
+        <translation>目标端口</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The port your firmware listens on. Both ports start at &lt;code&gt;10000&lt;/code&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您的固件监听的端口。两个端口的初始值均为 &lt;code&gt;10000&lt;/code&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Save&lt;/strong&gt; to keep your choices, or &lt;strong&gt;Cancel&lt;/strong&gt; to leave them as they were.&lt;/p&gt;&lt;p&gt;An address that is not valid is marked in red, and &lt;strong&gt;Save&lt;/strong&gt; stays off until both addresses are valid.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;保存&lt;/strong&gt;以保留您的选择，或点击&lt;strong&gt;取消&lt;/strong&gt;以保持原样。&lt;/p&gt;&lt;p&gt;无效的地址会标为红色；在两个地址均有效之前，&lt;strong&gt;保存&lt;/strong&gt;不可用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Connect&lt;/strong&gt; starts listening on the source address and port; the status shows the destination you send to. &lt;strong&gt;Disconnect&lt;/strong&gt; stops it.&lt;/p&gt;&lt;p&gt;If the port is already used by another program, the reason appears in red in &lt;strong&gt;Received data&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;连接&lt;/strong&gt;会开始在源地址和源端口上监听；状态中会显示您发送到的目标。&lt;strong&gt;断开连接&lt;/strong&gt;可停止监听。&lt;/p&gt;&lt;p&gt;如果端口已被其他程序占用，&lt;strong&gt;接收的数据&lt;/strong&gt;中会以红色显示原因。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a line and press &lt;strong&gt;Enter&lt;/strong&gt; or click &lt;strong&gt;Send&lt;/strong&gt;; each send is one UDP packet. &lt;strong&gt;CR&lt;/strong&gt; and &lt;strong&gt;LF&lt;/strong&gt; add a line ending, &lt;strong&gt;HEX&lt;/strong&gt; sends raw bytes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Instant&lt;/strong&gt; sends every character as its own packet; &lt;strong&gt;Loop&lt;/strong&gt; repeats the line every &lt;strong&gt;Loop interval&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入一行内容，然后按 &lt;strong&gt;Enter&lt;/strong&gt; 或点击&lt;strong&gt;发送&lt;/strong&gt;；每次发送都是一个 UDP 数据包。&lt;strong&gt;CR&lt;/strong&gt; 和 &lt;strong&gt;LF&lt;/strong&gt; 会添加行尾，&lt;strong&gt;HEX&lt;/strong&gt; 发送原始字节。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;即时&lt;/strong&gt;会将每个字符作为单独的数据包发送；&lt;strong&gt;循环&lt;/strong&gt;会按&lt;strong&gt;循环间隔&lt;/strong&gt;重复发送该行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every packet that reaches the source port, from any sender. Show it as &lt;strong&gt;ASCII&lt;/strong&gt;, &lt;strong&gt;DEC&lt;/strong&gt;, &lt;strong&gt;HEX&lt;/strong&gt; or &lt;strong&gt;BIN&lt;/strong&gt;, add &lt;strong&gt;Timestamps&lt;/strong&gt;, and clear it with the eraser.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示到达源端口的所有数据包，不限发送方。可以将其显示为 &lt;strong&gt;ASCII&lt;/strong&gt;、&lt;strong&gt;DEC&lt;/strong&gt;、&lt;strong&gt;HEX&lt;/strong&gt; 或 &lt;strong&gt;BIN&lt;/strong&gt;，添加&lt;strong&gt;时间戳&lt;/strong&gt;，并使用橡皮擦清除。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>On the network</source>
+        <translation>已接入网络</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Point the destination at your board, have the board send to your source port, and &lt;strong&gt;Connect&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Next, try the &lt;strong&gt;HID terminal&lt;/strong&gt; for USB HID devices.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;将目标指向您的开发板，让开发板向您的源端口发送数据，然后点击&lt;strong&gt;连接&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;接下来，请为 USB HID 设备尝试 &lt;strong&gt;HID 终端&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Share a project as a package</source>
+        <translation>将项目作为软件包共享</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;An uploaded project becomes a package: others find it in the &lt;strong&gt;Package manager&lt;/strong&gt; and install it from there. It also records the hardware the project needs.&lt;/p&gt;&lt;p&gt;An upload is private until you publish it. This tutorial walks through the form; it does not upload anything.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;上传的项目会成为软件包：其他人可以在&lt;strong&gt;包管理器&lt;/strong&gt;中找到并安装它。软件包还会记录项目所需的硬件。&lt;/p&gt;&lt;p&gt;在您发布之前，上传的内容是私有的。本教程仅介绍表单，不会上传任何内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Standard project&lt;/strong&gt; to fill the form with.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会新建一个&lt;strong&gt;标准项目&lt;/strong&gt;，用于填写表单。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a project</source>
+        <translation>选择项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a project to see its quick buttons.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击某个项目可查看其快捷按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Upload project</source>
+        <translation>上传项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Upload project&lt;/strong&gt;. It makes this project the active one and opens the upload form.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;上传项目&lt;/strong&gt;。这会将该项目设为活动项目，并打开上传表单。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Display name</source>
+        <translation>显示名称</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The name the Package manager shows. To update the package later, upload again with the &lt;strong&gt;same name&lt;/strong&gt; and a higher version.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;包管理器中显示的名称。以后如需更新软件包，请使用&lt;strong&gt;相同的名称&lt;/strong&gt;和更高的版本再次上传。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>版本</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A version such as &lt;code&gt;1.0.0&lt;/code&gt;. Raise it for every new upload of the same package: a version that already exists is refused.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;版本号，例如 &lt;code&gt;1.0.0&lt;/code&gt;。每次重新上传同一软件包时都要提高版本号：已存在的版本会被拒绝。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Configuration</source>
+        <translation>配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;MCU, board, display, compiler, programmer and SDK come from the project's configuration. The package is uploaded with this configuration.&lt;/p&gt;&lt;p&gt;To change it, cancel, change the project's configuration and upload again.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;MCU、开发板、显示屏、编译器、编程器和 SDK 来自项目的配置。软件包会连同此配置一起上传。&lt;/p&gt;&lt;p&gt;如需更改，请取消上传，更改项目的配置，然后重新上传。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Click boards</source>
+        <translation>Click 板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When the board has mikroBUS sockets, choose the Click board in each socket. The suggestions come from the project's libraries, so check them.&lt;/p&gt;&lt;p&gt;If the project uses Click board libraries, &lt;strong&gt;Upload&lt;/strong&gt; stays disabled until at least one Click board is assigned.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果开发板有 mikroBUS 插座，请选择每个插座中的 Click 板。建议内容根据项目的库得出，因此请进行核对。&lt;/p&gt;&lt;p&gt;如果项目使用 Click 板的库，在至少分配一块 Click 板之前，&lt;strong&gt;上传&lt;/strong&gt;会保持禁用状态。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project description</source>
+        <translation>项目描述</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Describe the project in Markdown. It is uploaded as &lt;code&gt;README.md&lt;/code&gt; and shown in the Package manager. If the project has its own &lt;code&gt;README.md&lt;/code&gt;, the form starts with it. Otherwise it starts with a template that already lists the hardware and software: fill in what the project does and how to use it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用 Markdown 描述项目。描述会作为 &lt;code&gt;README.md&lt;/code&gt; 上传，并显示在包管理器中。如果项目有自己的 &lt;code&gt;README.md&lt;/code&gt;，表单会以其内容作为初始内容。否则，表单会以一个已列出硬件和软件的模板开始：请填写项目的功能和使用方法。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Unedited description</source>
+        <translation>未编辑的描述</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While the description is still the unedited template, no &lt;code&gt;README.md&lt;/code&gt; is uploaded. Edit it so people know what they install.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;如果描述仍是未经编辑的模板，则不会上传 &lt;code&gt;README.md&lt;/code&gt;。请进行编辑，以便他人了解所安装的内容。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Upload&lt;/strong&gt; packs the project and sends it. If the upload fails, for example because the version exists, you come back to this form to fix it.&lt;/p&gt;&lt;p&gt;Click it when you are ready, or &lt;strong&gt;Cancel&lt;/strong&gt; to close the form.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;上传&lt;/strong&gt;会打包项目并发送。如果上传失败，例如版本已存在，您会返回此表单进行修正。&lt;/p&gt;&lt;p&gt;准备好后点击它，或点击&lt;strong&gt;取消&lt;/strong&gt;关闭表单。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Publish</source>
+        <translation>发布</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;After a successful upload the Package manager opens with your package selected under your own packages, still unpublished.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Publish&lt;/strong&gt; there to make it available to everyone.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;上传成功后，包管理器会打开，并在您自己的软件包下选中该软件包，此时它尚未发布。&lt;/p&gt;&lt;p&gt;在那里点击&lt;strong&gt;发布&lt;/strong&gt;，即可向所有人提供该软件包。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Look inside your program</source>
+        <translation>查看程序内部</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;This tutorial needs a paused debug session.&lt;/p&gt;&lt;p&gt;Not sure how to start one? Take &lt;strong&gt;Debug a program on a remote board&lt;/strong&gt; first.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程需要一个已暂停的调试会话。&lt;/p&gt;&lt;p&gt;不确定如何启动？请先学习&lt;strong&gt;在远程开发板上调试程序&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Debug&lt;/strong&gt; (&lt;strong&gt;F9&lt;/strong&gt;): NECTO builds the Click board example, flashes it to the remote board and starts the debugger.&lt;/p&gt;&lt;p&gt;Already debugging? Just press &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;调试&lt;/strong&gt;（&lt;strong&gt;F9&lt;/strong&gt;）：NECTO 会构建 Click 板示例，将其烧录到远程开发板，然后启动调试器。&lt;/p&gt;&lt;p&gt;已经在调试了？直接按&lt;strong&gt;下一步&lt;/strong&gt;即可。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pause the program</source>
+        <translation>暂停程序</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Values show only while the program is paused. If it runs, click this button (&lt;strong&gt;F6&lt;/strong&gt;) to pause it, or let it stop on a breakpoint.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;只有在程序暂停时才会显示数值。如果程序正在运行，请点击此按钮（&lt;strong&gt;F6&lt;/strong&gt;）将其暂停，或让其在断点处停止。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Locals</source>
+        <translation>局部变量</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Locals&lt;/strong&gt; lists the variables of the current function. If the list below this header is hidden, click the header to expand it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;局部变量&lt;/strong&gt;列出当前函数的变量。如果此标题下方的列表处于隐藏状态，请点击标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Read and change values</source>
+        <translation>读取和更改数值</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Expand arrays and structures with their arrow.&lt;/p&gt;&lt;p&gt;Double-click a value to change it. The new value is written to the program right away.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用箭头展开数组和结构体。&lt;/p&gt;&lt;p&gt;双击某个值可进行更改。新值会立即写入程序。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Number formats</source>
+        <translation>数值格式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a variable to show values as &lt;strong&gt;Hex&lt;/strong&gt;, &lt;strong&gt;Binary&lt;/strong&gt;, &lt;strong&gt;Decimal&lt;/strong&gt; and more, or to &lt;strong&gt;Add to expressions&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击某个变量，可将数值显示为&lt;strong&gt;十六进制&lt;/strong&gt;、&lt;strong&gt;二进制&lt;/strong&gt;、&lt;strong&gt;十进制&lt;/strong&gt;等格式，或将其&lt;strong&gt;添加到表达式&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Watch values change</source>
+        <translation>观察数值变化</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Step over&lt;/strong&gt; (&lt;strong&gt;F8&lt;/strong&gt;) and watch &lt;strong&gt;Locals&lt;/strong&gt; update as the line runs.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;单步越过&lt;/strong&gt;（&lt;strong&gt;F8&lt;/strong&gt;），观察代码行运行时&lt;strong&gt;局部变量&lt;/strong&gt;的更新。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Expressions</source>
+        <translation>表达式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Expressions&lt;/strong&gt; keeps the values you choose in view, from any scope. If the list below this header is hidden, click the header to expand it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;表达式&lt;/strong&gt;会让您选择的数值始终可见，不受作用域限制。如果此标题下方的列表处于隐藏状态，请点击标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Add an expression</source>
+        <translation>添加表达式</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Add new expression&lt;/strong&gt; (&lt;strong&gt;Ctrl+Insert&lt;/strong&gt;).&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;添加新表达式&lt;/strong&gt;（&lt;strong&gt;Ctrl+Insert&lt;/strong&gt;）。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Type what to watch</source>
+        <translation>输入要监视的内容</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a variable name or an expression such as &lt;code&gt;counter * 2&lt;/code&gt; and press &lt;strong&gt;Enter&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Double-click an expression to edit it, press &lt;strong&gt;Delete&lt;/strong&gt; to remove it. In the editor, &lt;strong&gt;Add to expressions&lt;/strong&gt; (&lt;strong&gt;Ctrl+I&lt;/strong&gt;) adds the word under the cursor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入变量名或表达式，例如 &lt;code&gt;counter * 2&lt;/code&gt;，然后按 &lt;strong&gt;Enter&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;双击表达式可进行编辑，按 &lt;strong&gt;Delete&lt;/strong&gt; 可将其移除。在编辑器中，&lt;strong&gt;添加到表达式&lt;/strong&gt;（&lt;strong&gt;Ctrl+I&lt;/strong&gt;）会添加光标处的字词。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Call stack</source>
+        <translation>调用堆栈</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Call stack&lt;/strong&gt; shows the calls that led to the current line. If the list below this header is hidden, click the header to expand it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;调用堆栈&lt;/strong&gt;显示到达当前行所经过的调用。如果此标题下方的列表处于隐藏状态，请点击标题将其展开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Follow the calls</source>
+        <translation>跟踪调用关系</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The current function is on top, its callers below.&lt;/p&gt;&lt;p&gt;Click a frame to open its line in the editor.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当前函数位于顶部，其调用者在下方。&lt;/p&gt;&lt;p&gt;点击某个帧可在编辑器中打开其所在行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Registers</source>
+        <translation>寄存器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;When the debugger can read them, &lt;strong&gt;Registers&lt;/strong&gt; shows the CPU registers, grouped as the debugger reports them.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;当调试器能够读取时，&lt;strong&gt;寄存器&lt;/strong&gt;会显示 CPU 寄存器，并按调试器报告的方式分组。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Stop the session with &lt;strong&gt;Stop debugger&lt;/strong&gt; (&lt;strong&gt;Ctrl+F2&lt;/strong&gt;) when you are done.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Read the debugger output&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;完成后，使用&lt;strong&gt;停止调试器&lt;/strong&gt;（&lt;strong&gt;Ctrl+F2&lt;/strong&gt;）停止会话。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;阅读调试器输出&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Visual TFT designer</source>
+        <translation>Visual TFT 设计器</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Draw your application's screens instead of coding them. NECTO turns them into C code when you build.&lt;/p&gt;&lt;p&gt;The designer belongs to projects of the &lt;strong&gt;Simple designer project&lt;/strong&gt; type, made with a configuration that has a display.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;无需编写代码，直接绘制应用程序的屏幕。NECTO 会在构建时将其转换为 C 代码。&lt;/p&gt;&lt;p&gt;设计器适用于&lt;strong&gt;简单设计器项目&lt;/strong&gt;类型的项目，且其配置必须包含显示屏。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The tutorial creates a new &lt;strong&gt;Simple designer project&lt;/strong&gt; with your default configuration, so every step works on a clean slate.&lt;/p&gt;&lt;p&gt;It continues by itself once the project is ready.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;本教程会使用您的默认配置新建一个&lt;strong&gt;简单设计器项目&lt;/strong&gt;，让每个步骤都从干净的状态开始。&lt;/p&gt;&lt;p&gt;项目就绪后，教程会自动继续。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Design&lt;/strong&gt;. It is available only while a Simple designer project is active.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;设计&lt;/strong&gt;。仅当活动项目为简单设计器项目时可用。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;A project can have many screens. Switch between them here. The size next to it is your display's resolution.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;一个项目可以有多个屏幕。在此处进行切换。旁边的尺寸是显示屏的分辨率。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Components</source>
+        <translation>组件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Buttons, labels, shapes, images, check boxes, progress bars and more. Components you save yourself appear under &lt;strong&gt;User components&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;按钮、标签、形状、图片、复选框、进度条等。您自己保存的组件显示在&lt;strong&gt;用户组件&lt;/strong&gt;下。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Find a component</source>
+        <translation>查找组件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Type a name, for example &lt;code&gt;Button&lt;/code&gt;. &lt;strong&gt;Ctrl+Shift+A&lt;/strong&gt; jumps here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;输入名称，例如 &lt;code&gt;Button&lt;/code&gt;。按 &lt;strong&gt;Ctrl+Shift+A&lt;/strong&gt; 可跳转到此处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Pick a component</source>
+        <translation>选择组件</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click a component tile, then press &lt;strong&gt;Next&lt;/strong&gt; here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击一个组件图块，然后按此处的&lt;strong&gt;下一步&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click on the screen to place the component, or drag a tile here. Drag a component to move it and its handles to resize it. Guides help you line it up.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在屏幕上点击以放置组件，或将图块拖到此处。拖动组件可移动它，拖动其控制柄可调整大小。参考线会帮助您对齐。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Properties</source>
+        <translation>属性</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The selected component's &lt;strong&gt;Properties&lt;/strong&gt;: position and size, caption, colors, font and more. Search them at the top.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Events&lt;/strong&gt; below connect a touch, such as &lt;strong&gt;On click&lt;/strong&gt; or &lt;strong&gt;On press&lt;/strong&gt;, to a function in your code.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;所选组件的&lt;strong&gt;属性&lt;/strong&gt;：位置和大小、标题、颜色、字体等。可在顶部进行搜索。&lt;/p&gt;&lt;p&gt;下方的&lt;strong&gt;事件&lt;/strong&gt;用于将触摸操作（例如&lt;strong&gt;单击时&lt;/strong&gt;或&lt;strong&gt;按压时&lt;/strong&gt;）连接到代码中的函数。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Undo and redo, duplicate and delete, and align or distribute several selected components.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;撤销和重做、复制和删除，以及对齐或分布多个所选组件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Save with &lt;strong&gt;Ctrl+S&lt;/strong&gt;, then click &lt;strong&gt;Build&lt;/strong&gt;. The build generates C code for every screen and compiles it with your project.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;使用 &lt;strong&gt;Ctrl+S&lt;/strong&gt; 保存，然后点击&lt;strong&gt;构建&lt;/strong&gt;。构建会为每个屏幕生成 C 代码，并与项目一起编译。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your screen is code</source>
+        <translation>您的屏幕已成为代码</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Write your event handlers in the screen's &lt;code&gt;.c&lt;/code&gt; file; the designer keeps the generated code separate from yours.&lt;/p&gt;&lt;p&gt;Need richer graphics for a 32-bit MCU? See &lt;strong&gt;Design a screen with LVGL&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;请在屏幕的 &lt;code&gt;.c&lt;/code&gt; 文件中编写事件处理程序；设计器会将生成的代码与您的代码分开保存。&lt;/p&gt;&lt;p&gt;需要为 32 位 MCU 设计更丰富的图形？请参阅&lt;strong&gt;使用 LVGL 设计界面&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Several projects at once</source>
+        <translation>同时处理多个项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;You can keep several projects open, for example an application and a library it uses.&lt;/p&gt;&lt;p&gt;One of them is the &lt;strong&gt;active project&lt;/strong&gt;: Build, Flash and Debug work on it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;您可以同时打开多个项目，例如一个应用程序和它所使用的库。&lt;/p&gt;&lt;p&gt;其中一个是&lt;strong&gt;活动项目&lt;/strong&gt;：构建、烧录和调试都针对该项目进行。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Open projects</source>
+        <translation>已打开的项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Every open project is a top-level item here. The active one is highlighted. Open another one with &lt;strong&gt;Open&lt;/strong&gt; in this panel's heading.&lt;/p&gt;&lt;p&gt;Click a project to see its quick buttons.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个已打开的项目在此处都是一个顶层项。活动项目会高亮显示。使用此面板标题中的&lt;strong&gt;打开&lt;/strong&gt;可再打开一个项目。&lt;/p&gt;&lt;p&gt;点击某个项目可查看其快捷按钮。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Set the active project</source>
+        <translation>设置活动项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Each project row has quick buttons. Click &lt;strong&gt;Set active project&lt;/strong&gt; on the project you want to work on.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;每个项目行都有快捷按钮。在您要处理的项目上点击&lt;strong&gt;设为活动项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Its configuration</source>
+        <translation>活动项目的配置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The active project's configuration shows here. Each project keeps its own.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;此处显示活动项目的配置。每个项目都保留各自的配置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Build the active project</source>
+        <translation>构建活动项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Build&lt;/strong&gt; compiles the active project. To build another one, right-click it and choose &lt;strong&gt;Build project&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;构建&lt;/strong&gt;会编译活动项目。如需构建其他项目，请右键单击该项目并选择&lt;strong&gt;构建项目&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Project actions</source>
+        <translation>项目操作</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-click a project for more:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Clean project&lt;/strong&gt; removes its build output, so the next build starts from scratch.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Parse project&lt;/strong&gt; re-reads &lt;code&gt;CMakeLists.txt&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Open build folder&lt;/strong&gt; shows the build output in your file manager.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;p&gt;右键单击项目可查看更多操作：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;清理项目&lt;/strong&gt;会移除其构建输出，使下一次构建从头开始。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;解析项目&lt;/strong&gt;会重新读取 &lt;code&gt;CMakeLists.txt&lt;/code&gt;。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;打开构建文件夹&lt;/strong&gt;会在文件管理器中显示构建输出。&lt;/li&gt;&lt;/ul&gt;</translation>
+    </message>
+    <message>
+        <source>Open the project folder</source>
+        <translation>打开项目文件夹</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Open file location&lt;/strong&gt; shows the project's folder in your file manager.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;打开文件位置&lt;/strong&gt;会在文件管理器中显示项目的文件夹。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Close a project</source>
+        <translation>关闭项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Close project&lt;/strong&gt; closes it. NECTO asks first if it has unsaved files.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;关闭项目&lt;/strong&gt;会将其关闭。如果有未保存的文件，NECTO 会先询问您。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Close them all</source>
+        <translation>关闭全部项目</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Close all projects&lt;/strong&gt; is in the Project explorer's context menu. &lt;strong&gt;Close active project&lt;/strong&gt; (&lt;kbd&gt;Ctrl+Shift+C&lt;/kbd&gt;) closes only the active one.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Change the build system settings&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;关闭所有项目&lt;/strong&gt;位于项目资源管理器的上下文菜单中。&lt;strong&gt;关闭活动项目&lt;/strong&gt;（&lt;kbd&gt;Ctrl+Shift+C&lt;/kbd&gt;）仅关闭活动项目。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;更改构建系统设置&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Make room for your work</source>
+        <translation>为工作腾出空间</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The workspace has a left sidebar, a right sidebar and a bottom panel around the editor.&lt;/p&gt;&lt;p&gt;Let's move a panel, toggle the panels and look at the layout settings.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;工作区在编辑器周围有左侧边栏、右侧边栏和底部面板。&lt;/p&gt;&lt;p&gt;让我们移动一个面板、切换各面板的显示，并查看布局设置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch pages here. Panels in the left sidebar also have an icon here.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在此处切换页面。左侧边栏中的面板在此处也有图标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Move a panel to the left</source>
+        <translation>将面板移到左侧</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The right sidebar holds panels such as &lt;strong&gt;Search&lt;/strong&gt;, &lt;strong&gt;Package manager&lt;/strong&gt; and &lt;strong&gt;Remote Board Farm&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Right-clicking the &lt;strong&gt;Search&lt;/strong&gt; tab (or its icon, when the right sidebar shows icons) opens its menu. Let's open it. You can also drag the tab or icon to the other side.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右侧边栏包含&lt;strong&gt;搜索&lt;/strong&gt;、&lt;strong&gt;包管理器&lt;/strong&gt;和&lt;strong&gt;远程板卡农场&lt;/strong&gt;等面板。&lt;/p&gt;&lt;p&gt;右键单击&lt;strong&gt;搜索&lt;/strong&gt;标签页（如果右侧边栏显示图标，则为其图标）可打开其菜单。让我们打开它。您也可以将标签页或图标拖到另一侧。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Move to left sidebar</source>
+        <translation>移至左侧边栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Move to left sidebar&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;移至左侧边栏&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Now on the left</source>
+        <translation>现在位于左侧</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;The panel's icon is now in the left navigation bar. Click it to open or close the panel.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;该面板的图标现在位于左侧导航栏中。点击它可打开或关闭面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Toggle the left sidebar</source>
+        <translation>切换左侧边栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the left sidebar. It needs at least one panel on the left; &lt;strong&gt;Project explorer&lt;/strong&gt; is there by default.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏左侧边栏。左侧至少需要有一个面板；默认情况下，&lt;strong&gt;项目资源管理器&lt;/strong&gt;位于该处。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Toggle the right sidebar</source>
+        <translation>切换右侧边栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Show or hide the right sidebar to give the editor the full width.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;显示或隐藏右侧边栏，让编辑器使用全部宽度。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Toggle the bottom panel</source>
+        <translation>切换底部面板</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click to show or hide the bottom panel with build output, issues and the terminal.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击可显示或隐藏包含构建输出、问题和终端的底部面板。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Bottom panel tabs</source>
+        <translation>底部面板标签页</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Switch between &lt;strong&gt;Compile output&lt;/strong&gt;, &lt;strong&gt;Issues&lt;/strong&gt;, the terminal and the other logs. Drag the edge above the tabs to resize the panel.&lt;/p&gt;&lt;p&gt;A tool opened in the bottom panel has a &lt;strong&gt;Detach&lt;/strong&gt; button that moves it to its own window.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;在&lt;strong&gt;编译输出&lt;/strong&gt;、&lt;strong&gt;问题&lt;/strong&gt;、终端和其他日志之间切换。拖动标签页上方的边缘可调整面板大小。&lt;/p&gt;&lt;p&gt;在底部面板中打开的工具带有&lt;strong&gt;分离&lt;/strong&gt;按钮，可将其移到单独的窗口中。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Move it back</source>
+        <translation>移回原处</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Right-clicking the icon opens its menu again. Let's open it.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;右键单击图标可再次打开其菜单。让我们打开它。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Move to right sidebar</source>
+        <translation>移至右侧边栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;Click &lt;strong&gt;Move to right sidebar&lt;/strong&gt;. The panel is back where it was.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;点击&lt;strong&gt;移至右侧边栏&lt;/strong&gt;。面板已回到原来的位置。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Floating debug toolbar</source>
+        <translation>悬浮调试工具栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;While you debug, the debug toolbar floats over the editor. Drag it by the grip at its right end to move it out of the way.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;调试时，调试工具栏会悬浮在编辑器上方。拖动其右端的手柄可将其移开。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Layout settings</source>
+        <translation>布局设置</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;More layout choices are in &lt;strong&gt;File &amp;gt; Settings…&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;Layout&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;更多布局选项位于&lt;strong&gt;文件 &amp;gt; 设置…&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;点击&lt;strong&gt;布局&lt;/strong&gt;。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Title bar</source>
+        <translation>标题栏</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Custom&lt;/strong&gt; puts the menus in NECTO's own title bar. &lt;strong&gt;Native&lt;/strong&gt; uses your operating system's title bar. This takes effect after a restart.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;自定义&lt;/strong&gt;会将菜单放在 NECTO 自己的标题栏中。&lt;strong&gt;原生&lt;/strong&gt;使用操作系统的标题栏。此设置在重启后生效。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Right sidebar navigation</source>
+        <translation>右侧边栏导航</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;strong&gt;Tabs&lt;/strong&gt; shows the right panels as tabs at the top of the sidebar. &lt;strong&gt;Navigation bar&lt;/strong&gt; shows them as icons along the right edge of the window.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;strong&gt;标签页&lt;/strong&gt;会将右侧面板显示为侧边栏顶部的标签页。&lt;strong&gt;导航栏&lt;/strong&gt;会将其显示为沿窗口右边缘排列的图标。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Your layout</source>
+        <translation>您的布局</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;NECTO remembers where your panels are and restores them the next time you start it.&lt;/p&gt;&lt;p&gt;Next, try &lt;strong&gt;Find and change keyboard shortcuts&lt;/strong&gt;.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;NECTO 会记住各面板的位置，并在下次启动时恢复。&lt;/p&gt;&lt;p&gt;接下来，请尝试&lt;strong&gt;查找和更改键盘快捷键&lt;/strong&gt;。&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -28461,10 +40196,12 @@ Click to show all filters; the cross removes these</source><translation>%1
         <source>1 button</source>
         <translation>1 个按钮</translation>
     </message>
-    <message>
+    <message numerus="yes">
         <location line="+0" />
         <source>%n buttons</source>
-        <translation>%n 个按钮</translation>
+        <translation>
+            <numerusform>%n 个按钮</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -35246,7 +46983,16 @@ NECTO Studio 现在将运行 CODEGRIP Suite 安装程序。</translation>
     </message><message numerus="yes"><source>Paste %n components</source><translation><numerusform>粘贴 %n 个组件</numerusform></translation>
     </message><message numerus="yes"><source>Group %n components</source><translation><numerusform>组合 %n 个组件</numerusform></translation>
     </message><message numerus="yes"><source>Ungroup %n groups</source><translation><numerusform>取消 %n 个组合</numerusform></translation>
-    </message></context>
+    </message>
+    <message>
+        <source>No display</source>
+        <translation>无显示</translation>
+    </message>
+    <message>
+        <source>Application output</source>
+        <translation>应用程序输出</translation>
+    </message>
+</context>
 <context>
     <name>Necto::QuestionDialog</name>
     <message>
@@ -35453,7 +47199,12 @@ NECTO Studio 现在将运行 CODEGRIP Suite 安装程序。</translation>
         <source>Remove from recent</source>
         <translation>从最近列表中移除</translation>
     </message>
-<message><source>Unpin</source><translation>取消固定</translation></message><message><source>Pin to front</source><translation>固定到最前</translation></message><message><source>More actions</source><translation>更多操作</translation></message><message><source>&lt;html&gt;&lt;strong&gt;Project: &lt;/strong&gt;%1&lt;p&gt;The project folder was moved or deleted:&lt;/p&gt;&lt;p&gt;%2&lt;/p&gt;&lt;/html&gt;</source><translation>&lt;html&gt;&lt;strong&gt;项目：&lt;/strong&gt;%1&lt;p&gt;项目文件夹已被移动或删除：&lt;/p&gt;&lt;p&gt;%2&lt;/p&gt;&lt;/html&gt;</translation></message><message><source>Folder missing</source><translation>文件夹缺失</translation></message><message><source>Pinned</source><translation>已固定</translation></message><message><source>%1 · %2</source><translation>%1 · %2</translation></message></context>
+<message><source>Unpin</source><translation>取消固定</translation></message><message><source>Pin to front</source><translation>固定到最前</translation></message><message><source>More actions</source><translation>更多操作</translation></message><message><source>&lt;html&gt;&lt;strong&gt;Project: &lt;/strong&gt;%1&lt;p&gt;The project folder was moved or deleted:&lt;/p&gt;&lt;p&gt;%2&lt;/p&gt;&lt;/html&gt;</source><translation>&lt;html&gt;&lt;strong&gt;项目：&lt;/strong&gt;%1&lt;p&gt;项目文件夹已被移动或删除：&lt;/p&gt;&lt;p&gt;%2&lt;/p&gt;&lt;/html&gt;</translation></message><message><source>Folder missing</source><translation>文件夹缺失</translation></message><message><source>Pinned</source><translation>已固定</translation></message><message><source>%1 · %2</source><translation>%1 · %2</translation></message>
+    <message>
+        <source>MMM d, yyyy</source>
+        <translation>yyyy年M月d日</translation>
+    </message>
+</context>
 <context>
     <name>Necto::RecentProjectsView</name>
     <message>
@@ -40039,6 +51790,14 @@ This reverts commit %2.</source>
         <source>Number of cores</source>
         <translation>核心数量</translation>
     </message>
+    <message>
+        <source>Architecture</source>
+        <translation>架构</translation>
+    </message>
+    <message>
+        <source>Debugger</source>
+        <translation>调试器</translation>
+    </message>
 </context>
 <context>
     <name>Necto::SetupFilterPanel</name>
@@ -40537,7 +52296,12 @@ This reverts commit %2.</source>
         <source>Selected compiler</source>
         <translation>所选编译器</translation>
     </message>
-<message><source>Rename…</source><translation>重命名</translation></message><message><source>Edit configuration</source><translation>编辑配置</translation></message><message><source>Install this configuration for editing and reuse.</source><translation>安装此配置以供编辑和重复使用。</translation></message><message><source>Duplicate configuration</source><translation>复制配置</translation></message><message><source>Create new project with this configuration</source><translation>使用此配置新建项目</translation></message><message><source>Start Visual Code Generator</source><translation>启动可视化代码生成器</translation></message><message><source>Hardware</source><translation>硬件</translation></message><message><source>Rename configuration</source><translation>重命名配置</translation></message><message><source>Install</source><translation>安装</translation></message><message><source>Software</source><translation>软件</translation></message><message><source>Install the missing packages</source><translation>安装缺少的软件包</translation></message></context>
+<message><source>Rename…</source><translation>重命名</translation></message><message><source>Edit configuration</source><translation>编辑配置</translation></message><message><source>Install this configuration for editing and reuse.</source><translation>安装此配置以供编辑和重复使用。</translation></message><message><source>Duplicate configuration</source><translation>复制配置</translation></message><message><source>Create new project with this configuration</source><translation>使用此配置新建项目</translation></message><message><source>Start Visual Code Generator</source><translation>启动可视化代码生成器</translation></message><message><source>Hardware</source><translation>硬件</translation></message><message><source>Rename configuration</source><translation>重命名配置</translation></message><message><source>Install</source><translation>安装</translation></message><message><source>Software</source><translation>软件</translation></message><message><source>Install the missing packages</source><translation>安装缺少的软件包</translation></message>
+    <message>
+        <source>Default</source>
+        <translation>默认</translation>
+    </message>
+</context>
 <context>
     <name>Necto::SetupManager</name>
     <message>
@@ -41128,7 +52892,7 @@ This reverts commit %2.</source>
     <message>
         <location line="+1" />
         <source>Start Red Pitaya</source>
-        <translation>启动 RedPitaya</translation>
+        <translation>启动 Red Pitaya</translation>
     </message>
     <message>
         <location line="+1" />
@@ -41223,7 +52987,7 @@ This reverts commit %2.</source>
         <source>Click the TFT to tap · drag to swipe · &lt;a href="#" id="sim-recalibrate"&gt;redraw region&lt;/a&gt;</source>
         <translation>点击 TFT 轻触 · 拖动以滑动 · &lt;a href="#" id="sim-recalibrate"&gt;重画区域&lt;/a&gt;</translation>
     </message>
-<message><source>Start RedPitaya</source><translation>启动 RedPitaya</translation></message><message><source>LIVE</source><translation>实时</translation></message></context>
+<message><source>Start RedPitaya</source><translation>启动 Red Pitaya</translation></message><message><source>LIVE</source><translation>实时</translation></message></context>
 <context>
     <name>Necto::SplashScreen</name>
     <message>
@@ -47382,7 +59146,40 @@ Do you want to reload the page ?</source>
         <source>Unavailable in offline mode</source>
         <translation>离线模式下不可用</translation>
     </message>
-<message><source>–</source><translation>–</translation></message><message><source>Up next</source><translation>接下来</translation></message><message><source>Create a new embedded application.</source><translation>创建新的嵌入式应用程序。</translation></message><message><source>Debugger</source><translation>调试器</translation></message><message><source>Generate with NECTO Assistant</source><translation>使用 NECTO 助手生成</translation></message><message><source>Program and debug real hardware remotely.</source><translation>对真实硬件进行远程编程和调试。</translation></message><message><source>Browse examples</source><translation>浏览示例</translation></message><message><source>Set up hardware</source><translation>设置硬件</translation></message><message><source>Learn NECTO Studio</source><translation>学习 NECTO Studio</translation></message><message><source>Libraries and examples</source><translation>库和示例</translation></message><message><source>Tutorial progress</source><translation>教程进度</translation></message><message><source>Open an existing project and resume development.</source><translation>打开现有项目并继续开发。</translation></message><message><source>Configure hardware visually and generate code with AI.</source><translation>以可视化方式配置硬件，并使用 AI 生成代码。</translation></message><message><source>View all tutorials</source><translation>查看所有教程</translation></message><message><source>Explore ready-to-use examples for Click boards and peripherals.</source><translation>探索适用于 Click 板和外设的即用型示例。</translation></message><message><source>Ask the AI assistant about your code and hardware.</source><translation>就您的代码和硬件向 AI 助手提问。</translation></message><message><source>Supported MCUs</source><translation>支持的 MCU</translation></message><message><source>Ask NECTO Assistant</source><translation>询问 NECTO 助手</translation></message><message><source>Remote boards</source><translation>远程开发板</translation></message><message><source>Build with AI</source><translation>使用 AI 构建</translation></message><message><source>View all</source><translation>查看全部</translation></message><message><source>Develop on a remote board</source><translation>在远程开发板上开发</translation></message></context>
+<message><source>–</source><translation>–</translation></message><message><source>Up next</source><translation>接下来</translation></message><message><source>Create a new embedded application.</source><translation>创建新的嵌入式应用程序。</translation></message><message><source>Debugger</source><translation>调试器</translation></message><message><source>Generate with NECTO Assistant</source><translation>使用 NECTO 助手生成</translation></message><message><source>Program and debug real hardware remotely.</source><translation>对真实硬件进行远程编程和调试。</translation></message><message><source>Browse examples</source><translation>浏览示例</translation></message><message><source>Set up hardware</source><translation>设置硬件</translation></message><message><source>Learn NECTO Studio</source><translation>学习 NECTO Studio</translation></message><message><source>Libraries and examples</source><translation>库和示例</translation></message><message><source>Tutorial progress</source><translation>教程进度</translation></message><message><source>Open an existing project and resume development.</source><translation>打开现有项目并继续开发。</translation></message><message><source>Configure hardware visually and generate code with AI.</source><translation>以可视化方式配置硬件，并使用 AI 生成代码。</translation></message><message><source>View all tutorials</source><translation>查看所有教程</translation></message><message><source>Explore ready-to-use examples for Click boards and peripherals.</source><translation>探索适用于 Click 板和外设的即用型示例。</translation></message><message><source>Ask the AI assistant about your code and hardware.</source><translation>就您的代码和硬件向 AI 助手提问。</translation></message><message><source>Supported MCUs</source><translation>支持的 MCU</translation></message><message><source>Ask NECTO Assistant</source><translation>询问 NECTO 助手</translation></message><message><source>Remote boards</source><translation>远程开发板</translation></message><message><source>Build with AI</source><translation>使用 AI 构建</translation></message><message><source>View all</source><translation>查看全部</translation></message><message><source>Develop on a remote board</source><translation>在远程开发板上开发</translation></message>
+    <message>
+        <source>%1 of 1 completed</source>
+        <translation>已完成 %1/1</translation>
+    </message>
+    <message>
+        <source>%1 of %2 completed</source>
+        <translation>已完成 %1/%2</translation>
+    </message>
+    <message>
+        <source>All done</source>
+        <translation>全部完成</translation>
+    </message>
+    <message>
+        <source>You finished every tutorial</source>
+        <translation>您已完成所有教程</translation>
+    </message>
+    <message>
+        <source>Replay any of them from Tutorials.</source>
+        <translation>您可以在“教程”中重新播放任意教程。</translation>
+    </message>
+    <message>
+        <source>Play tutorial</source>
+        <translation>播放教程</translation>
+    </message>
+    <message>
+        <source>1 step</source>
+        <translation>1 个步骤</translation>
+    </message>
+    <message>
+        <source>%1 steps</source>
+        <translation>%1 个步骤</translation>
+    </message>
+</context>
 <context>
     <name>Necto::WelcomePageButton</name>
     <message>
@@ -51711,7 +63508,16 @@ Make sure that CMAKE_BUILD_TYPE variable matches the "构建 类型" field.</tra
         <source>"%1" no longer exists</source>
         <translation>“%1”已不存在</translation>
     </message>
-<message><source>No CMake configuration found!</source><translation>未找到 CMake 配置！</translation></message></context>
+<message><source>No CMake configuration found!</source><translation>未找到 CMake 配置！</translation></message>
+    <message>
+        <source>No display</source>
+        <translation>无显示</translation>
+    </message>
+    <message>
+        <source>Application output</source>
+        <translation>应用程序输出</translation>
+    </message>
+</context>
 <context>
     <name>QPlatformTheme</name>
     <message>
@@ -52091,6 +63897,10 @@ Make sure that CMAKE_BUILD_TYPE variable matches the "构建 类型" field.</tra
         <location line="+3" />
         <source>More actions</source>
         <translation>更多操作</translation>
+    </message>
+    <message>
+        <source>MMM d, yyyy</source>
+        <translation>yyyy年M月d日</translation>
     </message>
 </context>
 <context>
@@ -54738,6 +66548,14 @@ This reverts commit %2.</source>
         <source>IP</source>
         <translation>IP</translation>
     </message>
+    <message>
+        <source>Architecture</source>
+        <translation>架构</translation>
+    </message>
+    <message>
+        <source>Debugger</source>
+        <translation>调试器</translation>
+    </message>
 </context>
 <context>
     <name>SetupFilterPanel</name>
@@ -55393,7 +67211,12 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </translation>
     </message>
-<message><source>Rename</source><translation>重命名</translation></message><message><source>No settings available</source><translation>没有可用的设置</translation></message><message><source>Selected standard output</source><translation>所选标准输出</translation></message><message><source>Save and rebuild SDK</source><translation>保存并重新构建 SDK</translation></message></context>
+<message><source>Rename</source><translation>重命名</translation></message><message><source>No settings available</source><translation>没有可用的设置</translation></message><message><source>Selected standard output</source><translation>所选标准输出</translation></message><message><source>Save and rebuild SDK</source><translation>保存并重新构建 SDK</translation></message>
+    <message>
+        <source>Default</source>
+        <translation>默认</translation>
+    </message>
+</context>
 <context>
     <name>SetupManager</name>
     <message>
@@ -55864,7 +67687,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>Start RedPitaya</source>
-        <translation>启动 RedPitaya</translation>
+        <translation>启动 Red Pitaya</translation>
     </message>
     <message>
         <source>Zoom out</source>
@@ -55991,7 +67814,7 @@ This reverts commit %2.</source>
         <source>Firmware trace</source>
         <translation>固件跟踪</translation>
     </message>
-<message><source>Start Red Pitaya</source><translation>启动 RedPitaya</translation></message><message><source>Release board</source><translation>释放开发板</translation></message><message><source>More</source><translation>更多</translation></message></context>
+<message><source>Start Red Pitaya</source><translation>启动 Red Pitaya</translation></message><message><source>Release board</source><translation>释放开发板</translation></message><message><source>More</source><translation>更多</translation></message></context>
 <context>
     <name>SplashScreen</name>
     <message>
@@ -58061,6 +69884,14 @@ x（数字）决定显示的最大文件数</translation>
     <message>
         <source>Disconnected</source>
         <translation>已断开连接</translation>
+    </message>
+    <message>
+        <source>Connection options…</source>
+        <translation>连接选项…</translation>
+    </message>
+    <message>
+        <source>Connection options</source>
+        <translation>连接选项</translation>
     </message>
 </context>
 <context>
@@ -60760,7 +72591,7 @@ w、r、w/r、tx、rx、burst：操作；其后的字节按该方向匹配
     <message>
         <location line="+13" />
         <source>Next</source>
-        <translation>下一个</translation>
+        <translation>下一步</translation>
     </message>
 </context>
 <context>
@@ -60803,7 +72634,7 @@ w、r、w/r、tx、rx、burst：操作；其后的字节按该方向匹配
     <message>
         <location line="+0" />
         <source>Next</source>
-        <translation>下一个</translation>
+        <translation>下一步</translation>
     </message>
     <message>
         <location line="+3" />
@@ -63314,6 +75145,38 @@ Do you want to reload the page ?</source>
         <source>Unavailable in offline mode</source>
         <translation>离线模式下不可用</translation>
     </message>
+    <message>
+        <source>%1 of 1 completed</source>
+        <translation>已完成 %1/1</translation>
+    </message>
+    <message>
+        <source>%1 of %2 completed</source>
+        <translation>已完成 %1/%2</translation>
+    </message>
+    <message>
+        <source>All done</source>
+        <translation>全部完成</translation>
+    </message>
+    <message>
+        <source>You finished every tutorial</source>
+        <translation>您已完成所有教程</translation>
+    </message>
+    <message>
+        <source>Replay any of them from Tutorials.</source>
+        <translation>您可以在“教程”中重新播放任意教程。</translation>
+    </message>
+    <message>
+        <source>Play tutorial</source>
+        <translation>播放教程</translation>
+    </message>
+    <message>
+        <source>1 step</source>
+        <translation>1 个步骤</translation>
+    </message>
+    <message>
+        <source>%1 steps</source>
+        <translation>%1 个步骤</translation>
+    </message>
 </context>
 <context>
     <name>WelcomePageButton</name>
@@ -63523,6 +75386,34 @@ Do you want to reload the page ?</source>
         <location line="+4" />
         <source>Your theme and layout are saved, and %1 is ready to use. Select Finish to start working from the Home page.</source>
         <translation>您的主题和布局已保存，%1 已可使用。选择“完成”以从主页开始工作。</translation>
+    </message>
+    <message>
+        <source>Project</source>
+        <translation>项目</translation>
+    </message>
+    <message>
+        <source>Debug</source>
+        <translation>调试</translation>
+    </message>
+    <message>
+        <source>Project settings</source>
+        <translation>项目设置</translation>
+    </message>
+    <message>
+        <source>Project name</source>
+        <translation>项目名称</translation>
+    </message>
+    <message>
+        <source>Use default settings</source>
+        <translation>使用默认设置</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
     </message>
 </context>
 <context>
@@ -64404,6 +76295,10 @@ Double-click to open it in the Package manager</source>
         <translation>%1
 双击可在包管理器中打开</translation>
     </message>
+    <message>
+        <source>Display</source>
+        <translation>显示屏</translation>
+    </message>
 </context>
 <context>
     <name>Necto::StatisticsSummary</name>
@@ -64482,10 +76377,12 @@ Double-click to open it in the Package manager</source>
         <source>1 button</source>
         <translation>1 个按钮</translation>
     </message>
-    <message>
+    <message numerus="yes">
         <location line="+0" />
         <source>%n buttons</source>
-        <translation>%n 个按钮</translation>
+        <translation>
+            <numerusform>%n 个按钮</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -65032,7 +76929,7 @@ Click to edit</source>
     <message>
         <location line="+13" />
         <source>Next</source>
-        <translation>下一个</translation>
+        <translation>下一步</translation>
     </message>
 </context>
 <context>
@@ -65741,6 +77638,14 @@ Click to edit</source>
     <message>
         <source>Disconnected</source>
         <translation>已断开连接</translation>
+    </message>
+    <message>
+        <source>Connection options…</source>
+        <translation>连接选项…</translation>
+    </message>
+    <message>
+        <source>Connection options</source>
+        <translation>连接选项</translation>
     </message>
 </context>
 <context>
@@ -67506,6 +79411,14 @@ This reverts commit %2.</source>
         <source>The screen has unsaved changes</source>
         <translation>屏幕有未保存的更改</translation>
     </message>
+    <message>
+        <source>Fit</source>
+        <translation>适配</translation>
+    </message>
+    <message>
+        <source>Zoom (%)</source>
+        <translation>缩放 (%)</translation>
+    </message>
 </context>
 <context>
     <name>Necto::LVGLResourceCellEditor</name>
@@ -67589,7 +79502,7 @@ This reverts commit %2.</source>
     <message>
         <location line="+0" />
         <source>Next</source>
-        <translation>下一个</translation>
+        <translation>下一步</translation>
     </message>
     <message>
         <location line="+3" />
@@ -68327,6 +80240,34 @@ Your unsaved changes are kept.</source>
         <location line="+4" />
         <source>Your theme and layout are saved, and %1 is ready to use. Select Finish to start working from the Home page.</source>
         <translation>您的主题和布局已保存，%1 已可使用。选择“完成”以从主页开始工作。</translation>
+    </message>
+    <message>
+        <source>Project</source>
+        <translation>项目</translation>
+    </message>
+    <message>
+        <source>Debug</source>
+        <translation>调试</translation>
+    </message>
+    <message>
+        <source>Project settings</source>
+        <translation>项目设置</translation>
+    </message>
+    <message>
+        <source>Project name</source>
+        <translation>项目名称</translation>
+    </message>
+    <message>
+        <source>Use default settings</source>
+        <translation>使用默认设置</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
     </message>
 </context>
 <context>
@@ -69876,6 +81817,816 @@ Click to edit this event's actions</source>
         <location filename="../plugins/tools/timer_calculator/src/timer_tool.cpp" line="+57" />
         <source>Could not save presets to %1</source>
         <translation>无法将预设保存到 %1</translation>
+    </message>
+</context>
+<context>
+    <name>MonacoDiffView</name>
+    <message>
+        <source>Accept current change</source>
+        <translation>接受当前更改</translation>
+    </message>
+    <message>
+        <source>Accept incoming change</source>
+        <translation>接受传入更改</translation>
+    </message>
+    <message>
+        <source>Accept both changes</source>
+        <translation>接受两者的更改</translation>
+    </message>
+    <message>
+        <source>%1 conflicts remaining</source>
+        <translation>剩余 %1 个冲突</translation>
+    </message>
+    <message>
+        <source>No conflicts remaining</source>
+        <translation>没有剩余冲突</translation>
+    </message>
+    <message>
+        <source>Incoming</source>
+        <translation>传入</translation>
+    </message>
+    <message>
+        <source>Current</source>
+        <translation>当前</translation>
+    </message>
+    <message>
+        <source>Result</source>
+        <translation>结果</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MonacoDiffView</name>
+    <message>
+        <source>Accept current change</source>
+        <translation>接受当前更改</translation>
+    </message>
+    <message>
+        <source>Accept incoming change</source>
+        <translation>接受传入更改</translation>
+    </message>
+    <message>
+        <source>Accept both changes</source>
+        <translation>接受两者的更改</translation>
+    </message>
+    <message>
+        <source>%1 conflicts remaining</source>
+        <translation>剩余 %1 个冲突</translation>
+    </message>
+    <message>
+        <source>No conflicts remaining</source>
+        <translation>没有剩余冲突</translation>
+    </message>
+    <message>
+        <source>Incoming</source>
+        <translation>传入</translation>
+    </message>
+    <message>
+        <source>Current</source>
+        <translation>当前</translation>
+    </message>
+    <message>
+        <source>Result</source>
+        <translation>结果</translation>
+    </message>
+</context>
+<context>
+    <name>PackageCategories</name>
+    <message>
+        <source>Wireless Connectivity</source>
+        <translation>无线连接</translation>
+    </message>
+    <message>
+        <source>Sub-1 GHz Transceievers</source>
+        <translation>Sub-1 GHz 收发器</translation>
+    </message>
+    <message>
+        <source>2.4 GHz Trancevers</source>
+        <translation>2.4 GHz 收发器</translation>
+    </message>
+    <message>
+        <source>Sensors</source>
+        <translation>传感器</translation>
+    </message>
+    <message>
+        <source>Biometrics</source>
+        <translation>生物识别</translation>
+    </message>
+    <message>
+        <source>Gas</source>
+        <translation>气体</translation>
+    </message>
+    <message>
+        <source>Magnetic</source>
+        <translation>磁性</translation>
+    </message>
+    <message>
+        <source>Motion</source>
+        <translation>运动</translation>
+    </message>
+    <message>
+        <source>Optical</source>
+        <translation>光学</translation>
+    </message>
+    <message>
+        <source>Pressure</source>
+        <translation>压力</translation>
+    </message>
+    <message>
+        <source>Proximity</source>
+        <translation>接近</translation>
+    </message>
+    <message>
+        <source>Temperature &amp; humidity</source>
+        <translation>温度和湿度</translation>
+    </message>
+    <message>
+        <source>Current sensor</source>
+        <translation>电流传感器</translation>
+    </message>
+    <message>
+        <source>Miscellaneous</source>
+        <translation>其他</translation>
+    </message>
+    <message>
+        <source>Environmental</source>
+        <translation>环境</translation>
+    </message>
+    <message>
+        <source>Force</source>
+        <translation>力</translation>
+    </message>
+    <message>
+        <source>Inductance</source>
+        <translation>电感</translation>
+    </message>
+    <message>
+        <source>RF meter</source>
+        <translation>射频测量仪</translation>
+    </message>
+    <message>
+        <source>Interface</source>
+        <translation>接口</translation>
+    </message>
+    <message>
+        <source>Adapter</source>
+        <translation>适配器</translation>
+    </message>
+    <message>
+        <source>Port expander</source>
+        <translation>端口扩展器</translation>
+    </message>
+    <message>
+        <source>Current</source>
+        <translation>电流</translation>
+    </message>
+    <message>
+        <source>Fiber optics</source>
+        <translation>光纤</translation>
+    </message>
+    <message>
+        <source>Display &amp; LED</source>
+        <translation>显示屏和 LED</translation>
+    </message>
+    <message>
+        <source>LED Drivers</source>
+        <translation>LED 驱动器</translation>
+    </message>
+    <message>
+        <source>LED Matrix</source>
+        <translation>LED 矩阵</translation>
+    </message>
+    <message>
+        <source>LED Segment</source>
+        <translation>LED 数码管</translation>
+    </message>
+    <message>
+        <source>Relay</source>
+        <translation>继电器</translation>
+    </message>
+    <message>
+        <source>Optocoupler</source>
+        <translation>光耦合器</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>加密</translation>
+    </message>
+    <message>
+        <source>Mixed Signal</source>
+        <translation>混合信号</translation>
+    </message>
+    <message>
+        <source>Measurements</source>
+        <translation>测量</translation>
+    </message>
+    <message>
+        <source>Digital potentiometer</source>
+        <translation>数字电位器</translation>
+    </message>
+    <message>
+        <source>Potentiometers</source>
+        <translation>电位器</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>存储</translation>
+    </message>
+    <message>
+        <source>Motor Control</source>
+        <translation>电机控制</translation>
+    </message>
+    <message>
+        <source>Brushed</source>
+        <translation>有刷</translation>
+    </message>
+    <message>
+        <source>Brushless</source>
+        <translation>无刷</translation>
+    </message>
+    <message>
+        <source>Servo</source>
+        <translation>伺服</translation>
+    </message>
+    <message>
+        <source>Stepper</source>
+        <translation>步进</translation>
+    </message>
+    <message>
+        <source>Audio &amp; Voice</source>
+        <translation>音频和语音</translation>
+    </message>
+    <message>
+        <source>Amplifier</source>
+        <translation>放大器</translation>
+    </message>
+    <message>
+        <source>Microphone</source>
+        <translation>麦克风</translation>
+    </message>
+    <message>
+        <source>Speakers</source>
+        <translation>扬声器</translation>
+    </message>
+    <message>
+        <source>Signal Processing</source>
+        <translation>信号处理</translation>
+    </message>
+    <message>
+        <source>Speech recognition</source>
+        <translation>语音识别</translation>
+    </message>
+    <message>
+        <source>HMI</source>
+        <translation>人机界面</translation>
+    </message>
+    <message>
+        <source>Capacitive</source>
+        <translation>电容式</translation>
+    </message>
+    <message>
+        <source>Pushbutton/Switches</source>
+        <translation>按钮/开关</translation>
+    </message>
+    <message>
+        <source>Rotary encoder</source>
+        <translation>旋转编码器</translation>
+    </message>
+    <message>
+        <source>Haptic</source>
+        <translation>触觉反馈</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>指纹</translation>
+    </message>
+    <message>
+        <source>Clock &amp; Timing</source>
+        <translation>时钟和定时</translation>
+    </message>
+    <message>
+        <source>Clock generator</source>
+        <translation>时钟发生器</translation>
+    </message>
+    <message>
+        <source>Power Management</source>
+        <translation>电源管理</translation>
+    </message>
+    <message>
+        <source>Battery charger</source>
+        <translation>电池充电器</translation>
+    </message>
+    <message>
+        <source>Boost</source>
+        <translation>升压</translation>
+    </message>
+    <message>
+        <source>Buck</source>
+        <translation>降压</translation>
+    </message>
+    <message>
+        <source>Linear</source>
+        <translation>线性</translation>
+    </message>
+    <message>
+        <source>Buck-Boost</source>
+        <translation>降压-升压</translation>
+    </message>
+    <message>
+        <source>Wireless Charging</source>
+        <translation>无线充电</translation>
+    </message>
+    <message>
+        <source>Power Switch</source>
+        <translation>电源开关</translation>
+    </message>
+    <message>
+        <source>Click Shields</source>
+        <translation>Click Shield 扩展板</translation>
+    </message>
+    <message>
+        <source>Click Bundles</source>
+        <translation>Click 套装</translation>
+    </message>
+    <message>
+        <source>Board Package</source>
+        <translation>开发板软件包</translation>
+    </message>
+    <message>
+        <source>MCU Package</source>
+        <translation>MCU 软件包</translation>
+    </message>
+    <message>
+        <source>Card Package</source>
+        <translation>MCU 卡软件包</translation>
+    </message>
+    <message>
+        <source>MPLAB Device Pack</source>
+        <translation>MPLAB 器件包</translation>
+    </message>
+    <message>
+        <source>Software Development Kit</source>
+        <translation>软件开发套件</translation>
+    </message>
+    <message>
+        <source>SDK Library</source>
+        <translation>SDK 库</translation>
+    </message>
+    <message>
+        <source>utility</source>
+        <translation>实用工具</translation>
+    </message>
+    <message>
+        <source>NECTO Demo</source>
+        <translation>NECTO 演示</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::PackageCategories</name>
+    <message>
+        <source>Wireless Connectivity</source>
+        <translation>无线连接</translation>
+    </message>
+    <message>
+        <source>Sub-1 GHz Transceievers</source>
+        <translation>Sub-1 GHz 收发器</translation>
+    </message>
+    <message>
+        <source>2.4 GHz Trancevers</source>
+        <translation>2.4 GHz 收发器</translation>
+    </message>
+    <message>
+        <source>Sensors</source>
+        <translation>传感器</translation>
+    </message>
+    <message>
+        <source>Biometrics</source>
+        <translation>生物识别</translation>
+    </message>
+    <message>
+        <source>Gas</source>
+        <translation>气体</translation>
+    </message>
+    <message>
+        <source>Magnetic</source>
+        <translation>磁性</translation>
+    </message>
+    <message>
+        <source>Motion</source>
+        <translation>运动</translation>
+    </message>
+    <message>
+        <source>Optical</source>
+        <translation>光学</translation>
+    </message>
+    <message>
+        <source>Pressure</source>
+        <translation>压力</translation>
+    </message>
+    <message>
+        <source>Proximity</source>
+        <translation>接近</translation>
+    </message>
+    <message>
+        <source>Temperature &amp; humidity</source>
+        <translation>温度和湿度</translation>
+    </message>
+    <message>
+        <source>Current sensor</source>
+        <translation>电流传感器</translation>
+    </message>
+    <message>
+        <source>Miscellaneous</source>
+        <translation>其他</translation>
+    </message>
+    <message>
+        <source>Environmental</source>
+        <translation>环境</translation>
+    </message>
+    <message>
+        <source>Force</source>
+        <translation>力</translation>
+    </message>
+    <message>
+        <source>Inductance</source>
+        <translation>电感</translation>
+    </message>
+    <message>
+        <source>RF meter</source>
+        <translation>射频测量仪</translation>
+    </message>
+    <message>
+        <source>Interface</source>
+        <translation>接口</translation>
+    </message>
+    <message>
+        <source>Adapter</source>
+        <translation>适配器</translation>
+    </message>
+    <message>
+        <source>Port expander</source>
+        <translation>端口扩展器</translation>
+    </message>
+    <message>
+        <source>Current</source>
+        <translation>电流</translation>
+    </message>
+    <message>
+        <source>Fiber optics</source>
+        <translation>光纤</translation>
+    </message>
+    <message>
+        <source>Display &amp; LED</source>
+        <translation>显示屏和 LED</translation>
+    </message>
+    <message>
+        <source>LED Drivers</source>
+        <translation>LED 驱动器</translation>
+    </message>
+    <message>
+        <source>LED Matrix</source>
+        <translation>LED 矩阵</translation>
+    </message>
+    <message>
+        <source>LED Segment</source>
+        <translation>LED 数码管</translation>
+    </message>
+    <message>
+        <source>Relay</source>
+        <translation>继电器</translation>
+    </message>
+    <message>
+        <source>Optocoupler</source>
+        <translation>光耦合器</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>加密</translation>
+    </message>
+    <message>
+        <source>Mixed Signal</source>
+        <translation>混合信号</translation>
+    </message>
+    <message>
+        <source>Measurements</source>
+        <translation>测量</translation>
+    </message>
+    <message>
+        <source>Digital potentiometer</source>
+        <translation>数字电位器</translation>
+    </message>
+    <message>
+        <source>Potentiometers</source>
+        <translation>电位器</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>存储</translation>
+    </message>
+    <message>
+        <source>Motor Control</source>
+        <translation>电机控制</translation>
+    </message>
+    <message>
+        <source>Brushed</source>
+        <translation>有刷</translation>
+    </message>
+    <message>
+        <source>Brushless</source>
+        <translation>无刷</translation>
+    </message>
+    <message>
+        <source>Servo</source>
+        <translation>伺服</translation>
+    </message>
+    <message>
+        <source>Stepper</source>
+        <translation>步进</translation>
+    </message>
+    <message>
+        <source>Audio &amp; Voice</source>
+        <translation>音频和语音</translation>
+    </message>
+    <message>
+        <source>Amplifier</source>
+        <translation>放大器</translation>
+    </message>
+    <message>
+        <source>Microphone</source>
+        <translation>麦克风</translation>
+    </message>
+    <message>
+        <source>Speakers</source>
+        <translation>扬声器</translation>
+    </message>
+    <message>
+        <source>Signal Processing</source>
+        <translation>信号处理</translation>
+    </message>
+    <message>
+        <source>Speech recognition</source>
+        <translation>语音识别</translation>
+    </message>
+    <message>
+        <source>HMI</source>
+        <translation>人机界面</translation>
+    </message>
+    <message>
+        <source>Capacitive</source>
+        <translation>电容式</translation>
+    </message>
+    <message>
+        <source>Pushbutton/Switches</source>
+        <translation>按钮/开关</translation>
+    </message>
+    <message>
+        <source>Rotary encoder</source>
+        <translation>旋转编码器</translation>
+    </message>
+    <message>
+        <source>Haptic</source>
+        <translation>触觉反馈</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>指纹</translation>
+    </message>
+    <message>
+        <source>Clock &amp; Timing</source>
+        <translation>时钟和定时</translation>
+    </message>
+    <message>
+        <source>Clock generator</source>
+        <translation>时钟发生器</translation>
+    </message>
+    <message>
+        <source>Power Management</source>
+        <translation>电源管理</translation>
+    </message>
+    <message>
+        <source>Battery charger</source>
+        <translation>电池充电器</translation>
+    </message>
+    <message>
+        <source>Boost</source>
+        <translation>升压</translation>
+    </message>
+    <message>
+        <source>Buck</source>
+        <translation>降压</translation>
+    </message>
+    <message>
+        <source>Linear</source>
+        <translation>线性</translation>
+    </message>
+    <message>
+        <source>Buck-Boost</source>
+        <translation>降压-升压</translation>
+    </message>
+    <message>
+        <source>Wireless Charging</source>
+        <translation>无线充电</translation>
+    </message>
+    <message>
+        <source>Power Switch</source>
+        <translation>电源开关</translation>
+    </message>
+    <message>
+        <source>Click Shields</source>
+        <translation>Click Shield 扩展板</translation>
+    </message>
+    <message>
+        <source>Click Bundles</source>
+        <translation>Click 套装</translation>
+    </message>
+    <message>
+        <source>Board Package</source>
+        <translation>开发板软件包</translation>
+    </message>
+    <message>
+        <source>MCU Package</source>
+        <translation>MCU 软件包</translation>
+    </message>
+    <message>
+        <source>Card Package</source>
+        <translation>MCU 卡软件包</translation>
+    </message>
+    <message>
+        <source>MPLAB Device Pack</source>
+        <translation>MPLAB 器件包</translation>
+    </message>
+    <message>
+        <source>Software Development Kit</source>
+        <translation>软件开发套件</translation>
+    </message>
+    <message>
+        <source>SDK Library</source>
+        <translation>SDK 库</translation>
+    </message>
+    <message>
+        <source>utility</source>
+        <translation>实用工具</translation>
+    </message>
+    <message>
+        <source>NECTO Demo</source>
+        <translation>NECTO 演示</translation>
+    </message>
+</context>
+<context>
+    <name>TutorialProject</name>
+    <message>
+        <source>Preparing the Plot Demo project…</source>
+        <translation>正在准备 Plot Demo 项目…</translation>
+    </message>
+    <message>
+        <source>Preparing the Click board example…</source>
+        <translation>正在准备 Click 板示例…</translation>
+    </message>
+    <message>
+        <source>Installing the package…</source>
+        <translation>正在安装软件包…</translation>
+    </message>
+    <message>
+        <source>Deleting the practice project…</source>
+        <translation>正在删除练习项目…</translation>
+    </message>
+    <message>
+        <source>it is still open</source>
+        <translation>它仍处于打开状态</translation>
+    </message>
+    <message>
+        <source>it is not a folder</source>
+        <translation>它不是文件夹</translation>
+    </message>
+    <message>
+        <source>it is not in the projects folder the tutorial used</source>
+        <translation>它不在教程使用的项目文件夹中</translation>
+    </message>
+    <message>
+        <source>it has no tutorial marker</source>
+        <translation>它没有教程标记</translation>
+    </message>
+    <message>
+        <source>some of its files could not be removed</source>
+        <translation>无法删除其中的部分文件</translation>
+    </message>
+    <message>
+        <source>Delete practice project?</source>
+        <translation>删除练习项目？</translation>
+    </message>
+    <message>
+        <source>Delete practice projects?</source>
+        <translation>删除练习项目？</translation>
+    </message>
+    <message>
+        <source>Delete project</source>
+        <translation>删除项目</translation>
+    </message>
+    <message>
+        <source>Delete projects</source>
+        <translation>删除项目</translation>
+    </message>
+    <message>
+        <source>Keep project</source>
+        <translation>保留项目</translation>
+    </message>
+    <message>
+        <source>Keep projects</source>
+        <translation>保留项目</translation>
+    </message>
+    <message>
+        <source>The practice project "%1" was not deleted: %2</source>
+        <translation>练习项目“%1”未删除：%2</translation>
+    </message>
+    <message>
+        <source>The tutorial created the practice project "%1" in %2. Deleting it removes the folder and everything in it from disk. This cannot be undone.</source>
+        <translation>教程在 %2 中创建了练习项目“%1”。删除它会从磁盘上移除该文件夹及其中的所有内容。此操作无法撤消。</translation>
+    </message>
+    <message>
+        <source>The tutorials created these practice projects:
+%1
+Deleting them removes their folders and everything in them from disk. This cannot be undone.</source>
+        <translation>教程创建了以下练习项目：
+%1
+删除它们会从磁盘上移除其文件夹及其中的所有内容。此操作无法撤消。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::TutorialProject</name>
+    <message>
+        <source>Preparing the Plot Demo project…</source>
+        <translation>正在准备 Plot Demo 项目…</translation>
+    </message>
+    <message>
+        <source>Preparing the Click board example…</source>
+        <translation>正在准备 Click 板示例…</translation>
+    </message>
+    <message>
+        <source>Installing the package…</source>
+        <translation>正在安装软件包…</translation>
+    </message>
+    <message>
+        <source>Deleting the practice project…</source>
+        <translation>正在删除练习项目…</translation>
+    </message>
+    <message>
+        <source>it is still open</source>
+        <translation>它仍处于打开状态</translation>
+    </message>
+    <message>
+        <source>it is not a folder</source>
+        <translation>它不是文件夹</translation>
+    </message>
+    <message>
+        <source>it is not in the projects folder the tutorial used</source>
+        <translation>它不在教程使用的项目文件夹中</translation>
+    </message>
+    <message>
+        <source>it has no tutorial marker</source>
+        <translation>它没有教程标记</translation>
+    </message>
+    <message>
+        <source>some of its files could not be removed</source>
+        <translation>无法删除其中的部分文件</translation>
+    </message>
+    <message>
+        <source>Delete practice project?</source>
+        <translation>删除练习项目？</translation>
+    </message>
+    <message>
+        <source>Delete practice projects?</source>
+        <translation>删除练习项目？</translation>
+    </message>
+    <message>
+        <source>Delete project</source>
+        <translation>删除项目</translation>
+    </message>
+    <message>
+        <source>Delete projects</source>
+        <translation>删除项目</translation>
+    </message>
+    <message>
+        <source>Keep project</source>
+        <translation>保留项目</translation>
+    </message>
+    <message>
+        <source>Keep projects</source>
+        <translation>保留项目</translation>
+    </message>
+    <message>
+        <source>The practice project "%1" was not deleted: %2</source>
+        <translation>练习项目“%1”未删除：%2</translation>
+    </message>
+    <message>
+        <source>The tutorial created the practice project "%1" in %2. Deleting it removes the folder and everything in it from disk. This cannot be undone.</source>
+        <translation>教程在 %2 中创建了练习项目“%1”。删除它会从磁盘上移除该文件夹及其中的所有内容。此操作无法撤消。</translation>
+    </message>
+    <message>
+        <source>The tutorials created these practice projects:
+%1
+Deleting them removes their folders and everything in them from disk. This cannot be undone.</source>
+        <translation>教程创建了以下练习项目：
+%1
+删除它们会从磁盘上移除其文件夹及其中的所有内容。此操作无法撤消。</translation>
     </message>
 </context>
 </TS>
