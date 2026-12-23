@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "sixg301",
+  "title": "SiBG301 / SiMG301 clock tree",
+  "vendor": "Silicon Labs",
+  "source": "Silicon Labs Simplicity SDK (clock manager, device headers) and data sheets",
+  "devices": ["^SI[BM]G301"],
+  "fosc": "hclk",
+  "inputs": {
+    "hfxo": {"label": "HFXO frequency", "default": 38400000, "min": 38400000, "max": 38400000}
+  },
+  "settings": ["HFXO0_CFG.HFXO_MODE"],
+  "nodes": [
+    {
+      "id": "hfrco",
+      "label": "HFRCODPLL",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "tooltip": "Internal RC oscillator with factory calibration",
+      "options": [
+        {"id": "38m", "label": "38 MHz", "mul": 38000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "00000000"}},
+        {"id": "100m", "label": "100 MHz", "mul": 100000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "00000001"}}
+      ]
+    },
+    {
+      "id": "hfrco38",
+      "label": "HFRCODPLL 38 MHz (PLL reference)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "HFRCODPLL 38 MHz (PLL reference)", "mul": 38000000}
+      ],
+      "tooltip": "As PLL reference HFRCODPLL always runs at 38 MHz"
+    },
+    {
+      "id": "hfxo",
+      "label": "HFXO",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hfxo",
+      "tooltip": "External crystal, or an external clock (HFXO mode setting)"
+    },
+    {
+      "id": "fsrco",
+      "label": "FSRCO 20 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "FSRCO 20 MHz", "mul": 20000000}
+      ],
+      "tooltip": "Fast start-up RC oscillator, reset clock"
+    },
+    {
+      "id": "socpll",
+      "label": "SOCPLL",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 1,
+      "max": 150000000,
+      "tooltip": "f = reference x (DIVN + 2 + DIVF / 1024) / 6; nominal frequency (within 0.01 %)",
+      "options": [
+        {"id": "145_hfrco", "label": "145 MHz from HFRCODPLL", "from": "hfrco38", "mul": 145, "div": 38, "set": {"SOCPLL0_CTRL.SOCPLL_OUT": "03941414"}},
+        {"id": "150_hfrco", "label": "150 MHz from HFRCODPLL", "from": "hfrco38", "mul": 75, "div": 19, "set": {"SOCPLL0_CTRL.SOCPLL_OUT": "02BD1514"}},
+        {"id": "145_hfxo", "label": "145 MHz from HFXO", "from": "hfxo", "mul": 725, "div": 192, "set": {"SOCPLL0_CTRL.SOCPLL_OUT": "02A01404"}},
+        {"id": "150_hfxo", "label": "150 MHz from HFXO", "from": "hfxo", "mul": 125, "div": 32, "set": {"SOCPLL0_CTRL.SOCPLL_OUT": "01C01504"}}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (CLKSEL)",
+      "kind": "mux",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "socpll", "label": "SOCPLL", "from": "socpll", "set": {"CMU_SYSCLKCTRL.SYSCLKSEL": "00000005"}},
+        {"id": "hfrcodpll", "label": "HFRCODPLL", "from": "hfrco", "set": {"CMU_SYSCLKCTRL.SYSCLKSEL": "00000002"}},
+        {"id": "hfxo", "label": "HFXO", "from": "hfxo", "set": {"CMU_SYSCLKCTRL.SYSCLKSEL": "00000003"}},
+        {"id": "fsrco", "label": "FSRCO", "from": "fsrco", "set": {"CMU_SYSCLKCTRL.SYSCLKSEL": "00000001"}}
+      ],
+      "max": 150000000
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK, core clock (HCLKPRESC)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "00001000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "00003000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "00007000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "0000F000"}, "div": 16}
+      ],
+      "max": 150000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "PCLK (PCLKPRESC)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"CMU_SYSCLKCTRL.PCLKPRESC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"CMU_SYSCLKCTRL.PCLKPRESC": "00000400"}, "div": 2}
+      ],
+      "max": 50000000,
+      "consumer": true
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "id": "efm32pg28",
+  "title": "EFM32PG28 clock tree",
+  "vendor": "Silicon Labs",
+  "source": "Silicon Labs Simplicity SDK (em_cmu, device headers) and data sheets",
+  "devices": ["^EFM32PG28"],
+  "fosc": "hclk",
+  "inputs": {
+    "hfxo": {"label": "HFXO frequency", "default": 39000000, "min": 38000000, "max": 40000000}
+  },
+  "settings": ["HFXO0_CFG.HFXO_MODE"],
+  "nodes": [
+    {
+      "id": "hfrco",
+      "label": "HFRCODPLL band",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "tooltip": "Internal RC oscillator, factory calibrated bands (free running)",
+      "options": [
+        {"id": "1m", "label": "1 MHz", "mul": 1000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "02000000"}},
+        {"id": "2m", "label": "2 MHz", "mul": 2000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "01000000"}},
+        {"id": "4m", "label": "4 MHz", "mul": 4000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "00000000"}},
+        {"id": "7m", "label": "7 MHz", "mul": 7000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "00030000"}},
+        {"id": "13m", "label": "13 MHz", "mul": 13000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "00060000"}},
+        {"id": "16m", "label": "16 MHz", "mul": 16000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "00070000"}},
+        {"id": "19m", "label": "19 MHz", "mul": 19000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "00080000"}},
+        {"id": "26m", "label": "26 MHz", "mul": 26000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "000A0000"}},
+        {"id": "32m", "label": "32 MHz", "mul": 32000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "000B0000"}},
+        {"id": "38m", "label": "38 MHz", "mul": 38000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "000C0000"}},
+        {"id": "48m", "label": "48 MHz", "mul": 48000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "000D0000"}},
+        {"id": "56m", "label": "56 MHz", "mul": 56000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "000E0000"}},
+        {"id": "64m", "label": "64 MHz", "mul": 64000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "000F0000"}},
+        {"id": "80m", "label": "80 MHz", "mul": 80000000, "set": {"HFRCO0_CAL.HFRCO_BAND": "00100000"}}
+      ]
+    },
+    {
+      "id": "hfxo",
+      "label": "HFXO",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hfxo",
+      "tooltip": "External crystal, or an external clock (HFXO mode setting)"
+    },
+    {
+      "id": "dpll",
+      "label": "DPLL ratio (N + 1) / (M + 1)",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 1,
+      "max": 80000000,
+      "tooltip": "Locks HFRCODPLL to the crystal",
+      "options": [
+        {"id": "1_2", "label": "x1/2", "from": "hfxo", "mul": 1, "div": 2, "set": {"DPLL0_CFG1.DPLL_NM": "03BF077F"}},
+        {"id": "5_8", "label": "x5/8", "from": "hfxo", "mul": 5, "div": 8, "set": {"DPLL0_CFG1.DPLL_NM": "04AF077F"}},
+        {"id": "3_4", "label": "x3/4", "from": "hfxo", "mul": 3, "div": 4, "set": {"DPLL0_CFG1.DPLL_NM": "059F077F"}},
+        {"id": "1_1", "label": "x1", "from": "hfxo", "mul": 1, "div": 1, "set": {"DPLL0_CFG1.DPLL_NM": "077F077F"}},
+        {"id": "5_4", "label": "x5/4", "from": "hfxo", "mul": 5, "div": 4, "set": {"DPLL0_CFG1.DPLL_NM": "095F077F"}},
+        {"id": "3_2", "label": "x3/2", "from": "hfxo", "mul": 3, "div": 2, "set": {"DPLL0_CFG1.DPLL_NM": "0B3F077F"}},
+        {"id": "5_3", "label": "x5/3", "from": "hfxo", "mul": 5, "div": 3, "set": {"DPLL0_CFG1.DPLL_NM": "0C7F077F"}},
+        {"id": "2_1", "label": "x2", "from": "hfxo", "mul": 2, "div": 1, "set": {"DPLL0_CFG1.DPLL_NM": "0EFF077F"}}
+      ]
+    },
+    {
+      "id": "hfrcodpll",
+      "label": "HFRCODPLL (DPLL enable)",
+      "kind": "mux",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "free", "label": "Free running band", "from": "hfrco", "set": {"DPLL0_EN.DPLL_EN": "00000000"}},
+        {"id": "dpll", "label": "Locked to HFXO (DPLL)", "from": "dpll", "set": {"DPLL0_EN.DPLL_EN": "00000001"}}
+      ]
+    },
+    {
+      "id": "fsrco",
+      "label": "FSRCO 20 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "FSRCO 20 MHz", "mul": 20000000}
+      ],
+      "tooltip": "Fast start-up RC oscillator, reset clock"
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (CLKSEL)",
+      "kind": "mux",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "hfrcodpll", "label": "HFRCODPLL", "from": "hfrcodpll", "set": {"CMU_SYSCLKCTRL.SYSCLKSEL": "00000002"}},
+        {"id": "hfxo", "label": "HFXO", "from": "hfxo", "set": {"CMU_SYSCLKCTRL.SYSCLKSEL": "00000003"}},
+        {"id": "fsrco", "label": "FSRCO", "from": "fsrco", "set": {"CMU_SYSCLKCTRL.SYSCLKSEL": "00000001"}}
+      ],
+      "max": 80000000
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK, core clock (HCLKPRESC)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "00001000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "00003000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "00007000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"CMU_SYSCLKCTRL.HCLKPRESC": "0000F000"}, "div": 16}
+      ],
+      "max": 80000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "PCLK (PCLKPRESC)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"CMU_SYSCLKCTRL.PCLKPRESC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"CMU_SYSCLKCTRL.PCLKPRESC": "00000400"}, "div": 2}
+      ],
+      "max": 50000000,
+      "consumer": true
+    }
+  ]
+}

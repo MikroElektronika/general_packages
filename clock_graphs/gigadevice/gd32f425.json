@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "id": "gd32f425",
+  "title": "GD32F425/F427/F450 clock tree",
+  "vendor": "GigaDevice",
+  "source": "GigaDevice GD32F4xx firmware library (system file, RCU driver) and the GD32F425xx / GD32F427xx / GD32F450xx data sheets",
+  "devices": ["^GD32F42[57]", "^GD32F450"],
+  "fosc": "ahb",
+  "inputs": {
+    "hxtal": {"label": "HXTAL frequency", "default": 8000000, "min": 4000000, "max": 32000000}
+  },
+  "settings": ["RCU_CTL.HXTALBPS"],
+  "nodes": [
+    {
+      "id": "irc16m",
+      "label": "IRC16M 16 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IRC16M 16 MHz", "mul": 16000000}
+      ],
+      "tooltip": "16 MHz internal RC"
+    },
+    {
+      "id": "hxtal",
+      "label": "HXTAL",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "hxtal",
+      "enable": {"field": "RCU_CTL.HXTALEN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal, or an external clock with HXTAL bypass"
+    },
+    {
+      "id": "pllsel",
+      "label": "PLL source (PLLSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "irc16m", "label": "IRC16M", "from": "irc16m", "set": {"RCU_PLL.PLLSEL": "00000000"}},
+        {"id": "hxtal", "label": "HXTAL", "from": "hxtal", "set": {"RCU_PLL.PLLSEL": "00400000"}}
+      ]
+    },
+    {
+      "id": "pllpsc",
+      "label": "PLL input divider (PLLPSC)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "range": {"from": "pllsel", "op": "div", "min": 2, "max": 63, "field": "RCU_PLL.PLLPSC", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 950000,
+      "max": 4000000,
+      "tooltip": "VCO input 1-4 MHz."
+    },
+    {
+      "id": "plln",
+      "label": "VCO x n (PLLN)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 1,
+      "range": {"from": "pllpsc", "op": "mul", "min": 64, "max": 500, "field": "RCU_PLL.PLLN", "lsb": 6, "scale": 1, "offset": 0},
+      "min": 64000000,
+      "max": 500000000
+    },
+    {
+      "id": "pllp",
+      "label": "PLL output divider (PLLP)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "2", "label": "/2", "from": "plln", "set": {"RCU_PLL.PLLP": "00000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "plln", "set": {"RCU_PLL.PLLP": "00010000"}, "div": 4},
+        {"id": "6", "label": "/6", "from": "plln", "set": {"RCU_PLL.PLLP": "00020000"}, "div": 6},
+        {"id": "8", "label": "/8", "from": "plln", "set": {"RCU_PLL.PLLP": "00030000"}, "div": 8}
+      ],
+      "max": 200000000
+    },
+    {
+      "id": "pllq",
+      "label": "USB / SDIO / TRNG clock (PLLQ)",
+      "kind": "divider",
+      "x": 4,
+      "y": 2,
+      "range": {"from": "plln", "op": "div", "min": 2, "max": 15, "field": "RCU_PLL.PLLQ", "lsb": 24, "scale": 1, "offset": 0},
+      "tooltip": "USB needs 48 MHz."
+    },
+    {
+      "id": "sysclk",
+      "label": "CK_SYS (SCS)",
+      "kind": "mux",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "irc16m", "label": "IRC16M", "from": "irc16m", "set": {"RCU_CFG0.SCS": "00000000"}},
+        {"id": "hxtal", "label": "HXTAL", "from": "hxtal", "set": {"RCU_CFG0.SCS": "00000001"}},
+        {"id": "pll", "label": "PLL", "from": "pllp", "set": {"RCU_CFG0.SCS": "00000002"}}
+      ],
+      "max": 200000000
+    },
+    {
+      "id": "ahb",
+      "label": "CK_AHB / core clock (AHBPSC)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000B0"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000D0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000E0"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000F0"}, "div": 512}
+      ],
+      "max": 200000000,
+      "consumer": true
+    },
+    {
+      "id": "apb1",
+      "label": "CK_APB1 (APB1PSC)",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00001000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00001400"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00001800"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00001C00"}, "div": 16}
+      ],
+      "max": 50000000,
+      "consumer": true
+    },
+    {
+      "id": "apb2",
+      "label": "CK_APB2 (APB2PSC)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "00008000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "0000A000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "0000C000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "0000E000"}, "div": 16}
+      ],
+      "max": 100000000,
+      "consumer": true
+    }
+  ]
+}

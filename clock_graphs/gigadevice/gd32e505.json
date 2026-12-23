@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "id": "gd32e505",
+  "title": "GD32E505/E507/E508/E517/E518, GD32A508 clock tree",
+  "vendor": "GigaDevice",
+  "source": "GigaDevice GD32E50x / E51x / A508 firmware library (system file, RCU driver) and the GD32E505xx / GD32E507xx / GD32E508xx / GD32E51xxx / GD32A508xx data sheets",
+  "devices": ["^GD32E50[578]", "^GD32E51[78]", "^GD32A508"],
+  "fosc": "ahb",
+  "inputs": {
+    "hxtal": {"label": "HXTAL frequency", "default": 8000000, "min": 4000000, "max": 32000000}
+  },
+  "settings": ["RCU_CTL.HXTALBPS"],
+  "nodes": [
+    {
+      "id": "irc8m",
+      "label": "IRC8M 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IRC8M 8 MHz", "mul": 8000000}
+      ],
+      "tooltip": "8 MHz internal RC"
+    },
+    {
+      "id": "irc8m_div2",
+      "label": "IRC8M / 2",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "2", "label": "/2", "from": "irc8m", "div": 2}
+      ]
+    },
+    {
+      "id": "hxtal",
+      "label": "HXTAL",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hxtal",
+      "enable": {"field": "RCU_CTL.HXTALEN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal, or an external clock with HXTAL bypass"
+    },
+    {
+      "id": "irc48m",
+      "label": "IRC48M 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "IRC48M 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "48 MHz internal RC"
+    },
+    {
+      "id": "presel",
+      "label": "External PLL source (PLLPRESEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "hxtal", "label": "HXTAL", "from": "hxtal", "set": {"RCU_CFG1.PLLPRESEL": "00000000"}},
+        {"id": "irc48m", "label": "IRC48M", "from": "irc48m", "set": {"RCU_CFG1.PLLPRESEL": "40000000"}}
+      ]
+    },
+    {
+      "id": "predv1",
+      "label": "PLL1 input divider (PREDV1)",
+      "kind": "divider",
+      "x": 2,
+      "y": 3,
+      "range": {"from": "presel", "op": "div", "min": 1, "max": 16, "field": "RCU_CFG1.PREDV1", "lsb": 4, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "pll1",
+      "label": "PLL1 x n (PLL1MF)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 3,
+      "options": [
+        {"id": "8", "label": "x8", "from": "predv1", "set": {"RCU_CFG1.PLL1MF": "00000600"}, "mul": 8},
+        {"id": "9", "label": "x9", "from": "predv1", "set": {"RCU_CFG1.PLL1MF": "00000700"}, "mul": 9},
+        {"id": "10", "label": "x10", "from": "predv1", "set": {"RCU_CFG1.PLL1MF": "00000800"}, "mul": 10},
+        {"id": "11", "label": "x11", "from": "predv1", "set": {"RCU_CFG1.PLL1MF": "00000900"}, "mul": 11},
+        {"id": "12", "label": "x12", "from": "predv1", "set": {"RCU_CFG1.PLL1MF": "00000A00"}, "mul": 12},
+        {"id": "13", "label": "x13", "from": "predv1", "set": {"RCU_CFG1.PLL1MF": "00000B00"}, "mul": 13},
+        {"id": "14", "label": "x14", "from": "predv1", "set": {"RCU_CFG1.PLL1MF": "00000C00"}, "mul": 14},
+        {"id": "16", "label": "x16", "from": "predv1", "set": {"RCU_CFG1.PLL1MF": "00000E00"}, "mul": 16},
+        {"id": "20", "label": "x20", "from": "predv1", "set": {"RCU_CFG1.PLL1MF": "00000F00"}, "mul": 20}
+      ]
+    },
+    {
+      "id": "predv0sel",
+      "label": "PREDV0 source (PREDV0SEL)",
+      "kind": "mux",
+      "x": 4,
+      "y": 2,
+      "options": [
+        {"id": "ext", "label": "HXTAL / IRC48M", "from": "presel", "set": {"RCU_CFG1.PREDV0SEL": "00000000"}},
+        {"id": "pll1", "label": "PLL1", "from": "pll1", "set": {"RCU_CFG1.PREDV0SEL": "00010000"}}
+      ]
+    },
+    {
+      "id": "predv",
+      "label": "PLL input divider (PREDV0)",
+      "kind": "divider",
+      "x": 5,
+      "y": 2,
+      "range": {"from": "predv0sel", "op": "div", "min": 1, "max": 16, "field": "RCU_CFG1.PREDV0", "lsb": 0, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "pllsel",
+      "label": "PLL source (PLLSEL)",
+      "kind": "mux",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "irc8m", "label": "IRC8M / 2", "from": "irc8m_div2", "set": {"RCU_CFG0.PLLSEL": "00000000"}},
+        {"id": "ext", "label": "External source", "from": "predv", "set": {"RCU_CFG0.PLLSEL": "00010000"}}
+      ],
+      "min": 2000000,
+      "max": 16000000,
+      "tooltip": "PLL input 2-16 MHz."
+    },
+    {
+      "id": "pll",
+      "label": "PLL x n (PLLMF)",
+      "kind": "multiplier",
+      "x": 7,
+      "y": 1,
+      "options": [
+        {"id": "2", "label": "x2", "from": "pllsel", "mul": 2, "set": {"RCU_CFG0.PLLMF": "00000000"}},
+        {"id": "3", "label": "x3", "from": "pllsel", "mul": 3, "set": {"RCU_CFG0.PLLMF": "00040000"}},
+        {"id": "4", "label": "x4", "from": "pllsel", "mul": 4, "set": {"RCU_CFG0.PLLMF": "00080000"}},
+        {"id": "5", "label": "x5", "from": "pllsel", "mul": 5, "set": {"RCU_CFG0.PLLMF": "000C0000"}},
+        {"id": "6", "label": "x6", "from": "pllsel", "mul": 6, "set": {"RCU_CFG0.PLLMF": "00100000"}},
+        {"id": "6_5", "label": "x6.5", "from": "pllsel", "mul": 13, "div": 2, "set": {"RCU_CFG0.PLLMF": "00340000"}},
+        {"id": "7", "label": "x7", "from": "pllsel", "mul": 7, "set": {"RCU_CFG0.PLLMF": "00140000"}},
+        {"id": "8", "label": "x8", "from": "pllsel", "mul": 8, "set": {"RCU_CFG0.PLLMF": "00180000"}},
+        {"id": "9", "label": "x9", "from": "pllsel", "mul": 9, "set": {"RCU_CFG0.PLLMF": "001C0000"}},
+        {"id": "10", "label": "x10", "from": "pllsel", "mul": 10, "set": {"RCU_CFG0.PLLMF": "00200000"}},
+        {"id": "11", "label": "x11", "from": "pllsel", "mul": 11, "set": {"RCU_CFG0.PLLMF": "00240000"}},
+        {"id": "12", "label": "x12", "from": "pllsel", "mul": 12, "set": {"RCU_CFG0.PLLMF": "00280000"}},
+        {"id": "13", "label": "x13", "from": "pllsel", "mul": 13, "set": {"RCU_CFG0.PLLMF": "002C0000"}},
+        {"id": "14", "label": "x14", "from": "pllsel", "mul": 14, "set": {"RCU_CFG0.PLLMF": "00300000"}},
+        {"id": "16", "label": "x16", "from": "pllsel", "mul": 16, "set": {"RCU_CFG0.PLLMF": "00380000"}},
+        {"id": "17", "label": "x17", "from": "pllsel", "mul": 17, "set": {"RCU_CFG0.PLLMF": "20000000"}},
+        {"id": "18", "label": "x18", "from": "pllsel", "mul": 18, "set": {"RCU_CFG0.PLLMF": "20040000"}},
+        {"id": "19", "label": "x19", "from": "pllsel", "mul": 19, "set": {"RCU_CFG0.PLLMF": "20080000"}},
+        {"id": "20", "label": "x20", "from": "pllsel", "mul": 20, "set": {"RCU_CFG0.PLLMF": "200C0000"}},
+        {"id": "21", "label": "x21", "from": "pllsel", "mul": 21, "set": {"RCU_CFG0.PLLMF": "20100000"}},
+        {"id": "22", "label": "x22", "from": "pllsel", "mul": 22, "set": {"RCU_CFG0.PLLMF": "20140000"}},
+        {"id": "23", "label": "x23", "from": "pllsel", "mul": 23, "set": {"RCU_CFG0.PLLMF": "20180000"}},
+        {"id": "24", "label": "x24", "from": "pllsel", "mul": 24, "set": {"RCU_CFG0.PLLMF": "201C0000"}},
+        {"id": "25", "label": "x25", "from": "pllsel", "mul": 25, "set": {"RCU_CFG0.PLLMF": "20200000"}},
+        {"id": "26", "label": "x26", "from": "pllsel", "mul": 26, "set": {"RCU_CFG0.PLLMF": "20240000"}},
+        {"id": "27", "label": "x27", "from": "pllsel", "mul": 27, "set": {"RCU_CFG0.PLLMF": "20280000"}},
+        {"id": "28", "label": "x28", "from": "pllsel", "mul": 28, "set": {"RCU_CFG0.PLLMF": "202C0000"}},
+        {"id": "29", "label": "x29", "from": "pllsel", "mul": 29, "set": {"RCU_CFG0.PLLMF": "20300000"}},
+        {"id": "30", "label": "x30", "from": "pllsel", "mul": 30, "set": {"RCU_CFG0.PLLMF": "20340000"}},
+        {"id": "31", "label": "x31", "from": "pllsel", "mul": 31, "set": {"RCU_CFG0.PLLMF": "20380000"}},
+        {"id": "32", "label": "x32", "from": "pllsel", "mul": 32, "set": {"RCU_CFG0.PLLMF": "203C0000"}},
+        {"id": "33", "label": "x33", "from": "pllsel", "mul": 33, "set": {"RCU_CFG0.PLLMF": "40000000"}},
+        {"id": "34", "label": "x34", "from": "pllsel", "mul": 34, "set": {"RCU_CFG0.PLLMF": "40040000"}},
+        {"id": "35", "label": "x35", "from": "pllsel", "mul": 35, "set": {"RCU_CFG0.PLLMF": "40080000"}},
+        {"id": "36", "label": "x36", "from": "pllsel", "mul": 36, "set": {"RCU_CFG0.PLLMF": "400C0000"}},
+        {"id": "37", "label": "x37", "from": "pllsel", "mul": 37, "set": {"RCU_CFG0.PLLMF": "40100000"}},
+        {"id": "38", "label": "x38", "from": "pllsel", "mul": 38, "set": {"RCU_CFG0.PLLMF": "40140000"}},
+        {"id": "39", "label": "x39", "from": "pllsel", "mul": 39, "set": {"RCU_CFG0.PLLMF": "40180000"}},
+        {"id": "40", "label": "x40", "from": "pllsel", "mul": 40, "set": {"RCU_CFG0.PLLMF": "401C0000"}},
+        {"id": "41", "label": "x41", "from": "pllsel", "mul": 41, "set": {"RCU_CFG0.PLLMF": "40200000"}},
+        {"id": "42", "label": "x42", "from": "pllsel", "mul": 42, "set": {"RCU_CFG0.PLLMF": "40240000"}},
+        {"id": "43", "label": "x43", "from": "pllsel", "mul": 43, "set": {"RCU_CFG0.PLLMF": "40280000"}},
+        {"id": "44", "label": "x44", "from": "pllsel", "mul": 44, "set": {"RCU_CFG0.PLLMF": "402C0000"}},
+        {"id": "45", "label": "x45", "from": "pllsel", "mul": 45, "set": {"RCU_CFG0.PLLMF": "40300000"}},
+        {"id": "46", "label": "x46", "from": "pllsel", "mul": 46, "set": {"RCU_CFG0.PLLMF": "40340000"}},
+        {"id": "47", "label": "x47", "from": "pllsel", "mul": 47, "set": {"RCU_CFG0.PLLMF": "40380000"}},
+        {"id": "48", "label": "x48", "from": "pllsel", "mul": 48, "set": {"RCU_CFG0.PLLMF": "403C0000"}},
+        {"id": "49", "label": "x49", "from": "pllsel", "mul": 49, "set": {"RCU_CFG0.PLLMF": "60000000"}},
+        {"id": "50", "label": "x50", "from": "pllsel", "mul": 50, "set": {"RCU_CFG0.PLLMF": "60040000"}},
+        {"id": "51", "label": "x51", "from": "pllsel", "mul": 51, "set": {"RCU_CFG0.PLLMF": "60080000"}},
+        {"id": "52", "label": "x52", "from": "pllsel", "mul": 52, "set": {"RCU_CFG0.PLLMF": "600C0000"}},
+        {"id": "53", "label": "x53", "from": "pllsel", "mul": 53, "set": {"RCU_CFG0.PLLMF": "60100000"}},
+        {"id": "54", "label": "x54", "from": "pllsel", "mul": 54, "set": {"RCU_CFG0.PLLMF": "60140000"}},
+        {"id": "55", "label": "x55", "from": "pllsel", "mul": 55, "set": {"RCU_CFG0.PLLMF": "60180000"}},
+        {"id": "56", "label": "x56", "from": "pllsel", "mul": 56, "set": {"RCU_CFG0.PLLMF": "601C0000"}},
+        {"id": "57", "label": "x57", "from": "pllsel", "mul": 57, "set": {"RCU_CFG0.PLLMF": "60200000"}},
+        {"id": "58", "label": "x58", "from": "pllsel", "mul": 58, "set": {"RCU_CFG0.PLLMF": "60240000"}},
+        {"id": "59", "label": "x59", "from": "pllsel", "mul": 59, "set": {"RCU_CFG0.PLLMF": "60280000"}},
+        {"id": "60", "label": "x60", "from": "pllsel", "mul": 60, "set": {"RCU_CFG0.PLLMF": "602C0000"}},
+        {"id": "61", "label": "x61", "from": "pllsel", "mul": 61, "set": {"RCU_CFG0.PLLMF": "60300000"}},
+        {"id": "62", "label": "x62", "from": "pllsel", "mul": 62, "set": {"RCU_CFG0.PLLMF": "60340000"}},
+        {"id": "63", "label": "x63", "from": "pllsel", "mul": 63, "set": {"RCU_CFG0.PLLMF": "60380000"}},
+        {"id": "64", "label": "x64", "from": "pllsel", "mul": 64, "set": {"RCU_CFG0.PLLMF": "603C0000"}}
+      ],
+      "min": 16000000,
+      "max": 180000000
+    },
+    {
+      "id": "usb",
+      "label": "USB clock (USBHSPSC)",
+      "kind": "divider",
+      "x": 8,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pll", "div": 1, "set": {"RCU_CFG0.USBHSPSC": "00400000"}},
+        {"id": "1_5", "label": "/1.5", "from": "pll", "mul": 2, "div": 3, "set": {"RCU_CFG0.USBHSPSC": "00000000"}},
+        {"id": "2", "label": "/2", "from": "pll", "div": 2, "set": {"RCU_CFG0.USBHSPSC": "00C00000"}},
+        {"id": "2_5", "label": "/2.5", "from": "pll", "mul": 2, "div": 5, "set": {"RCU_CFG0.USBHSPSC": "00800000"}},
+        {"id": "3", "label": "/3", "from": "pll", "div": 3, "set": {"RCU_CFG0.USBHSPSC": "80000000"}},
+        {"id": "3_5", "label": "/3.5", "from": "pll", "mul": 2, "div": 7, "set": {"RCU_CFG0.USBHSPSC": "80400000"}},
+        {"id": "4", "label": "/4", "from": "pll", "div": 4, "set": {"RCU_CFG0.USBHSPSC": "80800000"}}
+      ],
+      "tooltip": "The USB module needs 48 MHz."
+    },
+    {
+      "id": "sysclk",
+      "label": "CK_SYS (SCS)",
+      "kind": "mux",
+      "x": 8,
+      "y": 0,
+      "options": [
+        {"id": "irc8m", "label": "IRC8M", "from": "irc8m", "set": {"RCU_CFG0.SCS": "00000000"}},
+        {"id": "hxtal", "label": "HXTAL", "from": "hxtal", "set": {"RCU_CFG0.SCS": "00000001"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"RCU_CFG0.SCS": "00000002"}}
+      ],
+      "max": 180000000
+    },
+    {
+      "id": "ahb",
+      "label": "CK_AHB / core clock (AHBPSC)",
+      "kind": "divider",
+      "x": 9,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000B0"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000D0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000E0"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000F0"}, "div": 512}
+      ],
+      "max": 180000000,
+      "consumer": true
+    },
+    {
+      "id": "apb1",
+      "label": "CK_APB1 (APB1PSC)",
+      "kind": "divider",
+      "x": 10,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00000400"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00000500"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00000600"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00000700"}, "div": 16}
+      ],
+      "max": 90000000,
+      "consumer": true
+    },
+    {
+      "id": "apb2",
+      "label": "CK_APB2 (APB2PSC)",
+      "kind": "divider",
+      "x": 10,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "00002000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "00002800"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "00003000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "00003800"}, "div": 16}
+      ],
+      "max": 180000000,
+      "consumer": true
+    }
+  ]
+}
