@@ -1,6 +1,21 @@
 /**
  * @file lv_port_disp_templ.c
  */
+/*
+ * IPS Display Click pins.
+ * The display uses the mikroBUS socket chosen in the configuration.
+ * To use other pins, uncomment the ones you need and set them here, above the includes.
+ * Pins left commented out stay on the socket.
+ */
+// #define DISPLAY_SPI_MIKROBUS MIKROBUS_1  // Another mikroBUS socket.
+// #define IPS_CS_PIN           HAL_PIN_NC  // Or single pins, e.g. GPIO_PD15.
+// #define IPS_RST_PIN          HAL_PIN_NC
+// #define IPS_DC_PIN           HAL_PIN_NC
+// #define IPS_BCK_PIN          HAL_PIN_NC  // Backlight.
+// #define IPS_SCK_PIN          HAL_PIN_NC  // SCK, MISO and MOSI must be on the same SPI module.
+// #define IPS_MISO_PIN         HAL_PIN_NC
+// #define IPS_MOSI_PIN         HAL_PIN_NC
+
 #include "display_lvgl.h"
 #include "lvgl_common.h"
 
