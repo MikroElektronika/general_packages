@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "id": "gd32vw553",
+  "title": "GD32VW553 clock tree",
+  "vendor": "GigaDevice",
+  "source": "GigaDevice GD32VW55x firmware library (system file, RCU driver) and the GD32VW553xx data sheets",
+  "devices": ["^GD32VW55"],
+  "fosc": "ahb",
+  "inputs": {
+    "hxtal": {"label": "HXTAL frequency", "default": 40000000, "min": 19200000, "max": 52000000}
+  },
+  "settings": ["RCU_CTL.HXTALBPS"],
+  "nodes": [
+    {
+      "id": "irc16m",
+      "label": "IRC16M 16 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IRC16M 16 MHz", "mul": 16000000}
+      ],
+      "tooltip": "16 MHz internal RC"
+    },
+    {
+      "id": "hxtal",
+      "label": "HXTAL",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "hxtal",
+      "enable": {"field": "RCU_CTL.HXTALEN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal, or an external clock with HXTAL bypass. The Wi-Fi / BLE radio needs 40 MHz."
+    },
+    {
+      "id": "pllsel",
+      "label": "PLLDIG source (PLLDIGSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "irc16m", "label": "IRC16M", "from": "irc16m", "set": {"RCU_PLL.PLLDIGSEL": "00000000"}},
+        {"id": "hxtal", "label": "HXTAL", "from": "hxtal", "set": {"RCU_PLL.PLLDIGSEL": "00008000"}}
+      ]
+    },
+    {
+      "id": "vco",
+      "label": "PLLDIG VCO x n (PLLDIGN)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "16", "label": "x60 (16 MHz reference)", "from": "pllsel", "mul": 9600, "div": 160, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "07800000"}},
+        {"id": "19_2", "label": "x50 (19.2 MHz reference)", "from": "pllsel", "mul": 9600, "div": 192, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "06400000"}},
+        {"id": "20", "label": "x48 (20 MHz reference)", "from": "pllsel", "mul": 9600, "div": 200, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "06000000"}},
+        {"id": "24", "label": "x40 (24 MHz reference)", "from": "pllsel", "mul": 9600, "div": 240, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "05000000"}},
+        {"id": "25", "label": "x38.4 (25 MHz reference)", "from": "pllsel", "mul": 9600, "div": 250, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "04CCCCCD"}},
+        {"id": "26", "label": "x36.92 (26 MHz reference)", "from": "pllsel", "mul": 9600, "div": 260, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "049D89D9"}},
+        {"id": "30", "label": "x32 (30 MHz reference)", "from": "pllsel", "mul": 9600, "div": 300, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "04000000"}},
+        {"id": "32", "label": "x30 (32 MHz reference)", "from": "pllsel", "mul": 9600, "div": 320, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "03C00000"}},
+        {"id": "38_4", "label": "x25 (38.4 MHz reference)", "from": "pllsel", "mul": 9600, "div": 384, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "03200000"}},
+        {"id": "40", "label": "x24 (40 MHz reference)", "from": "pllsel", "mul": 9600, "div": 400, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "03000000"}},
+        {"id": "48", "label": "x20 (48 MHz reference)", "from": "pllsel", "mul": 9600, "div": 480, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "02800000"}},
+        {"id": "52", "label": "x18.46 (52 MHz reference)", "from": "pllsel", "mul": 9600, "div": 520, "set": {"RCU_PLLDIGCFG1.PLLDIGN": "024EC4EC"}}
+      ],
+      "min": 959000000,
+      "max": 961000000,
+      "tooltip": "The VCO always runs at 960 MHz: select the factor for the reference frequency."
+    },
+    {
+      "id": "plldig",
+      "label": "PLLDIG output (PLLDIGOSEL)",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "2", "label": "/2", "from": "vco", "set": {"RCU_PLLDIGCFG0.PLLDIGOSEL": "03000000"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "vco", "set": {"RCU_PLLDIGCFG0.PLLDIGOSEL": "02000000"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "vco", "set": {"RCU_PLLDIGCFG0.PLLDIGOSEL": "01000000"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "vco", "set": {"RCU_PLLDIGCFG0.PLLDIGOSEL": "00000000"}, "div": 5}
+      ],
+      "tooltip": "480, 320, 240 or 192 MHz."
+    },
+    {
+      "id": "pllsys",
+      "label": "System clock divider (PLLDIGDIV_SYS)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "range": {"from": "plldig", "op": "div", "min": 1, "max": 64, "field": "RCU_PLLDIGCFG0.PLLDIGDIV_SYS", "lsb": 26, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "sysclk",
+      "label": "CK_SYS (SCS)",
+      "kind": "mux",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "irc16m", "label": "IRC16M", "from": "irc16m", "set": {"RCU_CFG0.SCS": "00000000"}},
+        {"id": "hxtal", "label": "HXTAL", "from": "hxtal", "set": {"RCU_CFG0.SCS": "00000001"}},
+        {"id": "pll", "label": "PLLDIG", "from": "pllsys", "set": {"RCU_CFG0.SCS": "00000002"}}
+      ],
+      "max": 160000000
+    },
+    {
+      "id": "ahb",
+      "label": "CK_AHB / core clock (AHBPSC)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000B0"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000D0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000E0"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000F0"}, "div": 512}
+      ],
+      "max": 160000000,
+      "consumer": true
+    },
+    {
+      "id": "apb1",
+      "label": "CK_APB1 (APB1PSC)",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00001000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00001400"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00001800"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "ahb", "set": {"RCU_CFG0.APB1PSC": "00001C00"}, "div": 16}
+      ],
+      "max": 80000000,
+      "consumer": true
+    },
+    {
+      "id": "apb2",
+      "label": "CK_APB2 (APB2PSC)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "00008000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "0000A000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "0000C000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "ahb", "set": {"RCU_CFG0.APB2PSC": "0000E000"}, "div": 16}
+      ],
+      "max": 160000000,
+      "consumer": true
+    }
+  ]
+}

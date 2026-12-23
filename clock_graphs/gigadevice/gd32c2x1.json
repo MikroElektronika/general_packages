@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "gd32c2x1",
+  "title": "GD32C221/C231 clock tree",
+  "vendor": "GigaDevice",
+  "source": "GigaDevice GD32C2x1 firmware library (system file, RCU driver) and the GD32C2x1xx data sheets",
+  "devices": ["^GD32C2[23]1"],
+  "fosc": "ahb",
+  "inputs": {
+    "hxtal": {"label": "HXTAL frequency", "default": 8000000, "min": 4000000, "max": 48000000}
+  },
+  "settings": ["RCU_CTL0.HXTALBPS"],
+  "nodes": [
+    {
+      "id": "irc48m",
+      "label": "IRC48M 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IRC48M 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "48 MHz internal RC"
+    },
+    {
+      "id": "irc48mdiv",
+      "label": "IRC48M divider (IRC48MDIV_SYS)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "irc48m", "set": {"RCU_CTL0.IRC48MDIV_SYS": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "irc48m", "set": {"RCU_CTL0.IRC48MDIV_SYS": "20000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "irc48m", "set": {"RCU_CTL0.IRC48MDIV_SYS": "40000000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "irc48m", "set": {"RCU_CTL0.IRC48MDIV_SYS": "60000000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "irc48m", "set": {"RCU_CTL0.IRC48MDIV_SYS": "80000000"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "irc48m", "set": {"RCU_CTL0.IRC48MDIV_SYS": "A0000000"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "irc48m", "set": {"RCU_CTL0.IRC48MDIV_SYS": "C0000000"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "irc48m", "set": {"RCU_CTL0.IRC48MDIV_SYS": "E0000000"}, "div": 128}
+      ]
+    },
+    {
+      "id": "hxtal",
+      "label": "HXTAL",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "hxtal",
+      "enable": {"field": "RCU_CTL0.HXTALEN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal, or an external clock with HXTAL bypass"
+    },
+    {
+      "id": "sysclk",
+      "label": "CK_SYS (SCS)",
+      "kind": "mux",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "irc48m", "label": "IRC48M", "from": "irc48mdiv", "set": {"RCU_CFG0.SCS": "00000000"}},
+        {"id": "hxtal", "label": "HXTAL", "from": "hxtal", "set": {"RCU_CFG0.SCS": "00000001"}}
+      ],
+      "max": 48000000
+    },
+    {
+      "id": "ahb",
+      "label": "CK_AHB / core clock (AHBPSC)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000B0"}, "div": 16},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000C0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000D0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000E0"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "sysclk", "set": {"RCU_CFG0.AHBPSC": "000000F0"}, "div": 512}
+      ],
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "apb",
+      "label": "CK_APB (APBPSC)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "ahb", "set": {"RCU_CFG0.APBPSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "ahb", "set": {"RCU_CFG0.APBPSC": "00002000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "ahb", "set": {"RCU_CFG0.APBPSC": "00002800"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "ahb", "set": {"RCU_CFG0.APBPSC": "00003000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "ahb", "set": {"RCU_CFG0.APBPSC": "00003800"}, "div": 16}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

@@ -21,7 +21,8 @@ clock_graphs/
   adi/*.json           written by scripts/clock_graphs/adi_graphs.py
   nordic/*.json        written by scripts/clock_graphs/nordic_graphs.py
   espressif/*.json     written by scripts/clock_graphs/espressif_graphs.py (RISC-V ESP32-C/H/P/S31)
-  gigadevice/*.json    written by scripts/clock_graphs/gigadevice_graphs.py (GD32VF103, RISC-V)
+  gigadevice/*.json    written by scripts/clock_graphs/gigadevice_graphs.py (GD32, Arm and RISC-V)
+  silabs/*.json        written by scripts/clock_graphs/silabs_graphs.py (EFM32, EFR32, EZR32, SIxG301 and modules)
   hpmicro/*.json       written by scripts/clock_graphs/hpmicro_graphs.py (HPM5301, RISC-V)
   renesas_rx/*.json    written by scripts/clock_graphs/renesas_rx_graphs.py
   renesas_rl78/*.json  written by scripts/clock_graphs/renesas_rl78_graphs.py
@@ -135,6 +136,21 @@ do not validate.
   BAT32G439: option byte at flash + 0x402 and fIH / PLLD x PLLM / PDIV (CGC_PLLCR/CGC_MCKC). The Cortex-M0
   CMS32F030/F033/F035/M5xxx/MEBIKE (SYSCON) parts have no graph. `cms_graphs.py --defs` checks graph fCLK ==
   definition clock.
+* **GigaDevice** GD32 graphs (all except the GD32VF103) are written by hand from the GigaDevice firmware libraries
+  (`system_gd32<series>.c`, `gd32<series>_rcu.h`, `rcu_clock_freq_get`) and the data sheets (clock limits) for the
+  registers the core_packages system library applies (`system/src/gigadevice/<folder>/init_clock.c`): the classic RCU
+  (IRC8M / 2, HXTAL or IRC48M / PREDV x PLLMF; connectivity-line parts with PLL1 before PREDV0), the L23x, M53x and
+  F50x variants of it, the RCU_PLL parts (F4xx, F527, A490, W515, F5HC, G5x3, H7xx PLL0), the C2x1 (IRC48M divider, no
+  PLL) and the RISC-V GD32VW553 (PLLDIG, VCO fixed at 960 MHz). `gigadevice_graphs.py --defs` checks graph CK_AHB
+  (GD32H7: CK_SYS) == definition clock.
+* **Silicon Labs** graphs (EFM32, EFR32, EZR32, SiBG301 / SiMG301 and the BGM / FGM / MGM / ZGM / WGM / RM21Z modules) are
+  written by hand from the Silicon Labs device headers and clock drivers (Gecko SDK / Simplicity SDK `em_cmu.c`, clock
+  manager) and the data sheets (clock limits) for the registers the core_packages system library applies
+  (`system/src/silabs/<folder>/init_clock.c`): Series 0 CMU (HFRCO band, HFXO, USHFRCO / 2 on the HG; HFCLKDIV,
+  HFCORECLKDIV), Series 1 CMU (HFRCO band or HFXO / HFPRESC / HFCOREPRESC), Series 2 (FSRCO, HFRCODPLL free running or
+  locked to HFXO, HFXO; HCLKPRESC, PCLKPRESC) and Series 3 (the same plus SOCPLL). The 8051 (EFM8, C8051) and SiWG917
+  parts have no graph. `silabs_graphs.py --defs` checks graph core clock == definition clock and that graph and
+  definition offer the same values.
 * **Geehy** APM32 / G32 graphs are written by hand from the Geehy device packs (Keil index: `system_<part>.c`,
   RCM drivers, SVD files) for the registers the core_packages system library applies
   (`system/src/geehy/<folder>/init_clock.c`): the STM32F0-style RCM of the APM32F030/F051/F07x/F091/A091/E030/F035/

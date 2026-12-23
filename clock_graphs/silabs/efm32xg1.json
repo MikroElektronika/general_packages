@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "id": "efm32xg1",
+  "title": "EFM32PG1 / JG1 / PG12 / JG12 clock tree",
+  "vendor": "Silicon Labs",
+  "source": "Silicon Labs Gecko SDK (em_cmu, device headers) and data sheets",
+  "devices": ["^EFM32[PJ]G1(B|2)"],
+  "fosc": "hfcoreclk",
+  "inputs": {
+    "hfxo": {"label": "HFXO frequency", "default": 40000000, "min": 38000000, "max": 40000000}
+  },
+  "settings": ["CMU_HFXOCTRL.HFXO_MODE"],
+  "nodes": [
+    {
+      "id": "hfrco",
+      "label": "HFRCO band",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "tooltip": "Internal RC oscillator, factory calibrated bands",
+      "options": [
+        {"id": "1m", "label": "1 MHz", "mul": 1000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "04000000"}},
+        {"id": "2m", "label": "2 MHz", "mul": 2000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "02000000"}},
+        {"id": "4m", "label": "4 MHz", "mul": 4000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00000000"}},
+        {"id": "7m", "label": "7 MHz", "mul": 7000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00030000"}},
+        {"id": "13m", "label": "13 MHz", "mul": 13000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00060000"}},
+        {"id": "16m", "label": "16 MHz", "mul": 16000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00070000"}},
+        {"id": "19m", "label": "19 MHz", "mul": 19000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00080000"}},
+        {"id": "26m", "label": "26 MHz", "mul": 26000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "000A0000"}},
+        {"id": "32m", "label": "32 MHz", "mul": 32000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "000B0000"}},
+        {"id": "38m", "label": "38 MHz", "mul": 38000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "000C0000"}}
+      ]
+    },
+    {
+      "id": "hfxo",
+      "label": "HFXO",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hfxo",
+      "tooltip": "External crystal, or an external clock (HFXO mode setting)"
+    },
+    {
+      "id": "hfclksel",
+      "label": "HFCLK source (HFCLKSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hfrco", "label": "HFRCO", "from": "hfrco", "set": {"CMU_HFCLKSEL.HFCLKSEL": "00000001"}},
+        {"id": "hfxo", "label": "HFXO", "from": "hfxo", "set": {"CMU_HFCLKSEL.HFCLKSEL": "00000002"}}
+      ]
+    },
+    {
+      "id": "hfclk",
+      "label": "HFCLK (HFPRESC)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfclksel", "set": {"CMU_HFPRESC.HFPRESC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfclksel", "set": {"CMU_HFPRESC.HFPRESC": "00000100"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "hfclksel", "set": {"CMU_HFPRESC.HFPRESC": "00000200"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "hfclksel", "set": {"CMU_HFPRESC.HFPRESC": "00000300"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "hfclksel", "set": {"CMU_HFPRESC.HFPRESC": "00000400"}, "div": 5},
+        {"id": "6", "label": "/6", "from": "hfclksel", "set": {"CMU_HFPRESC.HFPRESC": "00000500"}, "div": 6},
+        {"id": "8", "label": "/8", "from": "hfclksel", "set": {"CMU_HFPRESC.HFPRESC": "00000700"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hfclksel", "set": {"CMU_HFPRESC.HFPRESC": "00000F00"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "hfclksel", "set": {"CMU_HFPRESC.HFPRESC": "00001F00"}, "div": 32}
+      ],
+      "max": 40000000
+    },
+    {
+      "id": "hfcoreclk",
+      "label": "HFCORECLK, core clock (HFCOREPRESC)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00000100"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00000200"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00000300"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00000400"}, "div": 5},
+        {"id": "6", "label": "/6", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00000500"}, "div": 6},
+        {"id": "8", "label": "/8", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00000700"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00000F00"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00001F00"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00003F00"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "00007F00"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "0000FF00"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "hfclk", "set": {"CMU_HFCOREPRESC.HFCOREPRESC": "0001FF00"}, "div": 512}
+      ],
+      "max": 40000000,
+      "consumer": true
+    },
+    {
+      "id": "hfperclk",
+      "label": "HFPERCLK (HFPERPRESC)",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00000100"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00000200"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00000300"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00000400"}, "div": 5},
+        {"id": "6", "label": "/6", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00000500"}, "div": 6},
+        {"id": "8", "label": "/8", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00000700"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00000F00"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00001F00"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00003F00"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "00007F00"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "0000FF00"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "hfclk", "set": {"CMU_HFPERPRESC.HFPERPRESC": "0001FF00"}, "div": 512}
+      ],
+      "max": 40000000,
+      "consumer": true
+    }
+  ]
+}

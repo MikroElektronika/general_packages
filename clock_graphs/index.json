@@ -1369,12 +1369,344 @@
       ]
     },
     {
+      "id": "gd32a103",
+      "file": "gigadevice/gd32a103.json",
+      "vendor": "GigaDevice",
+      "title": "GD32A103 clock tree",
+      "devices": [
+        "^GD32A103"
+      ]
+    },
+    {
+      "id": "gd32a50x",
+      "file": "gigadevice/gd32a50x.json",
+      "vendor": "GigaDevice",
+      "title": "GD32A503/A513/E502 clock tree",
+      "devices": [
+        "^GD32A5[01]3",
+        "^GD32E502"
+      ]
+    },
+    {
+      "id": "gd32c2x1",
+      "file": "gigadevice/gd32c2x1.json",
+      "vendor": "GigaDevice",
+      "title": "GD32C221/C231 clock tree",
+      "devices": [
+        "^GD32C2[23]1"
+      ]
+    },
+    {
+      "id": "gd32e10x",
+      "file": "gigadevice/gd32e10x.json",
+      "vendor": "GigaDevice",
+      "title": "GD32E103/E113/C103/C113 clock tree",
+      "devices": [
+        "^GD32[EC]1[01]3"
+      ]
+    },
+    {
+      "id": "gd32e23x",
+      "file": "gigadevice/gd32e23x.json",
+      "vendor": "GigaDevice",
+      "title": "GD32E225/E230/E231/E232/E235 clock tree",
+      "devices": [
+        "^GD32E23[0125]",
+        "^GD32E225"
+      ]
+    },
+    {
+      "id": "gd32e503",
+      "file": "gigadevice/gd32e503.json",
+      "vendor": "GigaDevice",
+      "title": "GD32E503/E513/E515 clock tree",
+      "devices": [
+        "^GD32E503",
+        "^GD32E51[35]"
+      ]
+    },
+    {
+      "id": "gd32e505",
+      "file": "gigadevice/gd32e505.json",
+      "vendor": "GigaDevice",
+      "title": "GD32E505/E507/E508/E517/E518, GD32A508 clock tree",
+      "devices": [
+        "^GD32E50[578]",
+        "^GD32E51[78]",
+        "^GD32A508"
+      ]
+    },
+    {
+      "id": "gd32eprt",
+      "file": "gigadevice/gd32eprt.json",
+      "vendor": "GigaDevice",
+      "title": "GD32EPRT clock tree",
+      "devices": [
+        "^GD32EPRT"
+      ]
+    },
+    {
+      "id": "gd32f101",
+      "file": "gigadevice/gd32f101.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F101 clock tree",
+      "devices": [
+        "^GD32F101"
+      ]
+    },
+    {
+      "id": "gd32f103",
+      "file": "gigadevice/gd32f103.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F103 clock tree",
+      "devices": [
+        "^GD32F103"
+      ]
+    },
+    {
+      "id": "gd32f105",
+      "file": "gigadevice/gd32f105.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F105/F107 clock tree",
+      "devices": [
+        "^GD32F10[57]"
+      ]
+    },
+    {
+      "id": "gd32f130",
+      "file": "gigadevice/gd32f130.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F130 clock tree",
+      "devices": [
+        "^GD32F130"
+      ]
+    },
+    {
+      "id": "gd32f150",
+      "file": "gigadevice/gd32f150.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F150 clock tree",
+      "devices": [
+        "^GD32F150"
+      ]
+    },
+    {
+      "id": "gd32f20x",
+      "file": "gigadevice/gd32f20x.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F205/F207 clock tree",
+      "devices": [
+        "^GD32F20[57]"
+      ]
+    },
+    {
+      "id": "gd32f303",
+      "file": "gigadevice/gd32f303.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F303 clock tree",
+      "devices": [
+        "^GD32F303"
+      ]
+    },
+    {
+      "id": "gd32f305",
+      "file": "gigadevice/gd32f305.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F305/F307 clock tree",
+      "devices": [
+        "^GD32F30[57]"
+      ]
+    },
+    {
+      "id": "gd32f310",
+      "file": "gigadevice/gd32f310.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F310 clock tree",
+      "devices": [
+        "^GD32F310"
+      ]
+    },
+    {
+      "id": "gd32f330",
+      "file": "gigadevice/gd32f330.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F330 clock tree",
+      "devices": [
+        "^GD32F330"
+      ]
+    },
+    {
+      "id": "gd32f350",
+      "file": "gigadevice/gd32f350.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F350/F355 clock tree",
+      "devices": [
+        "^GD32F35[05]"
+      ]
+    },
+    {
+      "id": "gd32f370",
+      "file": "gigadevice/gd32f370.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F370 clock tree",
+      "devices": [
+        "^GD32F370"
+      ]
+    },
+    {
+      "id": "gd32f403",
+      "file": "gigadevice/gd32f403.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F403 clock tree",
+      "devices": [
+        "^GD32F403"
+      ]
+    },
+    {
+      "id": "gd32f405",
+      "file": "gigadevice/gd32f405.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F405/F407 clock tree",
+      "devices": [
+        "^GD32F40[57]"
+      ]
+    },
+    {
+      "id": "gd32f425",
+      "file": "gigadevice/gd32f425.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F425/F427/F450 clock tree",
+      "devices": [
+        "^GD32F42[57]",
+        "^GD32F450"
+      ]
+    },
+    {
+      "id": "gd32f470",
+      "file": "gigadevice/gd32f470.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F470, GD32A490 clock tree",
+      "devices": [
+        "^GD32F470",
+        "^GD32A490"
+      ]
+    },
+    {
+      "id": "gd32f502",
+      "file": "gigadevice/gd32f502.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F502 clock tree",
+      "devices": [
+        "^GD32F502"
+      ]
+    },
+    {
+      "id": "gd32f503",
+      "file": "gigadevice/gd32f503.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F503 clock tree",
+      "devices": [
+        "^GD32F503"
+      ]
+    },
+    {
+      "id": "gd32f505",
+      "file": "gigadevice/gd32f505.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F505 clock tree",
+      "devices": [
+        "^GD32F505"
+      ]
+    },
+    {
+      "id": "gd32f527",
+      "file": "gigadevice/gd32f527.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F527 clock tree",
+      "devices": [
+        "^GD32F527"
+      ]
+    },
+    {
+      "id": "gd32f5hc",
+      "file": "gigadevice/gd32f5hc.json",
+      "vendor": "GigaDevice",
+      "title": "GD32F5HC clock tree",
+      "devices": [
+        "^GD32F5HC"
+      ]
+    },
+    {
+      "id": "gd32g533",
+      "file": "gigadevice/gd32g533.json",
+      "vendor": "GigaDevice",
+      "title": "GD32G533, GD32G553 grade 3 clock tree",
+      "devices": [
+        "^GD32G533",
+        "^GD32G553[A-Z]{3}3"
+      ]
+    },
+    {
+      "id": "gd32g553",
+      "file": "gigadevice/gd32g553.json",
+      "vendor": "GigaDevice",
+      "title": "GD32G553 clock tree",
+      "devices": [
+        "^GD32G553[A-Z]{3}7"
+      ]
+    },
+    {
+      "id": "gd32h7xx",
+      "file": "gigadevice/gd32h7xx.json",
+      "vendor": "GigaDevice",
+      "title": "GD32H737/H757/H759/H75E clock tree",
+      "devices": [
+        "^GD32H7[35]"
+      ]
+    },
+    {
+      "id": "gd32l23x",
+      "file": "gigadevice/gd32l23x.json",
+      "vendor": "GigaDevice",
+      "title": "GD32L233/L235 clock tree",
+      "devices": [
+        "^GD32L23[35]"
+      ]
+    },
+    {
+      "id": "gd32m53x",
+      "file": "gigadevice/gd32m53x.json",
+      "vendor": "GigaDevice",
+      "title": "GD32M53x clock tree",
+      "devices": [
+        "^GD32M53"
+      ]
+    },
+    {
       "id": "gd32vf103",
       "file": "gigadevice/gd32vf103.json",
       "vendor": "GigaDevice",
       "title": "GD32VF103 clock tree",
       "devices": [
         "^GD32VF103"
+      ]
+    },
+    {
+      "id": "gd32vw553",
+      "file": "gigadevice/gd32vw553.json",
+      "vendor": "GigaDevice",
+      "title": "GD32VW553 clock tree",
+      "devices": [
+        "^GD32VW55"
+      ]
+    },
+    {
+      "id": "gd32w515",
+      "file": "gigadevice/gd32w515.json",
+      "vendor": "GigaDevice",
+      "title": "GD32W515 clock tree",
+      "devices": [
+        "^GD32W515"
       ]
     },
     {
@@ -6653,6 +6985,215 @@
       "title": "RX74M/RX74N clock tree",
       "devices": [
         "^R5K574"
+      ]
+    },
+    {
+      "id": "efm32g",
+      "file": "silabs/efm32g.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32G clock tree",
+      "devices": [
+        "^EFM32G[28]\\d\\dF"
+      ]
+    },
+    {
+      "id": "efm32gg",
+      "file": "silabs/efm32gg.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32GG clock tree",
+      "devices": [
+        "^EFM32GG[2389]\\d\\dF"
+      ]
+    },
+    {
+      "id": "efm32gg11",
+      "file": "silabs/efm32gg11.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32GG11 / GG12 clock tree",
+      "devices": [
+        "^EFM32GG1[12]B"
+      ]
+    },
+    {
+      "id": "efm32hg",
+      "file": "silabs/efm32hg.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32HG / EZR32HG clock tree",
+      "devices": [
+        "^E(FM|ZR)32HG"
+      ]
+    },
+    {
+      "id": "efm32lg",
+      "file": "silabs/efm32lg.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32LG / EZR32LG clock tree",
+      "devices": [
+        "^E(FM|ZR)32LG"
+      ]
+    },
+    {
+      "id": "efm32pg28",
+      "file": "silabs/efm32pg28.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32PG28 clock tree",
+      "devices": [
+        "^EFM32PG28"
+      ]
+    },
+    {
+      "id": "efm32tg",
+      "file": "silabs/efm32tg.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32TG clock tree",
+      "devices": [
+        "^EFM32TG(108|110|2\\d\\d|8\\d\\d)F"
+      ]
+    },
+    {
+      "id": "efm32tg11",
+      "file": "silabs/efm32tg11.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32TG11 clock tree",
+      "devices": [
+        "^EFM32TG11B"
+      ]
+    },
+    {
+      "id": "efm32wg",
+      "file": "silabs/efm32wg.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32WG / EZR32WG clock tree",
+      "devices": [
+        "^E(FM|ZR)32WG"
+      ]
+    },
+    {
+      "id": "efm32xg1",
+      "file": "silabs/efm32xg1.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32PG1 / JG1 / PG12 / JG12 clock tree",
+      "devices": [
+        "^EFM32[PJ]G1(B|2)"
+      ]
+    },
+    {
+      "id": "efm32zg",
+      "file": "silabs/efm32zg.json",
+      "vendor": "Silicon Labs",
+      "title": "EFM32ZG clock tree",
+      "devices": [
+        "^EFM32ZG"
+      ]
+    },
+    {
+      "id": "efr32xg1",
+      "file": "silabs/efr32xg1.json",
+      "vendor": "Silicon Labs",
+      "title": "EFR32xG1 / BGM11 / BGM12 / MGM11 clock tree",
+      "devices": [
+        "^EFR32[BFM]G1[BPV]",
+        "^BGM1[12]",
+        "^MGM11"
+      ]
+    },
+    {
+      "id": "efr32xg12",
+      "file": "silabs/efr32xg12.json",
+      "vendor": "Silicon Labs",
+      "title": "EFR32xG12 / xG13 / xG14 clock tree",
+      "devices": [
+        "^EFR32[BFMZ]G1[234]",
+        "^MGM1[23]",
+        "^[BZ]GM13"
+      ]
+    },
+    {
+      "id": "efr32xg21",
+      "file": "silabs/efr32xg21.json",
+      "vendor": "Silicon Labs",
+      "title": "EFR32xG21 clock tree",
+      "devices": [
+        "^EFR32([BM]G|MR)21",
+        "^[BM]GM21",
+        "^RM21Z"
+      ]
+    },
+    {
+      "id": "efr32xg22",
+      "file": "silabs/efr32xg22.json",
+      "vendor": "Silicon Labs",
+      "title": "EFR32xG22 / EFM32PG22 clock tree",
+      "devices": [
+        "^EFR32(BG22(C2|[EL])|MG22)",
+        "^EFM32PG22",
+        "^[BM]GM22"
+      ]
+    },
+    {
+      "id": "efr32xg22_38m",
+      "file": "silabs/efr32xg22_38m.json",
+      "vendor": "Silicon Labs",
+      "title": "EFR32FG22 / EFR32BG22C1 (38.4 MHz) clock tree",
+      "devices": [
+        "^EFR32(FG22|BG22C1)"
+      ]
+    },
+    {
+      "id": "efr32xg23",
+      "file": "silabs/efr32xg23.json",
+      "vendor": "Silicon Labs",
+      "title": "EFR32xG23 / xG24 / xG26 / xG28 clock tree",
+      "devices": [
+        "^EFR32[BFMSZ]G2[3468]",
+        "^EFM32PG2[36]",
+        "^[BFMZ]GM2[346]"
+      ]
+    },
+    {
+      "id": "efr32xg25",
+      "file": "silabs/efr32xg25.json",
+      "vendor": "Silicon Labs",
+      "title": "EFR32FG25 clock tree",
+      "devices": [
+        "^EFR32FG25"
+      ]
+    },
+    {
+      "id": "efr32xg27",
+      "file": "silabs/efr32xg27.json",
+      "vendor": "Silicon Labs",
+      "title": "EFR32xG27 / xG29 clock tree",
+      "devices": [
+        "^EFR32[BM]G2[79]",
+        "^[BM]GM27"
+      ]
+    },
+    {
+      "id": "efr32xg2d",
+      "file": "silabs/efr32xg2d.json",
+      "vendor": "Silicon Labs",
+      "title": "EFR32FG2D clock tree",
+      "devices": [
+        "^EFR32FG2D"
+      ]
+    },
+    {
+      "id": "sixg301",
+      "file": "silabs/sixg301.json",
+      "vendor": "Silicon Labs",
+      "title": "SiBG301 / SiMG301 clock tree",
+      "devices": [
+        "^SI[BM]G301"
+      ]
+    },
+    {
+      "id": "wgm160",
+      "file": "silabs/wgm160.json",
+      "vendor": "Silicon Labs",
+      "title": "WGM160 clock tree",
+      "devices": [
+        "^WGM160"
       ]
     },
     {

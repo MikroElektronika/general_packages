@@ -40,28 +40,6 @@ WHERE
         WHERE btd.board_uid = Boards.uid
           AND btd.device_uid IN (SELECT uid FROM current_mcu_cards)
     )
-
-    /* 4) Family generic board */
-    OR Boards.uid = (
-        CASE
-            WHEN (
-                SELECT family_uid FROM Devices WHERE uid = (SELECT uid FROM current_device)
-            ) LIKE '%ARM%' THEN 'GENERIC_ARM_BOARD'
-            WHEN (
-                SELECT family_uid FROM Devices WHERE uid = (SELECT uid FROM current_device)
-            ) LIKE '%PIC%' THEN 'GENERIC_PIC_BOARD'
-            WHEN (
-                SELECT family_uid FROM Devices WHERE uid = (SELECT uid FROM current_device)
-            ) LIKE '%DSPIC%' THEN 'GENERIC_DSPIC_BOARD'
-            WHEN (
-                SELECT family_uid FROM Devices WHERE uid = (SELECT uid FROM current_device)
-            ) LIKE '%AVR%' THEN 'GENERIC_AVR_BOARD'
-            WHEN (
-                SELECT family_uid FROM Devices WHERE uid = (SELECT uid FROM current_device)
-            ) LIKE '%RISCV%' THEN 'GENERIC_RISCV_BOARD'
-            ELSE NULL
-        END
-    )
 )
 AND CASE
     WHEN :sdk_uid LIKE '%legacy%' THEN 1

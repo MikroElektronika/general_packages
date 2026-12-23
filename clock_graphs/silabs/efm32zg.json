@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "id": "efm32zg",
+  "title": "EFM32ZG clock tree",
+  "vendor": "Silicon Labs",
+  "source": "Silicon Labs Gecko SDK (em_cmu, device headers) and data sheets",
+  "devices": ["^EFM32ZG"],
+  "fosc": "hfcoreclk",
+  "inputs": {
+    "hfxo": {"label": "HFXO frequency", "default": 24000000, "min": 4000000, "max": 24000000}
+  },
+  "settings": ["CMU_CTRL.HFXOMODE"],
+  "nodes": [
+    {
+      "id": "hfrco",
+      "label": "HFRCO band",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "tooltip": "Internal RC oscillator, factory calibrated. The 1 and 7 MHz bands run at 1.2 and 6.6 MHz on chips with production revision 19 or later.",
+      "options": [
+        {"id": "1m", "label": "1 MHz", "mul": 1000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00000000"}},
+        {"id": "7m", "label": "7 MHz", "mul": 7000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00000100"}},
+        {"id": "11m", "label": "11 MHz", "mul": 11000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00000200"}},
+        {"id": "14m", "label": "14 MHz", "mul": 14000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00000300"}},
+        {"id": "21m", "label": "21 MHz", "mul": 21000000, "set": {"CMU_HFRCOCTRL.HFRCO_BAND": "00000400"}}
+      ]
+    },
+    {
+      "id": "hfxo",
+      "label": "HFXO",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hfxo",
+      "tooltip": "External crystal, or an external clock (HFXO mode setting)"
+    },
+    {
+      "id": "hfclksel",
+      "label": "HFCLK (HFCLKSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hfrco", "label": "HFRCO", "from": "hfrco", "set": {"CMU_CMD.HFCLKSEL": "00000001"}},
+        {"id": "hfxo", "label": "HFXO", "from": "hfxo", "set": {"CMU_CMD.HFCLKSEL": "00000002"}}
+      ],
+      "max": 24000000
+    },
+    {
+      "id": "hfcoreclk",
+      "label": "HFCORECLK, core clock (HFCORECLKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000005"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000006"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000007"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000008"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "hfclksel", "set": {"CMU_HFCORECLKDIV.HFCORECLKDIV": "00000009"}, "div": 512}
+      ],
+      "max": 24000000,
+      "consumer": true
+    },
+    {
+      "id": "hfperclk",
+      "label": "HFPERCLK (HFPERCLKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000005"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000006"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000007"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000008"}, "div": 256},
+        {"id": "512", "label": "/512", "from": "hfclksel", "set": {"CMU_HFPERCLKDIV.HFPERCLKDIV": "00000009"}, "div": 512}
+      ],
+      "max": 24000000,
+      "consumer": true
+    }
+  ]
+}
