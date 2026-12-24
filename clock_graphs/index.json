@@ -4941,6 +4941,96 @@
       ]
     },
     {
+      "id": "lan9255",
+      "file": "microchip_pic32c/lan9255.json",
+      "vendor": "Microchip",
+      "title": "LAN9255 clock tree",
+      "devices": [
+        "^LAN9255"
+      ]
+    },
+    {
+      "id": "mec170x",
+      "file": "microchip_pic32c/mec170x.json",
+      "vendor": "Microchip",
+      "title": "MEC170x clock tree",
+      "devices": [
+        "^MEC170[1345]"
+      ]
+    },
+    {
+      "id": "mec172x",
+      "file": "microchip_pic32c/mec172x.json",
+      "vendor": "Microchip",
+      "title": "MEC172x clock tree",
+      "devices": [
+        "^MEC172[13457]N"
+      ]
+    },
+    {
+      "id": "mec174x_175x",
+      "file": "microchip_pic32c/mec174x_175x.json",
+      "vendor": "Microchip",
+      "title": "MEC174x/MEC175x clock tree",
+      "devices": [
+        "^MEC17(43Q|5[379][BQ])"
+      ]
+    },
+    {
+      "id": "pic32ck_sg_gc",
+      "file": "microchip_pic32c/pic32ck_sg_gc.json",
+      "vendor": "Microchip",
+      "title": "PIC32CK SG/GC clock tree",
+      "devices": [
+        "^PIC32CK"
+      ]
+    },
+    {
+      "id": "pic32cm_gv00",
+      "file": "microchip_pic32c/pic32cm_gv00.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM GV00 clock tree",
+      "devices": [
+        "^PIC32CM[0-9]{4}GV00"
+      ]
+    },
+    {
+      "id": "pic32cm_jh_mc",
+      "file": "microchip_pic32c/pic32cm_jh_mc.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM JH00/JH01/MC00 clock tree",
+      "devices": [
+        "^PIC32CM[0-9]{4}(JH0[01]|MC00)"
+      ]
+    },
+    {
+      "id": "pic32cm_le_ls",
+      "file": "microchip_pic32c/pic32cm_le_ls.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM LE00/LS00/LS60 clock tree",
+      "devices": [
+        "^PIC32CM[0-9]{4}L[ES][06]0"
+      ]
+    },
+    {
+      "id": "pic32cm_pl10",
+      "file": "microchip_pic32c/pic32cm_pl10.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM PL10 clock tree",
+      "devices": [
+        "^PIC32CM[0-9]{4}PL10"
+      ]
+    },
+    {
+      "id": "pic32cm_sg00_gc00",
+      "file": "microchip_pic32c/pic32cm_sg00_gc00.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM SG00/GC00 clock tree",
+      "devices": [
+        "^PIC32CM5112(SG|GC)00"
+      ]
+    },
+    {
       "id": "pic32cx_bz2",
       "file": "microchip_pic32c/pic32cx_bz2.json",
       "vendor": "Microchip",
@@ -4956,6 +5046,15 @@
       "title": "PIC32CX-BZ3 clock tree",
       "devices": [
         "^PIC32CX5109BZ31"
+      ]
+    },
+    {
+      "id": "pic32cx_bz36_wbz35",
+      "file": "microchip_pic32c/pic32cx_bz36_wbz35.json",
+      "vendor": "Microchip",
+      "title": "PIC32CX-BZ36, WBZ35x and PIC32WM-BZ36 clock tree",
+      "devices": [
+        "^(PIC32CX5109BZ36|WBZ35[01]|PIC32WM_BZ36)"
       ]
     },
     {
@@ -5019,6 +5118,51 @@
       "title": "PIC32CZ CA80/CA90/CA91 clock tree",
       "devices": [
         "^PIC32CZ(2051|4010|8110)CA(80|90|91)"
+      ]
+    },
+    {
+      "id": "pic32cz_x70_sizes",
+      "file": "microchip_pic32c/pic32cz_x70_sizes.json",
+      "vendor": "Microchip",
+      "title": "PIC32CZ1038/5125 CA70/MC70 clock tree",
+      "devices": [
+        "^PIC32CZ(1038|5125)(CA|MC)70"
+      ]
+    },
+    {
+      "id": "pic32wm_bz6",
+      "file": "microchip_pic32c/pic32wm_bz6.json",
+      "vendor": "Microchip",
+      "title": "PIC32WM-BZ6 module clock tree",
+      "devices": [
+        "^PIC32WM_BZ6[26]"
+      ]
+    },
+    {
+      "id": "upd301",
+      "file": "microchip_pic32c/upd301.json",
+      "vendor": "Microchip",
+      "title": "UPD301B/C clock tree",
+      "devices": [
+        "^UPD301[BC]"
+      ]
+    },
+    {
+      "id": "wbz45",
+      "file": "microchip_pic32c/wbz45.json",
+      "vendor": "Microchip",
+      "title": "WBZ450/WBZ451 clock tree",
+      "devices": [
+        "^WBZ45[01]"
+      ]
+    },
+    {
+      "id": "wlr089",
+      "file": "microchip_pic32c/wlr089.json",
+      "vendor": "Microchip",
+      "title": "WLR089U0 clock tree",
+      "devices": [
+        "^WLR089"
       ]
     },
     {
@@ -5178,12 +5322,57 @@
       ]
     },
     {
+      "id": "sam3n_pmc",
+      "file": "microchip_sam/sam3n_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM3N clock tree",
+      "devices": [
+        "^ATSAM3N"
+      ]
+    },
+    {
+      "id": "sam3s_pmc",
+      "file": "microchip_sam/sam3s_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM3S/SD8 clock tree",
+      "devices": [
+        "^ATSAM3S"
+      ]
+    },
+    {
+      "id": "sam3u_pmc",
+      "file": "microchip_sam/sam3u_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM3U clock tree",
+      "devices": [
+        "^ATSAM3U"
+      ]
+    },
+    {
+      "id": "sam3x_pmc",
+      "file": "microchip_sam/sam3x_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM3X/3A clock tree",
+      "devices": [
+        "^ATSAM3(A|X)"
+      ]
+    },
+    {
       "id": "sam4_pmc",
       "file": "microchip_sam/sam4_pmc.json",
       "vendor": "Microchip",
       "title": "SAM4E/4N/4S clock tree",
       "devices": [
         "^ATSAM4(E|N|S)"
+      ]
+    },
+    {
+      "id": "sam4c_pmc",
+      "file": "microchip_sam/sam4c_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM4C/4CM/4CP dual-core clock tree",
+      "devices": [
+        "^ATSAM4C"
       ]
     },
     {
@@ -5251,6 +5440,15 @@
       ]
     },
     {
+      "id": "sam_l10_l11",
+      "file": "microchip_sam/sam_l10_l11.json",
+      "vendor": "Microchip",
+      "title": "SAM L10/L11 clock tree",
+      "devices": [
+        "^ATSAML1[01]"
+      ]
+    },
+    {
       "id": "sam_l21_r3x",
       "file": "microchip_sam/sam_l21_r3x.json",
       "vendor": "Microchip",
@@ -5275,6 +5473,15 @@
       "title": "SAM RH71/RH707 clock tree",
       "devices": [
         "^ATSAMRH7(1|07)"
+      ]
+    },
+    {
+      "id": "samw25",
+      "file": "microchip_sam/samw25.json",
+      "vendor": "Microchip",
+      "title": "SAMW25 module clock tree",
+      "devices": [
+        "^ATSAMW25"
       ]
     },
     {

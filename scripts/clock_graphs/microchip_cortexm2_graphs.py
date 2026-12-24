@@ -293,6 +293,24 @@ add('microchip_pic32c', derived(PIC32CX_BZ3, 'pic32cx_bz36_wbz35', 'PIC32CX-BZ36
                                 ['^(PIC32CX5109BZ36|WBZ35[01]|PIC32WM_BZ36)']))
 add('microchip_pic32c', derived(PIC32CX_BZ6, 'pic32wm_bz6', 'PIC32WM-BZ6 module clock tree', PIC32CX_BZ6['source'], ['^PIC32WM_BZ6[26]']))
 
+# MEC17xx embedded controllers: PLL from the 32 kHz clock (internal silicon oscillator, started by the boot ROM), CPU divider.
+def mec(graph_id, title, source, devices, pll, dividers):
+    maximum = 48 if graph_id == 'mec170x' else 96
+    add('microchip_pic32c', sam(graph_id, title, source, devices, 'cpu', {}, [
+        pll,
+        factors('cpu', 'CPU (PROC_CLK_CTRL)', 1, 0, 'pll', 'PROC_CLK_CTRL.DIV', 0, [(n, n) for n in dividers], max=maximum * MHZ, consumer=True,
+                tooltip=f'Processor clock: at most {maximum} MHz.')]))
+
+
+mec('mec170x', 'MEC170x clock tree', 'MEC170x datasheet DS00002206D, PCR chapter', ['^MEC170[1345]'], fixed('pll', 'PLL 48 MHz', 0, 0, 48 * MHZ), (1, 3, 4, 16, 48))
+mec('mec172x', 'MEC172x clock tree', 'MEC172x datasheet DS00003583A, PCR chapter', ['^MEC172[13457]N'],
+    {'id': 'pll', 'label': 'PLL (TURBO_CLK)', 'kind': 'source', 'x': 0, 'y': 0,
+     'options': [{'id': str(hz), 'label': f'PLL {hz} MHz', 'mul': hz * MHZ, 'set': {'TURBO_CLK.FAST_CLK': hexv(value)}} for hz, value in ((48, 0), (96, 4))]},
+    (1, 2, 4, 16, 48))
+mec('mec174x_175x', 'MEC174x/MEC175x clock tree', 'hal_microchip mec5 (Apache-2.0), PCR', ['^MEC17(43Q|5[379][BQ])'], fixed('pll', 'PLL 96 MHz', 0, 0, 96 * MHZ), (1, 2, 4, 16, 48))
+
+add('microchip_pic32c', sysctrl_plain('upd301', 'UPD301B/C clock tree', 'SAM D20 datasheet DS60001504, SYSCTRL/GCLK/PM', ['^UPD301[BC]'], [24]))
+
 # --- next families ---
 
 

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "mec172x",
+  "title": "MEC172x clock tree",
+  "vendor": "Microchip",
+  "source": "MEC172x datasheet DS00003583A, PCR chapter",
+  "devices": ["^MEC172[13457]N"],
+  "fosc": "cpu",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "pll",
+      "label": "PLL (TURBO_CLK)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "48", "label": "PLL 48 MHz", "mul": 48000000, "set": {"TURBO_CLK.FAST_CLK": "00000000"}},
+        {"id": "96", "label": "PLL 96 MHz", "mul": 96000000, "set": {"TURBO_CLK.FAST_CLK": "00000004"}}
+      ]
+    },
+    {
+      "id": "cpu",
+      "label": "CPU (PROC_CLK_CTRL)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000001"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000002"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000004"}, "div": 4},
+        {"id": "16", "label": "/16", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000010"}, "div": 16},
+        {"id": "48", "label": "/48", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000030"}, "div": 48}
+      ],
+      "max": 96000000,
+      "consumer": true,
+      "tooltip": "Processor clock: at most 96 MHz."
+    }
+  ]
+}

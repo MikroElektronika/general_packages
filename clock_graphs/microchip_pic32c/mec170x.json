@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "mec170x",
+  "title": "MEC170x clock tree",
+  "vendor": "Microchip",
+  "source": "MEC170x datasheet DS00002206D, PCR chapter",
+  "devices": ["^MEC170[1345]"],
+  "fosc": "cpu",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "pll",
+      "label": "PLL 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "PLL 48 MHz", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "cpu",
+      "label": "CPU (PROC_CLK_CTRL)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000001"}, "div": 1},
+        {"id": "3", "label": "/3", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000003"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000004"}, "div": 4},
+        {"id": "16", "label": "/16", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000010"}, "div": 16},
+        {"id": "48", "label": "/48", "from": "pll", "set": {"PROC_CLK_CTRL.DIV": "00000030"}, "div": 48}
+      ],
+      "max": 48000000,
+      "consumer": true,
+      "tooltip": "Processor clock: at most 48 MHz."
+    }
+  ]
+}
