@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "bluenrg_1_2",
+  "title": "BlueNRG-1 and BlueNRG-2 system clock tree",
+  "vendor": "STMicroelectronics",
+  "source": "DS11481, DS12166, DM00399302",
+  "devices": ["^BLUENRG-[12]"],
+  "fosc": "sysclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "ro",
+      "label": "Ring oscillator 16 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Ring oscillator 16 MHz", "mul": 16000000}
+      ]
+    },
+    {
+      "id": "xo32",
+      "label": "Crystal 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "Crystal 32 MHz", "mul": 32000000}
+      ],
+      "enable": {"field": "SYSTEM_CTRL_CTRL.MHZ32_SEL", "on": "00000001", "off": "00000000", "auto": "both"},
+      "tooltip": "Needs a 32 MHz crystal. With a 16 MHz crystal keep the 16 MHz system clock."
+    },
+    {
+      "id": "sysclk",
+      "label": "System clock (CPU, DMA, APB)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "ro", "label": "16 MHz", "from": "ro", "set": {"AHBUPCONV_COMMAND.COMMAND": "00000014"}},
+        {"id": "xo32", "label": "32 MHz", "from": "xo32", "set": {"AHBUPCONV_COMMAND.COMMAND": "00000015"}}
+      ],
+      "max": 32000000,
+      "consumer": true
+    },
+    {
+      "id": "uartclk",
+      "label": "UART clock",
+      "kind": "divider",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00000400"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00000800"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00000C00"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00001000"}, "div": 5},
+        {"id": "6", "label": "/6", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00001400"}, "div": 6},
+        {"id": "7", "label": "/7", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00001800"}, "div": 7},
+        {"id": "8", "label": "/8", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00001C00"}, "div": 8},
+        {"id": "9", "label": "/9", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00002000"}, "div": 9},
+        {"id": "10", "label": "/10", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00002400"}, "div": 10},
+        {"id": "11", "label": "/11", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00002800"}, "div": 11},
+        {"id": "12", "label": "/12", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00002C00"}, "div": 12},
+        {"id": "13", "label": "/13", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00003000"}, "div": 13},
+        {"id": "14", "label": "/14", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00003400"}, "div": 14},
+        {"id": "15", "label": "/15", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00003800"}, "div": 15},
+        {"id": "16", "label": "/16", "from": "ro", "set": {"CKGEN_SOC_CONTROL.UART_CKDIV": "00003C00"}, "div": 16}
+      ],
+      "consumer": true,
+      "tooltip": "Always derived from the 16 MHz clock (the 32 MHz crystal divided by two after the switch)."
+    }
+  ]
+}

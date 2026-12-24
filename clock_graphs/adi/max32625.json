@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "max32625",
+  "title": "MAX32625 / MAX32626 clock tree",
+  "vendor": "Analog Devices",
+  "source": "Maxim Integrated device headers (clkman_regs.h), data sheets",
+  "devices": ["^MAX32625$", "^MAX32626$"],
+  "fosc": "sysclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "ro",
+      "label": "RO 96 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "RO 96 MHz", "mul": 96000000}
+      ],
+      "tooltip": "Internal relaxation oscillator."
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SYSTEM_SOURCE_SELECT)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "ro", "set": {"CLKMAN_CLK_CTRL.SYSTEM_SOURCE_SELECT": "00000001"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "ro", "set": {"CLKMAN_CLK_CTRL.SYSTEM_SOURCE_SELECT": "00000000"}, "div": 2}
+      ],
+      "max": 96000000,
+      "consumer": true
+    }
+  ]
+}

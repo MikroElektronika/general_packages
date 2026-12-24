@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "tle989x",
+  "title": "MOTIX TLE988x/TLE989x clock tree",
+  "vendor": "Infineon",
+  "source": "TLE989x/TLE988x user manual, SCU; data sheet P_SCU_03, P_GEN_09_12",
+  "devices": ["^TLE98[89]"],
+  "fosc": "cpu",
+  "inputs": {
+    "xtal": {"label": "Crystal frequency", "default": 16000000, "min": 4000000, "max": 16000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hp40",
+      "label": "HP40_CLK 40 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "HP40_CLK 40 MHz", "mul": 40000000}
+      ],
+      "tooltip": "Internal high-precision oscillator."
+    },
+    {
+      "id": "xtal",
+      "label": "Crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "xtal",
+      "tooltip": "External crystal on XTALI/XTALO. Its frequency is not stored in the definition."
+    },
+    {
+      "id": "insel",
+      "label": "PLL0 input",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hp", "label": "HP40_CLK / 8", "from": "hp40", "div": 8, "set": {"PLL_CON0.INSEL": "00200000"}},
+        {"id": "xtal", "label": "Crystal", "from": "xtal", "set": {"PLL_CON0.INSEL": "00100000"}}
+      ]
+    },
+    {
+      "id": "pdiv",
+      "label": "PLL0 /P",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "insel", "op": "div", "min": 4, "max": 50, "field": "PLL_CON0.PDIV", "lsb": 8, "scale": 1, "offset": 0},
+      "min": 800000,
+      "max": 1270000,
+      "tooltip": "PLL reference: 0.8-1.27 MHz."
+    },
+    {
+      "id": "vco",
+      "label": "PLL0 xN",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 0,
+      "range": {"from": "pdiv", "op": "mul", "min": 39, "max": 200, "field": "PLL_CON0.NDIV", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 48000000,
+      "max": 160000000,
+      "tooltip": "VCO: 48-160 MHz."
+    },
+    {
+      "id": "pll0",
+      "label": "PLL0_CLK /K2",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "2", "label": "/2", "from": "vco", "set": {"PLL_CON0.K2DIV": "00000000"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "vco", "set": {"PLL_CON0.K2DIV": "00010000"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "vco", "set": {"PLL_CON0.K2DIV": "00020000"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "vco", "set": {"PLL_CON0.K2DIV": "00030000"}, "div": 5},
+        {"id": "6", "label": "/6", "from": "vco", "set": {"PLL_CON0.K2DIV": "00040000"}, "div": 6},
+        {"id": "7", "label": "/7", "from": "vco", "set": {"PLL_CON0.K2DIV": "00050000"}, "div": 7},
+        {"id": "8", "label": "/8", "from": "vco", "set": {"PLL_CON0.K2DIV": "00060000"}, "div": 8},
+        {"id": "9", "label": "/9", "from": "vco", "set": {"PLL_CON0.K2DIV": "00070000"}, "div": 9}
+      ],
+      "min": 5000000,
+      "max": 80000000
+    },
+    {
+      "id": "sys0",
+      "label": "SYS0_CLK",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "hp40", "label": "HP40_CLK", "from": "hp40", "set": {"SCU_CLKSEL.SELSYS0": "00000000"}},
+        {"id": "xtal", "label": "Crystal", "from": "xtal", "set": {"SCU_CLKSEL.SELSYS0": "00000001"}},
+        {"id": "pll0", "label": "PLL0", "from": "pll0", "set": {"SCU_CLKSEL.SELSYS0": "00000002"}}
+      ],
+      "min": 5000000,
+      "max": 60000000
+    },
+    {
+      "id": "cpu",
+      "label": "CPU_CLK",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys0", "set": {"SCU_CLKCON.PRECPU": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys0", "set": {"SCU_CLKCON.PRECPU": "00000001"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "sys0", "set": {"SCU_CLKCON.PRECPU": "00000002"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "sys0", "set": {"SCU_CLKCON.PRECPU": "00000003"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "sys0", "set": {"SCU_CLKCON.PRECPU": "00000004"}, "div": 5},
+        {"id": "8", "label": "/8", "from": "sys0", "set": {"SCU_CLKCON.PRECPU": "00000005"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys0", "set": {"SCU_CLKCON.PRECPU": "00000006"}, "div": 16},
+        {"id": "20", "label": "/20", "from": "sys0", "set": {"SCU_CLKCON.PRECPU": "00000007"}, "div": 20}
+      ],
+      "consumer": true
+    }
+  ]
+}

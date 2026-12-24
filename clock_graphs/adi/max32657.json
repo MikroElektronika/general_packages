@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "max32657",
+  "title": "MAX32657 clock tree",
+  "vendor": "Analog Devices",
+  "source": "Analog Devices MSDK device headers, data sheets",
+  "devices": ["^MAX32657$"],
+  "fosc": "sysclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "ipo",
+      "label": "IPO 50 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IPO 50 MHz", "mul": 50000000}
+      ],
+      "enable": {"field": "GCR_CLKCTRL.IPO_EN", "on": "00040000", "off": "00000000", "auto": "both"},
+      "tooltip": "IPO 50 MHz (internal primary oscillator)"
+    },
+    {
+      "id": "erfo",
+      "label": "ERFO 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "ERFO 32 MHz", "mul": 32000000}
+      ],
+      "enable": {"field": "GCR_CLKCTRL.ERFO_EN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "ERFO 32 MHz (external crystal)"
+    },
+    {
+      "id": "ibro",
+      "label": "IBRO 7.3728 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "IBRO 7.3728 MHz", "mul": 7372800}
+      ],
+      "tooltip": "IBRO 7.3728 MHz (internal baud rate oscillator)"
+    },
+    {
+      "id": "ertco",
+      "label": "ERTCO 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "ERTCO 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "GCR_CLKCTRL.ERTCO_EN", "on": "00020000", "off": "00000000", "auto": "both"},
+      "tooltip": "ERTCO 32.768 kHz (external crystal)"
+    },
+    {
+      "id": "inro",
+      "label": "INRO 131 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "INRO 131 kHz", "mul": 131000}
+      ],
+      "tooltip": "INRO 131 kHz (internal nanoring oscillator)"
+    },
+    {
+      "id": "sysosc",
+      "label": "SYS_OSC (SYSCLK_SEL)",
+      "kind": "mux",
+      "x": 2,
+      "y": 2,
+      "options": [
+        {"id": "ipo", "label": "IPO", "from": "ipo", "set": {"GCR_CLKCTRL.SYSCLK_SEL": "00000000"}},
+        {"id": "erfo", "label": "ERFO", "from": "erfo", "set": {"GCR_CLKCTRL.SYSCLK_SEL": "00000400"}},
+        {"id": "ibro", "label": "IBRO", "from": "ibro", "set": {"GCR_CLKCTRL.SYSCLK_SEL": "00000A00"}},
+        {"id": "ertco", "label": "ERTCO", "from": "ertco", "set": {"GCR_CLKCTRL.SYSCLK_SEL": "00000C00"}},
+        {"id": "inro", "label": "INRO", "from": "inro", "set": {"GCR_CLKCTRL.SYSCLK_SEL": "00000600"}}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SYSCLK_DIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysosc", "set": {"GCR_CLKCTRL.SYSCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysosc", "set": {"GCR_CLKCTRL.SYSCLK_DIV": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysosc", "set": {"GCR_CLKCTRL.SYSCLK_DIV": "00000080"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysosc", "set": {"GCR_CLKCTRL.SYSCLK_DIV": "000000C0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysosc", "set": {"GCR_CLKCTRL.SYSCLK_DIV": "00000100"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysosc", "set": {"GCR_CLKCTRL.SYSCLK_DIV": "00000140"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sysosc", "set": {"GCR_CLKCTRL.SYSCLK_DIV": "00000180"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysosc", "set": {"GCR_CLKCTRL.SYSCLK_DIV": "000001C0"}, "div": 128}
+      ],
+      "max": 50000000,
+      "consumer": true
+    }
+  ]
+}

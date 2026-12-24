@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "id": "tle984x",
+  "title": "MOTIX TLE984x clock tree",
+  "vendor": "Infineon",
+  "source": "TLE984x user manual, SCU (PLL)",
+  "devices": ["^TLE984"],
+  "fosc": "fsys",
+  "inputs": {
+    "xtal": {"label": "Crystal frequency", "default": 5000000, "min": 4000000, "max": 6000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "intosc",
+      "label": "Internal oscillator 5 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Internal oscillator 5 MHz", "mul": 5000000}
+      ],
+      "tooltip": "PLL input oscillator (precision oscillator, trimmed)."
+    },
+    {
+      "id": "xtal",
+      "label": "Crystal",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "xtal",
+      "tooltip": "External crystal on XTAL1/XTAL2. Its frequency is not stored in the definition."
+    },
+    {
+      "id": "oscss",
+      "label": "fOSC",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "int", "label": "Internal", "from": "intosc", "set": {"SCU_OSC_CON.OSCSS": "00000000"}},
+        {"id": "xtal", "label": "Crystal", "from": "xtal", "set": {"SCU_OSC_CON.OSCSS": "00000001"}}
+      ]
+    },
+    {
+      "id": "pdiv",
+      "label": "PLL /P",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "4", "label": "/4", "from": "oscss", "set": {"SCU_CMCON1.PDIV": "00000000"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "oscss", "set": {"SCU_CMCON1.PDIV": "00000100"}, "div": 5},
+        {"id": "6", "label": "/6", "from": "oscss", "set": {"SCU_CMCON1.PDIV": "00000200"}, "div": 6}
+      ],
+      "min": 800000,
+      "max": 1250000,
+      "tooltip": "PLL reference: 0.8-1.25 MHz."
+    },
+    {
+      "id": "vco",
+      "label": "VCO xN",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "48", "label": "x48", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000000"}, "mul": 48},
+        {"id": "50", "label": "x50", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000010"}, "mul": 50},
+        {"id": "51", "label": "x51", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000020"}, "mul": 51},
+        {"id": "52", "label": "x52", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000030"}, "mul": 52},
+        {"id": "54", "label": "x54", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000040"}, "mul": 54},
+        {"id": "60", "label": "x60", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000050"}, "mul": 60},
+        {"id": "67", "label": "x67", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000060"}, "mul": 67},
+        {"id": "72", "label": "x72", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000070"}, "mul": 72},
+        {"id": "75", "label": "x75", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000080"}, "mul": 75},
+        {"id": "78", "label": "x78", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "00000090"}, "mul": 78},
+        {"id": "80", "label": "x80", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "000000A0"}, "mul": 80},
+        {"id": "88", "label": "x88", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "000000B0"}, "mul": 88},
+        {"id": "90", "label": "x90", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "000000C0"}, "mul": 90},
+        {"id": "94", "label": "x94", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "000000D0"}, "mul": 94},
+        {"id": "100", "label": "x100", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "000000E0"}, "mul": 100},
+        {"id": "160", "label": "x160", "from": "pdiv", "set": {"SCU_PLL_CON.NDIV": "000000F0"}, "mul": 160}
+      ],
+      "min": 75000000,
+      "max": 160000000
+    },
+    {
+      "id": "fsys",
+      "label": "fSYS (CPU)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "2", "label": "/2", "from": "vco", "set": {"SCU_CMCON1.K2DIV": "00000000"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "vco", "set": {"SCU_CMCON1.K2DIV": "00000010"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "vco", "set": {"SCU_CMCON1.K2DIV": "00000020"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "vco", "set": {"SCU_CMCON1.K2DIV": "00000030"}, "div": 5}
+      ],
+      "max": 40000000,
+      "consumer": true
+    }
+  ],
+  "variants": [
+    {"devices": ["^TLE984[234]QX"], "limits": {"fsys": {"max": 25000000}}}
+  ]
+}

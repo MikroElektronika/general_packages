@@ -4,7 +4,7 @@
   "title": "PSOC 4 clock tree",
   "vendor": "Infineon",
   "source": "PSOC 4 architecture/registers technical reference manuals (SRSS, EXCO); mtb-pdl-cat2 cy_sysclk",
-  "devices": ["^CY8C4"],
+  "devices": ["^CY8C4(?!01[34]|[12][0-9][0-9][A-Z][A-Z][A-Z]-(4|M|DM|L|BL))"],
   "fosc": "sysclk",
   "inputs": {
     "extclk": {"label": "EXTCLK frequency", "default": 24000000, "min": 1000000, "max": 48000000}

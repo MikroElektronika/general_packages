@@ -179,7 +179,7 @@ def psoc4():
     ]
     variants = [{'devices': PSOC4_24MHZ, 'limits': {'hfclk': {'max': 24 * MHZ}, 'sysclk': {'max': 24 * MHZ}}}]
     return finish(graph('psoc4', 'PSOC 4 clock tree', 'PSOC 4 architecture/registers technical reference manuals (SRSS, EXCO); mtb-pdl-cat2 cy_sysclk',
-                        ['^CY8C4'], 'sysclk', {'extclk': {'label': 'EXTCLK frequency', 'default': 24 * MHZ, 'min': 1 * MHZ, 'max': 48 * MHZ}},
+                        ['^CY8C4(?!01[34]|[12][0-9][0-9][A-Z][A-Z][A-Z]-(4|M|DM|L|BL))'], 'sysclk', {'extclk': {'label': 'EXTCLK frequency', 'default': 24 * MHZ, 'min': 1 * MHZ, 'max': 48 * MHZ}},
                         nodes, settings=settings, variants=variants))
 
 

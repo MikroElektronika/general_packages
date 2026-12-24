@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "mcxn",
+  "title": "NXP MCX N23x / N24x / N52x-N55x / N94x (FRO12M / FRO_HF / PLL0, 150 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MCXN947 / MCXN236 fsl_clock.c, clock_config.c (BOARD_BootClockPLL150M); data sheet MCXNP184M150F70 rev. 9",
+  "devices": ["^MCXN(23[56]|24[67]T?|5[2-5][67][ST]?|94[67]T?)[VC][A-Z]{2}$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "FRO12M (SIRC 12 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "FRO12M (SIRC 12 MHz)", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "FRO_HF (FIRC)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"SCG_FIRCCFG.RANGE": "00000000"}},
+        {"id": "144", "label": "144 MHz", "mul": 144000000, "set": {"SCG_FIRCCFG.RANGE": "00000001"}}
+      ]
+    },
+    {
+      "id": "fro48",
+      "label": "CLK_48M (FIRC 48 MHz output)",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "CLK_48M (FIRC 48 MHz output)", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "plln",
+      "label": "PLL0 / N",
+      "kind": "divider",
+      "x": 1,
+      "y": 2,
+      "range": {"from": "fro48", "op": "div", "min": 1, "max": 16, "field": "SCG_APLLNDIV.NDIV", "lsb": 0, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "vco",
+      "label": "PLL0 x M (VCO)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 2,
+      "range": {"from": "plln", "op": "mul", "min": 4, "max": 255, "field": "SCG_APLLMDIV.MDIV", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 275000000,
+      "max": 550000000
+    },
+    {
+      "id": "pll0",
+      "label": "PLL0 / (2 x P)",
+      "kind": "divider",
+      "x": 3,
+      "y": 2,
+      "options": [
+        {"id": "2", "label": "/ 2", "from": "vco", "div": 2, "set": {"SCG_APLLPDIV.PDIV": "00000001"}},
+        {"id": "4", "label": "/ 4", "from": "vco", "div": 4, "set": {"SCG_APLLPDIV.PDIV": "00000002"}},
+        {"id": "6", "label": "/ 6", "from": "vco", "div": 6, "set": {"SCG_APLLPDIV.PDIV": "00000003"}},
+        {"id": "8", "label": "/ 8", "from": "vco", "div": 8, "set": {"SCG_APLLPDIV.PDIV": "00000004"}},
+        {"id": "10", "label": "/ 10", "from": "vco", "div": 10, "set": {"SCG_APLLPDIV.PDIV": "00000005"}},
+        {"id": "12", "label": "/ 12", "from": "vco", "div": 12, "set": {"SCG_APLLPDIV.PDIV": "00000006"}},
+        {"id": "14", "label": "/ 14", "from": "vco", "div": 14, "set": {"SCG_APLLPDIV.PDIV": "00000007"}},
+        {"id": "16", "label": "/ 16", "from": "vco", "div": 16, "set": {"SCG_APLLPDIV.PDIV": "00000008"}},
+        {"id": "18", "label": "/ 18", "from": "vco", "div": 18, "set": {"SCG_APLLPDIV.PDIV": "00000009"}},
+        {"id": "20", "label": "/ 20", "from": "vco", "div": 20, "set": {"SCG_APLLPDIV.PDIV": "0000000A"}},
+        {"id": "22", "label": "/ 22", "from": "vco", "div": 22, "set": {"SCG_APLLPDIV.PDIV": "0000000B"}},
+        {"id": "24", "label": "/ 24", "from": "vco", "div": 24, "set": {"SCG_APLLPDIV.PDIV": "0000000C"}},
+        {"id": "26", "label": "/ 26", "from": "vco", "div": 26, "set": {"SCG_APLLPDIV.PDIV": "0000000D"}},
+        {"id": "28", "label": "/ 28", "from": "vco", "div": 28, "set": {"SCG_APLLPDIV.PDIV": "0000000E"}},
+        {"id": "30", "label": "/ 30", "from": "vco", "div": 30, "set": {"SCG_APLLPDIV.PDIV": "0000000F"}},
+        {"id": "32", "label": "/ 32", "from": "vco", "div": 32, "set": {"SCG_APLLPDIV.PDIV": "00000010"}},
+        {"id": "34", "label": "/ 34", "from": "vco", "div": 34, "set": {"SCG_APLLPDIV.PDIV": "00000011"}},
+        {"id": "36", "label": "/ 36", "from": "vco", "div": 36, "set": {"SCG_APLLPDIV.PDIV": "00000012"}},
+        {"id": "38", "label": "/ 38", "from": "vco", "div": 38, "set": {"SCG_APLLPDIV.PDIV": "00000013"}},
+        {"id": "40", "label": "/ 40", "from": "vco", "div": 40, "set": {"SCG_APLLPDIV.PDIV": "00000014"}},
+        {"id": "42", "label": "/ 42", "from": "vco", "div": 42, "set": {"SCG_APLLPDIV.PDIV": "00000015"}},
+        {"id": "44", "label": "/ 44", "from": "vco", "div": 44, "set": {"SCG_APLLPDIV.PDIV": "00000016"}},
+        {"id": "46", "label": "/ 46", "from": "vco", "div": 46, "set": {"SCG_APLLPDIV.PDIV": "00000017"}},
+        {"id": "48", "label": "/ 48", "from": "vco", "div": 48, "set": {"SCG_APLLPDIV.PDIV": "00000018"}},
+        {"id": "50", "label": "/ 50", "from": "vco", "div": 50, "set": {"SCG_APLLPDIV.PDIV": "00000019"}},
+        {"id": "52", "label": "/ 52", "from": "vco", "div": 52, "set": {"SCG_APLLPDIV.PDIV": "0000001A"}},
+        {"id": "54", "label": "/ 54", "from": "vco", "div": 54, "set": {"SCG_APLLPDIV.PDIV": "0000001B"}},
+        {"id": "56", "label": "/ 56", "from": "vco", "div": 56, "set": {"SCG_APLLPDIV.PDIV": "0000001C"}},
+        {"id": "58", "label": "/ 58", "from": "vco", "div": 58, "set": {"SCG_APLLPDIV.PDIV": "0000001D"}},
+        {"id": "60", "label": "/ 60", "from": "vco", "div": 60, "set": {"SCG_APLLPDIV.PDIV": "0000001E"}},
+        {"id": "62", "label": "/ 62", "from": "vco", "div": 62, "set": {"SCG_APLLPDIV.PDIV": "0000001F"}}
+      ]
+    },
+    {
+      "id": "main",
+      "label": "Main clock (SCG RCCR.SCS)",
+      "kind": "mux",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "sirc", "label": "FRO12M", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "FRO_HF", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}},
+        {"id": "pll0", "label": "PLL0", "from": "pll0", "set": {"SCG_RCCR.SCS": "05000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "CPU / system (AHBCLKDIV)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 16, "field": "SYSCON_AHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 150000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["SystemInit sets the core voltage (1.0 V up to 50 MHz, 1.1 V up to 100 MHz, 1.2 V above) and the flash wait states for the system clock.", "Dual-core parts: both Cortex-M33 cores run from the system clock."]
+}

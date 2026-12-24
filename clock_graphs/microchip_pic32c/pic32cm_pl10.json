@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "pic32cm_pl10",
+  "title": "PIC32CM PL10 clock tree",
+  "vendor": "Microchip",
+  "source": "PIC32CM PL10 datasheet DS40002667, OSCCTRL/GCLK/MCLK",
+  "devices": ["^PIC32CM[0-9]{4}PL10"],
+  "fosc": "cpu",
+  "inputs": {},
+  "settings": ["XOSC32KCTRL.XTALEN"],
+  "nodes": [
+    {
+      "id": "oschf",
+      "label": "OSCHF",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "OSCHF 1 MHz", "mul": 1000000, "set": {"OSCHFCTRL.FRQSEL": "00000000"}},
+        {"id": "2", "label": "OSCHF 2 MHz", "mul": 2000000, "set": {"OSCHFCTRL.FRQSEL": "00000400"}},
+        {"id": "3", "label": "OSCHF 3 MHz", "mul": 3000000, "set": {"OSCHFCTRL.FRQSEL": "00000800"}},
+        {"id": "4", "label": "OSCHF 4 MHz", "mul": 4000000, "set": {"OSCHFCTRL.FRQSEL": "00000C00"}},
+        {"id": "8", "label": "OSCHF 8 MHz", "mul": 8000000, "set": {"OSCHFCTRL.FRQSEL": "00001400"}},
+        {"id": "12", "label": "OSCHF 12 MHz", "mul": 12000000, "set": {"OSCHFCTRL.FRQSEL": "00001800"}},
+        {"id": "16", "label": "OSCHF 16 MHz", "mul": 16000000, "set": {"OSCHFCTRL.FRQSEL": "00001C00"}},
+        {"id": "20", "label": "OSCHF 20 MHz", "mul": 20000000, "set": {"OSCHFCTRL.FRQSEL": "00002000"}},
+        {"id": "24", "label": "OSCHF 24 MHz", "mul": 24000000, "set": {"OSCHFCTRL.FRQSEL": "00002400"}}
+      ]
+    },
+    {
+      "id": "osc32k",
+      "label": "OSC32K 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "OSC32K 32.768 kHz", "mul": 32768}
+      ]
+    },
+    {
+      "id": "xosc32k",
+      "label": "XOSC32K 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "XOSC32K 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "XOSC32KCTRL.ENABLE", "on": "00000002", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "gclk1src",
+      "label": "GCLK1 source",
+      "kind": "mux",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "oschf", "label": "OSCHF", "from": "oschf", "set": {"GENCTRL1.SRC": "00000000"}},
+        {"id": "osc32k", "label": "OSC32K", "from": "osc32k", "set": {"GENCTRL1.SRC": "00000003"}},
+        {"id": "xosc32k", "label": "XOSC32K", "from": "xosc32k", "set": {"GENCTRL1.SRC": "00000004"}}
+      ],
+      "enable": {"field": "GENCTRL1.GENEN", "on": "00000100", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "gclk1",
+      "label": "GCLK1 /DIV",
+      "kind": "divider",
+      "x": 2,
+      "y": 2,
+      "range": {"from": "gclk1src", "op": "div", "min": 1, "max": 255, "field": "GENCTRL1.DIV", "lsb": 16, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "gclk0src",
+      "label": "GCLK0 source",
+      "kind": "mux",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "oschf", "label": "OSCHF", "from": "oschf", "set": {"GENCTRL0.SRC": "00000000"}},
+        {"id": "osc32k", "label": "OSC32K", "from": "osc32k", "set": {"GENCTRL0.SRC": "00000003"}},
+        {"id": "xosc32k", "label": "XOSC32K", "from": "xosc32k", "set": {"GENCTRL0.SRC": "00000004"}},
+        {"id": "gclk1", "label": "GCLK1", "from": "gclk1", "set": {"GENCTRL0.SRC": "00000002"}}
+      ]
+    },
+    {
+      "id": "gclk0",
+      "label": "GCLK0 /DIV",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "range": {"from": "gclk0src", "op": "div", "min": 1, "max": 255, "field": "GENCTRL0.DIV", "lsb": 16, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "cpu",
+      "label": "CPU (CPUDIV)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "gclk0", "set": {"CPUDIV.CPUDIV": "00000001"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "gclk0", "set": {"CPUDIV.CPUDIV": "00000002"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "gclk0", "set": {"CPUDIV.CPUDIV": "00000004"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "gclk0", "set": {"CPUDIV.CPUDIV": "00000008"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "gclk0", "set": {"CPUDIV.CPUDIV": "00000010"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "gclk0", "set": {"CPUDIV.CPUDIV": "00000020"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "gclk0", "set": {"CPUDIV.CPUDIV": "00000040"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "gclk0", "set": {"CPUDIV.CPUDIV": "00000080"}, "div": 128}
+      ],
+      "max": 24000000,
+      "consumer": true,
+      "tooltip": "CPU and bus clock: at most 24 MHz."
+    }
+  ],
+  "constraints": [
+    {"expr": "reg('OSCHFCTRL.AUTOTUNE') == 0 || reg('XOSC32KCTRL.ENABLE') != 0", "message": "The automatic tuning of OSCHF needs the 32.768 kHz crystal."}
+  ]
+}

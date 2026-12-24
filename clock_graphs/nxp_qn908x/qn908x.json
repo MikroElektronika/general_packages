@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "id": "qn908x",
+  "title": "NXP QN9080 / QN9083 (32 MHz)",
+  "vendor": "NXP",
+  "source": "Data sheet QN908x rev. 1.3; NXP QN908x pack system_QN908XC.c, fsl_clock.c",
+  "devices": ["^QN908[03][CD](HN|UK)$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "osc",
+      "label": "Internal oscillator 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Internal oscillator 32 MHz", "mul": 32000000}
+      ]
+    },
+    {
+      "id": "x16",
+      "label": "Crystal 16 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "Crystal 16 MHz", "mul": 16000000}
+      ]
+    },
+    {
+      "id": "x32",
+      "label": "Crystal 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "Crystal 32 MHz", "mul": 32000000}
+      ]
+    },
+    {
+      "id": "oscdiv",
+      "label": "Oscillator divider",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/ 1", "from": "osc", "div": 1, "set": {"SYSCON_CLK_CTRL.CLK_OSC32M_DIV": "00000000"}},
+        {"id": "2", "label": "/ 2", "from": "osc", "div": 2, "set": {"SYSCON_CLK_CTRL.CLK_OSC32M_DIV": "00100000"}}
+      ]
+    },
+    {
+      "id": "xtal",
+      "label": "Crystal frequency",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "16", "label": "16 MHz", "from": "x16", "set": {"SYSCON_CLK_CTRL.CLK_XTAL_SEL": "00000000"}},
+        {"id": "32", "label": "32 MHz", "from": "x32", "set": {"SYSCON_CLK_CTRL.CLK_XTAL_SEL": "00080000"}}
+      ]
+    },
+    {
+      "id": "sys",
+      "label": "System clock",
+      "kind": "mux",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "osc", "label": "Internal oscillator", "from": "oscdiv", "set": {"SYSCON_CLK_CTRL.SYS_CLK_SEL": "00000000"}},
+        {"id": "xtal", "label": "Crystal", "from": "xtal", "set": {"SYSCON_CLK_CTRL.SYS_CLK_SEL": "40000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "AHB / core clock (AHB_DIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "max": 32000000,
+      "consumer": true,
+      "options": [
+        {"id": "1", "label": "/ 1", "from": "sys", "div": 1, "set": {"SYSCON_CLK_CTRL.AHB_DIV": "00000000"}},
+        {"id": "2", "label": "/ 2", "from": "sys", "div": 2, "set": {"SYSCON_CLK_CTRL.AHB_DIV": "00000010"}},
+        {"id": "4", "label": "/ 4", "from": "sys", "div": 4, "set": {"SYSCON_CLK_CTRL.AHB_DIV": "00000030"}},
+        {"id": "8", "label": "/ 8", "from": "sys", "div": 8, "set": {"SYSCON_CLK_CTRL.AHB_DIV": "00000070"}},
+        {"id": "16", "label": "/ 16", "from": "sys", "div": 16, "set": {"SYSCON_CLK_CTRL.AHB_DIV": "000000F0"}},
+        {"id": "32", "label": "/ 32", "from": "sys", "div": 32, "set": {"SYSCON_CLK_CTRL.AHB_DIV": "000001F0"}},
+        {"id": "64", "label": "/ 64", "from": "sys", "div": 64, "set": {"SYSCON_CLK_CTRL.AHB_DIV": "000003F0"}}
+      ]
+    },
+    {
+      "id": "apb",
+      "label": "APB clock (APB_DIV)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SYSCON_CLK_CTRL.APB_DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 32000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["The radio needs the crystal and an AHB clock of 8, 16 or 32 MHz."]
+}

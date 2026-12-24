@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "tle985x",
+  "title": "MOTIX TLE985x clock tree",
+  "vendor": "Infineon",
+  "source": "TLE985x user manual, SCU",
+  "devices": ["^TLE985"],
+  "fosc": "fsys",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "fsys",
+      "label": "fSYS (CPU)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "consumer": true,
+      "max": 40000000,
+      "tooltip": "Internal oscillator fINTOSC, the only precise clock source of the TLE985x.",
+      "options": [
+        {"id": "intosc", "label": "fINTOSC 40 MHz", "mul": 40000000, "set": {"SCU_SYSCON0.SYSCLKSEL": "000000C0"}}
+      ]
+    }
+  ]
+}

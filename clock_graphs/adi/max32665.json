@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "max32665",
+  "title": "MAX32665 / MAX32666 clock tree",
+  "vendor": "Analog Devices",
+  "source": "Analog Devices MSDK device headers, data sheets",
+  "devices": ["^MAX32665$", "^MAX32666$"],
+  "fosc": "sysclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hirc96",
+      "label": "HIRC96 96 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HIRC96 96 MHz", "mul": 96000000}
+      ],
+      "enable": {"field": "GCR_CLKCN.HIRC96M_EN", "on": "00080000", "off": "00000000", "auto": "both"},
+      "tooltip": "HIRC96 96 MHz (internal high-speed oscillator)"
+    },
+    {
+      "id": "hirc",
+      "label": "HIRC 60 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "HIRC 60 MHz", "mul": 60000000}
+      ],
+      "enable": {"field": "GCR_CLKCN.HIRC_EN", "on": "00040000", "off": "00000000", "auto": "both"},
+      "tooltip": "HIRC 60 MHz (internal low-power oscillator)"
+    },
+    {
+      "id": "xtal32m",
+      "label": "XTAL32M 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "XTAL32M 32 MHz", "mul": 32000000}
+      ],
+      "enable": {"field": "GCR_CLKCN.X32M_EN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "XTAL32M 32 MHz (external crystal)"
+    },
+    {
+      "id": "hirc8",
+      "label": "HIRC8 7.3728 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "HIRC8 7.3728 MHz", "mul": 7372800}
+      ],
+      "enable": {"field": "GCR_CLKCN.HIRC8M_EN", "on": "00100000", "off": "00000000", "auto": "both"},
+      "tooltip": "HIRC8 7.3728 MHz (internal oscillator)"
+    },
+    {
+      "id": "lirc8",
+      "label": "LIRC8 8 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "LIRC8 8 kHz", "mul": 8000}
+      ],
+      "tooltip": "LIRC8 8 kHz (internal nanoring oscillator)"
+    },
+    {
+      "id": "xtal32k",
+      "label": "XTAL32K 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 5,
+      "options": [
+        {"id": "on", "label": "XTAL32K 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "GCR_CLKCN.X32K_EN", "on": "00020000", "off": "00000000", "auto": "both"},
+      "tooltip": "XTAL32K 32.768 kHz (external crystal)"
+    },
+    {
+      "id": "sysosc",
+      "label": "SYS_OSC (CLKSEL)",
+      "kind": "mux",
+      "x": 2,
+      "y": 2,
+      "options": [
+        {"id": "hirc96", "label": "HIRC96", "from": "hirc96", "set": {"GCR_CLKCN.CLKSEL": "00000800"}},
+        {"id": "hirc", "label": "HIRC", "from": "hirc", "set": {"GCR_CLKCN.CLKSEL": "00000000"}},
+        {"id": "xtal32m", "label": "XTAL32M", "from": "xtal32m", "set": {"GCR_CLKCN.CLKSEL": "00000400"}},
+        {"id": "hirc8", "label": "HIRC8", "from": "hirc8", "set": {"GCR_CLKCN.CLKSEL": "00000A00"}},
+        {"id": "lirc8", "label": "LIRC8", "from": "lirc8", "set": {"GCR_CLKCN.CLKSEL": "00000600"}},
+        {"id": "xtal32k", "label": "XTAL32K", "from": "xtal32k", "set": {"GCR_CLKCN.CLKSEL": "00000C00"}}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (PSC)",
+      "kind": "divider",
+      "x": 3,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysosc", "set": {"GCR_CLKCN.PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysosc", "set": {"GCR_CLKCN.PSC": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysosc", "set": {"GCR_CLKCN.PSC": "00000080"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysosc", "set": {"GCR_CLKCN.PSC": "000000C0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysosc", "set": {"GCR_CLKCN.PSC": "00000100"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysosc", "set": {"GCR_CLKCN.PSC": "00000140"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sysosc", "set": {"GCR_CLKCN.PSC": "00000180"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysosc", "set": {"GCR_CLKCN.PSC": "000001C0"}, "div": 128}
+      ],
+      "max": 96000000,
+      "consumer": true
+    }
+  ]
+}

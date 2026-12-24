@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "mcxw7x",
+  "title": "NXP KW47 / MCX W71 / MCX W72 / K32W148 SCG clock tree",
+  "vendor": "NXP",
+  "source": "Data sheets KW47, MCXW71, MCXW72, K32W1480 (96 MHz at VDD_CORE 1.1 V); MCUXpresso SDK 26.12 clock_config.c of the evaluation boards",
+  "devices": ["^KW47[BZ]", "^MCXW7[12][67]", "^K32W148"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "Slow IRC 6 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Slow IRC 6 MHz", "mul": 6000000}
+      ]
+    },
+    {
+      "id": "firc48",
+      "label": "FIRC 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "FIRC 48 MHz", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "firc64",
+      "label": "FIRC 64 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "FIRC 64 MHz", "mul": 64000000}
+      ]
+    },
+    {
+      "id": "firc96",
+      "label": "FIRC 96 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "FIRC 96 MHz", "mul": 96000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "Fast IRC frequency (RANGE)",
+      "kind": "mux",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "48", "label": "48 MHz", "from": "firc48", "set": {"SCG_FIRCCFG.RANGE": "00000000"}},
+        {"id": "64", "label": "64 MHz", "from": "firc64", "set": {"SCG_FIRCCFG.RANGE": "00000001"}},
+        {"id": "96", "label": "96 MHz", "from": "firc96", "set": {"SCG_FIRCCFG.RANGE": "00000002"}}
+      ]
+    },
+    {
+      "id": "scs",
+      "label": "System clock source (SCS)",
+      "kind": "mux",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "sirc", "label": "Slow IRC", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "Fast IRC", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core / system (DIVCORE)",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "range": {"from": "scs", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVCORE", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus (DIVBUS)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVBUS", "lsb": 4, "scale": 1, "offset": -1},
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "slow",
+      "label": "Flash (DIVSLOW)",
+      "kind": "divider",
+      "x": 4,
+      "y": 2,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVSLOW", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 24000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["SystemInit sets VDD_CORE to 1.1 V and the flash wait states for 96 MHz.", "The radio core has its own clock and runs the NXP radio firmware."]
+}

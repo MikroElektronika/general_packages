@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "cc23x1r10",
+  "title": "CC23X1R10 clock tree",
+  "vendor": "Texas Instruments",
+  "source": "TI SimpleLink Low Power F3 SDK, data sheets",
+  "devices": ["^CC2341R10$"],
+  "fosc": "clksvt",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hfosc",
+      "label": "HFOSC 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HFOSC 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "Internal high-frequency oscillator, factory trim."
+    },
+    {
+      "id": "hfosctrk",
+      "label": "HFOSC 48 MHz, tracked",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "HFOSC 48 MHz, tracked", "mul": 48000000}
+      ],
+      "tooltip": "HFOSC locked to the external 48 MHz crystal (HFXT) by the tracking loop."
+    },
+    {
+      "id": "clksvt",
+      "label": "CPU clock",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "hfosc", "label": "HFOSC", "from": "hfosc", "set": {"CKMD_XBHFCTL.XBHFEN": "00000000"}},
+        {"id": "hfosctrk", "label": "HFOSC tracked to HFXT", "from": "hfosctrk", "set": {"CKMD_XBHFCTL.XBHFEN": "00000001"}}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}
