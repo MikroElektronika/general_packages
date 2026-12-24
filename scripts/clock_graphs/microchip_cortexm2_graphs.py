@@ -12,7 +12,8 @@ import copy
 
 from graphlib import REPO_ROOT, check_graph, hexv, write_graph
 from stm32_graphs import MHZ, en, external, factors, fixed, fixed_div, mux, rule, span
-from microchip_sam_graphs import PRES, SAM_C2X, SAM_D5X, SAM_X7, main_clock, pow2, sam, slow_clock, xtal_input
+from microchip_pic32c_graphs import PIC32CX_BZ2, PIC32CX_BZ3, PIC32CX_BZ6
+from microchip_sam_graphs import PRES, SAM_C2X, SAM_D5X, SAM_L21, SAM_X7, main_clock, pow2, sam, slow_clock, xtal_input
 
 GRAPHS = []
 
@@ -235,6 +236,62 @@ sam3_pmc('sam3s_pmc', 'SAM3S/SD8 clock tree', 'SAM3S datasheets Atmel-6500 and A
          'pllb', True, True)
 sam3_pmc('sam3u_pmc', 'SAM3U clock tree', 'SAM3U datasheet Atmel-6430, PMC', ['^ATSAM3U'], 96, (1 * MHZ, 40 * MHZ), (80, 240), [24, 40, 72], 'upll')
 sam3_pmc('sam3x_pmc', 'SAM3X/3A clock tree', 'SAM3X/A datasheet Atmel-11057, PMC', ['^ATSAM3(A|X)'], 84, (1 * MHZ, 40 * MHZ), (80, 240), [17, 45, 58, 70], 'upll', True)
+
+
+# SAM4C / SAM4CM / SAM4CP (dual-core): PLLA = 32 kHz x (MULA + 1) = 8.192 MHz, PLLB from the main clock or PLLA;
+# core 0 = CSS / PRES, core 1 = CPCSS / (CPPRES + 1), both at most 120 MHz (VDDCORE 1.2 V, up to 85 C).
+SAM4C_SRC = [('slck', 'SLCK', 'slck', 0), ('mainck', 'MAINCK', 'mainck', 1), ('plla', 'PLLA', 'pllack', 2), ('pllb', 'PLLB', 'pllbck', 3)]
+add('microchip_sam', sam(
+    'sam4c_pmc', 'SAM4C/4CM/4CP dual-core clock tree', 'SAM4C datasheet DS60001717B, SAM4CM Atmel-11203, SAM4CP16 Atmel-43051/43080, PMC', ['^ATSAM4C'],
+    'hclk', xtal_input(12 * MHZ),
+    [
+        *main_clock([4 * MHZ, 8 * MHZ, 12 * MHZ]), slow_clock(6),
+        {'id': 'mula', 'label': 'PLLA xMULA', 'kind': 'multiplier', 'x': 2, 'y': 5, 'min': 7500000, 'max': 8500000, 'enable': en('CKGR_PLLAR.PLLAEN', 1),
+         'options': [{'id': str(n + 1), 'label': f'x{n + 1}', 'from': 'slck', 'mul': n + 1, 'set': {'CKGR_PLLAR.MULA': hexv(n << 16)}} for n in range(249, 200, -1)] +
+                    [{'id': str(n + 1), 'label': f'x{n + 1}', 'from': 'slck', 'mul': n + 1, 'set': {'CKGR_PLLAR.MULA': hexv(n << 16)}} for n in range(250, 255)],
+         'tooltip': 'PLLA: 32 kHz x 250 = 8.192 MHz (7.5-8.5 MHz).'},
+        factors('pllack', 'PLLADIV2', 4, 5, 'mula', 'PMC_MCKR.PLLADIV2', 12, [(1, 0), (2, 1)]),
+        mux('srcb', 'PLLB source', 2, 1, 'CKGR_PLLBR.SRCB', [('mainck', 'MAINCK', 'mainck', 0), ('plla', 'PLLA', 'mula', 1 << 29)]),
+        span('divb', 'PLLB /DIVB', 3, 1, 'srcb', 'CKGR_PLLBR.DIVB', 0, 1, 255, 'div', min=3 * MHZ, max=32 * MHZ, tooltip='PLLB input: 3-32 MHz.'),
+        span('mulb', 'PLLB xMULB', 4, 1, 'divb', 'CKGR_PLLBR.MULB', 16, 2, 63, 'mul', offset=-1, min=80 * MHZ, max=240 * MHZ, tooltip='PLLB output: 80-240 MHz.'),
+        factors('pllbck', 'PLLBDIV2', 5, 1, 'mulb', 'PMC_MCKR.PLLBDIV2', 13, [(1, 0), (2, 1)]),
+        mux('css', 'Core 0 clock source', 6, 0, 'PMC_MCKR.CSS', SAM4C_SRC),
+        factors('hclk', 'Core 0 MCK (PRES)', 7, 0, 'css', 'PMC_MCKR.PRES', 4, PRES, max=120 * MHZ, consumer=True, tooltip='Core 0 and its buses: at most 120 MHz.'),
+        mux('cpcss', 'Core 1 clock source', 8, 2, 'PMC_MCKR.CPCSS', [*[(i, l, f, n << 16) for i, l, f, n in SAM4C_SRC], ('mck', 'MCK', 'hclk', 4 << 16)]),
+        span('cpmck', 'Core 1 CPMCK (CPPRES)', 9, 2, 'cpcss', 'PMC_MCKR.CPPRES', 20, 1, 16, 'div', offset=-1, max=120 * MHZ, consumer=True, tooltip='Core 1 and its buses: at most 120 MHz.'),
+    ],
+    settings=['CKGR_MOR.MOSCXTBY', 'CKGR_MOR.CFDEN', 'SUPC_MR.OSCBYPASS'],
+    derive=[{'field': 'EEFC_FMR.FWS', 'cases': [{'when': f'f.hclk <= {top * MHZ} && f.cpmck <= 120000000', 'value': hexv(code << 8)} for code, top in enumerate([16, 33, 50, 67, 84, 100])],
+             'default': hexv(6 << 8)}]))
+
+
+# Parts with the clock system of an existing family.
+add('microchip_pic32c', derived(SAM_X7, 'pic32cz_x70_sizes', 'PIC32CZ1038/5125 CA70/MC70 clock tree', 'PIC32CZ CA70/MC70 datasheet, PMC', ['^PIC32CZ(1038|5125)(CA|MC)70']))
+LAN = derived(SAM_D5X, 'lan9255', 'LAN9255 clock tree', 'LAN9255 datasheet (SAM E53 clock system)', ['^LAN9255'])
+# Shorter lists than SAM E5x (which is very slow to solve): the usual generator dividers, DPLL0 and XOSC0 only (DPLL1 and XOSC1
+# are set in the register view), DPLL0 dividers up to 64 and multipliers up to 400.
+LAN['nodes'] = [item for item in LAN['nodes'] if not item['id'].startswith(('dpll1', 'xosc1')) and not item['id'].endswith('1')
+                or item['id'] in ('gclk1', 'gclk0src')]
+for item in LAN['nodes']:
+    if item['id'] in ('gclk0', 'gclk1', 'gclk2'):
+        item['options'] = [o for o in item['options'] if o['id'] in ('1', '1_div1', '2', '3', '4', '6', '8', '12', '16', '24', '32', '48', '64')]
+    elif 'range' in item:
+        item['range'].update({'dfll_mul': {'min': 1400, 'max': 1500}, 'dpll0': {'max': 400}}.get(item['id'], {'max': 64}))
+LAN_IDS = {item['id'] for item in LAN['nodes']} | {None}
+for item in LAN['nodes']:
+    if 'options' in item:
+        item['options'] = [o for o in item['options'] if o.get('from') in LAN_IDS]
+del LAN['inputs']['xosc1']
+LAN['settings'].remove('XOSCCTRL1.XTALEN')
+add('microchip_pic32c', LAN)
+add('microchip_pic32c', derived(SAM_L21, 'wlr089', 'WLR089U0 clock tree', 'WLR089U0 datasheet (SAM R34 clock system)', ['^WLR089']))
+add('microchip_sam', sysctrl_plain('samw25', 'SAMW25 module clock tree', 'SAM D21 datasheet DS40001882, SYSCTRL/GCLK/PM', ['^ATSAMW25'], [24]))
+
+# PIC32CX-BZ modules and further packages. PIC32CX2051BZ66048 already matches the existing graph pic32cx_bz6.
+add('microchip_pic32c', derived(PIC32CX_BZ2, 'wbz45', 'WBZ450/WBZ451 clock tree', PIC32CX_BZ2['source'], ['^WBZ45[01]']))
+add('microchip_pic32c', derived(PIC32CX_BZ3, 'pic32cx_bz36_wbz35', 'PIC32CX-BZ36, WBZ35x and PIC32WM-BZ36 clock tree', PIC32CX_BZ3['source'],
+                                ['^(PIC32CX5109BZ36|WBZ35[01]|PIC32WM_BZ36)']))
+add('microchip_pic32c', derived(PIC32CX_BZ6, 'pic32wm_bz6', 'PIC32WM-BZ6 module clock tree', PIC32CX_BZ6['source'], ['^PIC32WM_BZ6[26]']))
 
 # --- next families ---
 
