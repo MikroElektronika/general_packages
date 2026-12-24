@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "cc32xx",
+  "title": "CC3220 / CC3230 / CC3235 clock tree",
+  "vendor": "Texas Instruments",
+  "source": "CC32xx data sheets, SWRU465",
+  "devices": ["^CC32[23]"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "pll",
+      "label": "PLL 80 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "PLL 80 MHz", "mul": 80000000}
+      ],
+      "tooltip": "Set by the ROM boot loader from the 40 MHz crystal."
+    },
+    {
+      "id": "hclk",
+      "label": "Application core clock",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pll", "div": 1}
+      ],
+      "max": 80000000,
+      "consumer": true
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "pmg1",
+  "title": "EZ-PD PMG1 / CCG, WLC1 clock tree",
+  "vendor": "Infineon",
+  "source": "mtb-pdl-cat2 cy_sysclk and device headers (SRSSLT)",
+  "devices": ["^CYPM", "^CYPD", "^WLC"],
+  "fosc": "sysclk",
+  "inputs": {
+    "extclk": {"label": "EXTCLK frequency", "default": 24000000, "min": 1000000, "max": 48000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "imo",
+      "label": "IMO",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "tooltip": "Internal main oscillator, factory trimmed (24-48 MHz in 4 MHz steps).",
+      "options": [
+        {"id": "24", "label": "24 MHz", "mul": 24000000, "set": {"CLK_IMO_SELECT.FREQ": "00000000"}},
+        {"id": "28", "label": "28 MHz", "mul": 28000000, "set": {"CLK_IMO_SELECT.FREQ": "00000001"}},
+        {"id": "32", "label": "32 MHz", "mul": 32000000, "set": {"CLK_IMO_SELECT.FREQ": "00000002"}},
+        {"id": "36", "label": "36 MHz", "mul": 36000000, "set": {"CLK_IMO_SELECT.FREQ": "00000003"}},
+        {"id": "40", "label": "40 MHz", "mul": 40000000, "set": {"CLK_IMO_SELECT.FREQ": "00000004"}},
+        {"id": "44", "label": "44 MHz", "mul": 44000000, "set": {"CLK_IMO_SELECT.FREQ": "00000005"}},
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"CLK_IMO_SELECT.FREQ": "00000006"}}
+      ]
+    },
+    {
+      "id": "extclk",
+      "label": "EXTCLK",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "extclk",
+      "tooltip": "External clock on the EXTCLK pin."
+    },
+    {
+      "id": "hfsel",
+      "label": "HFCLK source",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "imo", "label": "IMO", "from": "imo", "set": {"CLK_SELECT.HFCLK_SEL": "00000000"}},
+        {"id": "ext", "label": "EXTCLK", "from": "extclk", "set": {"CLK_SELECT.HFCLK_SEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "hfclk",
+      "label": "HFCLK",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfsel", "set": {"CLK_SELECT.HFCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfsel", "set": {"CLK_SELECT.HFCLK_DIV": "00000004"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hfsel", "set": {"CLK_SELECT.HFCLK_DIV": "00000008"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hfsel", "set": {"CLK_SELECT.HFCLK_DIV": "0000000C"}, "div": 8}
+      ],
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (CPU)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00000080"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "000000C0"}, "div": 8}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

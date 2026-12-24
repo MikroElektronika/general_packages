@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "cy8c4_srssv2",
+  "title": "PSoC 4100/4200, M, L and BLE clock tree",
+  "vendor": "Infineon",
+  "source": "PSoC 4 architecture TRMs 001-85634, 001-95223, 001-97952, 001-92738 (clocking system)",
+  "devices": ["^CY8C4[12][0-9][0-9][A-Z][A-Z][A-Z]-(4|M|DM|L|BL)"],
+  "fosc": "sysclk",
+  "inputs": {
+    "extclk": {"label": "EXTCLK frequency", "default": 24000000, "min": 1000000, "max": 48000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "imo",
+      "label": "IMO",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "tooltip": "Internal main oscillator, factory trimmed (3-48 MHz in 1 MHz steps).",
+      "options": [
+        {"id": "3", "label": "3 MHz", "mul": 3000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000003"}},
+        {"id": "4", "label": "4 MHz", "mul": 4000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000004"}},
+        {"id": "5", "label": "5 MHz", "mul": 5000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000005"}},
+        {"id": "6", "label": "6 MHz", "mul": 6000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000006"}},
+        {"id": "7", "label": "7 MHz", "mul": 7000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000007"}},
+        {"id": "8", "label": "8 MHz", "mul": 8000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000008"}},
+        {"id": "9", "label": "9 MHz", "mul": 9000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000009"}},
+        {"id": "10", "label": "10 MHz", "mul": 10000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000000A"}},
+        {"id": "11", "label": "11 MHz", "mul": 11000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000000B"}},
+        {"id": "12", "label": "12 MHz", "mul": 12000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000000C"}},
+        {"id": "13", "label": "13 MHz", "mul": 13000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000000E"}},
+        {"id": "14", "label": "14 MHz", "mul": 14000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000000F"}},
+        {"id": "15", "label": "15 MHz", "mul": 15000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000010"}},
+        {"id": "16", "label": "16 MHz", "mul": 16000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000011"}},
+        {"id": "17", "label": "17 MHz", "mul": 17000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000012"}},
+        {"id": "18", "label": "18 MHz", "mul": 18000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000013"}},
+        {"id": "19", "label": "19 MHz", "mul": 19000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000014"}},
+        {"id": "20", "label": "20 MHz", "mul": 20000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000015"}},
+        {"id": "21", "label": "21 MHz", "mul": 21000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000016"}},
+        {"id": "22", "label": "22 MHz", "mul": 22000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000017"}},
+        {"id": "23", "label": "23 MHz", "mul": 23000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000018"}},
+        {"id": "24", "label": "24 MHz", "mul": 24000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000019"}},
+        {"id": "25", "label": "25 MHz", "mul": 25000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000001B"}},
+        {"id": "26", "label": "26 MHz", "mul": 26000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000001C"}},
+        {"id": "27", "label": "27 MHz", "mul": 27000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000001D"}},
+        {"id": "28", "label": "28 MHz", "mul": 28000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000001E"}},
+        {"id": "29", "label": "29 MHz", "mul": 29000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000001F"}},
+        {"id": "30", "label": "30 MHz", "mul": 30000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000020"}},
+        {"id": "31", "label": "31 MHz", "mul": 31000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000021"}},
+        {"id": "32", "label": "32 MHz", "mul": 32000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000022"}},
+        {"id": "33", "label": "33 MHz", "mul": 33000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000023"}},
+        {"id": "34", "label": "34 MHz", "mul": 34000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000025"}},
+        {"id": "35", "label": "35 MHz", "mul": 35000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000026"}},
+        {"id": "36", "label": "36 MHz", "mul": 36000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000027"}},
+        {"id": "37", "label": "37 MHz", "mul": 37000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000028"}},
+        {"id": "38", "label": "38 MHz", "mul": 38000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000029"}},
+        {"id": "39", "label": "39 MHz", "mul": 39000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000002A"}},
+        {"id": "40", "label": "40 MHz", "mul": 40000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000002B"}},
+        {"id": "41", "label": "41 MHz", "mul": 41000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000002E"}},
+        {"id": "42", "label": "42 MHz", "mul": 42000000, "set": {"CLK_IMO_TRIM2.FREQ": "0000002F"}},
+        {"id": "43", "label": "43 MHz", "mul": 43000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000030"}},
+        {"id": "44", "label": "44 MHz", "mul": 44000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000031"}},
+        {"id": "45", "label": "45 MHz", "mul": 45000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000032"}},
+        {"id": "46", "label": "46 MHz", "mul": 46000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000033"}},
+        {"id": "47", "label": "47 MHz", "mul": 47000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000034"}},
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"CLK_IMO_TRIM2.FREQ": "00000035"}}
+      ]
+    },
+    {
+      "id": "extclk",
+      "label": "EXTCLK",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "extclk",
+      "tooltip": "External clock on the EXTCLK pin (P0.6, BLE parts P0.4)."
+    },
+    {
+      "id": "hfclk",
+      "label": "HFCLK",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "imo", "label": "IMO", "from": "imo", "set": {"CLK_SELECT.DIRECT_SEL": "00000000"}},
+        {"id": "ext", "label": "EXTCLK", "from": "extclk", "set": {"CLK_SELECT.DIRECT_SEL": "00000001"}}
+      ],
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (CPU)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00080000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00100000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00180000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00200000"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00280000"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00300000"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00380000"}, "div": 128}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ],
+  "variants": [
+    {"devices": ["^CY8C41"], "limits": {"sysclk": {"max": 24000000}}}
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "k32l3a60",
+  "title": "NXP K32L3A60 SCG clock tree",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK 26.12 K32L3A60 fsl_clock.c, FRDM-K32L3A6 clock_config.c; data sheet K32L3A rev. 1",
+  "devices": ["^K32L3A60V"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "Slow IRC 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Slow IRC 8 MHz", "mul": 8000000}
+      ]
+    },
+    {
+      "id": "firc48",
+      "label": "FIRC 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "FIRC 48 MHz", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "firc52",
+      "label": "FIRC 52 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "FIRC 52 MHz", "mul": 52000000}
+      ]
+    },
+    {
+      "id": "firc56",
+      "label": "FIRC 56 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "FIRC 56 MHz", "mul": 56000000}
+      ]
+    },
+    {
+      "id": "firc60",
+      "label": "FIRC 60 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "FIRC 60 MHz", "mul": 60000000}
+      ]
+    },
+    {
+      "id": "fll48",
+      "label": "LPFLL 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 5,
+      "options": [
+        {"id": "on", "label": "LPFLL 48 MHz", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "fll72",
+      "label": "LPFLL 72 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 6,
+      "options": [
+        {"id": "on", "label": "LPFLL 72 MHz", "mul": 72000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "Fast IRC frequency (RANGE)",
+      "kind": "mux",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "48", "label": "48 MHz", "from": "firc48", "set": {"SCG_FIRCCFG.RANGE": "00000000"}},
+        {"id": "52", "label": "52 MHz", "from": "firc52", "set": {"SCG_FIRCCFG.RANGE": "00000001"}},
+        {"id": "56", "label": "56 MHz", "from": "firc56", "set": {"SCG_FIRCCFG.RANGE": "00000002"}},
+        {"id": "60", "label": "60 MHz", "from": "firc60", "set": {"SCG_FIRCCFG.RANGE": "00000003"}}
+      ]
+    },
+    {
+      "id": "lpfll",
+      "label": "LPFLL frequency (FSEL)",
+      "kind": "mux",
+      "x": 1,
+      "y": 5,
+      "options": [
+        {"id": "48", "label": "48 MHz", "from": "fll48", "set": {"SCG_LPFLLCFG.FSEL": "00000000"}},
+        {"id": "72", "label": "72 MHz", "from": "fll72", "set": {"SCG_LPFLLCFG.FSEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "scs",
+      "label": "System clock source (SCS)",
+      "kind": "mux",
+      "x": 2,
+      "y": 2,
+      "options": [
+        {"id": "sirc", "label": "Slow IRC", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "Fast IRC", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}},
+        {"id": "lpfll", "label": "LPFLL", "from": "lpfll", "set": {"SCG_RCCR.SCS": "05000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core clock (DIVCORE), both cores",
+      "kind": "divider",
+      "x": 3,
+      "y": 2,
+      "range": {"from": "scs", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVCORE", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 72000000,
+      "consumer": true
+    },
+    {
+      "id": "ext",
+      "label": "External clock (DIVEXT)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVEXT", "lsb": 8, "scale": 1, "offset": -1},
+      "max": 72000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus clock (DIVBUS)",
+      "kind": "divider",
+      "x": 4,
+      "y": 2,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVBUS", "lsb": 4, "scale": 1, "offset": -1},
+      "max": 72000000,
+      "consumer": true
+    },
+    {
+      "id": "slow",
+      "label": "Slow / flash clock (DIVSLOW)",
+      "kind": "divider",
+      "x": 4,
+      "y": 3,
+      "range": {"from": "core", "op": "div", "min": 2, "max": 16, "field": "SCG_RCCR.DIVSLOW", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 24000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["Above 48 MHz the core runs in HSRUN mode: the core supply must be 1.33 - 1.47 V (data sheet table 60)."]
+}

@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "id": "am13e230x",
+  "title": "AM13E230x clock tree",
+  "vendor": "Texas Instruments",
+  "source": "AM13E23019 data sheet SPRSPC3, TI AM13E MCU SDK",
+  "devices": ["^AM13E2301"],
+  "fosc": "mclk",
+  "inputs": {
+    "xtal": {"label": "Crystal frequency", "default": 20000000, "min": 4000000, "max": 25000000}
+  },
+  "settings": ["XTALCR.SE", "HSCLKEN.USEEXTHFCLK"],
+  "nodes": [
+    {
+      "id": "sysosc",
+      "label": "SYSOSC 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "SYSOSC 32 MHz", "mul": 32000000}
+      ],
+      "tooltip": "Internal oscillator."
+    },
+    {
+      "id": "xtal",
+      "label": "XTAL (HFCLK)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "xtal",
+      "enable": {"field": "XTALCR.OSCOFF", "on": "00000000", "off": "00000001", "auto": "both"},
+      "tooltip": "Crystal oscillator, 4-25 MHz."
+    },
+    {
+      "id": "pllref",
+      "label": "SYSPLL reference",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "sysosc", "label": "SYSOSC", "from": "sysosc", "set": {"SYSPLLCFG0.SYSPLLREF": "00000000"}},
+        {"id": "hfclk", "label": "HFCLK", "from": "xtal", "set": {"SYSPLLCFG0.SYSPLLREF": "00000001"}}
+      ]
+    },
+    {
+      "id": "pdiv",
+      "label": "SYSPLL /PDIV",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pllref", "set": {"SYSPLLCFG1.PDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "pllref", "set": {"SYSPLLCFG1.PDIV": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "pllref", "set": {"SYSPLLCFG1.PDIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "pllref", "set": {"SYSPLLCFG1.PDIV": "00000003"}, "div": 8}
+      ],
+      "min": 4000000,
+      "max": 48000000
+    },
+    {
+      "id": "vco",
+      "label": "SYSPLL xQDIV (VCO)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 0,
+      "range": {"from": "pdiv", "op": "mul", "min": 2, "max": 127, "field": "SYSPLLCFG1.QDIV", "lsb": 8, "scale": 1, "offset": -1},
+      "min": 160000000,
+      "max": 500000000,
+      "enable": {"field": "HSCLKEN.SYSPLLEN", "on": "00000100", "off": "00000000", "auto": "both"},
+      "tooltip": "VCO: 160-500 MHz."
+    },
+    {
+      "id": "clk0",
+      "label": "SYSPLLCLK0",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "2", "label": "/2", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000100"}, "div": 4},
+        {"id": "6", "label": "/6", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000200"}, "div": 6},
+        {"id": "8", "label": "/8", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000300"}, "div": 8},
+        {"id": "10", "label": "/10", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000400"}, "div": 10},
+        {"id": "12", "label": "/12", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000500"}, "div": 12},
+        {"id": "14", "label": "/14", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000600"}, "div": 14},
+        {"id": "16", "label": "/16", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000700"}, "div": 16},
+        {"id": "18", "label": "/18", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000800"}, "div": 18},
+        {"id": "20", "label": "/20", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000900"}, "div": 20},
+        {"id": "22", "label": "/22", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000A00"}, "div": 22},
+        {"id": "24", "label": "/24", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000B00"}, "div": 24},
+        {"id": "26", "label": "/26", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000C00"}, "div": 26},
+        {"id": "28", "label": "/28", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000D00"}, "div": 28},
+        {"id": "30", "label": "/30", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000E00"}, "div": 30},
+        {"id": "32", "label": "/32", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK0": "00000F00"}, "div": 32}
+      ],
+      "max": 250000000,
+      "enable": {"field": "SYSPLLCFG0.ENABLECLK0", "on": "00000010", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "clk1",
+      "label": "SYSPLLCLK1",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "2", "label": "/2", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00001000"}, "div": 4},
+        {"id": "6", "label": "/6", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00002000"}, "div": 6},
+        {"id": "8", "label": "/8", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00003000"}, "div": 8},
+        {"id": "10", "label": "/10", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00004000"}, "div": 10},
+        {"id": "12", "label": "/12", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00005000"}, "div": 12},
+        {"id": "14", "label": "/14", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00006000"}, "div": 14},
+        {"id": "16", "label": "/16", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00007000"}, "div": 16},
+        {"id": "18", "label": "/18", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00008000"}, "div": 18},
+        {"id": "20", "label": "/20", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "00009000"}, "div": 20},
+        {"id": "22", "label": "/22", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "0000A000"}, "div": 22},
+        {"id": "24", "label": "/24", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "0000B000"}, "div": 24},
+        {"id": "26", "label": "/26", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "0000C000"}, "div": 26},
+        {"id": "28", "label": "/28", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "0000D000"}, "div": 28},
+        {"id": "30", "label": "/30", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "0000E000"}, "div": 30},
+        {"id": "32", "label": "/32", "from": "vco", "set": {"SYSPLLCFG0.RDIVCLK1": "0000F000"}, "div": 32}
+      ],
+      "max": 250000000,
+      "enable": {"field": "SYSPLLCFG0.ENABLECLK1", "on": "00000020", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hsclk",
+      "label": "HSCLK",
+      "kind": "mux",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "syspll", "label": "SYSPLLCLK0", "from": "clk0", "set": {"HSCLKCFG.HSCLKSEL": "00000000"}},
+        {"id": "hfclk", "label": "HFCLK", "from": "xtal", "set": {"HSCLKCFG.HSCLKSEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "mclk",
+      "label": "MCLK (CPU clock)",
+      "kind": "mux",
+      "x": 6,
+      "y": 0,
+      "options": [
+        {"id": "sysosc", "label": "SYSOSC", "from": "sysosc", "set": {"MCLKCFG.USEHSCLK": "00000000"}},
+        {"id": "hsclk", "label": "HSCLK", "from": "hsclk", "set": {"MCLKCFG.USEHSCLK": "00010000"}}
+      ],
+      "max": 250000000,
+      "consumer": true
+    },
+    {
+      "id": "mclk2",
+      "label": "MCLK/2 domain",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "options": [
+        {"id": "2", "label": "/2", "from": "mclk", "set": {"MCLKCFG.MCLKDIVCFG": "07000000"}, "div": 2}
+      ],
+      "max": 125000000,
+      "consumer": true
+    },
+    {
+      "id": "mclk4",
+      "label": "MCLK/4 domain, ULPCLK",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "options": [
+        {"id": "4", "label": "/4", "from": "mclk", "set": {"MCLKCFG.MCLKDIVCFG": "07000000"}, "div": 4}
+      ],
+      "max": 62500000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "FRDCNTL.RWAIT", "cases": [{"when": "f.mclk <= 100000000", "value": "00000100"}, {"when": "f.mclk <= 150000000", "value": "00000200"}, {"when": "f.mclk <= 200000000", "value": "00000300"}], "default": "00000400"}
+  ]
+}

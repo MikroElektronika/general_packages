@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "mcxe3xx_160",
+  "title": "NXP MCX E31B / E327 / E32B (MC_CGM, 160 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK MCXE31B fsl_clock.c, clock_config.c; data sheet MCXEP172M160FB0 rev. 5.1",
+  "devices": ["^MCXE(31B|327|32B)M[A-Z]{2}$"],
+  "fosc": "core",
+  "inputs": {
+    "fxosc": {"label": "FXOSC", "default": 16000000, "min": 8000000, "max": 40000000}
+  },
+  "settings": ["FXOSC_CTRL.MODE", "FXOSC_CTRL.GM_SEL", "FXOSC_CTRL.EOCV"],
+  "nodes": [
+    {
+      "id": "fxosc",
+      "label": "FXOSC",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "fxosc"
+    },
+    {
+      "id": "firc",
+      "label": "FIRC (48 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "FIRC (48 MHz)", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "rdiv",
+      "label": "PLL / RDIV",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "range": {"from": "fxosc", "op": "div", "min": 1, "max": 7, "field": "PLL_PLLDV.RDIV", "lsb": 12, "scale": 1, "offset": 0},
+      "min": 8000000,
+      "max": 40000000
+    },
+    {
+      "id": "vco",
+      "label": "PLL x MFI (VCO)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "rdiv", "op": "mul", "min": 16, "max": 160, "field": "PLL_PLLDV.MFI", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 640000000,
+      "max": 1280000000
+    },
+    {
+      "id": "odiv2",
+      "label": "PLL / ODIV2",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "range": {"from": "vco", "op": "div", "min": 1, "max": 63, "field": "PLL_PLLDV.ODIV2", "lsb": 25, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "phi0",
+      "label": "PLL PHI0 (/ DIV)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "range": {"from": "odiv2", "op": "div", "min": 1, "max": 16, "field": "PLL_PLLODIV0.DIV", "lsb": 16, "scale": 1, "offset": -1},
+      "min": 48000000,
+      "max": 320000000
+    },
+    {
+      "id": "sys",
+      "label": "System clock (MUX_0)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "firc", "label": "FIRC", "from": "firc", "set": {"MC_CGM_MUX_0_CSC.SELCTL": "00000000"}},
+        {"id": "pll", "label": "PLL PHI0", "from": "phi0", "set": {"MC_CGM_MUX_0_CSC.SELCTL": "08000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "CORE_CLK",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "range": {"from": "sys", "op": "div", "min": 1, "max": 8, "field": "MC_CGM_MUX_0_DC_0.DIV", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 160000000,
+      "consumer": true
+    },
+    {
+      "id": "plat",
+      "label": "AIPS_PLAT_CLK",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "range": {"from": "sys", "op": "div", "min": 1, "max": 8, "field": "MC_CGM_MUX_0_DC_1.DIV", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 80000000,
+      "consumer": true
+    },
+    {
+      "id": "slow",
+      "label": "AIPS_SLOW_CLK",
+      "kind": "divider",
+      "x": 6,
+      "y": 2,
+      "range": {"from": "sys", "op": "div", "min": 1, "max": 16, "field": "MC_CGM_MUX_0_DC_2.DIV", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 40000000,
+      "consumer": true
+    },
+    {
+      "id": "hse",
+      "label": "HSE_CLK",
+      "kind": "divider",
+      "x": 6,
+      "y": 3,
+      "range": {"from": "sys", "op": "div", "min": 1, "max": 8, "field": "MC_CGM_MUX_0_DC_3.DIV", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 80000000,
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "f.plat >= f.slow", "message": "AIPS_SLOW_CLK must not be faster than AIPS_PLAT_CLK"}
+  ],
+  "notes": ["The PLL runs from the FXOSC only: more than 48 MHz needs a crystal or an external clock.", "FXOSC transconductance and start-up counter defaults are those of the NXP board with a 16 MHz crystal."]
+}

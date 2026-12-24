@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "cc26x0",
+  "title": "CC26X0 clock tree",
+  "vendor": "Texas Instruments",
+  "source": "TI SimpleLink SDK driverlib, data sheets",
+  "devices": ["^CC2620$", "^CC2630$", "^CC2640$", "^CC2640R2F$", "^CC2640R2F-Q1$", "^CC2640R2L$", "^CC2650$"],
+  "fosc": "sclkhf",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "rcoschf",
+      "label": "RCOSC_HF 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "RCOSC_HF 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "Internal high-frequency oscillator."
+    },
+    {
+      "id": "xoschf",
+      "label": "XOSC_HF 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "XOSC_HF 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "External 24 MHz crystal, doubled to 48 MHz."
+    },
+    {
+      "id": "sclkhf",
+      "label": "SCLK_HF (CPU clock)",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "rcoschf", "label": "RCOSC_HF", "from": "rcoschf", "set": {"DDI_0_OSC_CTL0.SCLK_HF_SRC_SEL": "00000000"}},
+        {"id": "xoschf", "label": "XOSC_HF", "from": "xoschf", "set": {"DDI_0_OSC_CTL0.SCLK_HF_SRC_SEL": "00000001"}}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

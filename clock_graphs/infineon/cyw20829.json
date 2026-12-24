@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "cyw20829",
+  "title": "AIROC CYW20829 / CYW89829 clock tree",
+  "vendor": "Infineon",
+  "source": "Infineon mtb-pdl-cat1 (cy_sysclk, cyw20829.svd)",
+  "devices": ["^CYW20829", "^CYW89829"],
+  "fosc": "hf0",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "iho",
+      "label": "IHO",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "tooltip": "Internal high-speed oscillator, 48 MHz.",
+      "options": [
+        {"id": "on", "label": "48 MHz", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "imo",
+      "label": "IMO",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "tooltip": "Internal main oscillator, 8 MHz.",
+      "options": [
+        {"id": "on", "label": "8 MHz", "mul": 8000000}
+      ]
+    },
+    {
+      "id": "fll",
+      "label": "FLL",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 0,
+      "tooltip": "Frequency locked loop: IHO x FLL_MULT / FLL_REF_DIV / 2.",
+      "max": 96000000,
+      "options": [
+        {"id": "96", "label": "96 MHz", "from": "iho", "mul": 96, "div": 48, "set": {"CLK_FLL_CONFIG2.FLL_REF_DIV": "0000007D"}},
+        {"id": "80", "label": "80 MHz", "from": "iho", "mul": 80, "div": 48, "set": {"CLK_FLL_CONFIG2.FLL_REF_DIV": "00000096"}},
+        {"id": "75", "label": "75 MHz", "from": "iho", "mul": 75, "div": 48, "set": {"CLK_FLL_CONFIG2.FLL_REF_DIV": "000000A0"}},
+        {"id": "72", "label": "72 MHz", "from": "iho", "mul": 72, "div": 48, "set": {"CLK_FLL_CONFIG2.FLL_REF_DIV": "000000A7"}},
+        {"id": "60", "label": "60 MHz", "from": "iho", "mul": 60, "div": 48, "set": {"CLK_FLL_CONFIG2.FLL_REF_DIV": "000000C8"}}
+      ]
+    },
+    {
+      "id": "hfsel",
+      "label": "CLK_HF0 source",
+      "kind": "mux",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "fll", "label": "FLL", "from": "fll", "set": {"CLK_ROOT_SELECT0.ROOT_MUX": "00000000"}},
+        {"id": "iho", "label": "IHO", "from": "iho", "set": {"CLK_ROOT_SELECT0.ROOT_MUX": "00000001"}},
+        {"id": "imo", "label": "IMO", "from": "imo", "set": {"CLK_ROOT_SELECT0.ROOT_MUX": "00000003"}}
+      ],
+      "max": 96000000
+    },
+    {
+      "id": "hf0",
+      "label": "CLK_HF0 (CPU)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfsel", "set": {"CLK_ROOT_SELECT0.ROOT_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfsel", "set": {"CLK_ROOT_SELECT0.ROOT_DIV": "00000010"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hfsel", "set": {"CLK_ROOT_SELECT0.ROOT_DIV": "00000020"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hfsel", "set": {"CLK_ROOT_SELECT0.ROOT_DIV": "00000030"}, "div": 8}
+      ],
+      "max": 96000000,
+      "consumer": true
+    }
+  ]
+}

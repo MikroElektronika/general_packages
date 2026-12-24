@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "id": "rw61x",
+  "title": "NXP RW610 / RW612 clock tree (260 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK 26.12 RW612 fsl_clock.c, FRDM-RW612 clock_config.c; data sheets RW610 / RW612 rev. 10",
+  "devices": ["^RW61[02](HN|ET|UK)A2I$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "xtal",
+      "label": "Crystal 40 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Crystal 40 MHz", "mul": 40000000}
+      ]
+    },
+    {
+      "id": "lposc",
+      "label": "LPOSC 1 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "LPOSC 1 MHz", "mul": 1000000}
+      ]
+    },
+    {
+      "id": "ffro",
+      "label": "FFRO (T3 PLL) 48.3 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "2560 / 53 MHz", "mul": 2560000000, "div": 53}
+      ]
+    },
+    {
+      "id": "sfro",
+      "label": "SFRO 16 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "SFRO 16 MHz", "mul": 16000000}
+      ]
+    },
+    {
+      "id": "ffro4",
+      "label": "FFRO / 4",
+      "kind": "divider",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "4", "label": "/ 4", "from": "ffro", "div": 4}
+      ]
+    },
+    {
+      "id": "tcpu",
+      "label": "TCPU PLL (FBDIV)",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 4,
+      "range": {"from": "xtal", "op": "mul", "min": 75, "max": 96, "field": "SYSCTL2_PLL_CTRL.TCPU_FBDIV", "lsb": 9, "scale": 1, "offset": 0},
+      "min": 3000000000,
+      "max": 3840000000
+    },
+    {
+      "id": "mci",
+      "label": "TCPU MCI clock / 12",
+      "kind": "divider",
+      "x": 2,
+      "y": 4,
+      "options": [
+        {"id": "12", "label": "/ 12", "from": "tcpu", "div": 12}
+      ]
+    },
+    {
+      "id": "mainpll",
+      "label": "Main PLL clock (MAINPLLCLKDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 4,
+      "range": {"from": "mci", "op": "div", "min": 1, "max": 256, "field": "CLKCTL0_MAINPLLCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "sela",
+      "label": "Main clock source A",
+      "kind": "mux",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "xtal", "label": "40 MHz crystal", "from": "xtal", "set": {"CLKCTL0_MAINCLKSELA.SEL": "00000000"}},
+        {"id": "ffro4", "label": "FFRO / 4", "from": "ffro4", "set": {"CLKCTL0_MAINCLKSELA.SEL": "00000001"}},
+        {"id": "lposc", "label": "LPOSC 1 MHz", "from": "lposc", "set": {"CLKCTL0_MAINCLKSELA.SEL": "00000002"}},
+        {"id": "ffro", "label": "FFRO", "from": "ffro", "set": {"CLKCTL0_MAINCLKSELA.SEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "main",
+      "label": "Main clock",
+      "kind": "mux",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "a", "label": "Source A", "from": "sela", "set": {"CLKCTL0_MAINCLKSELB.SEL": "00000000"}},
+        {"id": "sfro", "label": "SFRO 16 MHz", "from": "sfro", "set": {"CLKCTL0_MAINCLKSELB.SEL": "00000001"}},
+        {"id": "pll", "label": "Main PLL", "from": "mainpll", "set": {"CLKCTL0_MAINCLKSELB.SEL": "00000002"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "CPU / AHB clock (SYSCPUAHBCLKDIV)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 256, "field": "CLKCTL0_SYSCPUAHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 260000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["Every RW61x design has the 40 MHz crystal (boot ROM, PLLs and radio). A 38.4 MHz crystal is not covered."]
+}

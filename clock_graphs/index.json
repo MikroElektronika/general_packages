@@ -254,12 +254,181 @@
       ]
     },
     {
+      "id": "aducm360",
+      "file": "adi/aducm360.json",
+      "vendor": "Analog Devices",
+      "title": "ADUCM360 / ADUCM361 clock tree",
+      "devices": [
+        "^ADUCM360$",
+        "^ADUCM361$"
+      ]
+    },
+    {
+      "id": "aducm362",
+      "file": "adi/aducm362.json",
+      "vendor": "Analog Devices",
+      "title": "ADUCM362 / ADUCM363 clock tree",
+      "devices": [
+        "^ADUCM362$",
+        "^ADUCM363$"
+      ]
+    },
+    {
+      "id": "max32620",
+      "file": "adi/max32620.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32620 / MAX32621 clock tree",
+      "devices": [
+        "^MAX32620$",
+        "^MAX32621$"
+      ]
+    },
+    {
+      "id": "max32625",
+      "file": "adi/max32625.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32625 / MAX32626 clock tree",
+      "devices": [
+        "^MAX32625$",
+        "^MAX32626$"
+      ]
+    },
+    {
+      "id": "max3263x",
+      "file": "adi/max3263x.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32630 / MAX32631 clock tree",
+      "devices": [
+        "^MAX32630$",
+        "^MAX32631$"
+      ]
+    },
+    {
+      "id": "max32650",
+      "file": "adi/max32650.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32650 / MAX32652 clock tree",
+      "devices": [
+        "^MAX32650$",
+        "^MAX32652$"
+      ]
+    },
+    {
+      "id": "max32655",
+      "file": "adi/max32655.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32655 clock tree",
+      "devices": [
+        "^MAX32655$"
+      ]
+    },
+    {
+      "id": "max32657",
+      "file": "adi/max32657.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32657 clock tree",
+      "devices": [
+        "^MAX32657$"
+      ]
+    },
+    {
+      "id": "max32660",
+      "file": "adi/max32660.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32660 clock tree",
+      "devices": [
+        "^MAX32660$"
+      ]
+    },
+    {
+      "id": "max32662",
+      "file": "adi/max32662.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32662 clock tree",
+      "devices": [
+        "^MAX32662$"
+      ]
+    },
+    {
+      "id": "max32665",
+      "file": "adi/max32665.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32665 / MAX32666 clock tree",
+      "devices": [
+        "^MAX32665$",
+        "^MAX32666$"
+      ]
+    },
+    {
+      "id": "max32670",
+      "file": "adi/max32670.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32670 clock tree",
+      "devices": [
+        "^MAX32670$"
+      ]
+    },
+    {
+      "id": "max32672",
+      "file": "adi/max32672.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32672 clock tree",
+      "devices": [
+        "^MAX32672$"
+      ]
+    },
+    {
+      "id": "max32675",
+      "file": "adi/max32675.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32675 clock tree",
+      "devices": [
+        "^MAX32675$"
+      ]
+    },
+    {
+      "id": "max32675c",
+      "file": "adi/max32675c.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32675C clock tree",
+      "devices": [
+        "^MAX32675C$"
+      ]
+    },
+    {
+      "id": "max32680",
+      "file": "adi/max32680.json",
+      "vendor": "Analog Devices",
+      "title": "MAX32680 clock tree",
+      "devices": [
+        "^MAX32680$"
+      ]
+    },
+    {
       "id": "max32690",
       "file": "adi/max32690.json",
       "vendor": "Analog Devices",
       "title": "MAX32690 clock tree",
       "devices": [
         "^MAX32690"
+      ]
+    },
+    {
+      "id": "max78000",
+      "file": "adi/max78000.json",
+      "vendor": "Analog Devices",
+      "title": "MAX78000 clock tree",
+      "devices": [
+        "^MAX78000$"
+      ]
+    },
+    {
+      "id": "max78002",
+      "file": "adi/max78002.json",
+      "vendor": "Analog Devices",
+      "title": "MAX78002 clock tree",
+      "devices": [
+        "^MAX78002$"
       ]
     },
     {
@@ -2431,6 +2600,34 @@
       ]
     },
     {
+      "id": "cy8c40",
+      "file": "infineon/cy8c40.json",
+      "vendor": "Infineon",
+      "title": "PSoC 4000 clock tree",
+      "devices": [
+        "^CY8C401[34]"
+      ]
+    },
+    {
+      "id": "cy8c4_srssv2",
+      "file": "infineon/cy8c4_srssv2.json",
+      "vendor": "Infineon",
+      "title": "PSoC 4100/4200, M, L and BLE clock tree",
+      "devices": [
+        "^CY8C4[12][0-9][0-9][A-Z][A-Z][A-Z]-(4|M|DM|L|BL)"
+      ]
+    },
+    {
+      "id": "cyw20829",
+      "file": "infineon/cyw20829.json",
+      "vendor": "Infineon",
+      "title": "AIROC CYW20829 / CYW89829 clock tree",
+      "devices": [
+        "^CYW20829",
+        "^CYW89829"
+      ]
+    },
+    {
       "id": "fm0p_s6e1a",
       "file": "infineon/fm0p_s6e1a.json",
       "vendor": "Infineon",
@@ -2471,12 +2668,69 @@
       ]
     },
     {
+      "id": "imotion",
+      "file": "infineon/imotion.json",
+      "vendor": "Infineon",
+      "title": "iMOTION IMC300A / IMD70xA clock tree (XMC1400 MCU)",
+      "devices": [
+        "^IMC30",
+        "^IMD70"
+      ]
+    },
+    {
+      "id": "pmg1",
+      "file": "infineon/pmg1.json",
+      "vendor": "Infineon",
+      "title": "EZ-PD PMG1 / CCG, WLC1 clock tree",
+      "devices": [
+        "^CYPM",
+        "^CYPD",
+        "^WLC"
+      ]
+    },
+    {
       "id": "psoc4",
       "file": "infineon/psoc4.json",
       "vendor": "Infineon",
       "title": "PSOC 4 clock tree",
       "devices": [
-        "^CY8C4"
+        "^CY8C4(?!01[34]|[12][0-9][0-9][A-Z][A-Z][A-Z]-(4|M|DM|L|BL))"
+      ]
+    },
+    {
+      "id": "tle984x",
+      "file": "infineon/tle984x.json",
+      "vendor": "Infineon",
+      "title": "MOTIX TLE984x clock tree",
+      "devices": [
+        "^TLE984"
+      ]
+    },
+    {
+      "id": "tle985x",
+      "file": "infineon/tle985x.json",
+      "vendor": "Infineon",
+      "title": "MOTIX TLE985x clock tree",
+      "devices": [
+        "^TLE985"
+      ]
+    },
+    {
+      "id": "tle987x",
+      "file": "infineon/tle987x.json",
+      "vendor": "Infineon",
+      "title": "MOTIX TLE986x/TLE987x clock tree",
+      "devices": [
+        "^TLE98[67]"
+      ]
+    },
+    {
+      "id": "tle989x",
+      "file": "infineon/tle989x.json",
+      "vendor": "Infineon",
+      "title": "MOTIX TLE988x/TLE989x clock tree",
+      "devices": [
+        "^TLE98[89]"
       ]
     },
     {
@@ -4687,6 +4941,96 @@
       ]
     },
     {
+      "id": "lan9255",
+      "file": "microchip_pic32c/lan9255.json",
+      "vendor": "Microchip",
+      "title": "LAN9255 clock tree",
+      "devices": [
+        "^LAN9255"
+      ]
+    },
+    {
+      "id": "mec170x",
+      "file": "microchip_pic32c/mec170x.json",
+      "vendor": "Microchip",
+      "title": "MEC170x clock tree",
+      "devices": [
+        "^MEC170[1345]"
+      ]
+    },
+    {
+      "id": "mec172x",
+      "file": "microchip_pic32c/mec172x.json",
+      "vendor": "Microchip",
+      "title": "MEC172x clock tree",
+      "devices": [
+        "^MEC172[13457]N"
+      ]
+    },
+    {
+      "id": "mec174x_175x",
+      "file": "microchip_pic32c/mec174x_175x.json",
+      "vendor": "Microchip",
+      "title": "MEC174x/MEC175x clock tree",
+      "devices": [
+        "^MEC17(43Q|5[379][BQ])"
+      ]
+    },
+    {
+      "id": "pic32ck_sg_gc",
+      "file": "microchip_pic32c/pic32ck_sg_gc.json",
+      "vendor": "Microchip",
+      "title": "PIC32CK SG/GC clock tree",
+      "devices": [
+        "^PIC32CK"
+      ]
+    },
+    {
+      "id": "pic32cm_gv00",
+      "file": "microchip_pic32c/pic32cm_gv00.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM GV00 clock tree",
+      "devices": [
+        "^PIC32CM[0-9]{4}GV00"
+      ]
+    },
+    {
+      "id": "pic32cm_jh_mc",
+      "file": "microchip_pic32c/pic32cm_jh_mc.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM JH00/JH01/MC00 clock tree",
+      "devices": [
+        "^PIC32CM[0-9]{4}(JH0[01]|MC00)"
+      ]
+    },
+    {
+      "id": "pic32cm_le_ls",
+      "file": "microchip_pic32c/pic32cm_le_ls.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM LE00/LS00/LS60 clock tree",
+      "devices": [
+        "^PIC32CM[0-9]{4}L[ES][06]0"
+      ]
+    },
+    {
+      "id": "pic32cm_pl10",
+      "file": "microchip_pic32c/pic32cm_pl10.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM PL10 clock tree",
+      "devices": [
+        "^PIC32CM[0-9]{4}PL10"
+      ]
+    },
+    {
+      "id": "pic32cm_sg00_gc00",
+      "file": "microchip_pic32c/pic32cm_sg00_gc00.json",
+      "vendor": "Microchip",
+      "title": "PIC32CM SG00/GC00 clock tree",
+      "devices": [
+        "^PIC32CM5112(SG|GC)00"
+      ]
+    },
+    {
       "id": "pic32cx_bz2",
       "file": "microchip_pic32c/pic32cx_bz2.json",
       "vendor": "Microchip",
@@ -4702,6 +5046,15 @@
       "title": "PIC32CX-BZ3 clock tree",
       "devices": [
         "^PIC32CX5109BZ31"
+      ]
+    },
+    {
+      "id": "pic32cx_bz36_wbz35",
+      "file": "microchip_pic32c/pic32cx_bz36_wbz35.json",
+      "vendor": "Microchip",
+      "title": "PIC32CX-BZ36, WBZ35x and PIC32WM-BZ36 clock tree",
+      "devices": [
+        "^(PIC32CX5109BZ36|WBZ35[01]|PIC32WM_BZ36)"
       ]
     },
     {
@@ -4765,6 +5118,51 @@
       "title": "PIC32CZ CA80/CA90/CA91 clock tree",
       "devices": [
         "^PIC32CZ(2051|4010|8110)CA(80|90|91)"
+      ]
+    },
+    {
+      "id": "pic32cz_x70_sizes",
+      "file": "microchip_pic32c/pic32cz_x70_sizes.json",
+      "vendor": "Microchip",
+      "title": "PIC32CZ1038/5125 CA70/MC70 clock tree",
+      "devices": [
+        "^PIC32CZ(1038|5125)(CA|MC)70"
+      ]
+    },
+    {
+      "id": "pic32wm_bz6",
+      "file": "microchip_pic32c/pic32wm_bz6.json",
+      "vendor": "Microchip",
+      "title": "PIC32WM-BZ6 module clock tree",
+      "devices": [
+        "^PIC32WM_BZ6[26]"
+      ]
+    },
+    {
+      "id": "upd301",
+      "file": "microchip_pic32c/upd301.json",
+      "vendor": "Microchip",
+      "title": "UPD301B/C clock tree",
+      "devices": [
+        "^UPD301[BC]"
+      ]
+    },
+    {
+      "id": "wbz45",
+      "file": "microchip_pic32c/wbz45.json",
+      "vendor": "Microchip",
+      "title": "WBZ450/WBZ451 clock tree",
+      "devices": [
+        "^WBZ45[01]"
+      ]
+    },
+    {
+      "id": "wlr089",
+      "file": "microchip_pic32c/wlr089.json",
+      "vendor": "Microchip",
+      "title": "WLR089U0 clock tree",
+      "devices": [
+        "^WLR089"
       ]
     },
     {
@@ -4924,12 +5322,57 @@
       ]
     },
     {
+      "id": "sam3n_pmc",
+      "file": "microchip_sam/sam3n_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM3N clock tree",
+      "devices": [
+        "^ATSAM3N"
+      ]
+    },
+    {
+      "id": "sam3s_pmc",
+      "file": "microchip_sam/sam3s_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM3S/SD8 clock tree",
+      "devices": [
+        "^ATSAM3S"
+      ]
+    },
+    {
+      "id": "sam3u_pmc",
+      "file": "microchip_sam/sam3u_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM3U clock tree",
+      "devices": [
+        "^ATSAM3U"
+      ]
+    },
+    {
+      "id": "sam3x_pmc",
+      "file": "microchip_sam/sam3x_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM3X/3A clock tree",
+      "devices": [
+        "^ATSAM3(A|X)"
+      ]
+    },
+    {
       "id": "sam4_pmc",
       "file": "microchip_sam/sam4_pmc.json",
       "vendor": "Microchip",
       "title": "SAM4E/4N/4S clock tree",
       "devices": [
         "^ATSAM4(E|N|S)"
+      ]
+    },
+    {
+      "id": "sam4c_pmc",
+      "file": "microchip_sam/sam4c_pmc.json",
+      "vendor": "Microchip",
+      "title": "SAM4C/4CM/4CP dual-core clock tree",
+      "devices": [
+        "^ATSAM4C"
       ]
     },
     {
@@ -4997,6 +5440,15 @@
       ]
     },
     {
+      "id": "sam_l10_l11",
+      "file": "microchip_sam/sam_l10_l11.json",
+      "vendor": "Microchip",
+      "title": "SAM L10/L11 clock tree",
+      "devices": [
+        "^ATSAML1[01]"
+      ]
+    },
+    {
       "id": "sam_l21_r3x",
       "file": "microchip_sam/sam_l21_r3x.json",
       "vendor": "Microchip",
@@ -5021,6 +5473,15 @@
       "title": "SAM RH71/RH707 clock tree",
       "devices": [
         "^ATSAMRH7(1|07)"
+      ]
+    },
+    {
+      "id": "samw25",
+      "file": "microchip_sam/samw25.json",
+      "vendor": "Microchip",
+      "title": "SAMW25 module clock tree",
+      "devices": [
+        "^ATSAMW25"
       ]
     },
     {
@@ -5781,6 +6242,54 @@
       ]
     },
     {
+      "id": "k32l3a60",
+      "file": "nxp_k32l3/k32l3a60.json",
+      "vendor": "NXP",
+      "title": "NXP K32L3A60 SCG clock tree",
+      "devices": [
+        "^K32L3A60V"
+      ]
+    },
+    {
+      "id": "k32w0",
+      "file": "nxp_k32w0/k32w0.json",
+      "vendor": "NXP",
+      "title": "NXP K32W0x1 / JN518x / QN90x0 (48 MHz)",
+      "devices": [
+        "^K32W0[46]1(A|AM)?$",
+        "^JN518[89]T?HN$",
+        "^QN90[39]0T?HN$"
+      ]
+    },
+    {
+      "id": "k70f",
+      "file": "nxp_k70/k70f.json",
+      "vendor": "NXP",
+      "title": "Kinetis K70 MCG FLL clock tree (FlexBus divider)",
+      "devices": [
+        "^(MK70FN1M0VMJ12|MK70FX512VMJ12|MK70FN1M0VMJ15|MK70FX512VMJ15)$"
+      ]
+    },
+    {
+      "id": "kea64",
+      "file": "nxp_kea/kea64.json",
+      "vendor": "NXP",
+      "title": "NXP KEA64 ICS clock tree (40 MHz)",
+      "devices": [
+        "^S9KEAZN(16|32|64)"
+      ]
+    },
+    {
+      "id": "kea8_kea128",
+      "file": "nxp_kea/kea8_kea128.json",
+      "vendor": "NXP",
+      "title": "NXP KEA8 / KEA128 ICS clock tree (48 MHz)",
+      "devices": [
+        "^S9KEAZN8",
+        "^S9KEAZ(64|128)"
+      ]
+    },
+    {
       "id": "kinetis_k02f_kv3x",
       "file": "nxp_kinetis/kinetis_k02f_kv3x.json",
       "vendor": "NXP",
@@ -6297,6 +6806,16 @@
       ]
     },
     {
+      "id": "lpc540xx",
+      "file": "nxp_lpc540/lpc540xx.json",
+      "vendor": "NXP",
+      "title": "NXP LPC540xx / LPC54S0xx FRO / system PLL clock tree (180 MHz)",
+      "devices": [
+        "^LPC540",
+        "^LPC54S0"
+      ]
+    },
+    {
       "id": "mcxa13x_15x_nofpu",
       "file": "nxp_mcx/mcxa13x_15x_nofpu.json",
       "vendor": "NXP",
@@ -6544,6 +7063,98 @@
         "^MCXC162VFM$",
         "^MCXC162VFT$",
         "^MCXC162VLF$"
+      ]
+    },
+    {
+      "id": "mcxe24x",
+      "file": "nxp_mcxe/mcxe24x.json",
+      "vendor": "NXP",
+      "title": "NXP MCX E245 / E246 / E247 (SCG, 112 MHz)",
+      "devices": [
+        "^MCXE24[567]V[A-Z]{2}$"
+      ]
+    },
+    {
+      "id": "mcxe31x_120",
+      "file": "nxp_mcxe/mcxe31x_120.json",
+      "vendor": "NXP",
+      "title": "NXP MCX E315 / E316 / E317 (MC_CGM, 120 MHz)",
+      "devices": [
+        "^MCXE31[567]M[A-Z]{2}$"
+      ]
+    },
+    {
+      "id": "mcxe3xx_160",
+      "file": "nxp_mcxe/mcxe3xx_160.json",
+      "vendor": "NXP",
+      "title": "NXP MCX E31B / E327 / E32B (MC_CGM, 160 MHz)",
+      "devices": [
+        "^MCXE(31B|327|32B)M[A-Z]{2}$"
+      ]
+    },
+    {
+      "id": "mcxl14x",
+      "file": "nxp_mcxl/mcxl14x.json",
+      "vendor": "NXP",
+      "title": "NXP MCX L142 / L143 / L144 (SCG, 48 MHz)",
+      "devices": [
+        "^MCXL14[234]V[A-Z]{2}$"
+      ]
+    },
+    {
+      "id": "mcxl25x",
+      "file": "nxp_mcxl/mcxl25x.json",
+      "vendor": "NXP",
+      "title": "NXP MCX L253 / L254 / L255 (SCG, 96 MHz)",
+      "devices": [
+        "^MCXL25[345]V[A-Z]{2}$"
+      ]
+    },
+    {
+      "id": "mcxn",
+      "file": "nxp_mcxn/mcxn.json",
+      "vendor": "NXP",
+      "title": "NXP MCX N23x / N24x / N52x-N55x / N94x (FRO12M / FRO_HF / PLL0, 150 MHz)",
+      "devices": [
+        "^MCXN(23[56]|24[67]T?|5[2-5][67][ST]?|94[67]T?)[VC][A-Z]{2}$"
+      ]
+    },
+    {
+      "id": "mcxw23x",
+      "file": "nxp_mcxw/mcxw23x.json",
+      "vendor": "NXP",
+      "title": "NXP MCX W235 / W236 (32 MHz)",
+      "devices": [
+        "^MCXW23[56][AB]I(HN|UK)AR$"
+      ]
+    },
+    {
+      "id": "mcxw7x",
+      "file": "nxp_mcxw/mcxw7x.json",
+      "vendor": "NXP",
+      "title": "NXP KW47 / MCX W71 / MCX W72 / K32W148 SCG clock tree",
+      "devices": [
+        "^KW47[BZ]",
+        "^MCXW7[12][67]",
+        "^K32W148"
+      ]
+    },
+    {
+      "id": "qn908x",
+      "file": "nxp_qn908x/qn908x.json",
+      "vendor": "NXP",
+      "title": "NXP QN9080 / QN9083 (32 MHz)",
+      "devices": [
+        "^QN908[03][CD](HN|UK)$"
+      ]
+    },
+    {
+      "id": "rw61x",
+      "file": "nxp_rw61x/rw61x.json",
+      "vendor": "NXP",
+      "title": "NXP RW610 / RW612 clock tree (260 MHz)",
+      "devices": [
+        "^RW61[02](HN|ET|UK)A2I$"
       ]
     },
     {
@@ -7460,6 +8071,24 @@
       ]
     },
     {
+      "id": "bluenrg_1_2",
+      "file": "stm32/bluenrg_1_2.json",
+      "vendor": "STMicroelectronics",
+      "title": "BlueNRG-1 and BlueNRG-2 system clock tree",
+      "devices": [
+        "^BLUENRG-[12]"
+      ]
+    },
+    {
+      "id": "bluenrg_lp",
+      "file": "stm32/bluenrg_lp.json",
+      "vendor": "STMicroelectronics",
+      "title": "BlueNRG-LP and BlueNRG-LPS system clock tree",
+      "devices": [
+        "^BLUENRG-3"
+      ]
+    },
+    {
       "id": "stm32c0",
       "file": "stm32/stm32c0.json",
       "vendor": "STMicroelectronics",
@@ -7484,6 +8113,24 @@
       "title": "STM32C051/C091/C092 system clock tree",
       "devices": [
         "^STM32C0(51|9[12])"
+      ]
+    },
+    {
+      "id": "stm32c5",
+      "file": "stm32/stm32c5.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32C53x/C54x/C55x/C56x/C59x/C5A3 system clock tree",
+      "devices": [
+        "^STM32C5([3-9]|A)"
+      ]
+    },
+    {
+      "id": "stm32c5_200",
+      "file": "stm32/stm32c5_200.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32C5J1/C5K1/C5P1/C5Q1 system clock tree",
+      "devices": [
+        "^STM32C5[JKPQ]"
       ]
     },
     {
@@ -7577,6 +8224,15 @@
       ]
     },
     {
+      "id": "stm32g5",
+      "file": "stm32/stm32g5.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32G5 system clock tree",
+      "devices": [
+        "^STM32G5"
+      ]
+    },
+    {
       "id": "stm32h5",
       "file": "stm32/stm32h5.json",
       "vendor": "STMicroelectronics",
@@ -7601,6 +8257,15 @@
       "title": "STM32H7A3/H7B0/H7B3 system clock tree",
       "devices": [
         "^STM32H7[AB]"
+      ]
+    },
+    {
+      "id": "stm32h7p",
+      "file": "stm32/stm32h7p.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32H7P system clock tree",
+      "devices": [
+        "^STM32H7P"
       ]
     },
     {
@@ -7649,6 +8314,15 @@
       ]
     },
     {
+      "id": "stm32n6",
+      "file": "stm32/stm32n6.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32N6 system clock tree",
+      "devices": [
+        "^STM32N6"
+      ]
+    },
+    {
       "id": "stm32u0",
       "file": "stm32/stm32u0.json",
       "vendor": "STMicroelectronics",
@@ -7676,12 +8350,259 @@
       ]
     },
     {
+      "id": "stm32wb",
+      "file": "stm32/stm32wb.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32WB35/WB55/WB5M system clock tree (CPU1)",
+      "devices": [
+        "^STM32WB(35|55|5M)"
+      ]
+    },
+    {
+      "id": "stm32wb0",
+      "file": "stm32/stm32wb0.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32WB05/06/07/09 system clock tree",
+      "devices": [
+        "^STM32WB0"
+      ]
+    },
+    {
+      "id": "stm32wb_value",
+      "file": "stm32/stm32wb_value.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32WB10/WB15/WB1M/WB30/WB50 system clock tree (CPU1)",
+      "devices": [
+        "^STM32WB(10|15|1M|30|50)"
+      ]
+    },
+    {
+      "id": "stm32wba",
+      "file": "stm32/stm32wba.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32WBA5x/WBA6x system clock tree",
+      "devices": [
+        "^STM32WBA[56]"
+      ]
+    },
+    {
+      "id": "stm32wba2",
+      "file": "stm32/stm32wba2.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32WBA2x system clock tree",
+      "devices": [
+        "^STM32WBA2"
+      ]
+    },
+    {
       "id": "stm32wl",
       "file": "stm32/stm32wl.json",
       "vendor": "STMicroelectronics",
       "title": "STM32WLE/WL5x system clock tree (CPU1)",
       "devices": [
         "^STM32WL[E5]"
+      ]
+    },
+    {
+      "id": "stm32wl3",
+      "file": "stm32/stm32wl3.json",
+      "vendor": "STMicroelectronics",
+      "title": "STM32WL3x system clock tree",
+      "devices": [
+        "^STM32WL3"
+      ]
+    },
+    {
+      "id": "stspin32f0",
+      "file": "stm32/stspin32f0.json",
+      "vendor": "STMicroelectronics",
+      "title": "STSPIN32F0x (STM32F031) system clock tree",
+      "devices": [
+        "^STSPIN32F0"
+      ]
+    },
+    {
+      "id": "stspin32g0",
+      "file": "stm32/stspin32g0.json",
+      "vendor": "STMicroelectronics",
+      "title": "STSPIN32G0x (STM32G031) system clock tree",
+      "devices": [
+        "^STSPIN32G0"
+      ]
+    },
+    {
+      "id": "stspin32g4",
+      "file": "stm32/stspin32g4.json",
+      "vendor": "STMicroelectronics",
+      "title": "STSPIN32G4 (STM32G431) system clock tree",
+      "devices": [
+        "^STSPIN32G4"
+      ]
+    },
+    {
+      "id": "am13e230x",
+      "file": "ti/am13e230x.json",
+      "vendor": "Texas Instruments",
+      "title": "AM13E230x clock tree",
+      "devices": [
+        "^AM13E2301"
+      ]
+    },
+    {
+      "id": "cc13x0",
+      "file": "ti/cc13x0.json",
+      "vendor": "Texas Instruments",
+      "title": "CC13X0 clock tree",
+      "devices": [
+        "^CC1310F128$",
+        "^CC1310F32$",
+        "^CC1310F64$",
+        "^CC1350$"
+      ]
+    },
+    {
+      "id": "cc13x1_cc26x1",
+      "file": "ti/cc13x1_cc26x1.json",
+      "vendor": "Texas Instruments",
+      "title": "CC13X1 / CC26X1 clock tree",
+      "devices": [
+        "^CC1311P3$",
+        "^CC1311R3$",
+        "^CC2651P3$",
+        "^CC2651R3$",
+        "^CC2651R3SIPA$"
+      ]
+    },
+    {
+      "id": "cc13x2_cc26x2",
+      "file": "ti/cc13x2_cc26x2.json",
+      "vendor": "Texas Instruments",
+      "title": "CC13X2 / CC26X2 clock tree",
+      "devices": [
+        "^CC1312PSIP$",
+        "^CC1312R$",
+        "^CC1352P$",
+        "^CC1352R$",
+        "^CC2642R$",
+        "^CC2642R-Q1$",
+        "^CC2652P$",
+        "^CC2652PSIP$",
+        "^CC2652R$",
+        "^CC2652RSIP$",
+        "^CC2662R-Q1$"
+      ]
+    },
+    {
+      "id": "cc13x2x7_cc26x2x7",
+      "file": "ti/cc13x2x7_cc26x2x7.json",
+      "vendor": "Texas Instruments",
+      "title": "CC13X2X7 / CC26X2X7 clock tree",
+      "devices": [
+        "^CC1312R7$",
+        "^CC1352P7$",
+        "^CC2652P7$",
+        "^CC2652R7$"
+      ]
+    },
+    {
+      "id": "cc13x4_cc26x4",
+      "file": "ti/cc13x4_cc26x4.json",
+      "vendor": "Texas Instruments",
+      "title": "CC13X4 / CC26X4 clock tree",
+      "devices": [
+        "^CC1314R10$",
+        "^CC1354P10$",
+        "^CC1354R10$",
+        "^CC2674P10$",
+        "^CC2674R10$"
+      ]
+    },
+    {
+      "id": "cc23x0r5",
+      "file": "ti/cc23x0r5.json",
+      "vendor": "Texas Instruments",
+      "title": "CC23X0R5 clock tree",
+      "devices": [
+        "^CC2340R22$",
+        "^CC2340R52$",
+        "^CC2340R52-Q1$",
+        "^CC2340R53$",
+        "^CC2340R53-Q1$"
+      ]
+    },
+    {
+      "id": "cc23x1r10",
+      "file": "ti/cc23x1r10.json",
+      "vendor": "Texas Instruments",
+      "title": "CC23X1R10 clock tree",
+      "devices": [
+        "^CC2341R10$"
+      ]
+    },
+    {
+      "id": "cc2538",
+      "file": "ti/cc2538.json",
+      "vendor": "Texas Instruments",
+      "title": "CC2538 clock tree",
+      "devices": [
+        "^CC2538"
+      ]
+    },
+    {
+      "id": "cc2652rb",
+      "file": "ti/cc2652rb.json",
+      "vendor": "Texas Instruments",
+      "title": "CC2652RB clock tree",
+      "devices": [
+        "^CC2652RB$"
+      ]
+    },
+    {
+      "id": "cc26x0",
+      "file": "ti/cc26x0.json",
+      "vendor": "Texas Instruments",
+      "title": "CC26X0 clock tree",
+      "devices": [
+        "^CC2620$",
+        "^CC2630$",
+        "^CC2640$",
+        "^CC2640R2F$",
+        "^CC2640R2F-Q1$",
+        "^CC2640R2L$",
+        "^CC2650$"
+      ]
+    },
+    {
+      "id": "cc27xxx10",
+      "file": "ti/cc27xxx10.json",
+      "vendor": "Texas Instruments",
+      "title": "CC27XXX10 clock tree",
+      "devices": [
+        "^CC2744R7-Q1$",
+        "^CC2745P10-Q1$",
+        "^CC2745R10-Q1$",
+        "^CC2745R7-Q1$",
+        "^CC2755P10$",
+        "^CC2755R10$",
+        "^CC2755R7$"
+      ]
+    },
+    {
+      "id": "cc32xx",
+      "file": "ti/cc32xx.json",
+      "vendor": "Texas Instruments",
+      "title": "CC3220 / CC3230 / CC3235 clock tree",
+      "devices": [
+        "^CC32[23]"
+      ]
+    },
+    {
+      "id": "msp432e4",
+      "file": "ti/msp432e4.json",
+      "vendor": "Texas Instruments",
+      "title": "MSP432E4 system clock tree",
+      "devices": [
+        "^MSP432E4"
       ]
     },
     {
@@ -7701,6 +8622,34 @@
       "title": "MSPM0C clock tree",
       "devices": [
         "^MSPM0C110[34]"
+      ]
+    },
+    {
+      "id": "mspm0h",
+      "file": "ti/mspm0h.json",
+      "vendor": "Texas Instruments",
+      "title": "MSPM0H / MSP32x031 clock tree",
+      "devices": [
+        "^MSPM0H",
+        "^MSP32[CG]031"
+      ]
+    },
+    {
+      "id": "mspm33c321x",
+      "file": "ti/mspm33c321x.json",
+      "vendor": "Texas Instruments",
+      "title": "MSPM33C321x clock tree",
+      "devices": [
+        "^MSPM33C321"
+      ]
+    },
+    {
+      "id": "msps003",
+      "file": "ti/msps003.json",
+      "vendor": "Texas Instruments",
+      "title": "MSPS003 clock tree",
+      "devices": [
+        "^MSPS003"
       ]
     },
     {

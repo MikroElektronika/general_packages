@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "cc2538",
+  "title": "CC2538 clock tree",
+  "vendor": "Texas Instruments",
+  "source": "CC2538 data sheet SWRS096D, TI hw_sys_ctrl.h",
+  "devices": ["^CC2538"],
+  "fosc": "sysclk",
+  "inputs": {},
+  "settings": ["CLOCK_CTRL.AMP_DET", "CLOCK_CTRL.OSC_PD", "CLOCK_CTRL.OSC32K", "CLOCK_CTRL.OSC32K_CALDIS"],
+  "nodes": [
+    {
+      "id": "rcosc",
+      "label": "HF RCOSC 16 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HF RCOSC 16 MHz", "mul": 16000000}
+      ],
+      "tooltip": "Internal 16 MHz RC oscillator."
+    },
+    {
+      "id": "xosc",
+      "label": "XOSC 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "XOSC 32 MHz", "mul": 32000000}
+      ],
+      "tooltip": "External 32 MHz crystal (needed for the radio and USB)."
+    },
+    {
+      "id": "osc",
+      "label": "System clock oscillator",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "rcosc", "label": "16 MHz RC oscillator", "from": "rcosc", "set": {"CLOCK_CTRL.OSC": "00010000"}},
+        {"id": "xosc", "label": "32 MHz crystal", "from": "xosc", "set": {"CLOCK_CTRL.OSC": "00000000"}}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "System clock",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "x1", "label": "/1", "from": "osc", "div": 1, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000000"}},
+        {"id": "x2", "label": "/2", "from": "osc", "div": 2, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000001"}},
+        {"id": "x4", "label": "/4", "from": "osc", "div": 4, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000002"}},
+        {"id": "x8", "label": "/8", "from": "osc", "div": 8, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000003"}},
+        {"id": "x16", "label": "/16", "from": "osc", "div": 16, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000004"}},
+        {"id": "x32", "label": "/32", "from": "osc", "div": 32, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000005"}},
+        {"id": "x64", "label": "/64", "from": "osc", "div": 64, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000006"}},
+        {"id": "x128", "label": "/128", "from": "osc", "div": 128, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000007"}},
+        {"id": "r1", "label": "/1", "from": "osc", "div": 1, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000001"}},
+        {"id": "r2", "label": "/2", "from": "osc", "div": 2, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000002"}},
+        {"id": "r4", "label": "/4", "from": "osc", "div": 4, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000003"}},
+        {"id": "r8", "label": "/8", "from": "osc", "div": 8, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000004"}},
+        {"id": "r16", "label": "/16", "from": "osc", "div": 16, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000005"}},
+        {"id": "r32", "label": "/32", "from": "osc", "div": 32, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000006"}},
+        {"id": "r64", "label": "/64", "from": "osc", "div": 64, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.SYS_DIV": "00000007"}}
+      ],
+      "max": 32000000,
+      "consumer": true
+    },
+    {
+      "id": "ioclk",
+      "label": "I/O clock",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "x1", "label": "/1", "from": "osc", "div": 1, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000000"}},
+        {"id": "x2", "label": "/2", "from": "osc", "div": 2, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000100"}},
+        {"id": "x4", "label": "/4", "from": "osc", "div": 4, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000200"}},
+        {"id": "x8", "label": "/8", "from": "osc", "div": 8, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000300"}},
+        {"id": "x16", "label": "/16", "from": "osc", "div": 16, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000400"}},
+        {"id": "x32", "label": "/32", "from": "osc", "div": 32, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000500"}},
+        {"id": "x64", "label": "/64", "from": "osc", "div": 64, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000600"}},
+        {"id": "x128", "label": "/128", "from": "osc", "div": 128, "when": "sel.osc == 'xosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000700"}},
+        {"id": "r1", "label": "/1", "from": "osc", "div": 1, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000100"}},
+        {"id": "r2", "label": "/2", "from": "osc", "div": 2, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000200"}},
+        {"id": "r4", "label": "/4", "from": "osc", "div": 4, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000300"}},
+        {"id": "r8", "label": "/8", "from": "osc", "div": 8, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000400"}},
+        {"id": "r16", "label": "/16", "from": "osc", "div": 16, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000500"}},
+        {"id": "r32", "label": "/32", "from": "osc", "div": 32, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000600"}},
+        {"id": "r64", "label": "/64", "from": "osc", "div": 64, "when": "sel.osc == 'rcosc'", "set": {"CLOCK_CTRL.IO_DIV": "00000700"}}
+      ],
+      "max": 32000000,
+      "consumer": true
+    }
+  ]
+}

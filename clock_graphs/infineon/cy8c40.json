@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "cy8c40",
+  "title": "PSoC 4000 clock tree",
+  "vendor": "Infineon",
+  "source": "PSoC 4000 architecture TRM 001-89309, registers TRM 001-90002",
+  "devices": ["^CY8C401[34]"],
+  "fosc": "sysclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "imo",
+      "label": "IMO",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "tooltip": "Internal main oscillator, factory trimmed.",
+      "options": [
+        {"id": "24", "label": "24 MHz", "mul": 24000000, "set": {"CLK_IMO_SELECT.FREQ": "00000000"}},
+        {"id": "32", "label": "32 MHz", "mul": 32000000, "set": {"CLK_IMO_SELECT.FREQ": "00000002"}},
+        {"id": "48", "label": "48 MHz", "mul": 48000000, "set": {"CLK_IMO_SELECT.FREQ": "00000006"}}
+      ]
+    },
+    {
+      "id": "hfclk",
+      "label": "HFCLK",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "imo", "set": {"CLK_SELECT.HFCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "imo", "set": {"CLK_SELECT.HFCLK_DIV": "00000004"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "imo", "set": {"CLK_SELECT.HFCLK_DIV": "00000008"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "imo", "set": {"CLK_SELECT.HFCLK_DIV": "0000000C"}, "div": 8}
+      ],
+      "max": 16000000,
+      "consumer": true
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (CPU)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "00000080"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hfclk", "set": {"CLK_SELECT.SYSCLK_DIV": "000000C0"}, "div": 8}
+      ],
+      "max": 16000000,
+      "consumer": true
+    }
+  ]
+}

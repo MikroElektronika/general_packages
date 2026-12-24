@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "bluenrg_lp",
+  "title": "BlueNRG-LP and BlueNRG-LPS system clock tree",
+  "vendor": "STMicroelectronics",
+  "source": "DS13282, DS13819, Keil.STBlueNRG-LP_DFP drivers",
+  "devices": ["^BLUENRG-3"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": ["RCC_CR.LSEBYP", "RCC_CFGR.CLKSLOWSEL", "RCC_CFGR.SMPSDIV", "PWR_CR5.SMPSBOMSEL", "PWR_CR5.NOSMPS", "PWR_CR5.SMPSLPOPEN"],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 64 MHz RC",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 64 MHz RC", "mul": 64000000}
+      ]
+    },
+    {
+      "id": "hse",
+      "label": "HSE 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "HSE 32 MHz", "mul": 32000000}
+      ],
+      "enable": {"field": "RCC_CR.HSEON", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "32 MHz crystal, also used by the radio."
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "LSI 32 kHz", "mul": 32000}
+      ],
+      "enable": {"field": "RCC_CR.LSION", "on": "00000004", "off": "00000000", "auto": "both"},
+      "tooltip": "Low speed RC oscillator (not calibrated)."
+    },
+    {
+      "id": "lse",
+      "label": "LSE 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "LSE 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "RCC_CR.LSEON", "on": "00000010", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "rc64mpll",
+      "label": "RC64MPLL 64 MHz",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "tooltip": "Free running RC oscillator, or locked to the HSE for crystal accuracy.",
+      "options": [
+        {"id": "hsi", "label": "HSI (RC)", "from": "hsi", "set": {"RCC_CR.HSIPLLON": "00000000"}},
+        {"id": "hse", "label": "PLL locked to HSE", "from": "hse", "mul": 2, "set": {"RCC_CR.HSIPLLON": "00002000"}}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK",
+      "kind": "mux",
+      "x": 2,
+      "y": 0,
+      "max": 64000000,
+      "tooltip": "Direct HSE stops the RC64MPLL.",
+      "options": [
+        {"id": "rc1", "label": "RC64MPLL /1", "from": "rc64mpll", "div": 1, "set": {"RCC_CFGR.CLKSYSDIV": "00000000", "RCC_CFGR.HSESEL": "00000000"}},
+        {"id": "rc2", "label": "RC64MPLL /2", "from": "rc64mpll", "div": 2, "set": {"RCC_CFGR.CLKSYSDIV": "00000020", "RCC_CFGR.HSESEL": "00000000"}},
+        {"id": "rc4", "label": "RC64MPLL /4", "from": "rc64mpll", "div": 4, "set": {"RCC_CFGR.CLKSYSDIV": "00000040", "RCC_CFGR.HSESEL": "00000000"}},
+        {"id": "rc8", "label": "RC64MPLL /8", "from": "rc64mpll", "div": 8, "set": {"RCC_CFGR.CLKSYSDIV": "00000060", "RCC_CFGR.HSESEL": "00000000"}},
+        {"id": "rc16", "label": "RC64MPLL /16", "from": "rc64mpll", "div": 16, "set": {"RCC_CFGR.CLKSYSDIV": "00000080", "RCC_CFGR.HSESEL": "00000000"}},
+        {"id": "rc32", "label": "RC64MPLL /32", "from": "rc64mpll", "div": 32, "set": {"RCC_CFGR.CLKSYSDIV": "000000A0", "RCC_CFGR.HSESEL": "00000000"}},
+        {"id": "rc64", "label": "RC64MPLL /64", "from": "rc64mpll", "div": 64, "set": {"RCC_CFGR.CLKSYSDIV": "000000C0", "RCC_CFGR.HSESEL": "00000000"}},
+        {"id": "hse1", "label": "HSE /1", "from": "hse", "div": 1, "set": {"RCC_CFGR.CLKSYSDIV": "00000020", "RCC_CFGR.HSESEL": "00000002"}},
+        {"id": "hse2", "label": "HSE /2", "from": "hse", "div": 2, "set": {"RCC_CFGR.CLKSYSDIV": "00000040", "RCC_CFGR.HSESEL": "00000002"}},
+        {"id": "hse4", "label": "HSE /4", "from": "hse", "div": 4, "set": {"RCC_CFGR.CLKSYSDIV": "00000060", "RCC_CFGR.HSESEL": "00000002"}},
+        {"id": "hse8", "label": "HSE /8", "from": "hse", "div": 8, "set": {"RCC_CFGR.CLKSYSDIV": "00000080", "RCC_CFGR.HSESEL": "00000002"}},
+        {"id": "hse16", "label": "HSE /16", "from": "hse", "div": 16, "set": {"RCC_CFGR.CLKSYSDIV": "000000A0", "RCC_CFGR.HSESEL": "00000002"}},
+        {"id": "hse32", "label": "HSE /32", "from": "hse", "div": 32, "set": {"RCC_CFGR.CLKSYSDIV": "000000C0", "RCC_CFGR.HSESEL": "00000002"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / PCLK (CPU and buses)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "consumer": true,
+      "max": 64000000,
+      "tooltip": "The CPU, AHB and APB run at SYSCLK.",
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "div": 1}
+      ]
+    }
+  ]
+}

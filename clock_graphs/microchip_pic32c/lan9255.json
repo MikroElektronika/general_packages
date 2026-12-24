@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "id": "lan9255",
+  "title": "LAN9255 clock tree",
+  "vendor": "Microchip",
+  "source": "LAN9255 datasheet (SAM E53 clock system)",
+  "devices": ["^LAN9255"],
+  "fosc": "cpu",
+  "inputs": {
+    "xosc0": {"label": "XOSC0 frequency", "default": 12000000, "min": 8000000, "max": 48000000}
+  },
+  "settings": ["NVMCTRL_CTRLA.RWS", "NVMCTRL_CTRLA.AUTOWS", "XOSCCTRL0.XTALEN", "XOSC32K.XTALEN"],
+  "nodes": [
+    {
+      "id": "xosc0",
+      "label": "XOSC0",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "xosc0",
+      "enable": {"field": "XOSCCTRL0.ENABLE", "on": "00000002", "off": "00000000", "auto": "both"},
+      "tooltip": "Crystal or external clock, 8-48 MHz."
+    },
+    {
+      "id": "xosc32k",
+      "label": "XOSC32K 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "XOSC32K 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "XOSC32K.ENABLE", "on": "00000002", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "osculp32k",
+      "label": "OSCULP32K 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "OSCULP32K 32.768 kHz", "mul": 32768}
+      ]
+    },
+    {
+      "id": "gclk2src",
+      "label": "GCLK2 source",
+      "kind": "mux",
+      "x": 1,
+      "y": 4,
+      "options": [
+        {"id": "xosc0", "label": "XOSC0", "from": "xosc0", "set": {"GENCTRL2.SRC": "00000000"}},
+        {"id": "osculp32k", "label": "OSCULP32K", "from": "osculp32k", "set": {"GENCTRL2.SRC": "00000004"}},
+        {"id": "xosc32k", "label": "XOSC32K", "from": "xosc32k", "set": {"GENCTRL2.SRC": "00000005"}}
+      ],
+      "enable": {"field": "GENCTRL2.GENEN", "on": "00000100", "off": "00000000", "auto": "both"},
+      "tooltip": "Generator 2 is the closed-loop DFLL48M reference."
+    },
+    {
+      "id": "gclk2",
+      "label": "GCLK2 /DIV",
+      "kind": "divider",
+      "x": 2,
+      "y": 4,
+      "options": [
+        {"id": "1", "label": "/1", "from": "gclk2src", "div": 1, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00000000"}},
+        {"id": "1_div1", "label": "/1 (DIV = 1)", "from": "gclk2src", "div": 1, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00010000"}},
+        {"id": "2", "label": "/2", "from": "gclk2src", "div": 2, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00020000"}},
+        {"id": "3", "label": "/3", "from": "gclk2src", "div": 3, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00030000"}},
+        {"id": "4", "label": "/4", "from": "gclk2src", "div": 4, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00040000"}},
+        {"id": "6", "label": "/6", "from": "gclk2src", "div": 6, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00060000"}},
+        {"id": "8", "label": "/8", "from": "gclk2src", "div": 8, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00080000"}},
+        {"id": "12", "label": "/12", "from": "gclk2src", "div": 12, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "000C0000"}},
+        {"id": "16", "label": "/16", "from": "gclk2src", "div": 16, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00100000"}},
+        {"id": "24", "label": "/24", "from": "gclk2src", "div": 24, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00180000"}},
+        {"id": "32", "label": "/32", "from": "gclk2src", "div": 32, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00200000"}},
+        {"id": "48", "label": "/48", "from": "gclk2src", "div": 48, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00300000"}},
+        {"id": "64", "label": "/64", "from": "gclk2src", "div": 64, "set": {"GENCTRL2.DIVSEL": "00000000", "GENCTRL2.DIV": "00400000"}}
+      ]
+    },
+    {
+      "id": "dfll_ref",
+      "label": "DFLL48M reference",
+      "kind": "mux",
+      "x": 3,
+      "y": 4,
+      "options": [
+        {"id": "gclk2", "label": "GCLK2", "from": "gclk2", "set": {"PCHCTRL_DFLL48.GEN": "00000002"}}
+      ],
+      "max": 33000,
+      "tooltip": "Closed-loop reference: at most 33 kHz."
+    },
+    {
+      "id": "dfll_mul",
+      "label": "DFLL48M xMUL",
+      "kind": "multiplier",
+      "x": 4,
+      "y": 4,
+      "range": {"from": "dfll_ref", "op": "mul", "min": 1400, "max": 1500, "field": "DFLLMUL.MUL", "lsb": 0, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "dfll48m",
+      "label": "DFLL48M",
+      "kind": "mux",
+      "x": 1,
+      "y": 6,
+      "enable": {"field": "DFLLCTRLA.ENABLE", "on": "00000002", "off": "00000000", "auto": "on"},
+      "max": 48048000,
+      "tooltip": "Runs at reset (open loop, factory calibration); closed loop locks to reference x DFLLMUL.MUL.",
+      "options": [
+        {"id": "open", "label": "Open loop 48 MHz", "mul": 48000000, "set": {"DFLLCTRLB.MODE": "00000000"}},
+        {"id": "closed", "label": "Closed loop", "from": "dfll_mul", "set": {"DFLLCTRLB.MODE": "00000001"}}
+      ]
+    },
+    {
+      "id": "gclk1src",
+      "label": "GCLK1 source",
+      "kind": "mux",
+      "x": 2,
+      "y": 6,
+      "options": [
+        {"id": "xosc0", "label": "XOSC0", "from": "xosc0", "set": {"GENCTRL1.SRC": "00000000"}},
+        {"id": "osculp32k", "label": "OSCULP32K", "from": "osculp32k", "set": {"GENCTRL1.SRC": "00000004"}},
+        {"id": "xosc32k", "label": "XOSC32K", "from": "xosc32k", "set": {"GENCTRL1.SRC": "00000005"}},
+        {"id": "dfll48m", "label": "DFLL48M", "from": "dfll48m", "set": {"GENCTRL1.SRC": "00000006"}}
+      ],
+      "enable": {"field": "GENCTRL1.GENEN", "on": "00000100", "off": "00000000", "auto": "both"},
+      "tooltip": "Generator 1 is the DPLL reference."
+    },
+    {
+      "id": "gclk1",
+      "label": "GCLK1 /DIV",
+      "kind": "divider",
+      "x": 3,
+      "y": 6,
+      "options": [
+        {"id": "1", "label": "/1", "from": "gclk1src", "div": 1, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00000000"}},
+        {"id": "1_div1", "label": "/1 (DIV = 1)", "from": "gclk1src", "div": 1, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00010000"}},
+        {"id": "2", "label": "/2", "from": "gclk1src", "div": 2, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00020000"}},
+        {"id": "3", "label": "/3", "from": "gclk1src", "div": 3, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00030000"}},
+        {"id": "4", "label": "/4", "from": "gclk1src", "div": 4, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00040000"}},
+        {"id": "6", "label": "/6", "from": "gclk1src", "div": 6, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00060000"}},
+        {"id": "8", "label": "/8", "from": "gclk1src", "div": 8, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00080000"}},
+        {"id": "12", "label": "/12", "from": "gclk1src", "div": 12, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "000C0000"}},
+        {"id": "16", "label": "/16", "from": "gclk1src", "div": 16, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00100000"}},
+        {"id": "24", "label": "/24", "from": "gclk1src", "div": 24, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00180000"}},
+        {"id": "32", "label": "/32", "from": "gclk1src", "div": 32, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00200000"}},
+        {"id": "48", "label": "/48", "from": "gclk1src", "div": 48, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00300000"}},
+        {"id": "64", "label": "/64", "from": "gclk1src", "div": 64, "set": {"GENCTRL1.DIVSEL": "00000000", "GENCTRL1.DIV": "00400000"}}
+      ]
+    },
+    {
+      "id": "dpll0_gclk",
+      "label": "DPLL0 generator",
+      "kind": "mux",
+      "x": 3,
+      "y": 7,
+      "options": [
+        {"id": "gclk1", "label": "GCLK1", "from": "gclk1", "set": {"PCHCTRL_FDPLL0.GEN": "00000001"}},
+        {"id": "gclk2", "label": "GCLK2", "from": "gclk2", "set": {"PCHCTRL_FDPLL0.GEN": "00000002"}}
+      ]
+    },
+    {
+      "id": "xosc0_half0",
+      "label": "XOSC0 /2",
+      "kind": "divider",
+      "x": 2,
+      "y": 8,
+      "options": [
+        {"id": "2", "label": "/2", "from": "xosc0", "div": 2}
+      ]
+    },
+    {
+      "id": "xosc0_dpll0",
+      "label": "XOSC0 /(DIV + 1)",
+      "kind": "divider",
+      "x": 3,
+      "y": 8,
+      "range": {"from": "xosc0_half0", "op": "div", "min": 1, "max": 64, "field": "DPLL0CTRLB.DIV", "lsb": 16, "scale": 1, "offset": -1}
+    },
+    {
+      "id": "dpll0_ref",
+      "label": "DPLL0 reference",
+      "kind": "mux",
+      "x": 4,
+      "y": 7,
+      "options": [
+        {"id": "gclk", "label": "GCLK", "from": "dpll0_gclk", "set": {"DPLL0CTRLB.REFCLK": "00000000"}},
+        {"id": "xosc32k", "label": "XOSC32K", "from": "xosc32k", "set": {"DPLL0CTRLB.REFCLK": "00000020"}},
+        {"id": "xosc0", "label": "XOSC0", "from": "xosc0_dpll0", "set": {"DPLL0CTRLB.REFCLK": "00000040"}}
+      ],
+      "min": 32000,
+      "max": 3200000,
+      "tooltip": "DPLL0 reference: 32 kHz-3.2 MHz."
+    },
+    {
+      "id": "dpll0",
+      "label": "DPLL0 x(LDR + 1)",
+      "kind": "multiplier",
+      "x": 5,
+      "y": 7,
+      "range": {"from": "dpll0_ref", "op": "mul", "min": 1, "max": 400, "field": "DPLL0RATIO.LDR", "lsb": 0, "scale": 1, "offset": -1},
+      "min": 96000000,
+      "max": 200000000,
+      "enable": {"field": "DPLL0CTRLA.ENABLE", "on": "00000002", "off": "00000000", "auto": "both"},
+      "tooltip": "Output 96-200 MHz (the fractional part LDRFRAC is set in the register view)."
+    },
+    {
+      "id": "gclk0src",
+      "label": "GCLK0 source",
+      "kind": "mux",
+      "x": 6,
+      "y": 2,
+      "options": [
+        {"id": "xosc0", "label": "XOSC0", "from": "xosc0", "set": {"GENCTRL0.SRC": "00000000"}},
+        {"id": "gclk1", "label": "GCLK1", "from": "gclk1", "set": {"GENCTRL0.SRC": "00000003"}},
+        {"id": "osculp32k", "label": "OSCULP32K", "from": "osculp32k", "set": {"GENCTRL0.SRC": "00000004"}},
+        {"id": "xosc32k", "label": "XOSC32K", "from": "xosc32k", "set": {"GENCTRL0.SRC": "00000005"}},
+        {"id": "dfll48m", "label": "DFLL48M", "from": "dfll48m", "set": {"GENCTRL0.SRC": "00000006"}},
+        {"id": "dpll0", "label": "DPLL0", "from": "dpll0", "set": {"GENCTRL0.SRC": "00000007"}}
+      ]
+    },
+    {
+      "id": "gclk0",
+      "label": "GCLK0 /DIV",
+      "kind": "divider",
+      "x": 7,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "gclk0src", "div": 1, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00000000"}},
+        {"id": "1_div1", "label": "/1 (DIV = 1)", "from": "gclk0src", "div": 1, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00010000"}},
+        {"id": "2", "label": "/2", "from": "gclk0src", "div": 2, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00020000"}},
+        {"id": "3", "label": "/3", "from": "gclk0src", "div": 3, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00030000"}},
+        {"id": "4", "label": "/4", "from": "gclk0src", "div": 4, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00040000"}},
+        {"id": "6", "label": "/6", "from": "gclk0src", "div": 6, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00060000"}},
+        {"id": "8", "label": "/8", "from": "gclk0src", "div": 8, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00080000"}},
+        {"id": "12", "label": "/12", "from": "gclk0src", "div": 12, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "000C0000"}},
+        {"id": "16", "label": "/16", "from": "gclk0src", "div": 16, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00100000"}},
+        {"id": "24", "label": "/24", "from": "gclk0src", "div": 24, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00180000"}},
+        {"id": "32", "label": "/32", "from": "gclk0src", "div": 32, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00200000"}},
+        {"id": "48", "label": "/48", "from": "gclk0src", "div": 48, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00300000"}},
+        {"id": "64", "label": "/64", "from": "gclk0src", "div": 64, "set": {"GENCTRL0.DIVSEL": "00000000", "GENCTRL0.DIV": "00400000"}}
+      ]
+    },
+    {
+      "id": "cpu",
+      "label": "CPU (CPUDIV)",
+      "kind": "divider",
+      "x": 8,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "gclk0", "set": {"CPUDIV.DIV": "00000001"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "gclk0", "set": {"CPUDIV.DIV": "00000002"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "gclk0", "set": {"CPUDIV.DIV": "00000004"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "gclk0", "set": {"CPUDIV.DIV": "00000008"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "gclk0", "set": {"CPUDIV.DIV": "00000010"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "gclk0", "set": {"CPUDIV.DIV": "00000020"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "gclk0", "set": {"CPUDIV.DIV": "00000040"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "gclk0", "set": {"CPUDIV.DIV": "00000080"}, "div": 128}
+      ],
+      "max": 120000000,
+      "consumer": true,
+      "tooltip": "CPU clock: at most 120 MHz."
+    }
+  ],
+  "constraints": [
+    {"expr": "sel.dfll48m == 'open' || sel.gclk1src != 'dfll48m' || sel.dfll_ref == 'gclk2'", "message": "The closed-loop DFLL48M reference must not come from a generator the DFLL48M feeds."}
+  ]
+}

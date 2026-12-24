@@ -13,12 +13,25 @@ clock_graphs/
   stm32/*.json         written by scripts/clock_graphs/stm32_graphs.py
   microchip_sam/*.json written by scripts/clock_graphs/microchip_sam_graphs.py
   ti/*.json            written by scripts/clock_graphs/ti_graphs.py
+                       (also ti_am13, ti_cc2538, ti_cc32xx, ti_msp432e4, ti_mspm0h, ti_mspm33 and ti_simplelink _graphs.py)
   nxp_kinetis/*.json   written by scripts/clock_graphs/nxp_kinetis_graphs.py
   nxp_lpc/*.json       written by scripts/clock_graphs/nxp_lpc_graphs.py (LPC8xx, LPC11xx-LPC15xx SYSCON / FRO, LPC17xx / LPC40xx PLL0, LPC18xx / LPC43xx CGU, LPC51U68 / LPC5410x / LPC5411x / LPC546xx encoded SYSPLL, LPC55xx PLL0)
   nxp_mcx/*.json       written by scripts/clock_graphs/nxp_mcx_graphs.py (MCX C151 / C161 / C162 and MCX A SCG FRO12M / FRO_HF, SYSCON AHBCLKDIV)
+  nxp_mcxn/*.json      written by scripts/clock_graphs/nxp_mcxn_graphs.py (MCX N)
+  nxp_mcxe/*.json      written by scripts/clock_graphs/nxp_mcxe_graphs.py (MCX E)
+  nxp_mcxl/*.json      written by scripts/clock_graphs/nxp_mcxl_graphs.py (MCX L)
+  nxp_mcxw/*.json      written by scripts/clock_graphs/nxp_mcxw_graphs.py (MCX W, KW47, K32W148)
+  nxp_kea/*.json       written by scripts/clock_graphs/nxp_kea_graphs.py (S9KEA)
+  nxp_k70/*.json       written by scripts/clock_graphs/nxp_k70_graphs.py (MK70F)
+  nxp_k32l3/*.json     written by scripts/clock_graphs/nxp_k32l3_graphs.py (K32L3A60)
+  nxp_k32w0/*.json     written by scripts/clock_graphs/nxp_k32w0_graphs.py (K32W0x1, JN518x, QN90x0)
+  nxp_lpc540/*.json    written by scripts/clock_graphs/nxp_lpc540_graphs.py (LPC540xx / LPC54S0xx)
+  nxp_qn908x/*.json    written by scripts/clock_graphs/nxp_qn908x_graphs.py (QN908x)
+  nxp_rw61x/*.json     written by scripts/clock_graphs/nxp_rw61x_graphs.py (RW61x)
   toshiba/*.json       written by scripts/clock_graphs/toshiba_graphs.py
   nuvoton/*.json       written by scripts/clock_graphs/nuvoton_graphs.py
   adi/*.json           written by scripts/clock_graphs/adi_graphs.py
+                       (also adi_aducm_graphs.py: ADuCM36x, adi_max_graphs.py: MAX32xxx / MAX78xxx)
   nordic/*.json        written by scripts/clock_graphs/nordic_graphs.py
   espressif/*.json     written by scripts/clock_graphs/espressif_graphs.py (RISC-V ESP32-C/H/P/S31)
   gigadevice/*.json    written by scripts/clock_graphs/gigadevice_graphs.py (GD32, Arm and RISC-V)
@@ -27,6 +40,7 @@ clock_graphs/
   renesas_rx/*.json    written by scripts/clock_graphs/renesas_rx_graphs.py
   renesas_rl78/*.json  written by scripts/clock_graphs/renesas_rl78_graphs.py
   infineon/*.json      written by scripts/clock_graphs/infineon_graphs.py (XMC1/XMC4, PSOC 4, FM0+/FM3/FM4)
+                       (also infineon_analog_graphs.py: PMG1 / CCG, original PSoC 4, TLE98xx, IMC300 / IMD700, CYW20829)
   microchip_pic32/*.json written by scripts/clock_graphs/microchip_pic32_graphs.py (mikroC and XC32)
   microchip_pic32c/*.json written by scripts/clock_graphs/microchip_pic32c_graphs.py (ARM PIC32C)
   avr/*.json           converted from the mikroC AVR definitions by scripts/clock_graphs/convert_avr.py

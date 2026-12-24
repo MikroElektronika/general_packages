@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "id": "mcxl25x",
+  "title": "NXP MCX L253 / L254 / L255 (SCG, 96 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK 26.12 fsl_clock.c, clock_config.c, PERI_SCG.h; fact sheet MCXLFS rev. 3",
+  "devices": ["^MCXL25[345]V[A-Z]{2}$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "sirc",
+      "label": "SIRC (12 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "SIRC (12 MHz)", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "firc36",
+      "label": "FIRC 36 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "FIRC 36 MHz", "mul": 36000000}
+      ]
+    },
+    {
+      "id": "firc40",
+      "label": "FIRC 40 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "FIRC 40 MHz", "mul": 40000000}
+      ]
+    },
+    {
+      "id": "firc48",
+      "label": "FIRC 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "FIRC 48 MHz", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "firc72",
+      "label": "FIRC 72 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "FIRC 72 MHz", "mul": 72000000}
+      ]
+    },
+    {
+      "id": "firc80",
+      "label": "FIRC 80 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 5,
+      "options": [
+        {"id": "on", "label": "FIRC 80 MHz", "mul": 80000000}
+      ]
+    },
+    {
+      "id": "firc96",
+      "label": "FIRC 96 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 6,
+      "options": [
+        {"id": "on", "label": "FIRC 96 MHz", "mul": 96000000}
+      ]
+    },
+    {
+      "id": "lpirc",
+      "label": "LPIRC (10 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 7,
+      "options": [
+        {"id": "on", "label": "LPIRC (10 MHz)", "mul": 10000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "FIRC frequency",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "f36", "label": "36 MHz", "from": "firc36", "set": {"SCG_FIRCCFG.FREQ_SEL": "00000000"}},
+        {"id": "f40", "label": "40 MHz", "from": "firc40", "set": {"SCG_FIRCCFG.FREQ_SEL": "00000004"}},
+        {"id": "f48", "label": "48 MHz", "from": "firc48", "set": {"SCG_FIRCCFG.FREQ_SEL": "00000006"}},
+        {"id": "f72", "label": "72 MHz", "from": "firc72", "set": {"SCG_FIRCCFG.FREQ_SEL": "00000008"}},
+        {"id": "f80", "label": "80 MHz", "from": "firc80", "set": {"SCG_FIRCCFG.FREQ_SEL": "0000000C"}},
+        {"id": "f96", "label": "96 MHz", "from": "firc96", "set": {"SCG_FIRCCFG.FREQ_SEL": "0000000E"}}
+      ]
+    },
+    {
+      "id": "fircdiv",
+      "label": "FIRC divider (DIV2_SEL)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/ 1", "from": "firc", "div": 1, "set": {"SCG_FIRCCFG.DIV2_SEL": "00000000"}},
+        {"id": "2", "label": "/ 2", "from": "firc", "div": 2, "set": {"SCG_FIRCCFG.DIV2_SEL": "00000010"}}
+      ]
+    },
+    {
+      "id": "main",
+      "label": "Main clock (SCS)",
+      "kind": "mux",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "sirc", "label": "SIRC", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "FIRC", "from": "fircdiv", "set": {"SCG_RCCR.SCS": "03000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "CPU clock (AHBCLKDIV)",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 256, "field": "SYSCON_AHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 96000000,
+      "consumer": true
+    },
+    {
+      "id": "slow",
+      "label": "Slow clock",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "4", "label": "/4", "from": "core", "div": 4}
+      ],
+      "consumer": true
+    },
+    {
+      "id": "aon",
+      "label": "AON core (Cortex-M0+)",
+      "kind": "divider",
+      "x": 4,
+      "y": 3,
+      "options": [
+        {"id": "1", "label": "/1", "from": "lpirc", "div": 1}
+      ],
+      "consumer": true
+    }
+  ],
+  "notes": ["SystemInit sets the core supply (1.0 V up to 48 MHz, 1.1 V above) and the flash wait states from the main clock.", "The Cortex-M0+ always runs from the LPIRC (10 MHz)."]
+}

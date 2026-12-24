@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "mcxw23x",
+  "title": "NXP MCX W235 / W236 (32 MHz)",
+  "vendor": "NXP",
+  "source": "Data sheet MCXW23 rev. 3.1; MCUXpresso SDK 26.12 MCXW236 fsl_clock.c, MCXW23-EVK clock_config.c",
+  "devices": ["^MCXW23[56][AB]I(HN|UK)AR$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "fro12",
+      "label": "FRO 12 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "FRO 12 MHz", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "fro32",
+      "label": "FRO 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "FRO 32 MHz", "mul": 32000000}
+      ]
+    },
+    {
+      "id": "fro24",
+      "label": "FRO 24 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "FRO 24 MHz", "mul": 24000000}
+      ]
+    },
+    {
+      "id": "sela",
+      "label": "Main clock source A",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "fro12", "label": "FRO 12 MHz", "from": "fro12", "set": {"SYSCON_MAINCLKSELA.SEL": "00000000"}},
+        {"id": "fro32", "label": "FRO 32 MHz", "from": "fro32", "set": {"SYSCON_MAINCLKSELA.SEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "main",
+      "label": "Main clock",
+      "kind": "mux",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "a", "label": "Source A", "from": "sela", "set": {"SYSCON_MAINCLKSELB.SEL": "00000000"}},
+        {"id": "fro24", "label": "FRO 24 MHz", "from": "fro24", "set": {"SYSCON_MAINCLKSELB.SEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "System clock (AHBCLKDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 256, "field": "SYSCON_AHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 32000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["The 32 MHz crystal is needed by the radio only; the core runs from the FRO."]
+}

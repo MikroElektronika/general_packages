@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "k32w0",
+  "title": "NXP K32W0x1 / JN518x / QN90x0 (48 MHz)",
+  "vendor": "NXP",
+  "source": "NXP mcux-sdk MCUX_2.6.16_K32W0 fsl_clock.c; data sheets K32W061/K32W041, JN5189(T)/JN5188(T), QN9090(T)/QN9030(T)",
+  "devices": ["^K32W0[46]1(A|AM)?$", "^JN518[89]T?HN$", "^QN90[39]0T?HN$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "fro12",
+      "label": "FRO 12 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "FRO 12 MHz", "mul": 12000000}
+      ]
+    },
+    {
+      "id": "fro32",
+      "label": "FRO 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "FRO 32 MHz", "mul": 32000000}
+      ]
+    },
+    {
+      "id": "fro48",
+      "label": "FRO 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "FRO 48 MHz", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "fro1",
+      "label": "FRO 1 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "FRO 1 MHz", "mul": 1000000}
+      ]
+    },
+    {
+      "id": "main",
+      "label": "Main clock",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "fro12", "label": "FRO 12 MHz", "from": "fro12", "set": {"SYSCON_MAINCLKSEL.SEL": "00000000"}},
+        {"id": "fro32", "label": "FRO 32 MHz", "from": "fro32", "set": {"SYSCON_MAINCLKSEL.SEL": "00000003"}},
+        {"id": "fro48", "label": "FRO 48 MHz", "from": "fro48", "set": {"SYSCON_MAINCLKSEL.SEL": "00000004"}},
+        {"id": "fro1", "label": "FRO 1 MHz", "from": "fro1", "set": {"SYSCON_MAINCLKSEL.SEL": "00000006"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "System clock (AHBCLKDIV)",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 256, "field": "SYSCON_AHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 48000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["The 32 MHz crystal is needed by the radio only."]
+}

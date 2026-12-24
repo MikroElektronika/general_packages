@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "max32660",
+  "title": "MAX32660 clock tree",
+  "vendor": "Analog Devices",
+  "source": "Analog Devices MSDK device headers, data sheets",
+  "devices": ["^MAX32660$"],
+  "fosc": "sysclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hirc",
+      "label": "HIRC 96 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HIRC 96 MHz", "mul": 96000000}
+      ],
+      "enable": {"field": "GCR_CLK_CTRL.HIRC_EN", "on": "00040000", "off": "00000000", "auto": "both"},
+      "tooltip": "HIRC 96 MHz (internal high-frequency oscillator)"
+    },
+    {
+      "id": "nanoring",
+      "label": "NANORING 8 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "NANORING 8 kHz", "mul": 8000}
+      ],
+      "tooltip": "NANORING 8 kHz (internal)"
+    },
+    {
+      "id": "hfxin",
+      "label": "X32K 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "X32K 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "GCR_CLK_CTRL.X32K_EN", "on": "00020000", "off": "00000000", "auto": "both"},
+      "tooltip": "X32K 32.768 kHz (external crystal)"
+    },
+    {
+      "id": "sysosc",
+      "label": "SYS_OSC (CLKSEL)",
+      "kind": "mux",
+      "x": 2,
+      "y": 2,
+      "options": [
+        {"id": "hirc", "label": "HIRC", "from": "hirc", "set": {"GCR_CLK_CTRL.CLKSEL": "00000000"}},
+        {"id": "nanoring", "label": "NANORING", "from": "nanoring", "set": {"GCR_CLK_CTRL.CLKSEL": "00000600"}},
+        {"id": "hfxin", "label": "HFXIN", "from": "hfxin", "set": {"GCR_CLK_CTRL.CLKSEL": "00000C00"}}
+      ]
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (PSC)",
+      "kind": "divider",
+      "x": 3,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysosc", "set": {"GCR_CLK_CTRL.PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysosc", "set": {"GCR_CLK_CTRL.PSC": "00000040"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysosc", "set": {"GCR_CLK_CTRL.PSC": "00000080"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysosc", "set": {"GCR_CLK_CTRL.PSC": "000000C0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysosc", "set": {"GCR_CLK_CTRL.PSC": "00000100"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysosc", "set": {"GCR_CLK_CTRL.PSC": "00000140"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sysosc", "set": {"GCR_CLK_CTRL.PSC": "00000180"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysosc", "set": {"GCR_CLK_CTRL.PSC": "000001C0"}, "div": 128}
+      ],
+      "max": 96000000,
+      "consumer": true
+    }
+  ]
+}
