@@ -2272,7 +2272,7 @@ Do you wish to override the security check and continue ?   </source>
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambiar</translation>
     </message>
 </context>
 <context>
@@ -3550,6 +3550,50 @@ Do you wish to override the security check and continue ?   </source>
         <source>Hide the values</source>
         <translation>Ocultar los valores</translation>
     </message>
+    <message>
+        <source>Export</source>
+        <translation>Exportar</translation>
+    </message>
+    <message>
+        <source>Export the values or a chart</source>
+        <translation>Exportar los valores o un gráfico</translation>
+    </message>
+    <message>
+        <source>Pause the application to export its values</source>
+        <translation>Pause la aplicación para exportar sus valores</translation>
+    </message>
+    <message>
+        <source>Select values in the table first</source>
+        <translation>Seleccione primero valores en la tabla</translation>
+    </message>
+    <message>
+        <source>Plot</source>
+        <translation>Trazado</translation>
+    </message>
+    <message>
+        <source>Export CSV</source>
+        <translation>Exportar CSV</translation>
+    </message>
+    <message>
+        <source>Export PNG</source>
+        <translation>Exportar PNG</translation>
+    </message>
+    <message>
+        <source>Export PDF</source>
+        <translation>Exportar PDF</translation>
+    </message>
+    <message>
+        <source>Table…</source>
+        <translation>Tabla…</translation>
+    </message>
+    <message>
+        <source>Selected items…</source>
+        <translation>Elementos seleccionados…</translation>
+    </message>
+    <message>
+        <source>Charts and table…</source>
+        <translation>Gráficos y tabla…</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartNumeralDataView</name>
@@ -3707,6 +3751,18 @@ El gráfico aparece en cuanto se reciben datos del hardware.</translation>
         <source>Pie Chart can only contain one value per column.</source>
         <translation>El gráfico circular solo puede contener un valor por columna.</translation>
     </message>
+    <message>
+        <source>Export table as PDF…</source>
+        <translation>Exportar tabla como PDF…</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>Valores</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>Guardar archivo PDF</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartView</name>
@@ -3762,6 +3818,14 @@ El gráfico aparece en cuanto se reciben datos del hardware.</translation>
         <location line="+66" />
         <source>Attach chart view</source>
         <translation>Acoplar vista de gráfico</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>Guardar archivo PDF</translation>
+    </message>
+    <message>
+        <source>Chart could not be exported</source>
+        <translation>No se pudo exportar el gráfico</translation>
     </message>
 </context>
 <context>
@@ -4621,15 +4685,15 @@ Seleccione Escanear para intentarlo de nuevo.</translation>
     </message>
     <message>
         <source>Checkout %1</source>
-        <translation>Revisar %1</translation>
+        <translation>Cambiar a %1</translation>
     </message>
     <message>
         <source>Checkout</source>
-        <translation type="obsolete">Revisar</translation>
+        <translation type="obsolete">Cambiar</translation>
     </message>
     <message>
         <source>Local branch is already checked out</source>
-        <translation>La rama local ya está revisada</translation>
+        <translation>Ya está en la rama local</translation>
     </message>
     <message>
         <source>This is a bare repository</source>
@@ -5131,7 +5195,7 @@ Seleccione Escanear para intentarlo de nuevo.</translation>
     <message>
         <location line="+25" />
         <source>Sign</source>
-        <translation>Iniciar sesión</translation>
+        <translation>Signo</translation>
     </message>
     <message>
         <location line="+10" />
@@ -6214,6 +6278,10 @@ Seleccione Escanear para intentarlo de nuevo.</translation>
         <location line="+1" />
         <source>Could not write %1.</source>
         <translation>No se pudo escribir %1.</translation>
+    </message>
+    <message>
+        <source>Export chart as PDF…</source>
+        <translation>Exportar gráfico como PDF…</translation>
     </message>
 </context>
 <context>
@@ -10346,7 +10414,7 @@ Haga clic para editar las acciones de este evento</translation>
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Extraer</translation>
     </message>
     <message>
         <source>Unlock</source>
@@ -14051,7 +14119,7 @@ Tick: ticks del kernel contados desde que se inició el planificador.</translati
     </message>
     <message>
         <source>&lt;p&gt;The &lt;strong&gt;More actions&lt;/strong&gt; (…) menu has a &lt;strong&gt;Branch&lt;/strong&gt; submenu: &lt;strong&gt;Check out…&lt;/strong&gt;, &lt;strong&gt;Merge branch…&lt;/strong&gt;, &lt;strong&gt;Rebase branch…&lt;/strong&gt;, &lt;strong&gt;Create branch…&lt;/strong&gt;, &lt;strong&gt;Rename branch…&lt;/strong&gt;, &lt;strong&gt;Delete branch…&lt;/strong&gt; and &lt;strong&gt;Publish branch…&lt;/strong&gt;.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;El menú &lt;strong&gt;Más acciones&lt;/strong&gt; (…) tiene un submenú &lt;strong&gt;Rama&lt;/strong&gt;: &lt;strong&gt;Revisar…&lt;/strong&gt;, &lt;strong&gt;Fusionar rama…&lt;/strong&gt;, &lt;strong&gt;Reorganizar rama…&lt;/strong&gt;, &lt;strong&gt;Crear rama…&lt;/strong&gt;, &lt;strong&gt;Renombrar rama…&lt;/strong&gt;, &lt;strong&gt;Eliminar rama…&lt;/strong&gt; y &lt;strong&gt;Publicar rama…&lt;/strong&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;El menú &lt;strong&gt;Más acciones&lt;/strong&gt; (…) tiene un submenú &lt;strong&gt;Rama&lt;/strong&gt;: &lt;strong&gt;Cambiar a…&lt;/strong&gt;, &lt;strong&gt;Fusionar rama…&lt;/strong&gt;, &lt;strong&gt;Reorganizar rama…&lt;/strong&gt;, &lt;strong&gt;Crear rama…&lt;/strong&gt;, &lt;strong&gt;Renombrar rama…&lt;/strong&gt;, &lt;strong&gt;Eliminar rama…&lt;/strong&gt; y &lt;strong&gt;Publicar rama…&lt;/strong&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Create a branch</source>
@@ -14083,7 +14151,7 @@ Tick: ticks del kernel contados desde que se inició el planificador.</translati
     </message>
     <message>
         <source>&lt;p&gt;Type a name such as &lt;code&gt;feature/led&lt;/code&gt; and click &lt;strong&gt;Create and check out&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO switches to the new branch; your uncommitted changes come along.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Escriba un nombre como &lt;code&gt;feature/led&lt;/code&gt; y haga clic en &lt;strong&gt;Crear y revisar&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO cambia a la nueva rama; los cambios sin confirmar le acompañan.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Escriba un nombre como &lt;code&gt;feature/led&lt;/code&gt; y haga clic en &lt;strong&gt;Crear y cambiar a ella&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO cambia a la nueva rama; los cambios sin confirmar le acompañan.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Current branch</source>
@@ -14091,7 +14159,7 @@ Tick: ticks del kernel contados desde que se inició el planificador.</translati
     </message>
     <message>
         <source>&lt;p&gt;The repository and the branch you are on.&lt;/p&gt;&lt;p&gt;To switch, choose &lt;strong&gt;Branch &amp;gt; Check out…&lt;/strong&gt; from the &lt;strong&gt;More actions&lt;/strong&gt; (…) menu and pick a branch or tag. Commit or stash your changes first.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;El repositorio y la rama en la que está.&lt;/p&gt;&lt;p&gt;Para cambiar, elija &lt;strong&gt;Rama &amp;gt; Revisar…&lt;/strong&gt; en el menú &lt;strong&gt;Más acciones&lt;/strong&gt; (…) y seleccione una rama o etiqueta. Antes, confirme los cambios o apártelos con un guardado rápido.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;El repositorio y la rama en la que está.&lt;/p&gt;&lt;p&gt;Para cambiar, elija &lt;strong&gt;Rama &amp;gt; Cambiar a…&lt;/strong&gt; en el menú &lt;strong&gt;Más acciones&lt;/strong&gt; (…) y seleccione una rama o etiqueta. Antes, confirme los cambios o apártelos con un guardado rápido.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Merge a branch</source>
@@ -15528,14 +15596,6 @@ Tick: ticks del kernel contados desde que se inició el planificador.</translati
     <message>
         <source>&lt;p&gt;One tile for each mikroBUS socket of the board. The code is generated for the Click boards you put on them.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Un mosaico por cada zócalo mikroBUS de la placa. El código se genera para las placas Click que coloque en ellos.&lt;/p&gt;</translation>
-    </message>
-    <message>
-        <source>Free a socket</source>
-        <translation>Libere un zócalo</translation>
-    </message>
-    <message>
-        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;NECTO recuerda las placas Click que colocó en los zócalos la última vez. Ahora todos los zócalos tienen una.&lt;/p&gt;&lt;p&gt;Haga clic en la &lt;strong&gt;×&lt;/strong&gt; de un zócalo para liberarlo.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Choose a Click board</source>
@@ -18911,13 +18971,13 @@ Tick: ticks del kernel contados desde que se inició el planificador.</translati
     </message>
     <message>
         <location filename="../core/src/lsp/lsp_client.cpp" line="+162" />
-        <source>Initializing code model…</source>
-        <translation>Inicializando el modelo de código…</translation>
+        <source>Initializing code model for %1…</source>
+        <translation>Inicializando el modelo de código de %1…</translation>
     </message>
     <message>
         <location line="+59" />
-        <source>Code model initialized.</source>
-        <translation>Modelo de código inicializado.</translation>
+        <source>Code model for %1 initialized.</source>
+        <translation>Modelo de código de %1 inicializado.</translation>
     </message>
     <message>
         <location line="+25" />
@@ -24844,11 +24904,11 @@ Ejemplos
     </message>
     <message>
         <source>Checkout Current</source>
-        <translation>Revisar Actual</translation>
+        <translation>Cambiar a la actual</translation>
     </message>
     <message>
         <source>Checkout...</source>
-        <translation>Revisar...</translation>
+        <translation>Cambiar a...</translation>
     </message>
     <message>
         <source>Merge...</source>
@@ -27357,7 +27417,7 @@ Do you wish to override the security check and continue ?   </source>
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambiar</translation>
     </message>
 </context>
 <context>
@@ -28012,7 +28072,52 @@ Do you wish to override the security check and continue ?   </source>
         <source>Form</source>
         <translation>Formulario</translation>
     </message>
-<message><source>Combine</source><translation>Combinar</translation></message><message><source>Search values</source><translation>Buscar valores</translation></message><message><source>Clear the values and their charts</source><translation>Borrar los valores y sus gráficos</translation></message><message><source>Press Enter to go to the next value that contains the text</source><translation>Presione Intro para ir al siguiente valor que contenga el texto</translation></message><message><source>Add a chart of the values you choose</source><translation>Añadir un gráfico con los valores que elija</translation></message><message><source>Add</source><translation>Añadir</translation></message><message><source>Values</source><translation>Valores</translation></message><message><source>Show the values</source><translation>Mostrar los valores</translation></message><message><source>Hide the values</source><translation>Ocultar los valores</translation></message></context>
+<message><source>Combine</source><translation>Combinar</translation></message><message><source>Search values</source><translation>Buscar valores</translation></message><message><source>Clear the values and their charts</source><translation>Borrar los valores y sus gráficos</translation></message><message><source>Press Enter to go to the next value that contains the text</source><translation>Presione Intro para ir al siguiente valor que contenga el texto</translation></message><message><source>Add a chart of the values you choose</source><translation>Añadir un gráfico con los valores que elija</translation></message><message><source>Add</source><translation>Añadir</translation></message><message><source>Values</source><translation>Valores</translation></message><message><source>Show the values</source><translation>Mostrar los valores</translation></message><message><source>Hide the values</source><translation>Ocultar los valores</translation></message>
+    <message>
+        <source>Export</source>
+        <translation>Exportar</translation>
+    </message>
+    <message>
+        <source>Export the values or a chart</source>
+        <translation>Exportar los valores o un gráfico</translation>
+    </message>
+    <message>
+        <source>Pause the application to export its values</source>
+        <translation>Pause la aplicación para exportar sus valores</translation>
+    </message>
+    <message>
+        <source>Select values in the table first</source>
+        <translation>Seleccione primero valores en la tabla</translation>
+    </message>
+    <message>
+        <source>Plot</source>
+        <translation>Trazado</translation>
+    </message>
+    <message>
+        <source>Export CSV</source>
+        <translation>Exportar CSV</translation>
+    </message>
+    <message>
+        <source>Export PNG</source>
+        <translation>Exportar PNG</translation>
+    </message>
+    <message>
+        <source>Export PDF</source>
+        <translation>Exportar PDF</translation>
+    </message>
+    <message>
+        <source>Table…</source>
+        <translation>Tabla…</translation>
+    </message>
+    <message>
+        <source>Selected items…</source>
+        <translation>Elementos seleccionados…</translation>
+    </message>
+    <message>
+        <source>Charts and table…</source>
+        <translation>Gráficos y tabla…</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CloudChartNumeralDataView</name>
     <message>
@@ -28077,7 +28182,20 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 <message><source>Could not write %1.</source><translation>No se pudo escribir %1.</translation></message><message><source>Save the values as a CSV file</source><translation>Guardar los valores como archivo CSV</translation></message><message><source>Start debugging.
 The chart appears once data is received from the hardware.</source><translation>Inicie la depuración.
-El gráfico aparece en cuanto se reciben datos del hardware.</translation></message><message><source>Read and search every value</source><translation>Leer y buscar todos los valores</translation></message><message><source>Charts</source><translation>Gráficos</translation></message><message><source>Add the following function call to your code:</source><translation>Añada la siguiente llamada a función a su código:</translation></message><message><source>Export</source><translation>Exportar</translation></message><message><source>Cannot add pie chart</source><translation>No se puede añadir el gráfico circular</translation></message><message><source>Data could not be exported</source><translation>No se pudieron exportar los datos</translation></message><message><source>Export table as CSV…</source><translation>Exportar tabla como CSV…</translation></message><message><source>Export selected items as CSV…</source><translation>Exportar elementos seleccionados como CSV…</translation></message><message><source>A pie chart shows one value per column. Select only one cell in each column, then try again.</source><translation>Un gráfico circular muestra un valor por columna. Seleccione solo una celda de cada columna e inténtelo de nuevo.</translation></message><message><source>Step chart</source><translation>Gráfico escalonado</translation></message><message><source>Plot values in real time</source><translation>Representar valores en tiempo real</translation></message><message><source>Watch values in real time</source><translation>Observar valores en tiempo real</translation></message><message><source>Table</source><translation>Tabla</translation></message></context>
+El gráfico aparece en cuanto se reciben datos del hardware.</translation></message><message><source>Read and search every value</source><translation>Leer y buscar todos los valores</translation></message><message><source>Charts</source><translation>Gráficos</translation></message><message><source>Add the following function call to your code:</source><translation>Añada la siguiente llamada a función a su código:</translation></message><message><source>Export</source><translation>Exportar</translation></message><message><source>Cannot add pie chart</source><translation>No se puede añadir el gráfico circular</translation></message><message><source>Data could not be exported</source><translation>No se pudieron exportar los datos</translation></message><message><source>Export table as CSV…</source><translation>Exportar tabla como CSV…</translation></message><message><source>Export selected items as CSV…</source><translation>Exportar elementos seleccionados como CSV…</translation></message><message><source>A pie chart shows one value per column. Select only one cell in each column, then try again.</source><translation>Un gráfico circular muestra un valor por columna. Seleccione solo una celda de cada columna e inténtelo de nuevo.</translation></message><message><source>Step chart</source><translation>Gráfico escalonado</translation></message><message><source>Plot values in real time</source><translation>Representar valores en tiempo real</translation></message><message><source>Watch values in real time</source><translation>Observar valores en tiempo real</translation></message><message><source>Table</source><translation>Tabla</translation></message>
+    <message>
+        <source>Export table as PDF…</source>
+        <translation>Exportar tabla como PDF…</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>Valores</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>Guardar archivo PDF</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CloudChartView</name>
     <message>
@@ -28120,7 +28238,16 @@ El gráfico aparece en cuanto se reciben datos del hardware.</translation></mess
         <source>Form</source>
         <translation>Formulario</translation>
     </message>
-<message><source>All values</source><translation>Todos los valores</translation></message></context>
+<message><source>All values</source><translation>Todos los valores</translation></message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>Guardar archivo PDF</translation>
+    </message>
+    <message>
+        <source>Chart could not be exported</source>
+        <translation>No se pudo exportar el gráfico</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CmakeBuildSystem</name>
     <message>
@@ -28806,15 +28933,15 @@ Seleccione Escanear para intentarlo de nuevo.</translation></message></context>
     </message>
     <message>
         <source>Checkout %1</source>
-        <translation>Revisar %1</translation>
+        <translation>Cambiar a %1</translation>
     </message>
     <message>
         <source>Checkout</source>
-        <translation type="obsolete">Revisar</translation>
+        <translation type="obsolete">Cambiar</translation>
     </message>
     <message>
         <source>Local branch is already checked out</source>
-        <translation>La rama local ya está revisada</translation>
+        <translation>Ya está en la rama local</translation>
     </message>
     <message>
         <source>This is a bare repository</source>
@@ -29230,7 +29357,7 @@ Seleccione Escanear para intentarlo de nuevo.</translation></message></context>
     </message>
     <message>
         <source>Sign</source>
-        <translation>Iniciar sesión</translation>
+        <translation>Signo</translation>
     </message>
     <message>
         <source>Unsigned</source>
@@ -29685,7 +29812,12 @@ Seleccione Escanear para intentarlo de nuevo.</translation></message></context>
         <source>Form</source>
         <translation>Formulario</translation>
     </message>
-<message><source>Could not write %1.</source><translation>No se pudo escribir %1.</translation></message><message><source>Ctrl + mouse wheel to zoom, drag to pan</source><translation>Ctrl + rueda del ratón para el zoom, arrastrar para desplazar</translation></message><message><source>Chart could not be exported</source><translation>No se pudo exportar el gráfico</translation></message><message><source>Export chart as PNG…</source><translation>Exportar gráfico como PNG…</translation></message><message><source>Export</source><translation>Exportar</translation></message></context>
+<message><source>Could not write %1.</source><translation>No se pudo escribir %1.</translation></message><message><source>Ctrl + mouse wheel to zoom, drag to pan</source><translation>Ctrl + rueda del ratón para el zoom, arrastrar para desplazar</translation></message><message><source>Chart could not be exported</source><translation>No se pudo exportar el gráfico</translation></message><message><source>Export chart as PNG…</source><translation>Exportar gráfico como PNG…</translation></message><message><source>Export</source><translation>Exportar</translation></message>
+    <message>
+        <source>Export chart as PDF…</source>
+        <translation>Exportar gráfico como PDF…</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CustomKeySequenceEdit</name>
     <message>
@@ -32197,7 +32329,7 @@ Estos ajustes no se guardarán de forma permanente</translation>
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Extraer</translation>
     </message>
     <message>
         <source>Unlock</source>
@@ -35304,7 +35436,7 @@ Haga clic para mostrar todos los filtros; la cruz quita estos</translation></mes
     </message>
     <message>
         <source>&lt;p&gt;The &lt;strong&gt;More actions&lt;/strong&gt; (…) menu has a &lt;strong&gt;Branch&lt;/strong&gt; submenu: &lt;strong&gt;Check out…&lt;/strong&gt;, &lt;strong&gt;Merge branch…&lt;/strong&gt;, &lt;strong&gt;Rebase branch…&lt;/strong&gt;, &lt;strong&gt;Create branch…&lt;/strong&gt;, &lt;strong&gt;Rename branch…&lt;/strong&gt;, &lt;strong&gt;Delete branch…&lt;/strong&gt; and &lt;strong&gt;Publish branch…&lt;/strong&gt;.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;El menú &lt;strong&gt;Más acciones&lt;/strong&gt; (…) tiene un submenú &lt;strong&gt;Rama&lt;/strong&gt;: &lt;strong&gt;Revisar…&lt;/strong&gt;, &lt;strong&gt;Fusionar rama…&lt;/strong&gt;, &lt;strong&gt;Reorganizar rama…&lt;/strong&gt;, &lt;strong&gt;Crear rama…&lt;/strong&gt;, &lt;strong&gt;Renombrar rama…&lt;/strong&gt;, &lt;strong&gt;Eliminar rama…&lt;/strong&gt; y &lt;strong&gt;Publicar rama…&lt;/strong&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;El menú &lt;strong&gt;Más acciones&lt;/strong&gt; (…) tiene un submenú &lt;strong&gt;Rama&lt;/strong&gt;: &lt;strong&gt;Cambiar a…&lt;/strong&gt;, &lt;strong&gt;Fusionar rama…&lt;/strong&gt;, &lt;strong&gt;Reorganizar rama…&lt;/strong&gt;, &lt;strong&gt;Crear rama…&lt;/strong&gt;, &lt;strong&gt;Renombrar rama…&lt;/strong&gt;, &lt;strong&gt;Eliminar rama…&lt;/strong&gt; y &lt;strong&gt;Publicar rama…&lt;/strong&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Create a branch</source>
@@ -35336,7 +35468,7 @@ Haga clic para mostrar todos los filtros; la cruz quita estos</translation></mes
     </message>
     <message>
         <source>&lt;p&gt;Type a name such as &lt;code&gt;feature/led&lt;/code&gt; and click &lt;strong&gt;Create and check out&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO switches to the new branch; your uncommitted changes come along.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Escriba un nombre como &lt;code&gt;feature/led&lt;/code&gt; y haga clic en &lt;strong&gt;Crear y revisar&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO cambia a la nueva rama; los cambios sin confirmar le acompañan.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Escriba un nombre como &lt;code&gt;feature/led&lt;/code&gt; y haga clic en &lt;strong&gt;Crear y cambiar a ella&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;NECTO cambia a la nueva rama; los cambios sin confirmar le acompañan.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Current branch</source>
@@ -35344,7 +35476,7 @@ Haga clic para mostrar todos los filtros; la cruz quita estos</translation></mes
     </message>
     <message>
         <source>&lt;p&gt;The repository and the branch you are on.&lt;/p&gt;&lt;p&gt;To switch, choose &lt;strong&gt;Branch &amp;gt; Check out…&lt;/strong&gt; from the &lt;strong&gt;More actions&lt;/strong&gt; (…) menu and pick a branch or tag. Commit or stash your changes first.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;El repositorio y la rama en la que está.&lt;/p&gt;&lt;p&gt;Para cambiar, elija &lt;strong&gt;Rama &amp;gt; Revisar…&lt;/strong&gt; en el menú &lt;strong&gt;Más acciones&lt;/strong&gt; (…) y seleccione una rama o etiqueta. Antes, confirme los cambios o apártelos con un guardado rápido.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;El repositorio y la rama en la que está.&lt;/p&gt;&lt;p&gt;Para cambiar, elija &lt;strong&gt;Rama &amp;gt; Cambiar a…&lt;/strong&gt; en el menú &lt;strong&gt;Más acciones&lt;/strong&gt; (…) y seleccione una rama o etiqueta. Antes, confirme los cambios o apártelos con un guardado rápido.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Merge a branch</source>
@@ -36781,14 +36913,6 @@ Haga clic para mostrar todos los filtros; la cruz quita estos</translation></mes
     <message>
         <source>&lt;p&gt;One tile for each mikroBUS socket of the board. The code is generated for the Click boards you put on them.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Un mosaico por cada zócalo mikroBUS de la placa. El código se genera para las placas Click que coloque en ellos.&lt;/p&gt;</translation>
-    </message>
-    <message>
-        <source>Free a socket</source>
-        <translation>Libere un zócalo</translation>
-    </message>
-    <message>
-        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;NECTO recuerda las placas Click que colocó en los zócalos la última vez. Ahora todos los zócalos tienen una.&lt;/p&gt;&lt;p&gt;Haga clic en la &lt;strong&gt;×&lt;/strong&gt; de un zócalo para liberarlo.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Choose a Click board</source>
@@ -39714,8 +39838,8 @@ Haga clic para mostrar todos los filtros; la cruz quita estos</translation></mes
         <translation>Inicializando el modelo de código. Espere.</translation>
     </message>
     <message>
-        <source>Code model initialized.</source>
-        <translation>Modelo de código inicializado.</translation>
+        <source>Code model for %1 initialized.</source>
+        <translation>Modelo de código de %1 inicializado.</translation>
     </message>
     <message>
         <source>Indexing project...</source>
@@ -39725,7 +39849,7 @@ Haga clic para mostrar todos los filtros; la cruz quita estos</translation></mes
         <source>Indexing project failed. Check your configuration.</source>
         <translation>Error al indexar el proyecto. Revise su configuración.</translation>
     </message>
-<message><source>Indexing project…</source><translation>Indexando proyecto...</translation></message><message><source>%1 is not part of any project, code model might have issues parsing this file properly.</source><translation>%1 no forma parte de ningún proyecto; el modelo de código podría tener problemas para analizar este archivo correctamente.</translation></message><message><source>Server stopped, restarting in %1 s</source><translation>El servidor se detuvo; se reiniciará en %1 s</translation></message><message><source>Starting %1</source><translation>Iniciando %1</translation></message><message><source>Initializing code model…</source><translation>Inicializando el modelo de código…</translation></message><message><source>Server stopped, too many restarts: giving up</source><translation>El servidor se detuvo; demasiados reinicios, no se volverá a intentar</translation></message><message><source>Starting %1 %2</source><translation>Iniciando %1 %2</translation></message></context>
+<message><source>Indexing project…</source><translation>Indexando proyecto...</translation></message><message><source>%1 is not part of any project, code model might have issues parsing this file properly.</source><translation>%1 no forma parte de ningún proyecto; el modelo de código podría tener problemas para analizar este archivo correctamente.</translation></message><message><source>Server stopped, restarting in %1 s</source><translation>El servidor se detuvo; se reiniciará en %1 s</translation></message><message><source>Starting %1</source><translation>Iniciando %1</translation></message><message><source>Initializing code model for %1…</source><translation>Inicializando el modelo de código de %1…</translation></message><message><source>Server stopped, too many restarts: giving up</source><translation>El servidor se detuvo; demasiados reinicios, no se volverá a intentar</translation></message><message><source>Starting %1 %2</source><translation>Iniciando %1 %2</translation></message></context>
 <context>
     <name>Necto::LVGLArrayPropertyEditor</name>
     <message>
@@ -42576,11 +42700,11 @@ Ejemplos
     </message>
     <message>
         <source>Checkout Current</source>
-        <translation>Revisar Actual</translation>
+        <translation>Cambiar a la actual</translation>
     </message>
     <message>
         <source>Checkout...</source>
-        <translation>Revisar...</translation>
+        <translation>Cambiar a...</translation>
     </message>
     <message>
         <source>Merge...</source>
@@ -43908,7 +44032,7 @@ Ejemplos
     <name>Necto::NewBranchDialog</name>
     <message>
         <source>Checkout branch</source>
-        <translation>Revisar Rama</translation>
+        <translation>Cambiar a la rama</translation>
     </message>
     <message>
         <source>Name:</source>
@@ -44830,6 +44954,14 @@ Compruebe la ortografía.</translation>
         <location line="+140" />
         <source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source>
         <translation>La configuración predeterminada no se puede usar para este tipo de proyecto. Configure el proyecto manualmente para continuar.</translation>
+    </message>
+    <message>
+        <source>The default configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source>
+        <translation>La configuración predeterminada &lt;b&gt;%1&lt;/b&gt; no admite mikroSDK, que este proyecto necesita.</translation>
+    </message>
+    <message>
+        <source>The configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source>
+        <translation>La configuración &lt;b&gt;%1&lt;/b&gt; no admite mikroSDK, que este proyecto necesita.</translation>
     </message>
     <message>
         <location line="-110" />
@@ -47078,7 +47210,7 @@ Asegúrese de que la variable CMAKE_BUILD_TYPE coincida con el campo "Build type
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambiar</translation>
     </message>
     <message>
         <source>Rename</source>
@@ -48140,7 +48272,7 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>You can &lt;a href='action:checkout'&gt;checkout&lt;/a&gt; a branch then &lt;a href='action:push'&gt;push&lt;/a&gt; again, or &lt;a href='action:push-to'&gt;push to an explicit branch&lt;/a&gt;.</source>
-        <translation>Tu puedes &lt;a href='action:checkout'&gt;revisar&lt;/a&gt; una rama y depués &lt;a href='action:push'&gt;enviar&lt;/a&gt; de nuevo, o &lt;a href='action:push-to'&gt;enviar a una rama explícita&lt;/a&gt;.</translation>
+        <translation>Tu puedes &lt;a href='action:checkout'&gt;cambiar a&lt;/a&gt; una rama y después &lt;a href='action:push'&gt;enviar&lt;/a&gt; de nuevo, o &lt;a href='action:push-to'&gt;enviar a una rama explícita&lt;/a&gt;.</translation>
     </message>
     <message>
         <source>The current branch '%1' has no default remote.</source>
@@ -48188,7 +48320,7 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>&lt;p&gt;You are in a detached HEAD state. You can still commit, but the new commit will not be reachable from any branch. If you want to commit to an existing branch, checkout the branch first.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Estás en un estado separado de HEAD. Aun así, puedes confirmar, pero la nueva confirmación no será alcanzable desde ninguna rama. Si quieres confirmar a una rama existente, revisa primero la rama.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Estás en un estado separado de HEAD. Aun así, puedes confirmar, pero la nueva confirmación no será alcanzable desde ninguna rama. Si quieres confirmar a una rama existente, cambia primero a la rama.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Commit</source>
@@ -48232,19 +48364,19 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambiar</translation>
     </message>
     <message>
         <source>Checkout Detached HEAD?</source>
-        <translation>¿Revisar HEAD separado?</translation>
+        <translation>¿Cambiar a HEAD separado?</translation>
     </message>
     <message>
         <source>Checkout Detached HEAD</source>
-        <translation>Revisar HEAD separado</translation>
+        <translation>Cambiar a HEAD separado</translation>
     </message>
     <message>
         <source>Checking out remote branch '%1' will result in a detached HEAD state. Do you want to reset the existing local branch '%2' to this commit instead?</source>
-        <translation>Revisar la rama remota '%1' resultará en un estado de HEAD separado . ¿Quieres restaurar la rama local existente '%2' a esta confirmación en su lugar?</translation>
+        <translation>Cambiar a la rama remota '%1' resultará en un estado de HEAD separado . ¿Quieres restaurar la rama local existente '%2' a esta confirmación en su lugar?</translation>
     </message>
     <message>
         <source>Reset Local Branch</source>
@@ -48252,11 +48384,11 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>Checking out remote branch '%1' will result in a detached HEAD state. Do you want to create a new local branch called '%2' to track it instead?</source>
-        <translation>Revisar la rama remota '%1' resultará en un estado de HEAD separado . ¿Quieres crear una nueva rama local llamada '%2' para seguirla en su lugar?</translation>
+        <translation>Cambiar a la rama remota '%1' resultará en un estado de HEAD separado . ¿Quieres crear una nueva rama local llamada '%2' para seguirla en su lugar?</translation>
     </message>
     <message>
         <source>Create a local branch to start tracking remote changes and make new commits. Check out the detached HEAD to temporarily put your working directory into the state of the remote branch.</source>
-        <translation>Crea una rama local para empezar a seguir los cambios remotos y hacer nuevas confirmaciones. Revisa el HEAD separado para poner tu directorio de trabajo en el estado de la rama remota temporalmente.</translation>
+        <translation>Crea una rama local para empezar a seguir los cambios remotos y hacer nuevas confirmaciones. Cambia al HEAD separado para poner tu directorio de trabajo en el estado de la rama remota temporalmente.</translation>
     </message>
     <message>
         <source>Create Local Branch</source>
@@ -48264,11 +48396,11 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>checkout</source>
-        <translation>revisar</translation>
+        <translation>cambiar a</translation>
     </message>
     <message>
         <source>You may be able to reconcile your changes with the conflicting files by &lt;a href='action:stash'&gt;stashing&lt;/a&gt; before you &lt;a href='action:checkout?%1'&gt;checkout '%2'&lt;/a&gt;. Then &lt;a href='action:unstash'&gt;unstash&lt;/a&gt; to restore your changes.</source>
-        <translation>Puedes reconciliar tus cambios con los archivos en conflicto &lt;a href='action:stash'&gt;haciendo un guardado rápido&lt;/a&gt; antes de &lt;a href='action:checkout?%1'&gt;revisar '%2'&lt;/a&gt;. Después, &lt;a href='action:unstash'&gt;recupera el guardado&lt;/a&gt; para reestablecer tus cambios.</translation>
+        <translation>Puedes reconciliar tus cambios con los archivos en conflicto &lt;a href='action:stash'&gt;haciendo un guardado rápido&lt;/a&gt; antes de &lt;a href='action:checkout?%1'&gt;cambiar a '%2'&lt;/a&gt;. Después, &lt;a href='action:unstash'&gt;recupera el guardado&lt;/a&gt; para reestablecer tus cambios.</translation>
     </message>
     <message>
         <source>New Branch</source>
@@ -48389,7 +48521,7 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>The submodule '%1' doesn't have a valid repository. You may need to init and/or update the submodule to check out a repository.</source>
-        <translation>El submódulo '%1' no tiene un repositorio válido. Podrías necesitar inicializar y/o actualizar el submódulo para que revise un repositorio.</translation>
+        <translation>El submódulo '%1' no tiene un repositorio válido. Podrías necesitar inicializar y/o actualizar el submódulo para obtener un repositorio.</translation>
     </message>
     <message>
         <source>There was a merge conflict.</source>
@@ -48905,7 +49037,7 @@ Esto revierte la confirmación %2.</translation>
     <message>
         <location line="+1" />
         <source>You are not on a branch. The new commit will not belong to any branch and can be lost when you check out another one. Create a branch first to keep it.</source>
-        <translation>No está en una rama. La nueva confirmación no pertenecerá a ninguna rama y puede perderse al revisar otra. Cree primero una rama para conservarla.</translation>
+        <translation>No está en una rama. La nueva confirmación no pertenecerá a ninguna rama y puede perderse al cambiar a otra. Cree primero una rama para conservarla.</translation>
     </message>
     <message>
         <location line="+3" />
@@ -49195,17 +49327,17 @@ Esto revierte la confirmación %2.</translation>
     <message>
         <location line="-22" />
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambio de rama</translation>
     </message>
     <message>
         <location line="+5" />
         <source>checkout</source>
-        <translation>revisar</translation>
+        <translation>cambiar a</translation>
     </message>
     <message>
         <location line="+6" />
         <source>Commit or stash your changes before you checkout "%1".</source>
-        <translation>Confirme sus cambios o haga un guardado rápido antes de revisar "%1".</translation>
+        <translation>Confirme sus cambios o haga un guardado rápido antes de cambiar a "%1".</translation>
     </message>
     <message>
         <location line="+24" />
@@ -50010,7 +50142,7 @@ Esto revierte la confirmación %2.</translation>
     <message>
         <location line="+3" />
         <source>Check out…</source>
-        <translation>Revisar…</translation>
+        <translation>Cambiar a…</translation>
     </message>
     <message>
         <location line="+1" />
@@ -50405,7 +50537,7 @@ Esto revierte la confirmación %2.</translation>
     <message>
         <location line="+41" />
         <source>Check out (detached)</source>
-        <translation>Revisar (HEAD separado)</translation>
+        <translation>Cambiar (HEAD separado)</translation>
     </message>
     <message>
         <location line="+6" />
@@ -50423,7 +50555,7 @@ Esto revierte la confirmación %2.</translation>
         <location line="-238" />
         <location line="+240" />
         <source>Create and check out</source>
-        <translation>Crear y revisar</translation>
+        <translation>Crear y cambiar a ella</translation>
     </message>
     <message>
         <location line="-239" />
@@ -50501,7 +50633,7 @@ Esto revierte la confirmación %2.</translation>
     <message>
         <location line="+2" />
         <source>Check out detached…</source>
-        <translation>Revisar HEAD separado…</translation>
+        <translation>Cambiar a HEAD separado…</translation>
     </message>
     <message>
         <location line="+17" />
@@ -50513,22 +50645,22 @@ Esto revierte la confirmación %2.</translation>
         <location line="+2" />
         <location line="+18" />
         <source>Check out</source>
-        <translation>Revisar</translation>
+        <translation>Cambiar</translation>
     </message>
     <message>
         <location line="-19" />
         <source>Select a branch or tag to check out</source>
-        <translation>Seleccione una rama o etiqueta para revisar</translation>
+        <translation>Seleccione la rama o etiqueta a la que desea cambiar</translation>
     </message>
     <message>
         <location line="+17" />
         <source>Check out detached</source>
-        <translation>Revisar HEAD separado</translation>
+        <translation>Cambiar a HEAD separado</translation>
     </message>
     <message>
         <location line="+1" />
         <source>Select a reference to check out detached</source>
-        <translation>Seleccione una referencia para revisar con HEAD separado</translation>
+        <translation>Seleccione la referencia a la que desea cambiar con HEAD separado</translation>
     </message>
     <message>
         <location line="+17" />
@@ -53976,7 +54108,7 @@ Could not start %1: %2<byte value="xd" />
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambiar</translation>
     </message>
     <message>
         <source>Stash</source>
@@ -58300,11 +58432,11 @@ NOTA: las posiciones mostradas son solo sugerencias; verifíquelas antes de cont
     </message>
     <message>
         <source>Checkout Current</source>
-        <translation>Revisar Actual</translation>
+        <translation>Cambiar a la actual</translation>
     </message>
     <message>
         <source>Checkout...</source>
-        <translation>Revisar...</translation>
+        <translation>Cambiar a...</translation>
     </message>
     <message>
         <source>Merge...</source>
@@ -59420,7 +59552,7 @@ Do you want to reload the page ?</source>
     <name>NewBranchDialog</name>
     <message>
         <source>Checkout branch</source>
-        <translation>Revisar Rama</translation>
+        <translation>Cambiar a la rama</translation>
     </message>
     <message>
         <source>Name:</source>
@@ -60596,7 +60728,7 @@ Compruebe la ortografía.</translation>
         <source>Error building default configuration from Remote Board Farm! Project is configured with local configuration.</source>
         <translation>¡Error al compilar la configuración predeterminada desde Remote Board Farm! El proyecto se configuró con la configuración local.</translation>
     </message>
-<message><source>Closing session</source><translation>Cerrando sesión</translation></message><message><source>Name: %1</source><translation>Nombre: %1</translation></message><message><source>A network error occurred.</source><translation>Se produjo un error de red.</translation></message><message><source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source><translation>La configuración predeterminada no se puede usar para este tipo de proyecto. Configure el proyecto manualmente para continuar.</translation></message><message><source>Email: %1</source><translation>Correo electrónico: %1</translation></message><message><source>The MCU in the project's configuration differs from the remote board's MCU.</source><translation>El MCU de la configuración del proyecto es distinto del MCU de la placa remota.</translation></message><message><source>From: %1</source><translation>Desde: %1</translation></message><message><source>Board: %1</source><translation>Placa: %1</translation></message><message><source>Manual configuration required</source><translation>Se requiere configuración manual</translation></message><message><source>To: %1</source><translation>Hasta: %1</translation></message><message><source>The Remote Board Farm session has ended.</source><translation>La sesión de Remote Board Farm ha finalizado.</translation></message></context>
+<message><source>Closing session</source><translation>Cerrando sesión</translation></message><message><source>Name: %1</source><translation>Nombre: %1</translation></message><message><source>A network error occurred.</source><translation>Se produjo un error de red.</translation></message><message><source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source><translation>La configuración predeterminada no se puede usar para este tipo de proyecto. Configure el proyecto manualmente para continuar.</translation></message><message><source>The default configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source><translation>La configuración predeterminada &lt;b&gt;%1&lt;/b&gt; no admite mikroSDK, que este proyecto necesita.</translation></message><message><source>The configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source><translation>La configuración &lt;b&gt;%1&lt;/b&gt; no admite mikroSDK, que este proyecto necesita.</translation></message><message><source>Email: %1</source><translation>Correo electrónico: %1</translation></message><message><source>The MCU in the project's configuration differs from the remote board's MCU.</source><translation>El MCU de la configuración del proyecto es distinto del MCU de la placa remota.</translation></message><message><source>From: %1</source><translation>Desde: %1</translation></message><message><source>Board: %1</source><translation>Placa: %1</translation></message><message><source>Manual configuration required</source><translation>Se requiere configuración manual</translation></message><message><source>To: %1</source><translation>Hasta: %1</translation></message><message><source>The Remote Board Farm session has ended.</source><translation>La sesión de Remote Board Farm ha finalizado.</translation></message></context>
 <context>
     <name>PlanetDebugModel</name>
     <message>
@@ -63611,7 +63743,7 @@ Asegúrese de que la variable CMAKE_BUILD_TYPE coincida con el campo "Build type
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambiar</translation>
     </message>
     <message>
         <source>Rename</source>
@@ -64466,7 +64598,7 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>You can &lt;a href='action:checkout'&gt;checkout&lt;/a&gt; a branch then &lt;a href='action:push'&gt;push&lt;/a&gt; again, or &lt;a href='action:push-to'&gt;push to an explicit branch&lt;/a&gt;.</source>
-        <translation>Tu puedes &lt;a href='action:checkout'&gt;revisar&lt;/a&gt; una rama y depués &lt;a href='action:push'&gt;enviar&lt;/a&gt; de nuevo, o &lt;a href='action:push-to'&gt;enviar a una rama explícita&lt;/a&gt;.</translation>
+        <translation>Tu puedes &lt;a href='action:checkout'&gt;cambiar a&lt;/a&gt; una rama y después &lt;a href='action:push'&gt;enviar&lt;/a&gt; de nuevo, o &lt;a href='action:push-to'&gt;enviar a una rama explícita&lt;/a&gt;.</translation>
     </message>
     <message>
         <source>The current branch '%1' has no default remote.</source>
@@ -64514,7 +64646,7 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>&lt;p&gt;You are in a detached HEAD state. You can still commit, but the new commit will not be reachable from any branch. If you want to commit to an existing branch, checkout the branch first.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Estás en un estado separado de HEAD. Aun así, puedes confirmar, pero la nueva confirmación no será alcanzable desde ninguna rama. Si quieres confirmar a una rama existente, revisa primero la rama.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Estás en un estado separado de HEAD. Aun así, puedes confirmar, pero la nueva confirmación no será alcanzable desde ninguna rama. Si quieres confirmar a una rama existente, cambia primero a la rama.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Commit</source>
@@ -64558,19 +64690,19 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambiar</translation>
     </message>
     <message>
         <source>Checkout Detached HEAD?</source>
-        <translation>¿Revisar HEAD separado?</translation>
+        <translation>¿Cambiar a HEAD separado?</translation>
     </message>
     <message>
         <source>Checkout Detached HEAD</source>
-        <translation>Revisar HEAD separado</translation>
+        <translation>Cambiar a HEAD separado</translation>
     </message>
     <message>
         <source>Checking out remote branch '%1' will result in a detached HEAD state. Do you want to reset the existing local branch '%2' to this commit instead?</source>
-        <translation>Revisar la rama remota '%1' resultará en un estado de HEAD separado . ¿Quieres restaurar la rama local existente '%2' a esta confirmación en su lugar?</translation>
+        <translation>Cambiar a la rama remota '%1' resultará en un estado de HEAD separado . ¿Quieres restaurar la rama local existente '%2' a esta confirmación en su lugar?</translation>
     </message>
     <message>
         <source>Reset Local Branch</source>
@@ -64578,11 +64710,11 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>Checking out remote branch '%1' will result in a detached HEAD state. Do you want to create a new local branch called '%2' to track it instead?</source>
-        <translation>Revisar la rama remota '%1' resultará en un estado de HEAD separado . ¿Quieres crear una nueva rama local llamada '%2' para seguirla en su lugar?</translation>
+        <translation>Cambiar a la rama remota '%1' resultará en un estado de HEAD separado . ¿Quieres crear una nueva rama local llamada '%2' para seguirla en su lugar?</translation>
     </message>
     <message>
         <source>Create a local branch to start tracking remote changes and make new commits. Check out the detached HEAD to temporarily put your working directory into the state of the remote branch.</source>
-        <translation>Crea una rama local para empezar a seguir los cambios remotos y hacer nuevas confirmaciones. Revisa el HEAD separado para poner tu directorio de trabajo en el estado de la rama remota temporalmente.</translation>
+        <translation>Crea una rama local para empezar a seguir los cambios remotos y hacer nuevas confirmaciones. Cambia al HEAD separado para poner tu directorio de trabajo en el estado de la rama remota temporalmente.</translation>
     </message>
     <message>
         <source>Create Local Branch</source>
@@ -64590,11 +64722,11 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>checkout</source>
-        <translation>revisar</translation>
+        <translation>cambiar a</translation>
     </message>
     <message>
         <source>You may be able to reconcile your changes with the conflicting files by &lt;a href='action:stash'&gt;stashing&lt;/a&gt; before you &lt;a href='action:checkout?%1'&gt;checkout '%2'&lt;/a&gt;. Then &lt;a href='action:unstash'&gt;unstash&lt;/a&gt; to restore your changes.</source>
-        <translation>Puedes reconciliar tus cambios con los archivos en conflicto &lt;a href='action:stash'&gt;haciendo un guardado rápido&lt;/a&gt; antes de &lt;a href='action:checkout?%1'&gt;revisar '%2'&lt;/a&gt;. Después, &lt;a href='action:unstash'&gt;recupera el guardado&lt;/a&gt; para reestablecer tus cambios.</translation>
+        <translation>Puedes reconciliar tus cambios con los archivos en conflicto &lt;a href='action:stash'&gt;haciendo un guardado rápido&lt;/a&gt; antes de &lt;a href='action:checkout?%1'&gt;cambiar a '%2'&lt;/a&gt;. Después, &lt;a href='action:unstash'&gt;recupera el guardado&lt;/a&gt; para reestablecer tus cambios.</translation>
     </message>
     <message>
         <source>New Branch</source>
@@ -64715,7 +64847,7 @@ Esto revierte la confirmación %2.</translation>
     </message>
     <message>
         <source>The submodule '%1' doesn't have a valid repository. You may need to init and/or update the submodule to check out a repository.</source>
-        <translation>El submódulo '%1' no tiene un repositorio válido. Podrías necesitar inicializar y/o actualizar el submódulo para que revise un repositorio.</translation>
+        <translation>El submódulo '%1' no tiene un repositorio válido. Podrías necesitar inicializar y/o actualizar el submódulo para obtener un repositorio.</translation>
     </message>
     <message>
         <source>There was a merge conflict.</source>
@@ -65512,7 +65644,7 @@ Esto revierte la confirmación %2.</translation>
         <source>Commit</source>
         <translation>Confirmar</translation>
     </message>
-<message><source>Open file</source><translation>Abrir archivo</translation></message><message><source>Apply</source><translation>Aplicar</translation></message><message><source>Copy commit ID</source><translation>Copiar ID de confirmación</translation></message><message><source>Check out detached…</source><translation>Revisar HEAD separado…</translation></message><message><source>Open a project to use source control, or open a folder that contains a Git repository. You can also clone a repository from a URL.</source><translation>Abra un proyecto para usar el control de versiones, o abra una carpeta que contenga un repositorio Git. También puede clonar un repositorio desde una URL.</translation></message><message><source>"%1" is not a valid branch name.</source><translation>"%1" no es un nombre de rama válido.</translation></message><message><source>Commit &amp;&amp; push</source><translation>Confirmar &amp;&amp; enviar</translation></message><message><source>Select a reference to create the branch from</source><translation>Seleccione una referencia desde la que crear la rama</translation></message><message><source>%1 is not a Git repository. Choose a folder that contains one.</source><translation>%1 no es un repositorio Git. Elija una carpeta que contenga uno.</translation></message><message><source>Apply latest stash</source><translation>Aplicar último guardado rápido</translation></message><message><source>Fetch from all remotes</source><translation>Traer de todos los remotos</translation></message><message><source>Add</source><translation>Añadir</translation></message><message><source>Untracked files will also be included.</source><translation>También se incluirán los archivos sin seguimiento.</translation></message><message><source>Push (force)</source><translation>Enviar (forzar)</translation></message><message><source>Rename</source><translation>Renombrar</translation></message><message><source>Stage changes (mark resolved)</source><translation>Preparar cambios (marcar como resueltos)</translation></message><message><source>Pull (rebase)</source><translation>Combinar (reorganizar)</translation></message><message><source>No stashes</source><translation>No hay guardados rápidos</translation></message><message><source>Commit (amend)</source><translation>Confirmar (enmendar)</translation></message><message><source>Sort by name</source><translation>Ordenar por nombre</translation></message><message><source>Delete tag</source><translation>Eliminar etiqueta</translation></message><message><source>Stage all changes</source><translation>Preparar todos los cambios</translation></message><message><source>Select a branch or tag to check out</source><translation>Seleccione una rama o etiqueta para revisar</translation></message><message><source>Sync changes?</source><translation>¿Sincronizar cambios?</translation></message><message><source>+ Create new branch…</source><translation>+ Crear nueva rama…</translation></message><message><source>Add to .gitignore</source><translation>Añadir a .gitignore</translation></message><message><source>Rename branch</source><translation>Renombrar rama</translation></message><message><source>%1 at %2 - %3</source><translation>%1 en %2 - %3</translation></message><message><source>Show all branches</source><translation>Mostrar todas las ramas</translation></message><message><source>Remote "%1" already exists.</source><translation>El remoto "%1" ya existe.</translation></message><message><source>%1 already exists and is not empty. Choose another folder.</source><translation>%1 ya existe y no está vacía. Elija otra carpeta.</translation></message><message><source>Stash changes</source><translation>Guardado rápido de cambios</translation></message><message><source>Stash your changes first.</source><translation>Haga primero un guardado rápido de sus cambios.</translation></message><message><source>Branches and tags</source><translation>Ramas y etiquetas</translation></message><message><source>View as list</source><translation>Ver como lista</translation></message><message><source>Drop stash…</source><translation>Descartar guardado rápido…</translation></message><message><source>Pull, push</source><translation>Combinar, enviar</translation></message><message><source>No commits yet</source><translation>Aún no hay confirmaciones</translation></message><message><source>Revert commit</source><translation>Revertir confirmación</translation></message><message><source>Output</source><translation>Salida</translation></message><message><source>Delete branch…</source><translation>Eliminar rama…</translation></message><message><source>Delete tag…</source><translation>Eliminar etiqueta…</translation></message><message><source>Commits from "%1" will be pulled into your branch first, then your local commits will be pushed to it.</source><translation>Primero se combinarán en su rama las confirmaciones de "%1" y después se enviarán allí sus confirmaciones locales.</translation></message><message><source>No Git repository found</source><translation>No se encontró ningún repositorio Git</translation></message><message><source>Source control settings…</source><translation>Ajustes de control de versiones…</translation></message><message><source>The branch starts at commit %1.</source><translation>La rama comienza en la confirmación %1.</translation></message><message><source>Clone</source><translation>Clonar</translation></message><message><source>Accept current (ours)</source><translation>Aceptar actuales (nuestros)</translation></message><message><source>Fetch (prune)</source><translation>Traer (podar)</translation></message><message><source>Unstage changes</source><translation>Anular preparación de cambios</translation></message><message><source>Accept incoming (theirs)</source><translation>Aceptar entrantes (de ellos)</translation></message><message><source>Compare with working tree</source><translation>Comparar con el directorio de trabajo</translation></message><message><source>The tag points to commit %1.</source><translation>La etiqueta apunta a la confirmación %1.</translation></message><message><source>Abort merge / rebase</source><translation>Abortar fusión / reorganización</translation></message><message><source>Publish branch</source><translation>Publicar rama</translation></message><message><source>Pop stash…</source><translation>Sacar guardado rápido…</translation></message><message><source>Commits of the current branch show here.</source><translation>Aquí se muestran las confirmaciones de la rama actual.</translation></message><message><source>Repository URL</source><translation>URL del repositorio</translation></message><message><source>Rename branch…</source><translation>Renombrar rama…</translation></message><message><source>Copy commit message</source><translation>Copiar mensaje de confirmación</translation></message><message><source>Create branch from…</source><translation>Crear rama desde…</translation></message><message><source>Create</source><translation>Crear</translation></message><message><source>Merge branch…</source><translation>Fusionar rama…</translation></message><message><source>Open changes</source><translation>Abrir cambios</translation></message><message><source>Remote</source><translation>Remoto</translation></message><message><source>Sort by status</source><translation>Ordenar por estado</translation></message><message><source>Push tags</source><translation>Enviar etiquetas</translation></message><message><source>Tag</source><translation>Etiqueta</translation></message><message><source>Close repository</source><translation>Cerrar repositorio</translation></message><message><source>Rebase branch</source><translation>Reorganizar rama</translation></message><message><source>Open a project inside a Git repository, or initialize one.</source><translation>Abra un proyecto que esté dentro de un repositorio Git o inicialice uno.</translation></message><message><source>Commit &amp;&amp; sync</source><translation>Confirmar &amp;&amp; sincronizar</translation></message><message><source>Message (optional; makes an annotated tag)</source><translation>Mensaje (opcional; crea una etiqueta anotada)</translation></message><message><source>Create and check out</source><translation>Crear y revisar</translation></message><message><source>Stash message (optional)</source><translation>Mensaje del guardado rápido (opcional)</translation></message><message><source>Create tag</source><translation>Crear etiqueta</translation></message><message><source>Fetch</source><translation>Traer</translation></message><message><source>Graph</source><translation>Diagrama</translation></message><message><source>Delete</source><translation>Eliminar</translation></message><message><source>Show Git output</source><translation>Mostrar salida de Git</translation></message><message><source>No repositories</source><translation>No hay repositorios</translation></message><message><source>+ Create new branch from…</source><translation>+ Crear nueva rama desde…</translation></message><message><source>Check out</source><translation>Revisar</translation></message><message><source>Select a remote to remove</source><translation>Seleccione un remoto para quitar</translation></message><message><source>Create tag…</source><translation>Crear etiqueta…</translation></message><message><source>Rebase</source><translation>Reorganizar</translation></message><message><source>This repository has no remote. Add a remote, then try again.</source><translation>Este repositorio no tiene ningún remoto. Añada un remoto e inténtelo de nuevo.</translation></message><message><source>Select a remote to publish the branch "%1" to</source><translation>Seleccione el remoto en el que publicar la rama "%1"</translation></message><message><source>Create branch from</source><translation>Crear rama desde</translation></message><message><source>Remove remote…</source><translation>Quitar remoto…</translation></message><message><source>Sync changes %1↓ %2↑</source><translation>Sincronizar cambios %1↓ %2↑</translation></message><message><source>Path copied to clipboard</source><translation>Ruta copiada al portapapeles</translation></message><message><source>Create branch</source><translation>Crear rama</translation></message><message><source>Remote URL</source><translation>URL del remoto</translation></message><message><source>Commit message copied to clipboard</source><translation>Mensaje de confirmación copiado al portapapeles</translation></message><message><source>Stash (include untracked)</source><translation>Guardado rápido (incluir sin seguimiento)</translation></message><message><source>Apply stash…</source><translation>Aplicar guardado rápido…</translation></message><message><source>Branch name</source><translation>Nombre de la rama</translation></message><message><source>Sync, don't ask again</source><translation>Sincronizar y no volver a preguntar</translation></message><message><source>Select a branch to rebase the current branch onto</source><translation>Seleccione la rama sobre la que reorganizar la rama actual</translation></message><message><source>Repositories</source><translation>Repositorios</translation></message><message><source>Remote name</source><translation>Nombre del remoto</translation></message><message><source>Select a stash</source><translation>Seleccione un guardado rápido</translation></message><message><source>Continue</source><translation>Continuar</translation></message><message><source>Unstage all changes</source><translation>Anular preparación de todos los cambios</translation></message><message><source>A remote name cannot contain spaces.</source><translation>El nombre de un remoto no puede contener espacios.</translation></message><message><source>Select a reference to check out detached</source><translation>Seleccione una referencia para revisar con HEAD separado</translation></message><message><source>Add remote…</source><translation>Añadir remoto…</translation></message><message><source>Copy path</source><translation>Copiar ruta</translation></message><message><source>Refresh</source><translation>Refrescar</translation></message><message><source>New branch name</source><translation>Nombre de la nueva rama</translation></message><message><source>Add remote</source><translation>Añadir remoto</translation></message><message><source>Select a tag to delete</source><translation>Seleccione una etiqueta para eliminar</translation></message><message><source>Sync</source><translation>Sincronizar</translation></message><message><source>Target folder not empty</source><translation>La carpeta de destino no está vacía</translation></message><message><source>Commit ID copied to clipboard</source><translation>ID de confirmación copiado al portapapeles</translation></message><message><source>Tag name</source><translation>Nombre de la etiqueta</translation></message><message><source>Open repository</source><translation>Abrir repositorio</translation></message><message><source>Select a branch to merge from</source><translation>Seleccione la rama que desea fusionar</translation></message><message><source>Message (Ctrl+Enter to commit on "%1")</source><translation>Mensaje (Ctrl+Enter para confirmar en "%1")</translation></message><message><source>Changes</source><translation>Cambios</translation></message><message><source>Pop latest stash</source><translation>Sacar último guardado rápido</translation></message><message><source>View &amp;&amp; sort</source><translation>Ver &amp;&amp; ordenar</translation></message><message><source>Select a branch to delete</source><translation>Seleccione una rama para eliminar</translation></message><message><source>Remove remote</source><translation>Quitar remoto</translation></message><message><source>The folder of the active project doesn't have a Git repository. You can initialize a repository which will enable source control features powered by Git.</source><translation>La carpeta del proyecto activo no tiene un repositorio Git. Puede inicializar un repositorio para habilitar las funciones de control de versiones basadas en Git.</translation></message><message><source>Stash</source><translation>Guardado rápido</translation></message><message><source>Continue rebase</source><translation>Continuar reorganización</translation></message><message><source>View as tree</source><translation>Ver como árbol</translation></message><message><source>Copy relative path</source><translation>Copiar ruta relativa</translation></message><message><source>Select folder to clone into</source><translation>Seleccione la carpeta en la que clonar</translation></message><message><source>Discard all changes</source><translation>Descartar todos los cambios</translation></message><message><source>Cannot publish branch</source><translation>No se puede publicar la rama</translation></message><message><source>Apply stash</source><translation>Aplicar guardado rápido</translation></message><message><source>Initialize repository…</source><translation>Inicializar repositorio…</translation></message><message><source>https://github.com/user/repo.git</source><translation>https://github.com/user/repo.git</translation></message><message><source>Pop</source><translation>Sacar</translation></message><message><source>Enter a commit message.</source><translation>Introduzca un mensaje de confirmación.</translation></message><message><source>Show untracked changes apart</source><translation>Mostrar aparte los cambios sin seguimiento</translation></message><message><source>Publish</source><translation>Publicar</translation></message><message><source>Create branch…</source><translation>Crear rama…</translation></message><message><source>Sort by path</source><translation>Ordenar por ruta</translation></message><message><source>Publish branch…</source><translation>Publicar rama…</translation></message><message><source>Pop stash</source><translation>Sacar guardado rápido</translation></message><message><source>Pull</source><translation>Combinar</translation></message><message><source>Push</source><translation>Enviar</translation></message><message><source>Check out…</source><translation>Revisar…</translation></message><message><source>Check out (detached)</source><translation>Revisar (HEAD separado)</translation></message><message><source>Delete branch</source><translation>Eliminar rama</translation></message><message><source>Merge branch</source><translation>Fusionar rama</translation></message><message><source>"%1" is not a valid tag name.</source><translation>"%1" no es un nombre de etiqueta válido.</translation></message><message><source>%1. Resolve the conflicts, stage them, then commit.</source><translation>%1. Resuelva los conflictos, prepárelos y confirme.</translation></message><message><source>Discard changes</source><translation>Descartar cambios</translation></message><message><source>Tag "%1" already exists.</source><translation>La etiqueta "%1" ya existe.</translation></message><message><source>Tags</source><translation>Etiquetas</translation></message><message><source>Drop stash</source><translation>Descartar guardado rápido</translation></message><message><source>More actions…</source><translation>Más acciones…</translation></message><message><source>Merge</source><translation>Fusionar</translation></message><message><source>Check out detached</source><translation>Revisar HEAD separado</translation></message><message><source>Remote branch</source><translation>Rama remota</translation></message><message><source>Rebase branch…</source><translation>Reorganizar rama…</translation></message><message><source>Undo last commit</source><translation>Deshacer última confirmación</translation></message><message><source>Branch</source><translation>Rama</translation></message><message><source>Clone repository</source><translation>Clonar repositorio</translation></message><message><source>Stage changes</source><translation>Preparar cambios</translation></message><message><source>Relative path copied to clipboard</source><translation>Ruta relativa copiada al portapapeles</translation></message><message><source>Cherry-pick</source><translation>Escoger</translation></message><message><source>Cancel transfer</source><translation>Cancelar transferencia</translation></message></context>
+<message><source>Open file</source><translation>Abrir archivo</translation></message><message><source>Apply</source><translation>Aplicar</translation></message><message><source>Copy commit ID</source><translation>Copiar ID de confirmación</translation></message><message><source>Check out detached…</source><translation>Cambiar a HEAD separado…</translation></message><message><source>Open a project to use source control, or open a folder that contains a Git repository. You can also clone a repository from a URL.</source><translation>Abra un proyecto para usar el control de versiones, o abra una carpeta que contenga un repositorio Git. También puede clonar un repositorio desde una URL.</translation></message><message><source>"%1" is not a valid branch name.</source><translation>"%1" no es un nombre de rama válido.</translation></message><message><source>Commit &amp;&amp; push</source><translation>Confirmar &amp;&amp; enviar</translation></message><message><source>Select a reference to create the branch from</source><translation>Seleccione una referencia desde la que crear la rama</translation></message><message><source>%1 is not a Git repository. Choose a folder that contains one.</source><translation>%1 no es un repositorio Git. Elija una carpeta que contenga uno.</translation></message><message><source>Apply latest stash</source><translation>Aplicar último guardado rápido</translation></message><message><source>Fetch from all remotes</source><translation>Traer de todos los remotos</translation></message><message><source>Add</source><translation>Añadir</translation></message><message><source>Untracked files will also be included.</source><translation>También se incluirán los archivos sin seguimiento.</translation></message><message><source>Push (force)</source><translation>Enviar (forzar)</translation></message><message><source>Rename</source><translation>Renombrar</translation></message><message><source>Stage changes (mark resolved)</source><translation>Preparar cambios (marcar como resueltos)</translation></message><message><source>Pull (rebase)</source><translation>Combinar (reorganizar)</translation></message><message><source>No stashes</source><translation>No hay guardados rápidos</translation></message><message><source>Commit (amend)</source><translation>Confirmar (enmendar)</translation></message><message><source>Sort by name</source><translation>Ordenar por nombre</translation></message><message><source>Delete tag</source><translation>Eliminar etiqueta</translation></message><message><source>Stage all changes</source><translation>Preparar todos los cambios</translation></message><message><source>Select a branch or tag to check out</source><translation>Seleccione la rama o etiqueta a la que desea cambiar</translation></message><message><source>Sync changes?</source><translation>¿Sincronizar cambios?</translation></message><message><source>+ Create new branch…</source><translation>+ Crear nueva rama…</translation></message><message><source>Add to .gitignore</source><translation>Añadir a .gitignore</translation></message><message><source>Rename branch</source><translation>Renombrar rama</translation></message><message><source>%1 at %2 - %3</source><translation>%1 en %2 - %3</translation></message><message><source>Show all branches</source><translation>Mostrar todas las ramas</translation></message><message><source>Remote "%1" already exists.</source><translation>El remoto "%1" ya existe.</translation></message><message><source>%1 already exists and is not empty. Choose another folder.</source><translation>%1 ya existe y no está vacía. Elija otra carpeta.</translation></message><message><source>Stash changes</source><translation>Guardado rápido de cambios</translation></message><message><source>Stash your changes first.</source><translation>Haga primero un guardado rápido de sus cambios.</translation></message><message><source>Branches and tags</source><translation>Ramas y etiquetas</translation></message><message><source>View as list</source><translation>Ver como lista</translation></message><message><source>Drop stash…</source><translation>Descartar guardado rápido…</translation></message><message><source>Pull, push</source><translation>Combinar, enviar</translation></message><message><source>No commits yet</source><translation>Aún no hay confirmaciones</translation></message><message><source>Revert commit</source><translation>Revertir confirmación</translation></message><message><source>Output</source><translation>Salida</translation></message><message><source>Delete branch…</source><translation>Eliminar rama…</translation></message><message><source>Delete tag…</source><translation>Eliminar etiqueta…</translation></message><message><source>Commits from "%1" will be pulled into your branch first, then your local commits will be pushed to it.</source><translation>Primero se combinarán en su rama las confirmaciones de "%1" y después se enviarán allí sus confirmaciones locales.</translation></message><message><source>No Git repository found</source><translation>No se encontró ningún repositorio Git</translation></message><message><source>Source control settings…</source><translation>Ajustes de control de versiones…</translation></message><message><source>The branch starts at commit %1.</source><translation>La rama comienza en la confirmación %1.</translation></message><message><source>Clone</source><translation>Clonar</translation></message><message><source>Accept current (ours)</source><translation>Aceptar actuales (nuestros)</translation></message><message><source>Fetch (prune)</source><translation>Traer (podar)</translation></message><message><source>Unstage changes</source><translation>Anular preparación de cambios</translation></message><message><source>Accept incoming (theirs)</source><translation>Aceptar entrantes (de ellos)</translation></message><message><source>Compare with working tree</source><translation>Comparar con el directorio de trabajo</translation></message><message><source>The tag points to commit %1.</source><translation>La etiqueta apunta a la confirmación %1.</translation></message><message><source>Abort merge / rebase</source><translation>Abortar fusión / reorganización</translation></message><message><source>Publish branch</source><translation>Publicar rama</translation></message><message><source>Pop stash…</source><translation>Sacar guardado rápido…</translation></message><message><source>Commits of the current branch show here.</source><translation>Aquí se muestran las confirmaciones de la rama actual.</translation></message><message><source>Repository URL</source><translation>URL del repositorio</translation></message><message><source>Rename branch…</source><translation>Renombrar rama…</translation></message><message><source>Copy commit message</source><translation>Copiar mensaje de confirmación</translation></message><message><source>Create branch from…</source><translation>Crear rama desde…</translation></message><message><source>Create</source><translation>Crear</translation></message><message><source>Merge branch…</source><translation>Fusionar rama…</translation></message><message><source>Open changes</source><translation>Abrir cambios</translation></message><message><source>Remote</source><translation>Remoto</translation></message><message><source>Sort by status</source><translation>Ordenar por estado</translation></message><message><source>Push tags</source><translation>Enviar etiquetas</translation></message><message><source>Tag</source><translation>Etiqueta</translation></message><message><source>Close repository</source><translation>Cerrar repositorio</translation></message><message><source>Rebase branch</source><translation>Reorganizar rama</translation></message><message><source>Open a project inside a Git repository, or initialize one.</source><translation>Abra un proyecto que esté dentro de un repositorio Git o inicialice uno.</translation></message><message><source>Commit &amp;&amp; sync</source><translation>Confirmar &amp;&amp; sincronizar</translation></message><message><source>Message (optional; makes an annotated tag)</source><translation>Mensaje (opcional; crea una etiqueta anotada)</translation></message><message><source>Create and check out</source><translation>Crear y cambiar a ella</translation></message><message><source>Stash message (optional)</source><translation>Mensaje del guardado rápido (opcional)</translation></message><message><source>Create tag</source><translation>Crear etiqueta</translation></message><message><source>Fetch</source><translation>Traer</translation></message><message><source>Graph</source><translation>Diagrama</translation></message><message><source>Delete</source><translation>Eliminar</translation></message><message><source>Show Git output</source><translation>Mostrar salida de Git</translation></message><message><source>No repositories</source><translation>No hay repositorios</translation></message><message><source>+ Create new branch from…</source><translation>+ Crear nueva rama desde…</translation></message><message><source>Check out</source><translation>Cambiar</translation></message><message><source>Select a remote to remove</source><translation>Seleccione un remoto para quitar</translation></message><message><source>Create tag…</source><translation>Crear etiqueta…</translation></message><message><source>Rebase</source><translation>Reorganizar</translation></message><message><source>This repository has no remote. Add a remote, then try again.</source><translation>Este repositorio no tiene ningún remoto. Añada un remoto e inténtelo de nuevo.</translation></message><message><source>Select a remote to publish the branch "%1" to</source><translation>Seleccione el remoto en el que publicar la rama "%1"</translation></message><message><source>Create branch from</source><translation>Crear rama desde</translation></message><message><source>Remove remote…</source><translation>Quitar remoto…</translation></message><message><source>Sync changes %1↓ %2↑</source><translation>Sincronizar cambios %1↓ %2↑</translation></message><message><source>Path copied to clipboard</source><translation>Ruta copiada al portapapeles</translation></message><message><source>Create branch</source><translation>Crear rama</translation></message><message><source>Remote URL</source><translation>URL del remoto</translation></message><message><source>Commit message copied to clipboard</source><translation>Mensaje de confirmación copiado al portapapeles</translation></message><message><source>Stash (include untracked)</source><translation>Guardado rápido (incluir sin seguimiento)</translation></message><message><source>Apply stash…</source><translation>Aplicar guardado rápido…</translation></message><message><source>Branch name</source><translation>Nombre de la rama</translation></message><message><source>Sync, don't ask again</source><translation>Sincronizar y no volver a preguntar</translation></message><message><source>Select a branch to rebase the current branch onto</source><translation>Seleccione la rama sobre la que reorganizar la rama actual</translation></message><message><source>Repositories</source><translation>Repositorios</translation></message><message><source>Remote name</source><translation>Nombre del remoto</translation></message><message><source>Select a stash</source><translation>Seleccione un guardado rápido</translation></message><message><source>Continue</source><translation>Continuar</translation></message><message><source>Unstage all changes</source><translation>Anular preparación de todos los cambios</translation></message><message><source>A remote name cannot contain spaces.</source><translation>El nombre de un remoto no puede contener espacios.</translation></message><message><source>Select a reference to check out detached</source><translation>Seleccione la referencia a la que desea cambiar con HEAD separado</translation></message><message><source>Add remote…</source><translation>Añadir remoto…</translation></message><message><source>Copy path</source><translation>Copiar ruta</translation></message><message><source>Refresh</source><translation>Refrescar</translation></message><message><source>New branch name</source><translation>Nombre de la nueva rama</translation></message><message><source>Add remote</source><translation>Añadir remoto</translation></message><message><source>Select a tag to delete</source><translation>Seleccione una etiqueta para eliminar</translation></message><message><source>Sync</source><translation>Sincronizar</translation></message><message><source>Target folder not empty</source><translation>La carpeta de destino no está vacía</translation></message><message><source>Commit ID copied to clipboard</source><translation>ID de confirmación copiado al portapapeles</translation></message><message><source>Tag name</source><translation>Nombre de la etiqueta</translation></message><message><source>Open repository</source><translation>Abrir repositorio</translation></message><message><source>Select a branch to merge from</source><translation>Seleccione la rama que desea fusionar</translation></message><message><source>Message (Ctrl+Enter to commit on "%1")</source><translation>Mensaje (Ctrl+Enter para confirmar en "%1")</translation></message><message><source>Changes</source><translation>Cambios</translation></message><message><source>Pop latest stash</source><translation>Sacar último guardado rápido</translation></message><message><source>View &amp;&amp; sort</source><translation>Ver &amp;&amp; ordenar</translation></message><message><source>Select a branch to delete</source><translation>Seleccione una rama para eliminar</translation></message><message><source>Remove remote</source><translation>Quitar remoto</translation></message><message><source>The folder of the active project doesn't have a Git repository. You can initialize a repository which will enable source control features powered by Git.</source><translation>La carpeta del proyecto activo no tiene un repositorio Git. Puede inicializar un repositorio para habilitar las funciones de control de versiones basadas en Git.</translation></message><message><source>Stash</source><translation>Guardado rápido</translation></message><message><source>Continue rebase</source><translation>Continuar reorganización</translation></message><message><source>View as tree</source><translation>Ver como árbol</translation></message><message><source>Copy relative path</source><translation>Copiar ruta relativa</translation></message><message><source>Select folder to clone into</source><translation>Seleccione la carpeta en la que clonar</translation></message><message><source>Discard all changes</source><translation>Descartar todos los cambios</translation></message><message><source>Cannot publish branch</source><translation>No se puede publicar la rama</translation></message><message><source>Apply stash</source><translation>Aplicar guardado rápido</translation></message><message><source>Initialize repository…</source><translation>Inicializar repositorio…</translation></message><message><source>https://github.com/user/repo.git</source><translation>https://github.com/user/repo.git</translation></message><message><source>Pop</source><translation>Sacar</translation></message><message><source>Enter a commit message.</source><translation>Introduzca un mensaje de confirmación.</translation></message><message><source>Show untracked changes apart</source><translation>Mostrar aparte los cambios sin seguimiento</translation></message><message><source>Publish</source><translation>Publicar</translation></message><message><source>Create branch…</source><translation>Crear rama…</translation></message><message><source>Sort by path</source><translation>Ordenar por ruta</translation></message><message><source>Publish branch…</source><translation>Publicar rama…</translation></message><message><source>Pop stash</source><translation>Sacar guardado rápido</translation></message><message><source>Pull</source><translation>Combinar</translation></message><message><source>Push</source><translation>Enviar</translation></message><message><source>Check out…</source><translation>Cambiar a…</translation></message><message><source>Check out (detached)</source><translation>Cambiar (HEAD separado)</translation></message><message><source>Delete branch</source><translation>Eliminar rama</translation></message><message><source>Merge branch</source><translation>Fusionar rama</translation></message><message><source>"%1" is not a valid tag name.</source><translation>"%1" no es un nombre de etiqueta válido.</translation></message><message><source>%1. Resolve the conflicts, stage them, then commit.</source><translation>%1. Resuelva los conflictos, prepárelos y confirme.</translation></message><message><source>Discard changes</source><translation>Descartar cambios</translation></message><message><source>Tag "%1" already exists.</source><translation>La etiqueta "%1" ya existe.</translation></message><message><source>Tags</source><translation>Etiquetas</translation></message><message><source>Drop stash</source><translation>Descartar guardado rápido</translation></message><message><source>More actions…</source><translation>Más acciones…</translation></message><message><source>Merge</source><translation>Fusionar</translation></message><message><source>Check out detached</source><translation>Cambiar a HEAD separado</translation></message><message><source>Remote branch</source><translation>Rama remota</translation></message><message><source>Rebase branch…</source><translation>Reorganizar rama…</translation></message><message><source>Undo last commit</source><translation>Deshacer última confirmación</translation></message><message><source>Branch</source><translation>Rama</translation></message><message><source>Clone repository</source><translation>Clonar repositorio</translation></message><message><source>Stage changes</source><translation>Preparar cambios</translation></message><message><source>Relative path copied to clipboard</source><translation>Ruta relativa copiada al portapapeles</translation></message><message><source>Cherry-pick</source><translation>Escoger</translation></message><message><source>Cancel transfer</source><translation>Cancelar transferencia</translation></message></context>
 <context>
     <name>SdkWizardPage</name>
     <message>
@@ -69430,7 +69562,7 @@ x (número) determina el número máximo de archivos mostrados</translation>
     </message>
     <message>
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambiar</translation>
     </message>
     <message>
         <source>Stash</source>
@@ -73794,11 +73926,11 @@ NOTA: las posiciones mostradas son solo sugerencias; verifíquelas antes de cont
     </message>
     <message>
         <source>Checkout Current</source>
-        <translation>Revisar Actual</translation>
+        <translation>Cambiar a la actual</translation>
     </message>
     <message>
         <source>Checkout...</source>
-        <translation>Revisar...</translation>
+        <translation>Cambiar a...</translation>
     </message>
     <message>
         <source>Merge...</source>
@@ -77294,7 +77426,7 @@ Tick: ticks del kernel contados desde que se inició el planificador.</translati
     <message>
         <location line="+1" />
         <source>You are not on a branch. The new commit will not belong to any branch and can be lost when you check out another one. Create a branch first to keep it.</source>
-        <translation>No está en una rama. La nueva confirmación no pertenecerá a ninguna rama y puede perderse al revisar otra. Cree primero una rama para conservarla.</translation>
+        <translation>No está en una rama. La nueva confirmación no pertenecerá a ninguna rama y puede perderse al cambiar a otra. Cree primero una rama para conservarla.</translation>
     </message>
     <message>
         <location line="+3" />
@@ -77584,17 +77716,17 @@ Tick: ticks del kernel contados desde que se inició el planificador.</translati
     <message>
         <location line="-22" />
         <source>Checkout</source>
-        <translation>Revisar</translation>
+        <translation>Cambio de rama</translation>
     </message>
     <message>
         <location line="+5" />
         <source>checkout</source>
-        <translation>revisar</translation>
+        <translation>cambiar a</translation>
     </message>
     <message>
         <location line="+6" />
         <source>Commit or stash your changes before you checkout "%1".</source>
-        <translation>Confirme sus cambios o haga un guardado rápido antes de revisar "%1".</translation>
+        <translation>Confirme sus cambios o haga un guardado rápido antes de cambiar a "%1".</translation>
     </message>
     <message>
         <location line="+24" />
