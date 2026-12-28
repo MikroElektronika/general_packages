@@ -3566,6 +3566,50 @@ Voulez-vous contourner le contrôle de sécurité et continuer ?   </translation
         <source>Hide the values</source>
         <translation>Masquer les valeurs</translation>
     </message>
+    <message>
+        <source>Export</source>
+        <translation>Exporter</translation>
+    </message>
+    <message>
+        <source>Export the values or a chart</source>
+        <translation>Exporter les valeurs ou un graphique</translation>
+    </message>
+    <message>
+        <source>Pause the application to export its values</source>
+        <translation>Mettez l'application en pause pour exporter ses valeurs</translation>
+    </message>
+    <message>
+        <source>Select values in the table first</source>
+        <translation>Sélectionnez d'abord des valeurs dans le tableau</translation>
+    </message>
+    <message>
+        <source>Plot</source>
+        <translation>Tracé</translation>
+    </message>
+    <message>
+        <source>Export CSV</source>
+        <translation>Exporter en CSV</translation>
+    </message>
+    <message>
+        <source>Export PNG</source>
+        <translation>Exporter en PNG</translation>
+    </message>
+    <message>
+        <source>Export PDF</source>
+        <translation>Exporter en PDF</translation>
+    </message>
+    <message>
+        <source>Table…</source>
+        <translation>Tableau…</translation>
+    </message>
+    <message>
+        <source>Selected items…</source>
+        <translation>Sélection…</translation>
+    </message>
+    <message>
+        <source>Charts and table…</source>
+        <translation>Graphiques et tableau…</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartNumeralDataView</name>
@@ -3723,6 +3767,18 @@ Le graphique s'affiche dès que des données sont reçues du matériel.</transla
         <source>Pie Chart can only contain one value per column.</source>
         <translation>Un graphique en secteurs ne peut contenir qu'une seule valeur par colonne.</translation>
     </message>
+    <message>
+        <source>Export table as PDF…</source>
+        <translation>Exporter le tableau au format PDF…</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>Valeurs</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>Enregistrer le fichier PDF</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartView</name>
@@ -3778,6 +3834,14 @@ Le graphique s'affiche dès que des données sont reçues du matériel.</transla
         <location line="+66" />
         <source>Attach chart view</source>
         <translation>Attacher la vue du graphique</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>Enregistrer le fichier PDF</translation>
+    </message>
+    <message>
+        <source>Chart could not be exported</source>
+        <translation>Impossible d'exporter le graphique</translation>
     </message>
 </context>
 <context>
@@ -6215,6 +6279,10 @@ Sélectionnez Analyser pour réessayer.</translation>
         <location line="+1" />
         <source>Could not write %1.</source>
         <translation>Impossible d'écrire %1.</translation>
+    </message>
+    <message>
+        <source>Export chart as PDF…</source>
+        <translation>Exporter le graphique au format PDF…</translation>
     </message>
 </context>
 <context>
@@ -15547,14 +15615,6 @@ Tick : ticks du noyau comptés depuis le démarrage de l'ordonnanceur.</translat
         <translation>&lt;p&gt;Une vignette pour chaque socket mikroBUS de la carte. Le code est généré pour les cartes Click que vous y placez.&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Free a socket</source>
-        <translation>Libérer un socket</translation>
-    </message>
-    <message>
-        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;NECTO se souvient des cartes Click que vous avez placées sur les sockets la dernière fois. Tous les sockets en ont une à présent.&lt;/p&gt;&lt;p&gt;Cliquez sur &lt;strong&gt;×&lt;/strong&gt; sur un socket pour le libérer.&lt;/p&gt;</translation>
-    </message>
-    <message>
         <source>Choose a Click board</source>
         <translation>Choisir une carte Click</translation>
     </message>
@@ -18946,13 +19006,13 @@ Tick : ticks du noyau comptés depuis le démarrage de l'ordonnanceur.</translat
     </message>
     <message>
         <location filename="../core/src/lsp/lsp_client.cpp" line="+162" />
-        <source>Initializing code model…</source>
-        <translation>Initialisation du modèle de code…</translation>
+        <source>Initializing code model for %1…</source>
+        <translation>Initialisation du modèle de code de %1…</translation>
     </message>
     <message>
         <location line="+59" />
-        <source>Code model initialized.</source>
-        <translation>Modèle de code initialisé.</translation>
+        <source>Code model for %1 initialized.</source>
+        <translation>Modèle de code de %1 initialisé.</translation>
     </message>
     <message>
         <location line="+25" />
@@ -28054,7 +28114,52 @@ Voulez-vous contourner le contrôle de sécurité et continuer ?   </translation
         <source>Show each plot source in a separate chart</source>
         <translation>Afficher chaque source de tracé dans un graphique distinct</translation>
     </message>
-<message><source>Hide the values</source><translation>Masquer les valeurs</translation></message><message><source>Show the values</source><translation>Afficher les valeurs</translation></message><message><source>Clear the values and their charts</source><translation>Effacer les valeurs et leurs graphiques</translation></message><message><source>Add a chart of the values you choose</source><translation>Ajouter un graphique des valeurs de votre choix</translation></message><message><source>Combine</source><translation>Combiner</translation></message><message><source>Add</source><translation>Ajouter</translation></message><message><source>Press Enter to go to the next value that contains the text</source><translation>Appuyez sur Entrée pour passer à la valeur suivante contenant le texte</translation></message><message><source>Values</source><translation>Valeurs</translation></message><message><source>Search values</source><translation>Rechercher des valeurs</translation></message></context>
+<message><source>Hide the values</source><translation>Masquer les valeurs</translation></message><message><source>Show the values</source><translation>Afficher les valeurs</translation></message><message><source>Clear the values and their charts</source><translation>Effacer les valeurs et leurs graphiques</translation></message><message><source>Add a chart of the values you choose</source><translation>Ajouter un graphique des valeurs de votre choix</translation></message><message><source>Combine</source><translation>Combiner</translation></message><message><source>Add</source><translation>Ajouter</translation></message><message><source>Press Enter to go to the next value that contains the text</source><translation>Appuyez sur Entrée pour passer à la valeur suivante contenant le texte</translation></message><message><source>Values</source><translation>Valeurs</translation></message><message><source>Search values</source><translation>Rechercher des valeurs</translation></message>
+    <message>
+        <source>Export</source>
+        <translation>Exporter</translation>
+    </message>
+    <message>
+        <source>Export the values or a chart</source>
+        <translation>Exporter les valeurs ou un graphique</translation>
+    </message>
+    <message>
+        <source>Pause the application to export its values</source>
+        <translation>Mettez l'application en pause pour exporter ses valeurs</translation>
+    </message>
+    <message>
+        <source>Select values in the table first</source>
+        <translation>Sélectionnez d'abord des valeurs dans le tableau</translation>
+    </message>
+    <message>
+        <source>Plot</source>
+        <translation>Tracé</translation>
+    </message>
+    <message>
+        <source>Export CSV</source>
+        <translation>Exporter en CSV</translation>
+    </message>
+    <message>
+        <source>Export PNG</source>
+        <translation>Exporter en PNG</translation>
+    </message>
+    <message>
+        <source>Export PDF</source>
+        <translation>Exporter en PDF</translation>
+    </message>
+    <message>
+        <source>Table…</source>
+        <translation>Tableau…</translation>
+    </message>
+    <message>
+        <source>Selected items…</source>
+        <translation>Sélection…</translation>
+    </message>
+    <message>
+        <source>Charts and table…</source>
+        <translation>Graphiques et tableau…</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CloudChartNumeralDataView</name>
     <message>
@@ -28119,7 +28224,20 @@ Voulez-vous contourner le contrôle de sécurité et continuer ?   </translation
     </message>
 <message><source>Read and search every value</source><translation>Lire et rechercher toutes les valeurs</translation></message><message><source>Export table as CSV…</source><translation>Exporter le tableau au format CSV…</translation></message><message><source>Table</source><translation>Tableau</translation></message><message><source>A pie chart shows one value per column. Select only one cell in each column, then try again.</source><translation>Un graphique en secteurs affiche une valeur par colonne. Sélectionnez une seule cellule dans chaque colonne, puis réessayez.</translation></message><message><source>Watch values in real time</source><translation>Surveiller les valeurs en temps réel</translation></message><message><source>Data could not be exported</source><translation>Impossible d'exporter les données</translation></message><message><source>Could not write %1.</source><translation>Impossible d'écrire %1.</translation></message><message><source>Start debugging.
 The chart appears once data is received from the hardware.</source><translation>Démarrez le débogage.
-Le graphique s'affiche dès que des données sont reçues du matériel.</translation></message><message><source>Plot values in real time</source><translation>Tracer les valeurs en temps réel</translation></message><message><source>Export</source><translation>Exporter</translation></message><message><source>Add the following function call to your code:</source><translation>Ajoutez l'appel de fonction suivant à votre code :</translation></message><message><source>Export selected items as CSV…</source><translation>Exporter la sélection au format CSV…</translation></message><message><source>Cannot add pie chart</source><translation>Impossible d'ajouter le graphique en secteurs</translation></message><message><source>Charts</source><translation>Graphiques</translation></message><message><source>Save the values as a CSV file</source><translation>Enregistrer les valeurs dans un fichier CSV</translation></message><message><source>Step chart</source><translation>Graphique en escalier</translation></message></context>
+Le graphique s'affiche dès que des données sont reçues du matériel.</translation></message><message><source>Plot values in real time</source><translation>Tracer les valeurs en temps réel</translation></message><message><source>Export</source><translation>Exporter</translation></message><message><source>Add the following function call to your code:</source><translation>Ajoutez l'appel de fonction suivant à votre code :</translation></message><message><source>Export selected items as CSV…</source><translation>Exporter la sélection au format CSV…</translation></message><message><source>Cannot add pie chart</source><translation>Impossible d'ajouter le graphique en secteurs</translation></message><message><source>Charts</source><translation>Graphiques</translation></message><message><source>Save the values as a CSV file</source><translation>Enregistrer les valeurs dans un fichier CSV</translation></message><message><source>Step chart</source><translation>Graphique en escalier</translation></message>
+    <message>
+        <source>Export table as PDF…</source>
+        <translation>Exporter le tableau au format PDF…</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>Valeurs</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>Enregistrer le fichier PDF</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CloudChartView</name>
     <message>
@@ -28162,7 +28280,16 @@ Le graphique s'affiche dès que des données sont reçues du matériel.</transla
         <source>Attach chart view</source>
         <translation>Attacher la vue du graphique</translation>
     </message>
-<message><source>All values</source><translation>Toutes les valeurs</translation></message></context>
+<message><source>All values</source><translation>Toutes les valeurs</translation></message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>Enregistrer le fichier PDF</translation>
+    </message>
+    <message>
+        <source>Chart could not be exported</source>
+        <translation>Impossible d'exporter le graphique</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CmakeBuildSystem</name>
     <message>
@@ -29712,7 +29839,12 @@ Sélectionnez Analyser pour réessayer.</translation></message><message><source>
         <source>Save image</source>
         <translation>Enregistrer l'image</translation>
     </message>
-<message><source>Export chart as PNG…</source><translation>Exporter le graphique au format PNG…</translation></message><message><source>Export</source><translation>Exporter</translation></message><message><source>Ctrl + mouse wheel to zoom, drag to pan</source><translation>Ctrl + molette de la souris pour zoomer, faites glisser pour vous déplacer</translation></message><message><source>Chart could not be exported</source><translation>Impossible d'exporter le graphique</translation></message><message><source>Could not write %1.</source><translation>Impossible d'écrire %1.</translation></message></context>
+<message><source>Export chart as PNG…</source><translation>Exporter le graphique au format PNG…</translation></message><message><source>Export</source><translation>Exporter</translation></message><message><source>Ctrl + mouse wheel to zoom, drag to pan</source><translation>Ctrl + molette de la souris pour zoomer, faites glisser pour vous déplacer</translation></message><message><source>Chart could not be exported</source><translation>Impossible d'exporter le graphique</translation></message><message><source>Could not write %1.</source><translation>Impossible d'écrire %1.</translation></message>
+    <message>
+        <source>Export chart as PDF…</source>
+        <translation>Exporter le graphique au format PDF…</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CustomKeySequenceEdit</name>
     <message>
@@ -36826,14 +36958,6 @@ Cliquez pour afficher tous les filtres ; la croix supprime ceux-ci</translation>
         <translation>&lt;p&gt;Une vignette pour chaque socket mikroBUS de la carte. Le code est généré pour les cartes Click que vous y placez.&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Free a socket</source>
-        <translation>Libérer un socket</translation>
-    </message>
-    <message>
-        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;NECTO se souvient des cartes Click que vous avez placées sur les sockets la dernière fois. Tous les sockets en ont une à présent.&lt;/p&gt;&lt;p&gt;Cliquez sur &lt;strong&gt;×&lt;/strong&gt; sur un socket pour le libérer.&lt;/p&gt;</translation>
-    </message>
-    <message>
         <source>Choose a Click board</source>
         <translation>Choisir une carte Click</translation>
     </message>
@@ -39775,8 +39899,8 @@ Cliquez pour afficher tous les filtres ; la croix supprime ceux-ci</translation>
         <translation>Initialisation du modèle de code. Veuillez patienter.</translation>
     </message>
     <message>
-        <source>Code model initialized.</source>
-        <translation>Modèle de code initialisé.</translation>
+        <source>Code model for %1 initialized.</source>
+        <translation>Modèle de code de %1 initialisé.</translation>
     </message>
     <message>
         <source>Indexing project...</source>
@@ -39786,7 +39910,7 @@ Cliquez pour afficher tous les filtres ; la croix supprime ceux-ci</translation>
         <source>Indexing project failed. Check your configuration.</source>
         <translation>Échec de l'indexation du projet. Vérifiez votre configuration.</translation>
     </message>
-<message><source>Indexing project…</source><translation>Indexation du projet...</translation></message><message><source>Starting %1 %2</source><translation>Démarrage de %1 %2</translation></message><message><source>Server stopped, restarting in %1 s</source><translation>Serveur arrêté, redémarrage dans %1 s</translation></message><message><source>Server stopped, too many restarts: giving up</source><translation>Serveur arrêté, trop de redémarrages : abandon</translation></message><message><source>Starting %1</source><translation>Démarrage de %1</translation></message><message><source>%1 is not part of any project, code model might have issues parsing this file properly.</source><translation>%1 ne fait partie d'aucun projet ; le modèle de code peut avoir des difficultés à analyser ce fichier correctement.</translation></message><message><source>Initializing code model…</source><translation>Initialisation du modèle de code…</translation></message></context>
+<message><source>Indexing project…</source><translation>Indexation du projet...</translation></message><message><source>Starting %1 %2</source><translation>Démarrage de %1 %2</translation></message><message><source>Server stopped, restarting in %1 s</source><translation>Serveur arrêté, redémarrage dans %1 s</translation></message><message><source>Server stopped, too many restarts: giving up</source><translation>Serveur arrêté, trop de redémarrages : abandon</translation></message><message><source>Starting %1</source><translation>Démarrage de %1</translation></message><message><source>%1 is not part of any project, code model might have issues parsing this file properly.</source><translation>%1 ne fait partie d'aucun projet ; le modèle de code peut avoir des difficultés à analyser ce fichier correctement.</translation></message><message><source>Initializing code model for %1…</source><translation>Initialisation du modèle de code de %1…</translation></message></context>
 <context>
     <name>Necto::LVGLArrayPropertyEditor</name>
     <message>
@@ -44926,6 +45050,14 @@ Veuillez vérifier l'orthographe.</translation>
         <location line="+140" />
         <source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source>
         <translation>La configuration par défaut ne peut pas être utilisée pour ce type de projet. Configurez le projet manuellement pour continuer.</translation>
+    </message>
+    <message>
+        <source>The default configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source>
+        <translation>La configuration par défaut &lt;b&gt;%1&lt;/b&gt; ne prend pas en charge mikroSDK, dont ce projet a besoin.</translation>
+    </message>
+    <message>
+        <source>The configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source>
+        <translation>La configuration &lt;b&gt;%1&lt;/b&gt; ne prend pas en charge mikroSDK, dont ce projet a besoin.</translation>
     </message>
     <message>
         <location line="-110" />
@@ -60830,7 +60962,7 @@ Veuillez vérifier l'orthographe.</translation>
         <source>Error building default configuration from Remote Board Farm! Project is configured with local configuration.</source>
         <translation>Erreur lors de la création de la configuration par défaut depuis la ferme de cartes distantes ! Le projet est configuré avec la configuration locale.</translation>
     </message>
-<message><source>Closing session</source><translation>Fermeture de la session</translation></message><message><source>The MCU in the project's configuration differs from the remote board's MCU.</source><translation>Le MCU de la configuration du projet diffère de celui de la carte distante.</translation></message><message><source>From: %1</source><translation>De : %1</translation></message><message><source>Email: %1</source><translation>E-mail : %1</translation></message><message><source>The Remote Board Farm session has ended.</source><translation>La session de la ferme de cartes distantes est terminée.</translation></message><message><source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source><translation>La configuration par défaut ne peut pas être utilisée pour ce type de projet. Configurez le projet manuellement pour continuer.</translation></message><message><source>Board: %1</source><translation>Carte : %1</translation></message><message><source>Name: %1</source><translation>Nom : %1</translation></message><message><source>Manual configuration required</source><translation>Configuration manuelle requise</translation></message><message><source>A network error occurred.</source><translation>Une erreur réseau s'est produite.</translation></message><message><source>To: %1</source><translation>À : %1</translation></message></context>
+<message><source>Closing session</source><translation>Fermeture de la session</translation></message><message><source>The MCU in the project's configuration differs from the remote board's MCU.</source><translation>Le MCU de la configuration du projet diffère de celui de la carte distante.</translation></message><message><source>From: %1</source><translation>De : %1</translation></message><message><source>Email: %1</source><translation>E-mail : %1</translation></message><message><source>The Remote Board Farm session has ended.</source><translation>La session de la ferme de cartes distantes est terminée.</translation></message><message><source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source><translation>La configuration par défaut ne peut pas être utilisée pour ce type de projet. Configurez le projet manuellement pour continuer.</translation></message><message><source>The default configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source><translation>La configuration par défaut &lt;b&gt;%1&lt;/b&gt; ne prend pas en charge mikroSDK, dont ce projet a besoin.</translation></message><message><source>The configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source><translation>La configuration &lt;b&gt;%1&lt;/b&gt; ne prend pas en charge mikroSDK, dont ce projet a besoin.</translation></message><message><source>Board: %1</source><translation>Carte : %1</translation></message><message><source>Name: %1</source><translation>Nom : %1</translation></message><message><source>Manual configuration required</source><translation>Configuration manuelle requise</translation></message><message><source>A network error occurred.</source><translation>Une erreur réseau s'est produite.</translation></message><message><source>To: %1</source><translation>À : %1</translation></message></context>
 <context>
     <name>PlanetDebugModel</name>
     <message>

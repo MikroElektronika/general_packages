@@ -3566,6 +3566,50 @@ Do you wish to override the security check and continue ?   </source>
         <source>Hide the values</source>
         <translation>隐藏值</translation>
     </message>
+    <message>
+        <source>Export</source>
+        <translation>导出</translation>
+    </message>
+    <message>
+        <source>Export the values or a chart</source>
+        <translation>导出数值或图表</translation>
+    </message>
+    <message>
+        <source>Pause the application to export its values</source>
+        <translation>暂停应用程序以导出其数值</translation>
+    </message>
+    <message>
+        <source>Select values in the table first</source>
+        <translation>请先在表格中选择数值</translation>
+    </message>
+    <message>
+        <source>Plot</source>
+        <translation>绘图</translation>
+    </message>
+    <message>
+        <source>Export CSV</source>
+        <translation>导出 CSV</translation>
+    </message>
+    <message>
+        <source>Export PNG</source>
+        <translation>导出 PNG</translation>
+    </message>
+    <message>
+        <source>Export PDF</source>
+        <translation>导出 PDF</translation>
+    </message>
+    <message>
+        <source>Table…</source>
+        <translation>表格…</translation>
+    </message>
+    <message>
+        <source>Selected items…</source>
+        <translation>所选项…</translation>
+    </message>
+    <message>
+        <source>Charts and table…</source>
+        <translation>图表和表格…</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartNumeralDataView</name>
@@ -3723,6 +3767,18 @@ The chart appears once data is received from the hardware.</source>
         <source>Pie Chart can only contain one value per column.</source>
         <translation>饼图每列只能包含一个值。</translation>
     </message>
+    <message>
+        <source>Export table as PDF…</source>
+        <translation>将表格导出为 PDF…</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>数值</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>保存 PDF 文件</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartView</name>
@@ -3778,6 +3834,14 @@ The chart appears once data is received from the hardware.</source>
         <location line="+66" />
         <source>Attach chart view</source>
         <translation>附加图表视图</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>保存 PDF 文件</translation>
+    </message>
+    <message>
+        <source>Chart could not be exported</source>
+        <translation>无法导出图表</translation>
     </message>
 </context>
 <context>
@@ -4582,7 +4646,7 @@ Select Scan to try again.</source>
     </message>
     <message>
         <source>Pop</source>
-        <translation>填充（Pop）</translation>
+        <translation>弹出（Pop）</translation>
     </message>
     <message>
         <source>Drop</source>
@@ -6239,6 +6303,10 @@ Select Scan to try again.</source>
         <location line="+1" />
         <source>Could not write %1.</source>
         <translation>无法写入 %1。</translation>
+    </message>
+    <message>
+        <source>Export chart as PDF…</source>
+        <translation>将图表导出为 PDF…</translation>
     </message>
 </context>
 <context>
@@ -9245,67 +9313,67 @@ These settings will not be saved permanently</source>
     </message>
     <message>
         <source>Controls whether the editor should automatically close quotes after the user adds an opening quote.</source>
-        <translation>Controls whether the editor should automatically 关闭 quotes after the 用户 adds an opening quote.</translation>
+        <translation>控制在用户输入左引号后，编辑器是否自动补全右引号。</translation>
     </message>
     <message>
         <source>Controls whether the editor should automatically close brackets after the user opens them.</source>
-        <translation>Controls whether the editor should automatically 关闭 brackets after the 用户 opens them.</translation>
+        <translation>控制在用户输入左括号后，编辑器是否自动补全右括号。</translation>
     </message>
     <message>
         <source>Controls whether the editor should remove auto-closed brackets and quotes when the opening bracket or quote is deleted.</source>
-        <translation>Controls whether the editor should 移除 auto-closed brackets 和 quotes when the opening bracket 或 quote 是 deleted.</translation>
+        <translation>控制在删除左括号或左引号时，编辑器是否一并移除自动闭合的右括号或右引号。</translation>
     </message>
     <message>
         <source>Controls whether the editor should type over closing quotes or brackets when they already exist.</source>
-        <translation>Controls whether the editor should 类型 over closing quotes 或 brackets when they already exist.</translation>
+        <translation>控制当右引号或右括号已存在时，编辑器是否直接覆盖输入，而不重复插入。</translation>
     </message>
     <message>
         <source>Controls whether the editor should automatically adjust indentation when users type, paste, move lines, or press Enter.</source>
-        <translation>Controls whether the editor should automatically adjust indentation when users 类型, 粘贴, move lines, 或 press Enter.</translation>
+        <translation>控制在用户输入、粘贴、移动行或按 Enter 键时，编辑器是否自动调整缩进。</translation>
     </message>
     <message>
         <source>Controls how lines should wrap in the editor. Select 'on' for automatic wrapping, 'off' to disable it.</source>
-        <translation>Controls how lines should wrap 在 the editor. 选择 '在' 用于 automatic wrapping, 'off' 到 disable it.</translation>
+        <translation>控制编辑器中的换行方式。选择“on”自动换行，选择“off”禁用换行。</translation>
     </message>
     <message>
         <source>Show CodeLens in the editor, which provides actionable context information like references and test status above your code.</source>
-        <translation>Show CodeLens 在 the editor, which provides actionable context 信息 like references 和 test 状态 above 您的 code.</translation>
+        <translation>在编辑器中显示 CodeLens。它会在代码上方提供可操作的上下文信息，例如引用和测试状态。</translation>
     </message>
     <message>
         <source>Show headers in the code action widget to group code actions and organize suggestions.</source>
-        <translation>Show headers 在 the code 操作 widget 到 group code 操作 和 organize suggestions.</translation>
+        <translation>在代码操作小部件中显示标题，以便对代码操作进行分组并整理建议。</translation>
     </message>
     <message>
         <source>Show lightbulb or wrench icon inline for quick fixes and code actions.</source>
-        <translation>Show lightbulb 或 wrench icon inline 用于 quick fixes 和 code 操作.</translation>
+        <translation>在行内显示灯泡或扳手图标，用于快速修复和代码操作。</translation>
     </message>
     <message>
         <source>Controls whether pasting over a selection should replace only as many characters as the pasted text contains.</source>
-        <translation>Controls whether pasting over a selection should replace 仅 as many characters as the pasted text contains.</translation>
+        <translation>控制在选中内容上粘贴时，是否仅替换与粘贴文本相同数量的字符。</translation>
     </message>
     <message>
         <source>Show a code overview mini map on the side of the editor for quick navigation.</source>
-        <translation>Show a code overview mini map 在 the side 的 the editor 用于 quick navigation.</translation>
+        <translation>在编辑器侧边显示代码概览迷你地图，便于快速导航。</translation>
     </message>
     <message>
         <source>Defines the maximum length of a line the editor will tokenize. Lines above this length will not be tokenized for performance.</source>
-        <translation>Defines the maximum length 的 a 行 the editor 将 tokenize. Lines above 此 length 将 不 be tokenized 用于 performance.</translation>
+        <translation>定义编辑器进行标记化的最大行长度。出于性能考虑，超过此长度的行不会被标记化。</translation>
     </message>
     <message>
         <source>Controls the sensitivity of mouse wheel scrolling in the editor.</source>
-        <translation>Controls the sensitivity 的 mouse wheel scrolling 在 the editor.</translation>
+        <translation>控制编辑器中鼠标滚轮的滚动灵敏度。</translation>
     </message>
     <message>
         <source>The number of spaces a tab is equal to. This affects editor indentation and tab rendering.</source>
-        <translation>The 数字 的 spaces a tab 是 equal 到. 此 affects editor indentation 和 tab rendering.</translation>
+        <translation>一个制表符等于的空格数。此设置会影响编辑器的缩进和制表符的显示。</translation>
     </message>
     <message>
         <source>Controls the font family used in the editor. Enter a font name like 'Fira Code' or 'Courier New'.</source>
-        <translation>Controls the 字体 family 已使用 在 the editor. Enter a 字体 名称 like 'Fira Code' 或 'Courier 新建'.</translation>
+        <translation>控制编辑器使用的字体系列。输入字体名称，例如“Fira Code”或“Courier New”。</translation>
     </message>
     <message>
         <source>Controls the font size in pixels used in the editor.</source>
-        <translation>Controls the 字体 大小 在 pixels 已使用 在 the editor.</translation>
+        <translation>控制编辑器使用的字体大小（以像素为单位）。</translation>
     </message>
     <message>
         <location filename="../core/src/settings_manager/editor_page.cpp" line="+99" />
@@ -15575,14 +15643,6 @@ Tick: kernel ticks counted since the scheduler started.</source>
         <translation>&lt;p&gt;开发板的每个 mikroBUS 插座对应一个图块。系统会为您放置在其上的 Click 板生成代码。&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Free a socket</source>
-        <translation>腾出插座</translation>
-    </message>
-    <message>
-        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;NECTO 会记住您上次放置在插座上的 Click 板。现在每个插座上都有一块。&lt;/p&gt;&lt;p&gt;点击插座上的 &lt;strong&gt;×&lt;/strong&gt; 可将其腾出。&lt;/p&gt;</translation>
-    </message>
-    <message>
         <source>Choose a Click board</source>
         <translation>选择 Click 板</translation>
     </message>
@@ -18978,13 +19038,13 @@ Tick: kernel ticks counted since the scheduler started.</source>
     </message>
     <message>
         <location filename="../core/src/lsp/lsp_client.cpp" line="+162" />
-        <source>Initializing code model…</source>
-        <translation>正在初始化代码模型…</translation>
+        <source>Initializing code model for %1…</source>
+        <translation>正在初始化 %1 的代码模型…</translation>
     </message>
     <message>
         <location line="+59" />
-        <source>Code model initialized.</source>
-        <translation>代码模型已初始化。</translation>
+        <source>Code model for %1 initialized.</source>
+        <translation>%1 的代码模型已初始化。</translation>
     </message>
     <message>
         <location line="+25" />
@@ -28094,7 +28154,52 @@ Do you wish to override the security check and continue ?   </source>
         <source>Show each plot source in a separate chart</source>
         <translation>在单独的图表中显示每个绘图源</translation>
     </message>
-<message><source>Press Enter to go to the next value that contains the text</source><translation>按 Enter 转到下一个包含该文本的值</translation></message><message><source>Search values</source><translation>搜索值</translation></message><message><source>Show the values</source><translation>显示值</translation></message><message><source>Add a chart of the values you choose</source><translation>为所选的值添加图表</translation></message><message><source>Hide the values</source><translation>隐藏值</translation></message><message><source>Add</source><translation>添加</translation></message><message><source>Clear the values and their charts</source><translation>清除值及其图表</translation></message><message><source>Combine</source><translation>合并</translation></message><message><source>Values</source><translation>值</translation></message></context>
+<message><source>Press Enter to go to the next value that contains the text</source><translation>按 Enter 转到下一个包含该文本的值</translation></message><message><source>Search values</source><translation>搜索值</translation></message><message><source>Show the values</source><translation>显示值</translation></message><message><source>Add a chart of the values you choose</source><translation>为所选的值添加图表</translation></message><message><source>Hide the values</source><translation>隐藏值</translation></message><message><source>Add</source><translation>添加</translation></message><message><source>Clear the values and their charts</source><translation>清除值及其图表</translation></message><message><source>Combine</source><translation>合并</translation></message><message><source>Values</source><translation>值</translation></message>
+    <message>
+        <source>Export</source>
+        <translation>导出</translation>
+    </message>
+    <message>
+        <source>Export the values or a chart</source>
+        <translation>导出数值或图表</translation>
+    </message>
+    <message>
+        <source>Pause the application to export its values</source>
+        <translation>暂停应用程序以导出其数值</translation>
+    </message>
+    <message>
+        <source>Select values in the table first</source>
+        <translation>请先在表格中选择数值</translation>
+    </message>
+    <message>
+        <source>Plot</source>
+        <translation>绘图</translation>
+    </message>
+    <message>
+        <source>Export CSV</source>
+        <translation>导出 CSV</translation>
+    </message>
+    <message>
+        <source>Export PNG</source>
+        <translation>导出 PNG</translation>
+    </message>
+    <message>
+        <source>Export PDF</source>
+        <translation>导出 PDF</translation>
+    </message>
+    <message>
+        <source>Table…</source>
+        <translation>表格…</translation>
+    </message>
+    <message>
+        <source>Selected items…</source>
+        <translation>所选项…</translation>
+    </message>
+    <message>
+        <source>Charts and table…</source>
+        <translation>图表和表格…</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CloudChartNumeralDataView</name>
     <message>
@@ -28159,7 +28264,20 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 <message><source>Export selected items as CSV…</source><translation>将所选项导出为 CSV…</translation></message><message><source>Data could not be exported</source><translation>无法导出数据</translation></message><message><source>Add the following function call to your code:</source><translation>将以下函数调用添加到您的代码中：</translation></message><message><source>Could not write %1.</source><translation>无法写入 %1。</translation></message><message><source>Start debugging.
 The chart appears once data is received from the hardware.</source><translation>开始调试。
-从硬件接收到数据后，图表就会显示。</translation></message><message><source>Export table as CSV…</source><translation>将表格导出为 CSV…</translation></message><message><source>Save the values as a CSV file</source><translation>将值保存为 CSV 文件</translation></message><message><source>Step chart</source><translation>阶梯图</translation></message><message><source>Export</source><translation>导出</translation></message><message><source>Read and search every value</source><translation>读取和搜索每个值</translation></message><message><source>Watch values in real time</source><translation>实时监视值</translation></message><message><source>Charts</source><translation>图表</translation></message><message><source>Table</source><translation>表格</translation></message><message><source>A pie chart shows one value per column. Select only one cell in each column, then try again.</source><translation>饼图每列显示一个值。请在每列中仅选择一个单元格，然后重试。</translation></message><message><source>Plot values in real time</source><translation>实时绘制值</translation></message><message><source>Cannot add pie chart</source><translation>无法添加饼图</translation></message></context>
+从硬件接收到数据后，图表就会显示。</translation></message><message><source>Export table as CSV…</source><translation>将表格导出为 CSV…</translation></message><message><source>Save the values as a CSV file</source><translation>将值保存为 CSV 文件</translation></message><message><source>Step chart</source><translation>阶梯图</translation></message><message><source>Export</source><translation>导出</translation></message><message><source>Read and search every value</source><translation>读取和搜索每个值</translation></message><message><source>Watch values in real time</source><translation>实时监视值</translation></message><message><source>Charts</source><translation>图表</translation></message><message><source>Table</source><translation>表格</translation></message><message><source>A pie chart shows one value per column. Select only one cell in each column, then try again.</source><translation>饼图每列显示一个值。请在每列中仅选择一个单元格，然后重试。</translation></message><message><source>Plot values in real time</source><translation>实时绘制值</translation></message><message><source>Cannot add pie chart</source><translation>无法添加饼图</translation></message>
+    <message>
+        <source>Export table as PDF…</source>
+        <translation>将表格导出为 PDF…</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>数值</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>保存 PDF 文件</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CloudChartView</name>
     <message>
@@ -28202,7 +28320,16 @@ The chart appears once data is received from the hardware.</source><translation>
         <source>Attach chart view</source>
         <translation>附加图表视图</translation>
     </message>
-<message><source>All values</source><translation>所有值</translation></message></context>
+<message><source>All values</source><translation>所有值</translation></message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>保存 PDF 文件</translation>
+    </message>
+    <message>
+        <source>Chart could not be exported</source>
+        <translation>无法导出图表</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CmakeBuildSystem</name>
     <message>
@@ -28833,7 +28960,7 @@ Select Scan to try again.</source><translation>无法扫描设备。%1
     </message>
     <message>
         <source>Pop</source>
-        <translation>填充（Pop）</translation>
+        <translation>弹出（Pop）</translation>
     </message>
     <message>
         <source>Drop</source>
@@ -29776,7 +29903,12 @@ Select Scan to try again.</source><translation>无法扫描设备。%1
         <source>Save image</source>
         <translation>保存图片</translation>
     </message>
-<message><source>Could not write %1.</source><translation>无法写入 %1。</translation></message><message><source>Export</source><translation>导出</translation></message><message><source>Chart could not be exported</source><translation>无法导出图表</translation></message><message><source>Ctrl + mouse wheel to zoom, drag to pan</source><translation>Ctrl + 鼠标滚轮缩放，拖动平移</translation></message><message><source>Export chart as PNG…</source><translation>将图表导出为 PNG…</translation></message></context>
+<message><source>Could not write %1.</source><translation>无法写入 %1。</translation></message><message><source>Export</source><translation>导出</translation></message><message><source>Chart could not be exported</source><translation>无法导出图表</translation></message><message><source>Ctrl + mouse wheel to zoom, drag to pan</source><translation>Ctrl + 鼠标滚轮缩放，拖动平移</translation></message><message><source>Export chart as PNG…</source><translation>将图表导出为 PNG…</translation></message>
+    <message>
+        <source>Export chart as PDF…</source>
+        <translation>将图表导出为 PDF…</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CustomKeySequenceEdit</name>
     <message>
@@ -31687,67 +31819,67 @@ These settings will not be saved permanently</source>
     </message>
     <message>
         <source>Controls whether the editor should automatically close quotes after the user adds an opening quote.</source>
-        <translation>Controls whether the editor should automatically 关闭 quotes after the 用户 adds an opening quote.</translation>
+        <translation>控制在用户输入左引号后，编辑器是否自动补全右引号。</translation>
     </message>
     <message>
         <source>Controls whether the editor should automatically close brackets after the user opens them.</source>
-        <translation>Controls whether the editor should automatically 关闭 brackets after the 用户 opens them.</translation>
+        <translation>控制在用户输入左括号后，编辑器是否自动补全右括号。</translation>
     </message>
     <message>
         <source>Controls whether the editor should remove auto-closed brackets and quotes when the opening bracket or quote is deleted.</source>
-        <translation>Controls whether the editor should 移除 auto-closed brackets 和 quotes when the opening bracket 或 quote 是 deleted.</translation>
+        <translation>控制在删除左括号或左引号时，编辑器是否一并移除自动闭合的右括号或右引号。</translation>
     </message>
     <message>
         <source>Controls whether the editor should type over closing quotes or brackets when they already exist.</source>
-        <translation>Controls whether the editor should 类型 over closing quotes 或 brackets when they already exist.</translation>
+        <translation>控制当右引号或右括号已存在时，编辑器是否直接覆盖输入，而不重复插入。</translation>
     </message>
     <message>
         <source>Controls whether the editor should automatically adjust indentation when users type, paste, move lines, or press Enter.</source>
-        <translation>Controls whether the editor should automatically adjust indentation when users 类型, 粘贴, move lines, 或 press Enter.</translation>
+        <translation>控制在用户输入、粘贴、移动行或按 Enter 键时，编辑器是否自动调整缩进。</translation>
     </message>
     <message>
         <source>Controls how lines should wrap in the editor. Select 'on' for automatic wrapping, 'off' to disable it.</source>
-        <translation>Controls how lines should wrap 在 the editor. 选择 '在' 用于 automatic wrapping, 'off' 到 disable it.</translation>
+        <translation>控制编辑器中的换行方式。选择“on”自动换行，选择“off”禁用换行。</translation>
     </message>
     <message>
         <source>Show CodeLens in the editor, which provides actionable context information like references and test status above your code.</source>
-        <translation>Show CodeLens 在 the editor, which provides actionable context 信息 like references 和 test 状态 above 您的 code.</translation>
+        <translation>在编辑器中显示 CodeLens。它会在代码上方提供可操作的上下文信息，例如引用和测试状态。</translation>
     </message>
     <message>
         <source>Show headers in the code action widget to group code actions and organize suggestions.</source>
-        <translation>Show headers 在 the code 操作 widget 到 group code 操作 和 organize suggestions.</translation>
+        <translation>在代码操作小部件中显示标题，以便对代码操作进行分组并整理建议。</translation>
     </message>
     <message>
         <source>Show lightbulb or wrench icon inline for quick fixes and code actions.</source>
-        <translation>Show lightbulb 或 wrench icon inline 用于 quick fixes 和 code 操作.</translation>
+        <translation>在行内显示灯泡或扳手图标，用于快速修复和代码操作。</translation>
     </message>
     <message>
         <source>Controls whether pasting over a selection should replace only as many characters as the pasted text contains.</source>
-        <translation>Controls whether pasting over a selection should replace 仅 as many characters as the pasted text contains.</translation>
+        <translation>控制在选中内容上粘贴时，是否仅替换与粘贴文本相同数量的字符。</translation>
     </message>
     <message>
         <source>Show a code overview mini map on the side of the editor for quick navigation.</source>
-        <translation>Show a code overview mini map 在 the side 的 the editor 用于 quick navigation.</translation>
+        <translation>在编辑器侧边显示代码概览迷你地图，便于快速导航。</translation>
     </message>
     <message>
         <source>Defines the maximum length of a line the editor will tokenize. Lines above this length will not be tokenized for performance.</source>
-        <translation>Defines the maximum length 的 a 行 the editor 将 tokenize. Lines above 此 length 将 不 be tokenized 用于 performance.</translation>
+        <translation>定义编辑器进行标记化的最大行长度。出于性能考虑，超过此长度的行不会被标记化。</translation>
     </message>
     <message>
         <source>Controls the sensitivity of mouse wheel scrolling in the editor.</source>
-        <translation>Controls the sensitivity 的 mouse wheel scrolling 在 the editor.</translation>
+        <translation>控制编辑器中鼠标滚轮的滚动灵敏度。</translation>
     </message>
     <message>
         <source>The number of spaces a tab is equal to. This affects editor indentation and tab rendering.</source>
-        <translation>The 数字 的 spaces a tab 是 equal 到. 此 affects editor indentation 和 tab rendering.</translation>
+        <translation>一个制表符等于的空格数。此设置会影响编辑器的缩进和制表符的显示。</translation>
     </message>
     <message>
         <source>Controls the font family used in the editor. Enter a font name like 'Fira Code' or 'Courier New'.</source>
-        <translation>Controls the 字体 family 已使用 在 the editor. Enter a 字体 名称 like 'Fira Code' 或 'Courier 新建'.</translation>
+        <translation>控制编辑器使用的字体系列。输入字体名称，例如“Fira Code”或“Courier New”。</translation>
     </message>
     <message>
         <source>Controls the font size in pixels used in the editor.</source>
-        <translation>Controls the 字体 大小 在 pixels 已使用 在 the editor.</translation>
+        <translation>控制编辑器使用的字体大小（以像素为单位）。</translation>
     </message>
     <message>
         <source>Text editor settings</source>
@@ -36894,14 +37026,6 @@ Click to show all filters; the cross removes these</source><translation>%1
         <translation>&lt;p&gt;开发板的每个 mikroBUS 插座对应一个图块。系统会为您放置在其上的 Click 板生成代码。&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Free a socket</source>
-        <translation>腾出插座</translation>
-    </message>
-    <message>
-        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;NECTO 会记住您上次放置在插座上的 Click 板。现在每个插座上都有一块。&lt;/p&gt;&lt;p&gt;点击插座上的 &lt;strong&gt;×&lt;/strong&gt; 可将其腾出。&lt;/p&gt;</translation>
-    </message>
-    <message>
         <source>Choose a Click board</source>
         <translation>选择 Click 板</translation>
     </message>
@@ -39847,8 +39971,8 @@ Click to show all filters; the cross removes these</source><translation>%1
         <translation>正在初始化代码模型，请稍候。</translation>
     </message>
     <message>
-        <source>Code model initialized.</source>
-        <translation>代码模型已初始化。</translation>
+        <source>Code model for %1 initialized.</source>
+        <translation>%1 的代码模型已初始化。</translation>
     </message>
     <message>
         <source>Indexing project...</source>
@@ -39858,7 +39982,7 @@ Click to show all filters; the cross removes these</source><translation>%1
         <source>Indexing project failed. Check your configuration.</source>
         <translation>项目索引失败。请检查您的配置。</translation>
     </message>
-<message><source>Indexing project…</source><translation>正在索引项目...</translation></message><message><source>Starting %1 %2</source><translation>正在启动 %1 %2</translation></message><message><source>%1 is not part of any project, code model might have issues parsing this file properly.</source><translation>%1 不属于任何项目，代码模型可能无法正确解析此文件。</translation></message><message><source>Starting %1</source><translation>正在启动 %1</translation></message><message><source>Initializing code model…</source><translation>正在初始化代码模型…</translation></message><message><source>Server stopped, too many restarts: giving up</source><translation>服务器已停止，重启次数过多：不再重试</translation></message><message><source>Server stopped, restarting in %1 s</source><translation>服务器已停止，将在 %1 秒后重启</translation></message></context>
+<message><source>Indexing project…</source><translation>正在索引项目...</translation></message><message><source>Starting %1 %2</source><translation>正在启动 %1 %2</translation></message><message><source>%1 is not part of any project, code model might have issues parsing this file properly.</source><translation>%1 不属于任何项目，代码模型可能无法正确解析此文件。</translation></message><message><source>Starting %1</source><translation>正在启动 %1</translation></message><message><source>Initializing code model for %1…</source><translation>正在初始化 %1 的代码模型…</translation></message><message><source>Server stopped, too many restarts: giving up</source><translation>服务器已停止，重启次数过多：不再重试</translation></message><message><source>Server stopped, restarting in %1 s</source><translation>服务器已停止，将在 %1 秒后重启</translation></message></context>
 <context>
     <name>Necto::LVGLArrayPropertyEditor</name>
     <message>
@@ -45011,6 +45135,14 @@ Please, check your spelling.</source>
         <translation>默认配置不能用于此项目类型。请手动配置项目以继续。</translation>
     </message>
     <message>
+        <source>The default configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source>
+        <translation>默认配置 &lt;b&gt;%1&lt;/b&gt; 不支持此项目所需的 mikroSDK。</translation>
+    </message>
+    <message>
+        <source>The configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source>
+        <translation>配置 &lt;b&gt;%1&lt;/b&gt; 不支持此项目所需的 mikroSDK。</translation>
+    </message>
+    <message>
         <location line="-110" />
         <source>The MCU in the project's configuration differs from the remote board's MCU.</source>
         <translation>项目配置中的 MCU 与远程开发板的 MCU 不同。</translation>
@@ -45340,16 +45472,16 @@ Please, check your spelling.</source>
     <message>
         <source>&lt;html&gt;&lt;p style="color:%1;"&gt;Selected board: &lt;/p&gt;&lt;p
                             style="color:%2;"&gt;No selected board&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p style="color:%1;"&gt;所选 开发板: &lt;/p&gt;&lt;p
-                            style="color:%2;"&gt;No 所选 开发板&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;p style="color:%1;"&gt;所选开发板：&lt;/p&gt;&lt;p
+                            style="color:%2;"&gt;未选择开发板&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Click to scan for boards</source>
         <translation>点击扫描开发板</translation>
     </message>
 <message><source>&lt;html&gt;&lt;p style="color:%1;"&gt;Selected board: &lt;/p&gt;&lt;p
-                            style="color:%1;"&gt;None&lt;/p&gt;&lt;/html&gt;</source><translation>&lt;html&gt;&lt;p style="color:%1;"&gt;所选开发板： &lt;/p&gt;&lt;p
-                            style="color:%1;"&gt;无&lt;/p&gt;&lt;/html&gt;</translation></message><message><source>Advanced</source><translation>高级</translation></message></context>
+                            style="color:%1;"&gt;None&lt;/p&gt;&lt;/html&gt;</source><translation>&lt;html&gt;&lt;p style="color:%1;"&gt;所选开发板：&lt;/p&gt;&lt;p
+                            style="color:%1;"&gt;None&lt;/p&gt;&lt;/html&gt;</translation></message><message><source>Advanced</source><translation>高级</translation></message></context>
 <context>
     <name>Necto::ProgWizardPage</name>
     <message>
@@ -45939,7 +46071,7 @@ The project is backed up first. Screens, the LVGL sources, your lv_conf.h settin
     </message>
     <message>
         <source>&lt;div style='margin-top:6px; text-align:center; color:%1;'&gt;🔒 Configuration locked&lt;br&gt;Disconnect from Remote Board Farm to modify.&lt;/div&gt;</source>
-        <translation>&lt;div style='margin-top:6px; text-align:center; color:%1;'&gt;🔒 配置 locked&lt;br&gt;Disconnect 从 远程板卡农场 到 modify.&lt;/div&gt;</translation>
+        <translation>&lt;div style='margin-top:6px; text-align:center; color:%1;'&gt;🔒 配置已锁定&lt;br&gt;要进行修改，请断开与远程板卡农场的连接。&lt;/div&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;p&gt;&lt;strong&gt;%1&lt;/strong&gt;&lt;/p&gt;Compiler: &lt;strong&gt;%2&lt;/strong&gt;&lt;br&gt;SDK: &lt;strong&gt;%3&lt;/strong&gt;&lt;br&gt;Board: &lt;strong&gt;%4&lt;/strong&gt;&lt;br&gt;MCU: &lt;strong&gt;%5 - %6 MHz&lt;/strong&gt;&lt;br&gt;Display: &lt;strong&gt;%7&lt;/strong&gt;&lt;br&gt;Prog: &lt;strong&gt;%8&lt;/strong&gt;&lt;br&gt;Standard output: &lt;strong&gt;%9&lt;/strong&gt;&lt;br&gt;%10&lt;/html&gt;</source>
@@ -46653,7 +46785,7 @@ RAM: &gt; 48 kB</translation>
     </message>
     <message>
         <source>&lt;br/&gt;The active project requires a TFT display, but the chosen configuration does not provide one.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 项目 需要 a TFT 显示器, but the chosen 配置 不 provide one.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动项目需要 TFT 显示屏，但所选配置未提供。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>The chosen configuration uses a compiler that is not supported by the LVGL project type. GCC or Clang is required.</source>
@@ -46661,7 +46793,7 @@ RAM: &gt; 48 kB</translation>
     </message>
     <message>
         <source>&lt;br/&gt;The active LVGL project requires a GCC or Clang toolchain,&lt;br/&gt;but the chosen configuration uses an unsupported compiler.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 LVGL 项目 需要 a GCC 或 Clang toolchain,&lt;br/&gt;but the chosen 配置 uses an unsupported 编译器.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动 LVGL 项目需要 GCC 或 Clang 工具链，&lt;br/&gt;但所选配置使用了不受支持的编译器。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>The chosen configuration uses a single-core MCU. This project type requires a dual-core MCU.</source>
@@ -46669,7 +46801,7 @@ RAM: &gt; 48 kB</translation>
     </message>
     <message>
         <source>&lt;br/&gt;The active project targets a dual-core MCU, but the chosen configuration is single-core.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 项目 targets a dual-core MCU, but the chosen 配置 是 single-core.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动项目面向双核 MCU，但所选配置为单核。&lt;br/&gt;</translation>
     </message>
 <message><source>Create new project</source><translation>新建项目</translation></message><message><source>Configuration "%1" cannot be used for this project type.</source><translation>配置“%1”不能用于此项目类型。</translation></message><message><source>Choose what kind of project to create</source><translation>选择要创建的项目类型</translation></message><message><source>Create project</source><translation>新建项目</translation></message></context>
 <context>
@@ -46861,14 +46993,14 @@ NECTO Studio 现在将运行 CODEGRIP Suite 更新程序。</translation>
     <message>
         <source>No "%1" CMake configuration found. Available configurations: "%2".
 Make sure that CMAKE_CONFIGURATION_TYPES variable contains the "Build type" field.</source>
-        <translation>No "%1" CMake 配置 found. 可用 configurations: "%2".
-Make sure that CMAKE_CONFIGURATION_TYPES variable contains the "构建 类型" field.</translation>
+        <translation>未找到“%1”CMake 配置。可用配置：“%2”。
+请确保 CMAKE_CONFIGURATION_TYPES 变量包含“构建类型”字段的值。</translation>
     </message>
     <message>
         <source>No "%1" CMake configuration found. Available configuration: "%2".
 Make sure that CMAKE_BUILD_TYPE variable matches the "Build type" field.</source>
-        <translation>No "%1" CMake 配置 found. 可用 配置: "%2".
-Make sure that CMAKE_BUILD_TYPE variable matches the "构建 类型" field.</translation>
+        <translation>未找到“%1”CMake 配置。可用配置：“%2”。
+请确保 CMAKE_BUILD_TYPE 变量与“构建类型”字段一致。</translation>
     </message>
     <message>
         <source>Reparent %1 components</source>
@@ -51868,17 +52000,17 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 cannot be 已使用 使用 the 可视化代码生成器.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置不能用于可视化代码生成器。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 配置 must use a &lt;strong&gt;开发板 使用 a mikroBUS socket&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must use the &lt;strong&gt;mikroSDK&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;配置必须使用&lt;strong&gt;带有 mikroBUS 插座的开发板&lt;/strong&gt;。&lt;/li&gt;
+        &lt;li&gt;配置必须使用 &lt;strong&gt;mikroSDK&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -51906,23 +52038,23 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 编译器 must be one 的 the following:&lt;/li&gt;
+        &lt;li&gt;编译器必须是以下之一：&lt;/li&gt;
         &lt;ul&gt;
-            &lt;li&gt;&lt;strong&gt;GCC 用于 ARM&lt;/strong&gt;&lt;/li&gt;
-            &lt;li&gt;&lt;strong&gt;Clang 用于 ARM&lt;/strong&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;GCC for ARM&lt;/strong&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Clang for ARM&lt;/strong&gt;&lt;/li&gt;
             &lt;li&gt;&lt;strong&gt;XC32&lt;/strong&gt;&lt;/li&gt;
         &lt;/ul&gt;
-        &lt;li&gt;The 配置 must use the &lt;strong&gt;mikroSDK&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must include any 的 the 可用 &lt;strong&gt;TFT 显示器 开发板&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;配置必须使用 &lt;strong&gt;mikroSDK&lt;/strong&gt;。&lt;/li&gt;
+        &lt;li&gt;配置必须包含任一可用的 &lt;strong&gt;TFT 显示屏开发板&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -51948,21 +52080,21 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 编译器 must be one 的 the following:&lt;/li&gt;
+        &lt;li&gt;编译器必须是以下之一：&lt;/li&gt;
         &lt;ul&gt;
-            &lt;li&gt;&lt;strong&gt;GCC 用于 ARM&lt;/strong&gt;&lt;/li&gt;
-            &lt;li&gt;&lt;strong&gt;Clang 用于 ARM&lt;/strong&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;GCC for ARM&lt;/strong&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Clang for ARM&lt;/strong&gt;&lt;/li&gt;
         &lt;/ul&gt;
-        &lt;li&gt;The 配置 must use a dual core MCU.&lt;/li&gt;
+        &lt;li&gt;配置必须使用双核 MCU。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -51986,19 +52118,19 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 编译器 can be anything except &lt;strong&gt;XC8&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must use the &lt;strong&gt;mikroSDK&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must include any 的 the 可用 &lt;strong&gt;TFT 显示器 开发板&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must use a &lt;strong&gt;single-core MCU&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;可以使用除 &lt;strong&gt;XC8&lt;/strong&gt; 之外的任何编译器。&lt;/li&gt;
+        &lt;li&gt;配置必须使用 &lt;strong&gt;mikroSDK&lt;/strong&gt;。&lt;/li&gt;
+        &lt;li&gt;配置必须包含任一可用的 &lt;strong&gt;TFT 显示屏开发板&lt;/strong&gt;。&lt;/li&gt;
+        &lt;li&gt;配置必须使用&lt;strong&gt;单核 MCU&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -52020,17 +52152,17 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 配置 must use the &lt;strong&gt;mikroSDK&lt;/strong&gt; (不 Bare metal).&lt;/li&gt;
-        &lt;li&gt;The 配置 must use a &lt;strong&gt;single-core MCU&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;配置必须使用 &lt;strong&gt;mikroSDK&lt;/strong&gt;（而非裸机）。&lt;/li&gt;
+        &lt;li&gt;配置必须使用&lt;strong&gt;单核 MCU&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -52051,16 +52183,16 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 配置 must use a &lt;strong&gt;Legacy / Bare metal SDK&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;配置必须使用&lt;strong&gt;旧版/裸机 SDK&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -52077,12 +52209,12 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet the 项目 requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies the 项目 requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足项目要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足项目要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -52094,8 +52226,8 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;The 配置 不是 valid because some 必需 软件包 是 缺失.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;Click &lt;strong&gt;'Repair'&lt;/strong&gt; 到 automatically fix the 配置 由 installing the 缺失 软件包.&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置无效，因为缺少一些必需的软件包。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;点击&lt;strong&gt;“修复”&lt;/strong&gt;可安装缺少的软件包，自动修复此配置。&lt;/p&gt;
 &lt;/html&gt;
 </translation>
     </message>
@@ -52232,7 +52364,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>Click to change the MCU clock</source>
-        <translation>Click 到 change the MCU clock</translation>
+        <translation>点击以更改 MCU 时钟</translation>
     </message>
     <message>
         <source>Repair required for configuration</source>
@@ -52459,7 +52591,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>&lt;br/&gt;The active project requires a TFT display, but the remote board does not provide one.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 项目 需要 a TFT 显示器, but the 远程 开发板 不 provide one.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动项目需要 TFT 显示屏，但远程开发板未提供。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>The connected Remote Board Farm board uses a compiler that is not supported by the LVGL project type. GCC or Clang is required.</source>
@@ -52467,7 +52599,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>&lt;br/&gt;The active LVGL project requires a GCC or Clang toolchain,&lt;br/&gt;but the remote board uses an unsupported compiler.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 LVGL 项目 需要 a GCC 或 Clang toolchain,&lt;br/&gt;but the 远程 开发板 uses an unsupported 编译器.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动 LVGL 项目需要 GCC 或 Clang 工具链，&lt;br/&gt;但远程开发板使用了不受支持的编译器。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>The connected Remote Board Farm board uses a single-core MCU. This project type requires a dual-core MCU.</source>
@@ -52475,7 +52607,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>&lt;br/&gt;The active project targets a dual-core MCU, but the remote board is single-core.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 项目 targets a dual-core MCU, but the 远程 开发板 是 single-core.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动项目面向双核 MCU，但远程开发板为单核。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>My configurations</source>
@@ -52996,7 +53128,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>@ MIKROE - All rights reserved, 2019 - %1.</source>
-        <translation>@ MIKROE - 全部 rights reserved, 2019 - %1.</translation>
+        <translation>@ MIKROE - 保留所有权利，2019 - %1。</translation>
     </message>
     <message>
         <location filename="../app/src/splash/splash_screen.cpp" line="+82" />
@@ -53153,7 +53285,7 @@ This reverts commit %2.</source>
         <source>
 This PDF file will be available for the following 15 days, starting with </source>
         <translation>
-此 PDF 文件 将 be 可用 用于 the following 15 days, 正在启动 使用 </translation>
+此 PDF 文件将在 15 天内可用，起始日期为 </translation>
     </message>
     <message>
         <source>NectoShare is currently unavailable. Please try again later.</source>
@@ -53300,7 +53432,7 @@ This PDF file will be available for the following 15 days, starting with %2.</so
                                                             &lt;/html&gt;</source>
         <translation>&lt;html&gt;
                                                                 &lt;body&gt;
-                                                                      %1NOTE: 此 PDF 文件 将 be 可用 用于 the following 15 days
+                                                                      %1注意：此 PDF 文件将在 15 天内可用
                                                                 &lt;/body&gt;
                                                             &lt;/html&gt;</translation>
     </message>
@@ -58101,10 +58233,10 @@ w、r、w/r、tx、rx、burst：操作；其后的字节按该方向匹配
 
     1. Go Back to the previous page and assign Click libraries to the desired mikroBUS sockets.
     2. Click Cancel to exit the wizard, then open the Library Manager and select the Click board(s) you wish to use in this project.</source>
-        <translation>WARNING: No Click 库 是 included 在 您的 项目. To add Click 板, 您 can:
+        <translation>警告：您的项目中未包含任何 Click 库。要添加 Click 板，您可以：
 
-    1. Go Back 到 the previous 页面 和 assign Click 库 到 the desired mikroBUS sockets.
-    2. Click Cancel 到 exit the 向导, then 打开 the 库管理器 和 选择 the Click 板(s) 您 wish 到 use 在 此 项目.</translation>
+    1. 返回上一页，将 Click 库分配到所需的 mikroBUS 插座。
+    2. 点击“取消”退出向导，然后打开库管理器，选择要在此项目中使用的 Click 板。</translation>
     </message>
     <message>
         <source>Assigned Click boards</source>
@@ -58472,7 +58604,7 @@ NOTE: The displayed positions are suggestions only - verify them before continui
     </message>
     <message>
         <source>&lt;a href="https://www.mikroe.com/legal/privacy-policy"&gt;Privacy policy - Terms of service&lt;/a&gt;</source>
-        <translation>&lt;a href="https://www.mikroe.com/legal/privacy-policy"&gt;Privacy policy - 条款 的 service&lt;/a&gt;</translation>
+        <translation>&lt;a href="https://www.mikroe.com/legal/privacy-policy"&gt;隐私政策 - 服务条款&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -59050,9 +59182,9 @@ Do you want to reload the page ?</source>
         <source>Click to open the Remote Board Farm- Unique tool for programming and real-time debugging powered by HD live camera stream.
  Program and debug remotely, from any place in the World.
  You are no longer limited by the hardware on your desk.</source>
-        <translation>Click 到 打开 the 远程板卡农场- Unique tool 用于 编程 和 real-时间 debugging powered 由 HD live 摄像头 stream.
- Program 和 调试 remotely, 从 any place 在 the World.
- 您 是 no longer limited 由 the hardware 在 您的 desk.</translation>
+        <translation>点击打开远程板卡农场 - 一款借助高清实时摄像头画面进行编程和实时调试的独特工具。
+ 在世界任何地方远程编程和调试。
+ 您不再受限于桌面上的硬件。</translation>
     </message>
     <message>
         <source>REMOTE BOARDS </source>
@@ -60963,7 +61095,7 @@ Please, check your spelling.</source>
         <source>Error building default configuration from Remote Board Farm! Project is configured with local configuration.</source>
         <translation>从远程板卡农场构建默认配置时出错！项目已使用本地配置。</translation>
     </message>
-<message><source>Closing session</source><translation>正在关闭会话</translation></message><message><source>A network error occurred.</source><translation>发生网络错误。</translation></message><message><source>From: %1</source><translation>开始：%1</translation></message><message><source>Name: %1</source><translation>名称：%1</translation></message><message><source>Email: %1</source><translation>电子邮件：%1</translation></message><message><source>Board: %1</source><translation>开发板：%1</translation></message><message><source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source><translation>默认配置不能用于此项目类型。请手动配置项目以继续。</translation></message><message><source>The Remote Board Farm session has ended.</source><translation>远程板卡农场会话已结束。</translation></message><message><source>Manual configuration required</source><translation>需要手动配置</translation></message><message><source>To: %1</source><translation>结束：%1</translation></message><message><source>The MCU in the project's configuration differs from the remote board's MCU.</source><translation>项目配置中的 MCU 与远程开发板的 MCU 不同。</translation></message></context>
+<message><source>Closing session</source><translation>正在关闭会话</translation></message><message><source>A network error occurred.</source><translation>发生网络错误。</translation></message><message><source>From: %1</source><translation>开始：%1</translation></message><message><source>Name: %1</source><translation>名称：%1</translation></message><message><source>Email: %1</source><translation>电子邮件：%1</translation></message><message><source>Board: %1</source><translation>开发板：%1</translation></message><message><source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source><translation>默认配置不能用于此项目类型。请手动配置项目以继续。</translation></message><message><source>The default configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source><translation>默认配置 &lt;b&gt;%1&lt;/b&gt; 不支持此项目所需的 mikroSDK。</translation></message><message><source>The configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source><translation>配置 &lt;b&gt;%1&lt;/b&gt; 不支持此项目所需的 mikroSDK。</translation></message><message><source>The Remote Board Farm session has ended.</source><translation>远程板卡农场会话已结束。</translation></message><message><source>Manual configuration required</source><translation>需要手动配置</translation></message><message><source>To: %1</source><translation>结束：%1</translation></message><message><source>The MCU in the project's configuration differs from the remote board's MCU.</source><translation>项目配置中的 MCU 与远程开发板的 MCU 不同。</translation></message></context>
 <context>
     <name>PlanetDebugModel</name>
     <message>
@@ -61581,15 +61713,15 @@ Please, check your spelling.</source>
     <message>
         <source>&lt;html&gt;&lt;p style="color:%1;"&gt;Selected board: &lt;/p&gt;&lt;p
                             style="color:%2;"&gt;No selected board&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p style="color:%1;"&gt;所选 开发板: &lt;/p&gt;&lt;p
-                            style="color:%2;"&gt;No 所选 开发板&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;p style="color:%1;"&gt;所选开发板：&lt;/p&gt;&lt;p
+                            style="color:%2;"&gt;未选择开发板&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../core/src/setup/view/delegates/prog_page_delegate.cpp" line="+65" />
         <source>&lt;html&gt;&lt;p style="color:%1;"&gt;Selected board: &lt;/p&gt;&lt;p
                             style="color:%1;"&gt;None&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p style="color:%1;"&gt;所选开发板： &lt;/p&gt;&lt;p
-                            style="color:%1;"&gt;无&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;p style="color:%1;"&gt;所选开发板：&lt;/p&gt;&lt;p
+                            style="color:%1;"&gt;None&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4" />
@@ -62213,7 +62345,7 @@ Please, check your spelling.</source>
     </message>
     <message>
         <source>&lt;div style='margin-top:6px; text-align:center; color:%1;'&gt;🔒 Configuration locked&lt;br&gt;Disconnect from Remote Board Farm to modify.&lt;/div&gt;</source>
-        <translation>&lt;div style='margin-top:6px; text-align:center; color:%1;'&gt;🔒 配置 locked&lt;br&gt;Disconnect 从 远程板卡农场 到 modify.&lt;/div&gt;</translation>
+        <translation>&lt;div style='margin-top:6px; text-align:center; color:%1;'&gt;🔒 配置已锁定&lt;br&gt;要进行修改，请断开与远程板卡农场的连接。&lt;/div&gt;</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;p&gt;&lt;strong&gt;%1&lt;/strong&gt;&lt;/p&gt;Compiler: &lt;strong&gt;%2&lt;/strong&gt;&lt;br&gt;SDK: &lt;strong&gt;%3&lt;/strong&gt;&lt;br&gt;Board: &lt;strong&gt;%4&lt;/strong&gt;&lt;br&gt;MCU: &lt;strong&gt;%5 - %6 MHz&lt;/strong&gt;&lt;br&gt;Display: &lt;strong&gt;%7&lt;/strong&gt;&lt;br&gt;Prog: &lt;strong&gt;%8&lt;/strong&gt;&lt;br&gt;Standard output: &lt;strong&gt;%9&lt;/strong&gt;&lt;br&gt;%10&lt;/html&gt;</source>
@@ -62998,7 +63130,7 @@ RAM: &gt; 48 kB</translation>
     </message>
     <message>
         <source>&lt;br/&gt;The active project requires a TFT display, but the chosen configuration does not provide one.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 项目 需要 a TFT 显示器, but the chosen 配置 不 provide one.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动项目需要 TFT 显示屏，但所选配置未提供。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>The chosen configuration uses a compiler that is not supported by the LVGL project type. GCC or Clang is required.</source>
@@ -63006,7 +63138,7 @@ RAM: &gt; 48 kB</translation>
     </message>
     <message>
         <source>&lt;br/&gt;The active LVGL project requires a GCC or Clang toolchain,&lt;br/&gt;but the chosen configuration uses an unsupported compiler.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 LVGL 项目 需要 a GCC 或 Clang toolchain,&lt;br/&gt;but the chosen 配置 uses an unsupported 编译器.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动 LVGL 项目需要 GCC 或 Clang 工具链，&lt;br/&gt;但所选配置使用了不受支持的编译器。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>The chosen configuration uses a single-core MCU. This project type requires a dual-core MCU.</source>
@@ -63014,7 +63146,7 @@ RAM: &gt; 48 kB</translation>
     </message>
     <message>
         <source>&lt;br/&gt;The active project targets a dual-core MCU, but the chosen configuration is single-core.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 项目 targets a dual-core MCU, but the chosen 配置 是 single-core.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动项目面向双核 MCU，但所选配置为单核。&lt;br/&gt;</translation>
     </message>
 </context>
 <context>
@@ -63258,15 +63390,15 @@ NECTO Studio 现在将运行 CODEGRIP Suite 更新程序。</translation>
         <location line="+17" />
         <source>No "%1" CMake configuration found. Available configurations: "%2".
 Make sure that CMAKE_CONFIGURATION_TYPES variable contains the "Build type" field.</source>
-        <translation>No "%1" CMake 配置 found. 可用 configurations: "%2".
-Make sure that CMAKE_CONFIGURATION_TYPES variable contains the "构建 类型" field.</translation>
+        <translation>未找到“%1”CMake 配置。可用配置：“%2”。
+请确保 CMAKE_CONFIGURATION_TYPES 变量包含“构建类型”字段的值。</translation>
     </message>
     <message>
         <location line="+8" />
         <source>No "%1" CMake configuration found. Available configuration: "%2".
 Make sure that CMAKE_BUILD_TYPE variable matches the "Build type" field.</source>
-        <translation>No "%1" CMake 配置 found. 可用 配置: "%2".
-Make sure that CMAKE_BUILD_TYPE variable matches the "构建 类型" field.</translation>
+        <translation>未找到“%1”CMake 配置。可用配置：“%2”。
+请确保 CMAKE_BUILD_TYPE 变量与“构建类型”字段一致。</translation>
     </message>
     <message>
         <location filename="../plugins/editors/lvgl_designer_editor_v9/src/view/lvgl_screen_undo_ops.cpp" line="+76" />
@@ -66836,7 +66968,7 @@ This reverts commit %2.</source>
     <message>
         <location line="-442" />
         <source>Click to change the MCU clock</source>
-        <translation>Click 到 change the MCU clock</translation>
+        <translation>点击以更改 MCU 时钟</translation>
     </message>
     <message>
         <source>compilerIcon</source>
@@ -66948,21 +67080,21 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 编译器 must be one 的 the following:&lt;/li&gt;
+        &lt;li&gt;编译器必须是以下之一：&lt;/li&gt;
         &lt;ul&gt;
-            &lt;li&gt;&lt;strong&gt;GCC 用于 ARM&lt;/strong&gt;&lt;/li&gt;
-            &lt;li&gt;&lt;strong&gt;Clang 用于 ARM&lt;/strong&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;GCC for ARM&lt;/strong&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Clang for ARM&lt;/strong&gt;&lt;/li&gt;
         &lt;/ul&gt;
-        &lt;li&gt;The 配置 must use a dual core MCU.&lt;/li&gt;
+        &lt;li&gt;配置必须使用双核 MCU。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -66998,19 +67130,19 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 编译器 can be anything except &lt;strong&gt;XC8&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must use the &lt;strong&gt;mikroSDK&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must include any 的 the 可用 &lt;strong&gt;TFT 显示器 开发板&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must use a &lt;strong&gt;single-core MCU&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;可以使用除 &lt;strong&gt;XC8&lt;/strong&gt; 之外的任何编译器。&lt;/li&gt;
+        &lt;li&gt;配置必须使用 &lt;strong&gt;mikroSDK&lt;/strong&gt;。&lt;/li&gt;
+        &lt;li&gt;配置必须包含任一可用的 &lt;strong&gt;TFT 显示屏开发板&lt;/strong&gt;。&lt;/li&gt;
+        &lt;li&gt;配置必须使用&lt;strong&gt;单核 MCU&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -67031,12 +67163,12 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet the 项目 requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies the 项目 requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足项目要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足项目要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -67069,16 +67201,16 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 配置 must use a &lt;strong&gt;Legacy / Bare metal SDK&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;配置必须使用&lt;strong&gt;旧版/裸机 SDK&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -67090,8 +67222,8 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;The 配置 不是 valid because some 必需 软件包 是 缺失.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;Click &lt;strong&gt;'Repair'&lt;/strong&gt; 到 automatically fix the 配置 由 installing the 缺失 软件包.&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置无效，因为缺少一些必需的软件包。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;点击&lt;strong&gt;“修复”&lt;/strong&gt;可安装缺少的软件包，自动修复此配置。&lt;/p&gt;
 &lt;/html&gt;
 </translation>
     </message>
@@ -67116,17 +67248,17 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 配置 must use the &lt;strong&gt;mikroSDK&lt;/strong&gt; (不 Bare metal).&lt;/li&gt;
-        &lt;li&gt;The 配置 must use a &lt;strong&gt;single-core MCU&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;配置必须使用 &lt;strong&gt;mikroSDK&lt;/strong&gt;（而非裸机）。&lt;/li&gt;
+        &lt;li&gt;配置必须使用&lt;strong&gt;单核 MCU&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -67154,23 +67286,23 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 不是 兼容 使用 the 所选 项目 类型.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置与所选项目类型不兼容。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 编译器 must be one 的 the following:&lt;/li&gt;
+        &lt;li&gt;编译器必须是以下之一：&lt;/li&gt;
         &lt;ul&gt;
-            &lt;li&gt;&lt;strong&gt;GCC 用于 ARM&lt;/strong&gt;&lt;/li&gt;
-            &lt;li&gt;&lt;strong&gt;Clang 用于 ARM&lt;/strong&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;GCC for ARM&lt;/strong&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Clang for ARM&lt;/strong&gt;&lt;/li&gt;
             &lt;li&gt;&lt;strong&gt;XC32&lt;/strong&gt;&lt;/li&gt;
         &lt;/ul&gt;
-        &lt;li&gt;The 配置 must use the &lt;strong&gt;mikroSDK&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must include any 的 the 可用 &lt;strong&gt;TFT 显示器 开发板&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;配置必须使用 &lt;strong&gt;mikroSDK&lt;/strong&gt;。&lt;/li&gt;
+        &lt;li&gt;配置必须包含任一可用的 &lt;strong&gt;TFT 显示屏开发板&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -67196,17 +67328,17 @@ This reverts commit %2.</source>
 &lt;/html&gt;
 </source>
         <translation>&lt;html&gt;
-    &lt;p&gt;&lt;strong&gt;此 配置 cannot be 已使用 使用 the 可视化代码生成器.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;To proceed, 您的 配置 must meet the following requirements:&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;此配置不能用于可视化代码生成器。&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;要继续，您的配置必须满足以下要求：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;The 配置 must use a &lt;strong&gt;开发板 使用 a mikroBUS socket&lt;/strong&gt;.&lt;/li&gt;
-        &lt;li&gt;The 配置 must use the &lt;strong&gt;mikroSDK&lt;/strong&gt;.&lt;/li&gt;
+        &lt;li&gt;配置必须使用&lt;strong&gt;带有 mikroBUS 插座的开发板&lt;/strong&gt;。&lt;/li&gt;
+        &lt;li&gt;配置必须使用 &lt;strong&gt;mikroSDK&lt;/strong&gt;。&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;p&gt;您 can:&lt;/p&gt;
+    &lt;p&gt;您可以：&lt;/p&gt;
     &lt;ul&gt;
-        &lt;li&gt;编辑 您的 当前配置 到 meet these requirements.&lt;/li&gt;
-        &lt;li&gt;Choose a different 配置 that 是 兼容.&lt;/li&gt;
-        &lt;li&gt;创建 a 新建 配置 that satisfies these requirements.&lt;/li&gt;
+        &lt;li&gt;编辑当前配置以满足这些要求。&lt;/li&gt;
+        &lt;li&gt;选择其他兼容的配置。&lt;/li&gt;
+        &lt;li&gt;新建满足这些要求的配置。&lt;/li&gt;
     &lt;/ul&gt;
 &lt;/html&gt;
 </translation>
@@ -67265,7 +67397,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>&lt;br/&gt;The active project requires a TFT display, but the remote board does not provide one.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 项目 需要 a TFT 显示器, but the 远程 开发板 不 provide one.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动项目需要 TFT 显示屏，但远程开发板未提供。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>The connected Remote Board Farm board uses a compiler that is not supported by the LVGL project type. GCC or Clang is required.</source>
@@ -67273,7 +67405,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>&lt;br/&gt;The active LVGL project requires a GCC or Clang toolchain,&lt;br/&gt;but the remote board uses an unsupported compiler.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 LVGL 项目 需要 a GCC 或 Clang toolchain,&lt;br/&gt;but the 远程 开发板 uses an unsupported 编译器.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动 LVGL 项目需要 GCC 或 Clang 工具链，&lt;br/&gt;但远程开发板使用了不受支持的编译器。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>The connected Remote Board Farm board uses a single-core MCU. This project type requires a dual-core MCU.</source>
@@ -67281,7 +67413,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>&lt;br/&gt;The active project targets a dual-core MCU, but the remote board is single-core.&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;The 活动 项目 targets a dual-core MCU, but the 远程 开发板 是 single-core.&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;活动项目面向双核 MCU，但远程开发板为单核。&lt;br/&gt;</translation>
     </message>
     <message>
         <source>My configurations</source>
@@ -67823,7 +67955,7 @@ This reverts commit %2.</source>
     </message>
     <message>
         <source>@ MIKROE - All rights reserved, 2019 - %1.</source>
-        <translation>@ MIKROE - 全部 rights reserved, 2019 - %1.</translation>
+        <translation>@ MIKROE - 保留所有权利，2019 - %1。</translation>
     </message>
 <message><source>© MIKROE - All rights reserved, 2019 - %1.</source><translation>© MIKROE - 保留所有权利，2019 - %1。</translation></message></context>
 <context>
@@ -67999,7 +68131,7 @@ This reverts commit %2.</source>
         <source>
 This PDF file will be available for the following 15 days, starting with </source>
         <translation>
-此 PDF 文件 将 be 可用 用于 the following 15 days, 正在启动 使用 </translation>
+此 PDF 文件将在 15 天内可用，起始日期为 </translation>
     </message>
     <message>
         <source>NectoShare is currently unavailable. Please try again later.</source>
@@ -68434,7 +68566,7 @@ This PDF file will be available for the following 15 days, starting with %2.</so
                                                             &lt;/html&gt;</source>
         <translation>&lt;html&gt;
                                                                 &lt;body&gt;
-                                                                      %1NOTE: 此 PDF 文件 将 be 可用 用于 the following 15 days
+                                                                      %1注意：此 PDF 文件将在 15 天内可用
                                                                 &lt;/body&gt;
                                                             &lt;/html&gt;</translation>
     </message>
@@ -73526,10 +73658,10 @@ w、r、w/r、tx、rx、burst：操作；其后的字节按该方向匹配
 
     1. Go Back to the previous page and assign Click libraries to the desired mikroBUS sockets.
     2. Click Cancel to exit the wizard, then open the Library Manager and select the Click board(s) you wish to use in this project.</source>
-        <translation>WARNING: No Click 库 是 included 在 您的 项目. To add Click 板, 您 can:
+        <translation>警告：您的项目中未包含任何 Click 库。要添加 Click 板，您可以：
 
-    1. Go Back 到 the previous 页面 和 assign Click 库 到 the desired mikroBUS sockets.
-    2. Click Cancel 到 exit the 向导, then 打开 the 库管理器 和 选择 the Click 板(s) 您 wish 到 use 在 此 项目.</translation>
+    1. 返回上一页，将 Click 库分配到所需的 mikroBUS 插座。
+    2. 点击“取消”退出向导，然后打开库管理器，选择要在此项目中使用的 Click 板。</translation>
     </message>
     <message>
         <source>Assigned Click boards</source>
@@ -74154,7 +74286,7 @@ NOTE: The displayed positions are suggestions only - verify them before continui
     </message>
     <message>
         <source>&lt;a href="https://www.mikroe.com/legal/privacy-policy"&gt;Privacy policy - Terms of service&lt;/a&gt;</source>
-        <translation>&lt;a href="https://www.mikroe.com/legal/privacy-policy"&gt;Privacy policy - 条款 的 service&lt;/a&gt;</translation>
+        <translation>&lt;a href="https://www.mikroe.com/legal/privacy-policy"&gt;隐私政策 - 服务条款&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -74923,9 +75055,9 @@ Do you want to reload the page ?</source>
         <source>Click to open the Remote Board Farm- Unique tool for programming and real-time debugging powered by HD live camera stream.
  Program and debug remotely, from any place in the World.
  You are no longer limited by the hardware on your desk.</source>
-        <translation>Click 到 打开 the 远程板卡农场- Unique tool 用于 编程 和 real-时间 debugging powered 由 HD live 摄像头 stream.
- Program 和 调试 remotely, 从 any place 在 the World.
- 您 是 no longer limited 由 the hardware 在 您的 desk.</translation>
+        <translation>点击打开远程板卡农场 - 一款借助高清实时摄像头画面进行编程和实时调试的独特工具。
+ 在世界任何地方远程编程和调试。
+ 您不再受限于桌面上的硬件。</translation>
     </message>
     <message>
         <source>REMOTE BOARDS </source>

@@ -3566,6 +3566,50 @@ Möchten Sie die Sicherheitsprüfung überschreiben und fortfahren?   </translat
         <source>Hide the values</source>
         <translation>Werte ausblenden</translation>
     </message>
+    <message>
+        <source>Export</source>
+        <translation>Exportieren</translation>
+    </message>
+    <message>
+        <source>Export the values or a chart</source>
+        <translation>Werte oder ein Diagramm exportieren</translation>
+    </message>
+    <message>
+        <source>Pause the application to export its values</source>
+        <translation>Halten Sie die Anwendung an, um ihre Werte zu exportieren</translation>
+    </message>
+    <message>
+        <source>Select values in the table first</source>
+        <translation>Wählen Sie zuerst Werte in der Tabelle aus</translation>
+    </message>
+    <message>
+        <source>Plot</source>
+        <translation>Plot</translation>
+    </message>
+    <message>
+        <source>Export CSV</source>
+        <translation>CSV exportieren</translation>
+    </message>
+    <message>
+        <source>Export PNG</source>
+        <translation>PNG exportieren</translation>
+    </message>
+    <message>
+        <source>Export PDF</source>
+        <translation>PDF exportieren</translation>
+    </message>
+    <message>
+        <source>Table…</source>
+        <translation>Tabelle…</translation>
+    </message>
+    <message>
+        <source>Selected items…</source>
+        <translation>Ausgewählte Elemente…</translation>
+    </message>
+    <message>
+        <source>Charts and table…</source>
+        <translation>Diagramme und Tabelle…</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartNumeralDataView</name>
@@ -3723,6 +3767,18 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <source>Pie Chart can only contain one value per column.</source>
         <translation>Ein Kreisdiagramm kann nur einen Wert pro Spalte enthalten.</translation>
     </message>
+    <message>
+        <source>Export table as PDF…</source>
+        <translation>Tabelle als PDF exportieren…</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>Werte</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>PDF-Datei speichern</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartView</name>
@@ -3778,6 +3834,14 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <location line="+66" />
         <source>Attach chart view</source>
         <translation>Diagrammansicht andocken</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>PDF-Datei speichern</translation>
+    </message>
+    <message>
+        <source>Chart could not be exported</source>
+        <translation>Diagramm konnte nicht exportiert werden</translation>
     </message>
 </context>
 <context>
@@ -6215,6 +6279,10 @@ Wählen Sie „Scannen“, um es erneut zu versuchen.</translation>
         <location line="+1" />
         <source>Could not write %1.</source>
         <translation>%1 konnte nicht geschrieben werden.</translation>
+    </message>
+    <message>
+        <source>Export chart as PDF…</source>
+        <translation>Diagramm als PDF exportieren…</translation>
     </message>
 </context>
 <context>
@@ -11511,7 +11579,7 @@ Tick: seit dem Start des Schedulers gezählte Kernel-Ticks.</translation>
     </message>
     <message>
         <source>Defines the timeout for connecting to the remote debugger and waiting for responses from the target. Increase for slow targets or network delays.</source>
-        <translation>Defines the timeout for connecting to the remote debugger and Warten for responses from the Ziel. Increase for slow targets or network delays.</translation>
+        <translation>Legt fest, wie lange auf die Verbindung mit dem Remote-Debugger und auf Antworten des Ziels gewartet wird. Erhöhen Sie den Wert bei langsamen Zielen oder Netzwerkverzögerungen.</translation>
     </message>
     <message>
         <source>Clear NECTO Studio cache files</source>
@@ -15547,14 +15615,6 @@ Tick: seit dem Start des Schedulers gezählte Kernel-Ticks.</translation>
         <translation>&lt;p&gt;Eine Kachel für jeden mikroBUS-Sockel der Platine. Der Code wird für die Click-Boards generiert, die Sie dort einsetzen.&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Free a socket</source>
-        <translation>Einen Sockel freimachen</translation>
-    </message>
-    <message>
-        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;NECTO merkt sich die Click-Boards, die Sie zuletzt in die Sockel gesetzt haben. Jetzt ist jeder Sockel belegt.&lt;/p&gt;&lt;p&gt;Klicken Sie bei einem Sockel auf &lt;strong&gt;×&lt;/strong&gt;, um ihn freizumachen.&lt;/p&gt;</translation>
-    </message>
-    <message>
         <source>Choose a Click board</source>
         <translation>Ein Click-Board auswählen</translation>
     </message>
@@ -18946,13 +19006,13 @@ Tick: seit dem Start des Schedulers gezählte Kernel-Ticks.</translation>
     </message>
     <message>
         <location filename="../core/src/lsp/lsp_client.cpp" line="+162" />
-        <source>Initializing code model…</source>
-        <translation>Codemodell wird initialisiert…</translation>
+        <source>Initializing code model for %1…</source>
+        <translation>Codemodell für %1 wird initialisiert…</translation>
     </message>
     <message>
         <location line="+59" />
-        <source>Code model initialized.</source>
-        <translation>Codemodell initialisiert.</translation>
+        <source>Code model for %1 initialized.</source>
+        <translation>Codemodell für %1 initialisiert.</translation>
     </message>
     <message>
         <location line="+25" />
@@ -24982,7 +25042,7 @@ Beispiele
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abstürzen</translation>
+        <translation>Abbrechen</translation>
     </message>
     <message>
         <source>Log Indexer Progress</source>
@@ -28054,7 +28114,52 @@ Möchten Sie die Sicherheitsprüfung überschreiben und fortfahren?   </translat
         <source>Show each plot source in a separate chart</source>
         <translation>Jede Plotquelle in einem separaten Diagramm anzeigen</translation>
     </message>
-<message><source>Add a chart of the values you choose</source><translation>Ein Diagramm der ausgewählten Werte hinzufügen</translation></message><message><source>Values</source><translation>Werte</translation></message><message><source>Search values</source><translation>Werte suchen</translation></message><message><source>Press Enter to go to the next value that contains the text</source><translation>Drücken Sie Enter, um zum nächsten Wert zu springen, der den Text enthält</translation></message><message><source>Add</source><translation>Hinzufügen</translation></message><message><source>Clear the values and their charts</source><translation>Werte und ihre Diagramme leeren</translation></message><message><source>Hide the values</source><translation>Werte ausblenden</translation></message><message><source>Show the values</source><translation>Werte anzeigen</translation></message><message><source>Combine</source><translation>Kombinieren</translation></message></context>
+<message><source>Add a chart of the values you choose</source><translation>Ein Diagramm der ausgewählten Werte hinzufügen</translation></message><message><source>Values</source><translation>Werte</translation></message><message><source>Search values</source><translation>Werte suchen</translation></message><message><source>Press Enter to go to the next value that contains the text</source><translation>Drücken Sie Enter, um zum nächsten Wert zu springen, der den Text enthält</translation></message><message><source>Add</source><translation>Hinzufügen</translation></message><message><source>Clear the values and their charts</source><translation>Werte und ihre Diagramme leeren</translation></message><message><source>Hide the values</source><translation>Werte ausblenden</translation></message><message><source>Show the values</source><translation>Werte anzeigen</translation></message><message><source>Combine</source><translation>Kombinieren</translation></message>
+    <message>
+        <source>Export</source>
+        <translation>Exportieren</translation>
+    </message>
+    <message>
+        <source>Export the values or a chart</source>
+        <translation>Werte oder ein Diagramm exportieren</translation>
+    </message>
+    <message>
+        <source>Pause the application to export its values</source>
+        <translation>Halten Sie die Anwendung an, um ihre Werte zu exportieren</translation>
+    </message>
+    <message>
+        <source>Select values in the table first</source>
+        <translation>Wählen Sie zuerst Werte in der Tabelle aus</translation>
+    </message>
+    <message>
+        <source>Plot</source>
+        <translation>Plot</translation>
+    </message>
+    <message>
+        <source>Export CSV</source>
+        <translation>CSV exportieren</translation>
+    </message>
+    <message>
+        <source>Export PNG</source>
+        <translation>PNG exportieren</translation>
+    </message>
+    <message>
+        <source>Export PDF</source>
+        <translation>PDF exportieren</translation>
+    </message>
+    <message>
+        <source>Table…</source>
+        <translation>Tabelle…</translation>
+    </message>
+    <message>
+        <source>Selected items…</source>
+        <translation>Ausgewählte Elemente…</translation>
+    </message>
+    <message>
+        <source>Charts and table…</source>
+        <translation>Diagramme und Tabelle…</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CloudChartNumeralDataView</name>
     <message>
@@ -28119,7 +28224,20 @@ Möchten Sie die Sicherheitsprüfung überschreiben und fortfahren?   </translat
     </message>
 <message><source>Export</source><translation>Exportieren</translation></message><message><source>Step chart</source><translation>Stufendiagramm</translation></message><message><source>Watch values in real time</source><translation>Werte in Echtzeit beobachten</translation></message><message><source>Export table as CSV…</source><translation>Tabelle als CSV exportieren…</translation></message><message><source>Charts</source><translation>Diagramme</translation></message><message><source>Plot values in real time</source><translation>Werte in Echtzeit plotten</translation></message><message><source>Add the following function call to your code:</source><translation>Fügen Sie Ihrem Code den folgenden Funktionsaufruf hinzu:</translation></message><message><source>Data could not be exported</source><translation>Daten konnten nicht exportiert werden</translation></message><message><source>Table</source><translation>Tabelle</translation></message><message><source>Read and search every value</source><translation>Alle Werte lesen und durchsuchen</translation></message><message><source>Cannot add pie chart</source><translation>Kreisdiagramm kann nicht hinzugefügt werden</translation></message><message><source>Could not write %1.</source><translation>%1 konnte nicht geschrieben werden.</translation></message><message><source>Start debugging.
 The chart appears once data is received from the hardware.</source><translation>Starten Sie das Debuggen.
-Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</translation></message><message><source>Save the values as a CSV file</source><translation>Werte als CSV-Datei speichern</translation></message><message><source>A pie chart shows one value per column. Select only one cell in each column, then try again.</source><translation>Ein Kreisdiagramm zeigt einen Wert pro Spalte. Wählen Sie nur eine Zelle in jeder Spalte aus und versuchen Sie es erneut.</translation></message><message><source>Export selected items as CSV…</source><translation>Ausgewählte Elemente als CSV exportieren…</translation></message></context>
+Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</translation></message><message><source>Save the values as a CSV file</source><translation>Werte als CSV-Datei speichern</translation></message><message><source>A pie chart shows one value per column. Select only one cell in each column, then try again.</source><translation>Ein Kreisdiagramm zeigt einen Wert pro Spalte. Wählen Sie nur eine Zelle in jeder Spalte aus und versuchen Sie es erneut.</translation></message><message><source>Export selected items as CSV…</source><translation>Ausgewählte Elemente als CSV exportieren…</translation></message>
+    <message>
+        <source>Export table as PDF…</source>
+        <translation>Tabelle als PDF exportieren…</translation>
+    </message>
+    <message>
+        <source>Values</source>
+        <translation>Werte</translation>
+    </message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>PDF-Datei speichern</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CloudChartView</name>
     <message>
@@ -28162,7 +28280,16 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <source>Attach chart view</source>
         <translation>Diagrammansicht andocken</translation>
     </message>
-<message><source>All values</source><translation>Alle Werte</translation></message></context>
+<message><source>All values</source><translation>Alle Werte</translation></message>
+    <message>
+        <source>Save PDF file</source>
+        <translation>PDF-Datei speichern</translation>
+    </message>
+    <message>
+        <source>Chart could not be exported</source>
+        <translation>Diagramm konnte nicht exportiert werden</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CmakeBuildSystem</name>
     <message>
@@ -29712,7 +29839,12 @@ Wählen Sie „Scannen“, um es erneut zu versuchen.</translation></message><me
         <source>Save image</source>
         <translation>Bild speichern</translation>
     </message>
-<message><source>Could not write %1.</source><translation>%1 konnte nicht geschrieben werden.</translation></message><message><source>Chart could not be exported</source><translation>Diagramm konnte nicht exportiert werden</translation></message><message><source>Export chart as PNG…</source><translation>Diagramm als PNG exportieren…</translation></message><message><source>Ctrl + mouse wheel to zoom, drag to pan</source><translation>Ctrl + Mausrad zum Zoomen, Ziehen zum Verschieben</translation></message><message><source>Export</source><translation>Exportieren</translation></message></context>
+<message><source>Could not write %1.</source><translation>%1 konnte nicht geschrieben werden.</translation></message><message><source>Chart could not be exported</source><translation>Diagramm konnte nicht exportiert werden</translation></message><message><source>Export chart as PNG…</source><translation>Diagramm als PNG exportieren…</translation></message><message><source>Ctrl + mouse wheel to zoom, drag to pan</source><translation>Ctrl + Mausrad zum Zoomen, Ziehen zum Verschieben</translation></message><message><source>Export</source><translation>Exportieren</translation></message>
+    <message>
+        <source>Export chart as PDF…</source>
+        <translation>Diagramm als PDF exportieren…</translation>
+    </message>
+</context>
 <context>
     <name>Necto::CustomKeySequenceEdit</name>
     <message>
@@ -32801,7 +32933,7 @@ Filter entfernen</translation></message><message><source>Fold groups of filters<
     </message>
     <message>
         <source>Defines the timeout for connecting to the remote debugger and waiting for responses from the target. Increase for slow targets or network delays.</source>
-        <translation>Defines the timeout for connecting to the remote debugger and Warten for responses from the Ziel. Increase for slow targets or network delays.</translation>
+        <translation>Legt fest, wie lange auf die Verbindung mit dem Remote-Debugger und auf Antworten des Ziels gewartet wird. Erhöhen Sie den Wert bei langsamen Zielen oder Netzwerkverzögerungen.</translation>
     </message>
     <message>
         <source>Clear NECTO Studio cache files</source>
@@ -36826,14 +36958,6 @@ Filter entfernen</translation></message><message><source>Fold groups of filters<
         <translation>&lt;p&gt;Eine Kachel für jeden mikroBUS-Sockel der Platine. Der Code wird für die Click-Boards generiert, die Sie dort einsetzen.&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Free a socket</source>
-        <translation>Einen Sockel freimachen</translation>
-    </message>
-    <message>
-        <source>&lt;p&gt;NECTO remembers the Click boards you put on the sockets last time. Every socket has one now.&lt;/p&gt;&lt;p&gt;Click &lt;strong&gt;×&lt;/strong&gt; on a socket to free it.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;NECTO merkt sich die Click-Boards, die Sie zuletzt in die Sockel gesetzt haben. Jetzt ist jeder Sockel belegt.&lt;/p&gt;&lt;p&gt;Klicken Sie bei einem Sockel auf &lt;strong&gt;×&lt;/strong&gt;, um ihn freizumachen.&lt;/p&gt;</translation>
-    </message>
-    <message>
         <source>Choose a Click board</source>
         <translation>Ein Click-Board auswählen</translation>
     </message>
@@ -39775,8 +39899,8 @@ Filter entfernen</translation></message><message><source>Fold groups of filters<
         <translation>Codemodell wird initialisiert. Bitte warten.</translation>
     </message>
     <message>
-        <source>Code model initialized.</source>
-        <translation>Codemodell initialisiert.</translation>
+        <source>Code model for %1 initialized.</source>
+        <translation>Codemodell für %1 initialisiert.</translation>
     </message>
     <message>
         <source>Indexing project...</source>
@@ -39786,7 +39910,7 @@ Filter entfernen</translation></message><message><source>Fold groups of filters<
         <source>Indexing project failed. Check your configuration.</source>
         <translation>Projektindizierung fehlgeschlagen. Überprüfen Sie Ihre Konfiguration.</translation>
     </message>
-<message><source>Indexing project…</source><translation>Projekt wird indiziert...</translation></message><message><source>%1 is not part of any project, code model might have issues parsing this file properly.</source><translation>%1 gehört zu keinem Projekt; das Codemodell kann diese Datei möglicherweise nicht richtig parsen.</translation></message><message><source>Initializing code model…</source><translation>Codemodell wird initialisiert…</translation></message><message><source>Starting %1</source><translation>%1 wird gestartet</translation></message><message><source>Server stopped, restarting in %1 s</source><translation>Server gestoppt, Neustart in %1 s</translation></message><message><source>Server stopped, too many restarts: giving up</source><translation>Server gestoppt, zu viele Neustarts: Abbruch</translation></message><message><source>Starting %1 %2</source><translation>%1 %2 wird gestartet</translation></message></context>
+<message><source>Indexing project…</source><translation>Projekt wird indiziert...</translation></message><message><source>%1 is not part of any project, code model might have issues parsing this file properly.</source><translation>%1 gehört zu keinem Projekt; das Codemodell kann diese Datei möglicherweise nicht richtig parsen.</translation></message><message><source>Initializing code model for %1…</source><translation>Codemodell für %1 wird initialisiert…</translation></message><message><source>Starting %1</source><translation>%1 wird gestartet</translation></message><message><source>Server stopped, restarting in %1 s</source><translation>Server gestoppt, Neustart in %1 s</translation></message><message><source>Server stopped, too many restarts: giving up</source><translation>Server gestoppt, zu viele Neustarts: Abbruch</translation></message><message><source>Starting %1 %2</source><translation>%1 %2 wird gestartet</translation></message></context>
 <context>
     <name>Necto::LVGLArrayPropertyEditor</name>
     <message>
@@ -42740,7 +42864,7 @@ Beispiele
     </message>
     <message>
         <source>Abort</source>
-        <translation>Abstürzen</translation>
+        <translation>Abbrechen</translation>
     </message>
     <message>
         <source>Log Indexer Progress</source>
@@ -44930,6 +45054,14 @@ Bitte prüfen Sie Ihre Schreibweise.</translation>
         <location line="+140" />
         <source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source>
         <translation>Die Standardkonfiguration kann für diesen Projekttyp nicht verwendet werden. Konfigurieren Sie das Projekt manuell, um fortzufahren.</translation>
+    </message>
+    <message>
+        <source>The default configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source>
+        <translation>Die Standardkonfiguration &lt;b&gt;%1&lt;/b&gt; unterstützt mikroSDK nicht, das für dieses Projekt erforderlich ist.</translation>
+    </message>
+    <message>
+        <source>The configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source>
+        <translation>Die Konfiguration &lt;b&gt;%1&lt;/b&gt; unterstützt mikroSDK nicht, das für dieses Projekt erforderlich ist.</translation>
     </message>
     <message>
         <location line="-110" />
@@ -51992,7 +52124,7 @@ Dies reverted den Commit %2.</translation>
 </source>
         <translation>&lt;html&gt;
     &lt;p&gt;&lt;strong&gt;Die Konfiguration ist ungültig, weil einige erforderliche Pakete fehlen.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;Click &lt;strong&gt;'Repair'&lt;/strong&gt; to automatically fix the configuration by installing the missing packages.&lt;/p&gt;
+    &lt;p&gt;Klicken Sie auf &lt;strong&gt;„Reparieren“&lt;/strong&gt;, um die fehlenden Pakete zu installieren und die Konfiguration automatisch zu reparieren.&lt;/p&gt;
 &lt;/html&gt;
 </translation>
     </message>
@@ -60838,7 +60970,7 @@ Bitte prüfen Sie Ihre Schreibweise.</translation>
         <source>Error building default configuration from Remote Board Farm! Project is configured with local configuration.</source>
         <translation>Fehler beim Erstellen der Standardkonfiguration aus Remote Board Farm! Projekt ist mit lokaler Konfiguration konfiguriert.</translation>
     </message>
-<message><source>Closing session</source><translation>Sitzung wird geschlossen</translation></message><message><source>Email: %1</source><translation>E-Mail: %1</translation></message><message><source>Board: %1</source><translation>Platine: %1</translation></message><message><source>From: %1</source><translation>Von: %1</translation></message><message><source>The MCU in the project's configuration differs from the remote board's MCU.</source><translation>Die MCU in der Konfiguration des Projekts unterscheidet sich von der MCU der Remote-Platine.</translation></message><message><source>Name: %1</source><translation>Name: %1</translation></message><message><source>To: %1</source><translation>Bis: %1</translation></message><message><source>The Remote Board Farm session has ended.</source><translation>Die Remote-Board-Farm-Sitzung ist beendet.</translation></message><message><source>A network error occurred.</source><translation>Ein Netzwerkfehler ist aufgetreten.</translation></message><message><source>Manual configuration required</source><translation>Manuelle Konfiguration erforderlich</translation></message><message><source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source><translation>Die Standardkonfiguration kann für diesen Projekttyp nicht verwendet werden. Konfigurieren Sie das Projekt manuell, um fortzufahren.</translation></message></context>
+<message><source>Closing session</source><translation>Sitzung wird geschlossen</translation></message><message><source>Email: %1</source><translation>E-Mail: %1</translation></message><message><source>Board: %1</source><translation>Platine: %1</translation></message><message><source>From: %1</source><translation>Von: %1</translation></message><message><source>The MCU in the project's configuration differs from the remote board's MCU.</source><translation>Die MCU in der Konfiguration des Projekts unterscheidet sich von der MCU der Remote-Platine.</translation></message><message><source>Name: %1</source><translation>Name: %1</translation></message><message><source>To: %1</source><translation>Bis: %1</translation></message><message><source>The Remote Board Farm session has ended.</source><translation>Die Remote-Board-Farm-Sitzung ist beendet.</translation></message><message><source>A network error occurred.</source><translation>Ein Netzwerkfehler ist aufgetreten.</translation></message><message><source>Manual configuration required</source><translation>Manuelle Konfiguration erforderlich</translation></message><message><source>The default configuration cannot be used for this project type. Configure the project manually to continue.</source><translation>Die Standardkonfiguration kann für diesen Projekttyp nicht verwendet werden. Konfigurieren Sie das Projekt manuell, um fortzufahren.</translation></message><message><source>The default configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source><translation>Die Standardkonfiguration &lt;b&gt;%1&lt;/b&gt; unterstützt mikroSDK nicht, das für dieses Projekt erforderlich ist.</translation></message><message><source>The configuration &lt;b&gt;%1&lt;/b&gt; does not support mikroSDK, which this project needs.</source><translation>Die Konfiguration &lt;b&gt;%1&lt;/b&gt; unterstützt mikroSDK nicht, das für dieses Projekt erforderlich ist.</translation></message></context>
 <context>
     <name>PlanetDebugModel</name>
     <message>
@@ -67054,7 +67186,7 @@ Dies reverted den Commit %2.</translation>
 </source>
         <translation>&lt;html&gt;
     &lt;p&gt;&lt;strong&gt;Die Konfiguration ist ungültig, weil einige erforderliche Pakete fehlen.&lt;/strong&gt;&lt;/p&gt;
-    &lt;p&gt;Click &lt;strong&gt;'Repair'&lt;/strong&gt; to automatically fix the configuration by installing the missing packages.&lt;/p&gt;
+    &lt;p&gt;Klicken Sie auf &lt;strong&gt;„Reparieren“&lt;/strong&gt;, um die fehlenden Pakete zu installieren und die Konfiguration automatisch zu reparieren.&lt;/p&gt;
 &lt;/html&gt;
 </translation>
     </message>
