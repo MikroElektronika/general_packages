@@ -32,15 +32,19 @@ clock_graphs/
   nxp_s32k/*.json      written by scripts/clock_graphs/nxp_s32k_graphs.py (S32K1, S32K3)
   toshiba/*.json       written by scripts/clock_graphs/toshiba_graphs.py
   nuvoton/*.json       written by scripts/clock_graphs/nuvoton_graphs.py
+                       (km1m*.json: nuvoton_km1m_graphs.py)
   adi/*.json           written by scripts/clock_graphs/adi_graphs.py
                        (also adi_aducm_graphs.py: ADuCM36x, adi_max_graphs.py: MAX32xxx / MAX78xxx)
   nordic/*.json        written by scripts/clock_graphs/nordic_graphs.py
   espressif/*.json     written by scripts/clock_graphs/espressif_graphs.py (RISC-V ESP32-C/H/P/S31)
   gigadevice/*.json    written by scripts/clock_graphs/gigadevice_graphs.py (GD32, Arm and RISC-V)
+                       (also gigadevice_new_graphs.py: GD32E53x, GD32H77x, GD32H78x)
   silabs/*.json        written by scripts/clock_graphs/silabs_graphs.py (EFM32, EFR32, EZR32, SIxG301 and modules)
   hpmicro/*.json       written by scripts/clock_graphs/hpmicro_graphs.py (HPM5301, RISC-V)
   renesas_rx/*.json    written by scripts/clock_graphs/renesas_rx_graphs.py
   renesas_rl78/*.json  written by scripts/clock_graphs/renesas_rl78_graphs.py
+  renesas_synergy/*.json    written by scripts/clock_graphs/renesas_synergy_graphs.py
+  renesas_smartbond/*.json  written by scripts/clock_graphs/renesas_smartbond_graphs.py
   infineon/*.json      written by scripts/clock_graphs/infineon_graphs.py (XMC1/XMC4, PSOC 4, FM0+/FM3/FM4)
                        (also infineon_analog_graphs.py: PMG1 / CCG, original PSoC 4, TLE98xx, IMC300 / IMD700, CYW20829; infineon_cat1_graphs.py: PSoC 6, PSOC C3, XMC5000 / XMC7000, TRAVEO T2G, EZ-USB FX)
   microchip_pic32/*.json written by scripts/clock_graphs/microchip_pic32_graphs.py (mikroC and XC32)
@@ -52,9 +56,12 @@ clock_graphs/
   renesas_ra/*.json    converted from Renesas FSP packs by scripts/clock_graphs/convert_fsp_ra.py
                        (ra6b1.json: written by scripts/clock_graphs/renesas_rafw_graphs.py, RA for Wireless)
   sonix/*.json         written by scripts/clock_graphs/sonix_graphs.py (SN32F1/F2/F7/F8)
+                       (also sonix_new_graphs.py: SN32F22x, SN32F71x/B, SN32F73x)
   hdsc/*.json          written by scripts/clock_graphs/hdsc_graphs.py (HC32 Cortex-M0+ and Cortex-M4)
+                       (also hdsc_new_graphs.py: HC32A136, HC32A4A0, HC32F4A2, HC32F4A8, HC32F467, HC32M423)
   cmsemicon/*.json     written by scripts/clock_graphs/cms_graphs.py (BAT32/CMS32 Cortex-M0+, BAT32G439)
   geehy/*.json         written by scripts/clock_graphs/geehy_graphs.py (APM32 / G32)
+                       (also geehy_new_graphs.py: APM32A003, APM32A072, G32F002, G32F037, G32F401)
   holtek/*.json        written by scripts/clock_graphs/holtek_graphs.py (HT32 CKCU, HT32F49x Artery-compatible CRM)
 ```
 

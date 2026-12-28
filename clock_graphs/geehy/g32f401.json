@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "g32f401",
+  "title": "G32F401/G32M4115 clock tree",
+  "vendor": "Geehy",
+  "source": "Geehy G32F401_DFP (system file, DDL driver)",
+  "devices": ["^G32F401", "^G32M4115"],
+  "fosc": "hclk",
+  "inputs": {
+    "hse": {"label": "HSE crystal frequency", "default": 8000000, "min": 4000000, "max": 26000000}
+  },
+  "settings": ["RCC_CTRL.HSEBCFG"],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 8 MHz", "mul": 8000000}
+      ],
+      "tooltip": "8 MHz internal RC"
+    },
+    {
+      "id": "hse",
+      "label": "HSE",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "hse",
+      "enable": {"field": "RCC_CTRL.HSEEN", "on": "00010000", "off": "00000000", "auto": "both"},
+      "tooltip": "External crystal (or an external clock with HSE bypass)"
+    },
+    {
+      "id": "hsediv",
+      "label": "HSE divider (PLLHSEPSC)",
+      "kind": "divider",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hse", "set": {"RCC_CFG.PLLHSEPSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hse", "set": {"RCC_CFG.PLLHSEPSC": "00020000"}, "div": 2}
+      ]
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL source (PLLSRCSEL)",
+      "kind": "mux",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"RCC_CFG.PLLSRCSEL": "00000000"}},
+        {"id": "hse", "label": "HSE", "from": "hsediv", "set": {"RCC_CFG.PLLSRCSEL": "00010000"}}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "PLL x n (PLLMUL)",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "2", "label": "x2", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00000000"}, "mul": 2},
+        {"id": "3", "label": "x3", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00040000"}, "mul": 3},
+        {"id": "4", "label": "x4", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00080000"}, "mul": 4},
+        {"id": "5", "label": "x5", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "000C0000"}, "mul": 5},
+        {"id": "6", "label": "x6", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00100000"}, "mul": 6},
+        {"id": "7", "label": "x7", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00140000"}, "mul": 7},
+        {"id": "8", "label": "x8", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00180000"}, "mul": 8},
+        {"id": "9", "label": "x9", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "001C0000"}, "mul": 9},
+        {"id": "10", "label": "x10", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00200000"}, "mul": 10},
+        {"id": "11", "label": "x11", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00240000"}, "mul": 11},
+        {"id": "12", "label": "x12", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00280000"}, "mul": 12},
+        {"id": "13", "label": "x13", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "002C0000"}, "mul": 13},
+        {"id": "14", "label": "x14", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00300000"}, "mul": 14},
+        {"id": "15", "label": "x15", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00340000"}, "mul": 15},
+        {"id": "16", "label": "x16", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00380000"}, "mul": 16},
+        {"id": "17", "label": "x17", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00400000"}, "mul": 17},
+        {"id": "18", "label": "x18", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00440000"}, "mul": 18},
+        {"id": "19", "label": "x19", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00480000"}, "mul": 19},
+        {"id": "20", "label": "x20", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "004C0000"}, "mul": 20},
+        {"id": "21", "label": "x21", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00500000"}, "mul": 21},
+        {"id": "22", "label": "x22", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00540000"}, "mul": 22},
+        {"id": "23", "label": "x23", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00580000"}, "mul": 23},
+        {"id": "24", "label": "x24", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "005C0000"}, "mul": 24},
+        {"id": "25", "label": "x25", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00600000"}, "mul": 25},
+        {"id": "26", "label": "x26", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00640000"}, "mul": 26},
+        {"id": "27", "label": "x27", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00680000"}, "mul": 27},
+        {"id": "28", "label": "x28", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "006C0000"}, "mul": 28},
+        {"id": "29", "label": "x29", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00700000"}, "mul": 29},
+        {"id": "30", "label": "x30", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00740000"}, "mul": 30},
+        {"id": "31", "label": "x31", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "00780000"}, "mul": 31},
+        {"id": "32", "label": "x32", "from": "pllsrc", "set": {"RCC_CFG.PLLMUL": "007C0000"}, "mul": 32}
+      ],
+      "max": 120000000
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SCLKSEL)",
+      "kind": "mux",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "hsi", "label": "HSI", "from": "hsi", "set": {"RCC_CFG.SCLKSEL": "00000000"}},
+        {"id": "hse", "label": "HSE", "from": "hse", "set": {"RCC_CFG.SCLKSEL": "00000001"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"RCC_CFG.SCLKSEL": "00000002"}}
+      ],
+      "max": 120000000
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (AHBPSC)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"RCC_CFG.AHBPSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"RCC_CFG.AHBPSC": "00000080"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"RCC_CFG.AHBPSC": "00000090"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"RCC_CFG.AHBPSC": "000000A0"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sysclk", "set": {"RCC_CFG.AHBPSC": "000000B0"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sysclk", "set": {"RCC_CFG.AHBPSC": "000000C0"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sysclk", "set": {"RCC_CFG.AHBPSC": "000000D0"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "sysclk", "set": {"RCC_CFG.AHBPSC": "000000E0"}, "div": 128},
+        {"id": "256", "label": "/256", "from": "sysclk", "set": {"RCC_CFG.AHBPSC": "000000F0"}, "div": 256}
+      ],
+      "max": 120000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk1",
+      "label": "PCLK1 / APB1 (APB1PSC)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFG.APB1PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFG.APB1PSC": "00000400"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFG.APB1PSC": "00000500"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFG.APB1PSC": "00000600"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFG.APB1PSC": "00000700"}, "div": 16}
+      ],
+      "max": 120000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk2",
+      "label": "PCLK2 / APB2 (APB2PSC)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"RCC_CFG.APB2PSC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"RCC_CFG.APB2PSC": "00002000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"RCC_CFG.APB2PSC": "00002800"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"RCC_CFG.APB2PSC": "00003000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "hclk", "set": {"RCC_CFG.APB2PSC": "00003800"}, "div": 16}
+      ],
+      "max": 120000000,
+      "consumer": true
+    }
+  ]
+}

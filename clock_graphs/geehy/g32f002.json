@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "g32f002",
+  "title": "G32F002 clock tree",
+  "vendor": "Geehy",
+  "source": "Geehy G32F002_DFP (system file, DDL driver)",
+  "devices": ["^G32F002"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hsi",
+      "label": "HSI 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "HSI 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "48 MHz internal RC"
+    },
+    {
+      "id": "hsidiv",
+      "label": "HSI divider (HSIDIV)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hsi", "set": {"SCU_RCCFG.HSIDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hsi", "set": {"SCU_RCCFG.HSIDIV": "00001000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hsi", "set": {"SCU_RCCFG.HSIDIV": "00002000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hsi", "set": {"SCU_RCCFG.HSIDIV": "00003000"}, "div": 8}
+      ]
+    },
+    {
+      "id": "lsi",
+      "label": "LSI 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "LSI 32.768 kHz", "mul": 32768}
+      ],
+      "tooltip": "32.768 kHz internal RC"
+    },
+    {
+      "id": "sysclk",
+      "label": "SYSCLK (SWSEL)",
+      "kind": "mux",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "hsi", "label": "HSI", "from": "hsidiv", "set": {"SCU_RCCFG.SWSEL": "00000000"}},
+        {"id": "lsi", "label": "LSI", "from": "lsi", "set": {"SCU_RCCFG.SWSEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "HCLK / core clock (AHBCLKDIV)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sysclk", "set": {"SCU_RCCFG.AHBCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sysclk", "set": {"SCU_RCCFG.AHBCLKDIV": "00000010"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sysclk", "set": {"SCU_RCCFG.AHBCLKDIV": "00000020"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sysclk", "set": {"SCU_RCCFG.AHBCLKDIV": "00000030"}, "div": 8}
+      ],
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "pclk",
+      "label": "PCLK / APB (APBCLKDIV)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"SCU_RCCFG.APBCLKDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"SCU_RCCFG.APBCLKDIV": "00000100"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"SCU_RCCFG.APBCLKDIV": "00000200"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"SCU_RCCFG.APBCLKDIV": "00000300"}, "div": 8}
+      ],
+      "max": 48000000,
+      "consumer": true
+    }
+  ]
+}

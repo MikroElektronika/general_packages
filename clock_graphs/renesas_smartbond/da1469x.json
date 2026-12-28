@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "id": "da1469x",
+  "title": "Renesas SmartBond DA1469x (96 MHz)",
+  "vendor": "Renesas",
+  "source": "Renesas data sheet DA1469x R18DS0049EE0340 Rev. 3.4",
+  "devices": ["^DA1469"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "rc32m",
+      "label": "RC32M internal oscillator 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "RC32M internal oscillator 32 MHz", "mul": 32000000}
+      ]
+    },
+    {
+      "id": "xtal32m",
+      "label": "XTAL32M crystal oscillator 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "XTAL32M crystal oscillator 32 MHz", "mul": 32000000}
+      ]
+    },
+    {
+      "id": "rc32k",
+      "label": "RC32K internal oscillator 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "RC32K internal oscillator 32 kHz", "mul": 32000}
+      ]
+    },
+    {
+      "id": "rcx",
+      "label": "RCX internal oscillator 15 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "RCX internal oscillator 15 kHz", "mul": 15000}
+      ]
+    },
+    {
+      "id": "xtal32k",
+      "label": "XTAL32K crystal oscillator 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 5,
+      "options": [
+        {"id": "on", "label": "XTAL32K crystal oscillator 32.768 kHz", "mul": 32768}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "PLL 96 MHz",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "3", "label": "x3", "from": "xtal32m", "mul": 3}
+      ]
+    },
+    {
+      "id": "sys",
+      "label": "System clock",
+      "kind": "mux",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "rc32m", "label": "RC32M", "from": "rc32m", "set": {"CRG_TOP_CLK_CTRL_REG.SYS_CLK_SEL": "00000001"}},
+        {"id": "xtal32m", "label": "XTAL32M", "from": "xtal32m", "set": {"CRG_TOP_CLK_CTRL_REG.SYS_CLK_SEL": "00000000"}},
+        {"id": "pll", "label": "PLL 96 MHz", "from": "pll", "set": {"CRG_TOP_CLK_CTRL_REG.SYS_CLK_SEL": "00000003"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "AHB and core clock (HCLK)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000004"}, "div": 16}
+      ],
+      "consumer": true,
+      "max": 96000000
+    },
+    {
+      "id": "pclk",
+      "label": "APB clock (PCLK)",
+      "kind": "divider",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"CRG_TOP_CLK_AMBA_REG.PCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"CRG_TOP_CLK_AMBA_REG.PCLK_DIV": "00000010"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"CRG_TOP_CLK_AMBA_REG.PCLK_DIV": "00000020"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"CRG_TOP_CLK_AMBA_REG.PCLK_DIV": "00000030"}, "div": 8}
+      ],
+      "consumer": true
+    },
+    {
+      "id": "qspi",
+      "label": "QSPI flash controller clock",
+      "kind": "divider",
+      "x": 3,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.QSPI_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.QSPI_DIV": "00000400"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.QSPI_DIV": "00000800"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.QSPI_DIV": "00000C00"}, "div": 8}
+      ],
+      "consumer": true
+    },
+    {
+      "id": "usb",
+      "label": "USB clock, 48 MHz when the USB is used",
+      "kind": "mux",
+      "x": 4,
+      "y": 1,
+      "consumer": true,
+      "options": [
+        {"id": "pll", "label": "PLL / 2", "from": "pll", "div": 2, "set": {"CRG_TOP_CLK_CTRL_REG.USB_CLK_SRC": "00000000"}},
+        {"id": "hclk", "label": "HCLK", "from": "hclk", "set": {"CRG_TOP_CLK_CTRL_REG.USB_CLK_SRC": "00000010"}}
+      ]
+    },
+    {
+      "id": "lp",
+      "label": "Low power clock",
+      "kind": "mux",
+      "x": 2,
+      "y": 3,
+      "options": [
+        {"id": "rc32k", "label": "RC32K", "from": "rc32k", "set": {"CRG_TOP_CLK_CTRL_REG.LP_CLK_SEL": "00000000"}},
+        {"id": "rcx", "label": "RCX", "from": "rcx", "set": {"CRG_TOP_CLK_CTRL_REG.LP_CLK_SEL": "00000004"}},
+        {"id": "xtal32k", "label": "XTAL32K", "from": "xtal32k", "set": {"CRG_TOP_CLK_CTRL_REG.LP_CLK_SEL": "00000008"}}
+      ],
+      "consumer": true
+    }
+  ],
+  "constraints": [
+    {"expr": "sel.sys != 'pll' || (sel.hclk == '1' && sel.pclk == '1')", "message": "The HCLK and PCLK dividers must be 1 when the PLL is the system clock."}
+  ]
+}

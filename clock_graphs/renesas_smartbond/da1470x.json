@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "da1470x",
+  "title": "Renesas SmartBond DA1470x (96 MHz)",
+  "vendor": "Renesas",
+  "source": "Renesas data sheet DA1470x Revision 3.2",
+  "devices": ["^DA1470"],
+  "fosc": "hclk",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "rchs",
+      "label": "RCHS internal oscillator",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "32m", "label": "32 MHz", "mul": 32000000, "set": {"CRG_TOP_CLK_RCHS_REG.RCHS_SPEED": "00000000"}},
+        {"id": "64m", "label": "64 MHz", "mul": 64000000, "set": {"CRG_TOP_CLK_RCHS_REG.RCHS_SPEED": "00800000"}},
+        {"id": "96m", "label": "96 MHz", "mul": 96000000, "set": {"CRG_TOP_CLK_RCHS_REG.RCHS_SPEED": "00400000"}}
+      ]
+    },
+    {
+      "id": "xtal32m",
+      "label": "XTAL32M crystal oscillator 32 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "XTAL32M crystal oscillator 32 MHz", "mul": 32000000}
+      ]
+    },
+    {
+      "id": "rclp",
+      "label": "RCLP internal oscillator 32 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "RCLP internal oscillator 32 kHz", "mul": 32000}
+      ]
+    },
+    {
+      "id": "rcx",
+      "label": "RCX internal oscillator 15 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "RCX internal oscillator 15 kHz", "mul": 15000}
+      ]
+    },
+    {
+      "id": "xtal32k",
+      "label": "XTAL32K crystal oscillator 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 5,
+      "options": [
+        {"id": "on", "label": "XTAL32K crystal oscillator 32.768 kHz", "mul": 32768}
+      ]
+    },
+    {
+      "id": "sys",
+      "label": "System clock",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "rchs", "label": "RCHS", "from": "rchs", "set": {"CRG_TOP_CLK_CTRL_REG.SYS_CLK_SEL": "00000001"}},
+        {"id": "xtal32m", "label": "XTAL32M", "from": "xtal32m", "set": {"CRG_TOP_CLK_CTRL_REG.SYS_CLK_SEL": "00000000"}}
+      ]
+    },
+    {
+      "id": "hclk",
+      "label": "AHB and Cortex-M33 clock (HCLK)",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.HCLK_DIV": "00000004"}, "div": 16}
+      ],
+      "consumer": true,
+      "max": 160000000
+    },
+    {
+      "id": "pclk",
+      "label": "Fast APB clock (PCLK)",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hclk", "set": {"CRG_TOP_CLK_AMBA_REG.PCLK_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hclk", "set": {"CRG_TOP_CLK_AMBA_REG.PCLK_DIV": "00000008"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hclk", "set": {"CRG_TOP_CLK_AMBA_REG.PCLK_DIV": "00000010"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hclk", "set": {"CRG_TOP_CLK_AMBA_REG.PCLK_DIV": "00000018"}, "div": 8}
+      ],
+      "consumer": true
+    },
+    {
+      "id": "oqspi",
+      "label": "Octa/Quad SPI flash controller clock",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.OQSPIF_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.OQSPIF_DIV": "00000400"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.OQSPIF_DIV": "00000800"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"CRG_TOP_CLK_AMBA_REG.OQSPIF_DIV": "00000C00"}, "div": 8}
+      ],
+      "consumer": true,
+      "max": 96000000
+    },
+    {
+      "id": "lp",
+      "label": "Low power clock",
+      "kind": "mux",
+      "x": 1,
+      "y": 3,
+      "options": [
+        {"id": "rclp", "label": "RCLP", "from": "rclp", "set": {"CRG_TOP_CLK_CTRL_REG.LP_CLK_SEL": "00000000"}},
+        {"id": "rcx", "label": "RCX", "from": "rcx", "set": {"CRG_TOP_CLK_CTRL_REG.LP_CLK_SEL": "00000004"}},
+        {"id": "xtal32k", "label": "XTAL32K", "from": "xtal32k", "set": {"CRG_TOP_CLK_CTRL_REG.LP_CLK_SEL": "00000008"}}
+      ],
+      "consumer": true
+    }
+  ],
+  "notes": ["The slow APB and the Cortex-M0+ (SNC) always run with 32 MHz.", "The 160 MHz PLL is not supported."]
+}
