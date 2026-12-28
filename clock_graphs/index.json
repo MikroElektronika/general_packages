@@ -6304,7 +6304,7 @@
     },
     {
       "id": "imxrt101x_102x_396",
-      "file": "nxp_imxrt/rt101x_102x_396.json",
+      "file": "nxp_imxrt/imxrt101x_102x_396.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT101x / RT102x clock tree (396 MHz industrial)",
       "devices": [
@@ -6313,7 +6313,7 @@
     },
     {
       "id": "imxrt101x_102x_500",
-      "file": "nxp_imxrt/rt101x_102x_500.json",
+      "file": "nxp_imxrt/imxrt101x_102x_500.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT101x / RT102x clock tree (500 MHz)",
       "devices": [
@@ -6322,7 +6322,7 @@
     },
     {
       "id": "imxrt104x_106x_528",
-      "file": "nxp_imxrt/rt104x_106x_528.json",
+      "file": "nxp_imxrt/imxrt104x_106x_528.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT104x / RT105x / RT106x clock tree (528 MHz industrial)",
       "devices": [
@@ -6331,7 +6331,7 @@
     },
     {
       "id": "imxrt104x_106x_600",
-      "file": "nxp_imxrt/rt104x_106x_600.json",
+      "file": "nxp_imxrt/imxrt104x_106x_600.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT104x / RT105x / RT106x clock tree (600 MHz)",
       "devices": [
@@ -6340,7 +6340,7 @@
     },
     {
       "id": "imxrt115x_600",
-      "file": "nxp_imxrt/rt115x_600.json",
+      "file": "nxp_imxrt/imxrt115x_600.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT1152 clock tree (600 MHz automotive)",
       "devices": [
@@ -6349,7 +6349,7 @@
     },
     {
       "id": "imxrt115x_800",
-      "file": "nxp_imxrt/rt115x_800.json",
+      "file": "nxp_imxrt/imxrt115x_800.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT1151 / RT1152 clock tree (800 MHz)",
       "devices": [
@@ -6358,7 +6358,7 @@
     },
     {
       "id": "imxrt116x_500",
-      "file": "nxp_imxrt/rt116x_500.json",
+      "file": "nxp_imxrt/imxrt116x_500.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT1165 / RT1166 clock tree (500 / 240 MHz industrial)",
       "devices": [
@@ -6367,7 +6367,7 @@
     },
     {
       "id": "imxrt116x_600",
-      "file": "nxp_imxrt/rt116x_600.json",
+      "file": "nxp_imxrt/imxrt116x_600.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT1165 / RT1166 clock tree (600 / 240 MHz)",
       "devices": [
@@ -6376,7 +6376,7 @@
     },
     {
       "id": "imxrt1171_1172_1000",
-      "file": "nxp_imxrt/rt1171_1172_1000.json",
+      "file": "nxp_imxrt/imxrt1171_1172_1000.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT1171 / RT1172 clock tree (1 GHz)",
       "devices": [
@@ -6385,7 +6385,7 @@
     },
     {
       "id": "imxrt1171_1172_800",
-      "file": "nxp_imxrt/rt1171_1172_800.json",
+      "file": "nxp_imxrt/imxrt1171_1172_800.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT1171 / RT1172 clock tree (800 MHz)",
       "devices": [
@@ -6394,7 +6394,7 @@
     },
     {
       "id": "imxrt117x_1000",
-      "file": "nxp_imxrt/rt117x_1000.json",
+      "file": "nxp_imxrt/imxrt117x_1000.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT1175 / RT1176 clock tree (1 GHz / 400 MHz)",
       "devices": [
@@ -6403,7 +6403,7 @@
     },
     {
       "id": "imxrt117x_800",
-      "file": "nxp_imxrt/rt117x_800.json",
+      "file": "nxp_imxrt/imxrt117x_800.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT1173 / RT1175 / RT1176 clock tree (800 / 400 MHz)",
       "devices": [
@@ -6412,7 +6412,7 @@
     },
     {
       "id": "imxrt1181_1182",
-      "file": "nxp_imxrt/rt1181_1182.json",
+      "file": "nxp_imxrt/imxrt1181_1182.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT1181 / RT1182 clock tree (Cortex-M33)",
       "devices": [
@@ -6421,7 +6421,7 @@
     },
     {
       "id": "imxrt118x",
-      "file": "nxp_imxrt/rt118x.json",
+      "file": "nxp_imxrt/imxrt118x.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT118x clock tree (Cortex-M33 / Cortex-M7)",
       "devices": [
@@ -6430,7 +6430,7 @@
     },
     {
       "id": "imxrt5xx",
-      "file": "nxp_imxrt/rt5xx.json",
+      "file": "nxp_imxrt/imxrt5xx.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT5xx clock tree (200 MHz)",
       "devices": [
@@ -6439,7 +6439,7 @@
     },
     {
       "id": "imxrt6xx",
-      "file": "nxp_imxrt/rt6xx.json",
+      "file": "nxp_imxrt/imxrt6xx.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT6xx clock tree (275 MHz at 1.0 V)",
       "devices": [
@@ -6448,7 +6448,7 @@
     },
     {
       "id": "imxrt7xx",
-      "file": "nxp_imxrt/rt7xx.json",
+      "file": "nxp_imxrt/imxrt7xx.json",
       "vendor": "NXP",
       "title": "NXP i.MX RT7xx clock tree (192 MHz)",
       "devices": [
