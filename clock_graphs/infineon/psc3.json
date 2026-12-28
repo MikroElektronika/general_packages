@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "id": "psc3",
+  "title": "PSOC Control C3 clock tree",
+  "vendor": "Infineon",
+  "source": "Infineon mtb-pdl-cat1 (cy_sysclk), CMSIS packs",
+  "devices": ["^PSC3[MP][235678][EFG]"],
+  "fosc": "hf0",
+  "inputs": {
+    "eco": {"label": "ECO crystal frequency", "default": 16000000, "min": 16000000, "max": 33000000}
+  },
+  "settings": ["CLK_ECO_CONFIG2.WDTRIM", "CLK_ECO_CONFIG2.ATRIM", "CLK_ECO_CONFIG2.GTRIM"],
+  "nodes": [
+    {
+      "id": "iho",
+      "label": "IHO 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IHO 48 MHz", "mul": 48000000}
+      ],
+      "tooltip": "Internal high speed oscillator."
+    },
+    {
+      "id": "eco",
+      "label": "ECO",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "eco",
+      "tooltip": "External crystal oscillator (ECO_IN / ECO_OUT), 16-33 MHz. Set the crystal trims."
+    },
+    {
+      "id": "imo",
+      "label": "IMO 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "IMO 8 MHz", "mul": 8000000}
+      ],
+      "tooltip": "Internal main oscillator."
+    },
+    {
+      "id": "path1",
+      "label": "Path 1",
+      "kind": "mux",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "iho", "label": "IHO", "from": "iho", "set": {"CLK_PATH_SELECT1.PATH_MUX": "00000000"}},
+        {"id": "eco", "label": "ECO", "from": "eco", "set": {"CLK_PATH_SELECT1.PATH_MUX": "00000002"}},
+        {"id": "imo", "label": "IMO", "from": "imo", "set": {"CLK_PATH_SELECT1.PATH_MUX": "00000003"}}
+      ]
+    },
+    {
+      "id": "path3",
+      "label": "Path 3",
+      "kind": "mux",
+      "x": 1,
+      "y": 3,
+      "options": [
+        {"id": "iho", "label": "IHO", "from": "iho", "set": {"CLK_PATH_SELECT3.PATH_MUX": "00000000"}},
+        {"id": "eco", "label": "ECO", "from": "eco", "set": {"CLK_PATH_SELECT3.PATH_MUX": "00000002"}},
+        {"id": "imo", "label": "IMO", "from": "imo", "set": {"CLK_PATH_SELECT3.PATH_MUX": "00000003"}}
+      ]
+    },
+    {
+      "id": "pfd",
+      "label": "PLL / Q",
+      "kind": "divider",
+      "x": 2,
+      "y": 1,
+      "range": {"from": "path1", "op": "div", "min": 1, "max": 16, "field": "CLK_DPLL_LP0_CONFIG.REFERENCE_DIV", "lsb": 8, "scale": 1, "offset": 0},
+      "min": 4000000,
+      "max": 8000000,
+      "tooltip": "PLL phase detector: 4-8 MHz."
+    },
+    {
+      "id": "dco",
+      "label": "DCO x P",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 1,
+      "range": {"from": "pfd", "op": "mul", "min": 20, "max": 120, "field": "CLK_DPLL_LP0_CONFIG.FEEDBACK_DIV", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 160000000,
+      "max": 480000000,
+      "tooltip": "DCO: 160-480 MHz."
+    },
+    {
+      "id": "pll",
+      "label": "PLL output",
+      "kind": "divider",
+      "x": 4,
+      "y": 1,
+      "range": {"from": "dco", "op": "div", "min": 1, "max": 16, "field": "CLK_DPLL_LP0_CONFIG.OUTPUT_DIV", "lsb": 16, "scale": 1, "offset": 0},
+      "max": 400000000,
+      "tooltip": "Even dividers give a 50 % duty cycle."
+    },
+    {
+      "id": "hfsrc",
+      "label": "CLK_HF0 source",
+      "kind": "mux",
+      "x": 5,
+      "y": 2,
+      "options": [
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CLK_ROOT_SELECT0.ROOT_MUX": "00000001"}},
+        {"id": "path3", "label": "Path 3", "from": "path3", "set": {"CLK_ROOT_SELECT0.ROOT_MUX": "00000003"}}
+      ]
+    },
+    {
+      "id": "hf0",
+      "label": "CLK_HF0 (Cortex-M33)",
+      "kind": "divider",
+      "x": 6,
+      "y": 2,
+      "range": {"from": "hfsrc", "op": "div", "min": 1, "max": 16, "field": "CLK_ROOT_SELECT0.ROOT_DIV_INT", "lsb": 8, "scale": 1, "offset": -1},
+      "max": 180000000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "CLK_ECO_CONFIG2.RTRIM", "cases": [{"when": "in.eco > 28600000", "value": "00000000"}, {"when": "in.eco > 23330000", "value": "00000400"}, {"when": "in.eco > 16500000", "value": "00000800"}], "default": "00000C00"},
+    {"field": "CLK_DPLL_LP0_CONFIG.PLL_DCO_CODE_MULT", "cases": [{"when": "f.dco >= 310000000", "value": "08000000"}], "default": "00000000"}
+  ],
+  "variants": [
+    {"devices": ["^PSC3(M3|P2)"], "limits": {"hf0": {"max": 100000000}}}
+  ]
+}

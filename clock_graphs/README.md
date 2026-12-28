@@ -28,6 +28,8 @@ clock_graphs/
   nxp_lpc540/*.json    written by scripts/clock_graphs/nxp_lpc540_graphs.py (LPC540xx / LPC54S0xx)
   nxp_qn908x/*.json    written by scripts/clock_graphs/nxp_qn908x_graphs.py (QN908x)
   nxp_rw61x/*.json     written by scripts/clock_graphs/nxp_rw61x_graphs.py (RW61x)
+  nxp_imxrt/*.json     written by scripts/clock_graphs/nxp_imxrt_graphs.py (i.MX RT)
+  nxp_s32k/*.json      written by scripts/clock_graphs/nxp_s32k_graphs.py (S32K1, S32K3)
   toshiba/*.json       written by scripts/clock_graphs/toshiba_graphs.py
   nuvoton/*.json       written by scripts/clock_graphs/nuvoton_graphs.py
   adi/*.json           written by scripts/clock_graphs/adi_graphs.py
@@ -40,7 +42,7 @@ clock_graphs/
   renesas_rx/*.json    written by scripts/clock_graphs/renesas_rx_graphs.py
   renesas_rl78/*.json  written by scripts/clock_graphs/renesas_rl78_graphs.py
   infineon/*.json      written by scripts/clock_graphs/infineon_graphs.py (XMC1/XMC4, PSOC 4, FM0+/FM3/FM4)
-                       (also infineon_analog_graphs.py: PMG1 / CCG, original PSoC 4, TLE98xx, IMC300 / IMD700, CYW20829)
+                       (also infineon_analog_graphs.py: PMG1 / CCG, original PSoC 4, TLE98xx, IMC300 / IMD700, CYW20829; infineon_cat1_graphs.py: PSoC 6, PSOC C3, XMC5000 / XMC7000, TRAVEO T2G, EZ-USB FX)
   microchip_pic32/*.json written by scripts/clock_graphs/microchip_pic32_graphs.py (mikroC and XC32)
   microchip_pic32c/*.json written by scripts/clock_graphs/microchip_pic32c_graphs.py (ARM PIC32C)
   avr/*.json           converted from the mikroC AVR definitions by scripts/clock_graphs/convert_avr.py

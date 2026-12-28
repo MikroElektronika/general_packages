@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "imxrt1181_1182",
+  "title": "NXP i.MX RT1181 / RT1182 clock tree (Cortex-M33)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK fsl_clock.c, clock_config.c of the EVK / FRDM boards; data sheet IMXRT1180EC",
+  "devices": ["^MIMXRT118[12][CX]VP2[BC]$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "xtal",
+      "label": "Crystal 24 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Crystal 24 MHz", "mul": 24000000}
+      ]
+    },
+    {
+      "id": "rc24",
+      "label": "24 MHz RC",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "24 MHz RC", "mul": 24000000}
+      ]
+    },
+    {
+      "id": "rc400",
+      "label": "400 MHz RC",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "400 MHz RC", "mul": 400000000}
+      ]
+    },
+    {
+      "id": "pll3",
+      "label": "PLL3 480 MHz",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "PLL3 480 MHz", "from": "xtal", "mul": 20, "div": 1}
+      ]
+    },
+    {
+      "id": "coremux",
+      "label": "Cortex-M33 clock source",
+      "kind": "mux",
+      "x": 4,
+      "y": 2,
+      "options": [
+        {"id": "rc24", "label": "24 MHz RC", "from": "rc24", "set": {"CCM_ROOT_M33.MUX": "00000000"}},
+        {"id": "rc400", "label": "400 MHz RC", "from": "rc400", "set": {"CCM_ROOT_M33.MUX": "00000100"}},
+        {"id": "pll3", "label": "PLL3 (480 MHz)", "from": "pll3", "set": {"CCM_ROOT_M33.MUX": "00000200"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Cortex-M33 clock",
+      "kind": "divider",
+      "x": 5,
+      "y": 2,
+      "range": {"from": "coremux", "op": "div", "min": 1, "max": 16, "field": "CCM_ROOT_M33.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 300000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["The 24 MHz crystal is mandatory in every i.MX RT design: boot ROM and PLL reference.", "The FlexSPI clock stays as the boot ROM configured it, because the code runs from the FlexSPI flash.", "SystemInit raises the core supply (internal DC-DC converter) above 240 MHz."]
+}

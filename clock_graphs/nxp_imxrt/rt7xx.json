@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "imxrt7xx",
+  "title": "NXP i.MX RT7xx clock tree (192 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK fsl_clock.c, board.c of the EVK; data sheet IMXRT700EC",
+  "devices": ["^MIMXRT7(35|58|98)SV?G(AWBR|FOB)$", "^MIMXRT798SGVKB$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "fro1",
+      "label": "Internal oscillator FRO1 (192 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Internal oscillator FRO1 (192 MHz)", "mul": 192000000}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core clock (both Cortex-M33)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "max": 192000000,
+      "consumer": true,
+      "options": [
+        {"id": "1", "label": "/1", "from": "fro1", "div": 1, "set": {"CLKCTL0_MAINCLKDIV.DIV": "00000000"}},
+        {"id": "2", "label": "/2", "from": "fro1", "div": 2, "set": {"CLKCTL0_MAINCLKDIV.DIV": "00000001"}},
+        {"id": "3", "label": "/3", "from": "fro1", "div": 3, "set": {"CLKCTL0_MAINCLKDIV.DIV": "00000002"}},
+        {"id": "4", "label": "/4", "from": "fro1", "div": 4, "set": {"CLKCTL0_MAINCLKDIV.DIV": "00000003"}},
+        {"id": "6", "label": "/6", "from": "fro1", "div": 6, "set": {"CLKCTL0_MAINCLKDIV.DIV": "00000005"}},
+        {"id": "8", "label": "/8", "from": "fro1", "div": 8, "set": {"CLKCTL0_MAINCLKDIV.DIV": "00000007"}},
+        {"id": "12", "label": "/12", "from": "fro1", "div": 12, "set": {"CLKCTL0_MAINCLKDIV.DIV": "0000000B"}},
+        {"id": "16", "label": "/16", "from": "fro1", "div": 16, "set": {"CLKCTL0_MAINCLKDIV.DIV": "0000000F"}},
+        {"id": "24", "label": "/24", "from": "fro1", "div": 24, "set": {"CLKCTL0_MAINCLKDIV.DIV": "00000017"}},
+        {"id": "32", "label": "/32", "from": "fro1", "div": 32, "set": {"CLKCTL0_MAINCLKDIV.DIV": "0000001F"}},
+        {"id": "48", "label": "/48", "from": "fro1", "div": 48, "set": {"CLKCTL0_MAINCLKDIV.DIV": "0000002F"}},
+        {"id": "64", "label": "/64", "from": "fro1", "div": 64, "set": {"CLKCTL0_MAINCLKDIV.DIV": "0000003F"}},
+        {"id": "96", "label": "/96", "from": "fro1", "div": 96, "set": {"CLKCTL0_MAINCLKDIV.DIV": "0000005F"}},
+        {"id": "192", "label": "/192", "from": "fro1", "div": 192, "set": {"CLKCTL0_MAINCLKDIV.DIV": "000000BF"}}
+      ]
+    }
+  ],
+  "notes": ["The XSPI clock stays as the boot ROM configured it, because the code runs from the XSPI flash.", "Up to 192 MHz: faster clocks need a higher core voltage (compute core above 250 MHz, sense core above 205 MHz) and the PLL or FRO0."]
+}

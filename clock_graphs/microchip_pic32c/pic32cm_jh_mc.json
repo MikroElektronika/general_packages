@@ -17,8 +17,7 @@
       "y": 0,
       "options": [
         {"id": "on", "label": "OSC48M 48 MHz", "mul": 48000000}
-      ],
-      "enable": {"field": "OSC48MCTRL.ENABLE", "on": "00000002", "off": "00000000", "auto": "on"}
+      ]
     },
     {
       "id": "osc48mdiv",

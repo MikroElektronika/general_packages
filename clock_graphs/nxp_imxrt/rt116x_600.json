@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "imxrt116x_600",
+  "title": "NXP i.MX RT1165 / RT1166 clock tree (600 / 240 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK fsl_clock.c, clock_config.c of the EVK / FRDM boards; data sheets IMXRT1170CEC / IEC / AEC, AN14952",
+  "devices": ["^MIMXRT116[56]DVM6A$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "xtal",
+      "label": "Crystal 24 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Crystal 24 MHz", "mul": 24000000}
+      ]
+    },
+    {
+      "id": "rc48",
+      "label": "48 MHz RC / 2",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "48 MHz RC / 2", "mul": 24000000}
+      ]
+    },
+    {
+      "id": "rc400",
+      "label": "400 MHz RC",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "400 MHz RC", "mul": 400000000}
+      ]
+    },
+    {
+      "id": "half",
+      "label": "24 MHz / 2",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "24 MHz / 2", "from": "xtal", "mul": 1, "div": 2}
+      ]
+    },
+    {
+      "id": "armvco",
+      "label": "Arm PLL (DIV_SELECT)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 0,
+      "range": {"from": "half", "op": "mul", "min": 104, "max": 208, "field": "ANADIG_PLL_ARM_PLL_CTRL.DIV_SELECT", "lsb": 0, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "armpll",
+      "label": "Arm PLL output divider",
+      "kind": "divider",
+      "x": 3,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "armvco", "div": 1, "set": {"ANADIG_PLL_ARM_PLL_CTRL.POST_DIV_SEL": "00018000"}},
+        {"id": "2", "label": "/2", "from": "armvco", "div": 2, "set": {"ANADIG_PLL_ARM_PLL_CTRL.POST_DIV_SEL": "00000000"}},
+        {"id": "4", "label": "/4", "from": "armvco", "div": 4, "set": {"ANADIG_PLL_ARM_PLL_CTRL.POST_DIV_SEL": "00008000"}},
+        {"id": "8", "label": "/8", "from": "armvco", "div": 8, "set": {"ANADIG_PLL_ARM_PLL_CTRL.POST_DIV_SEL": "00010000"}}
+      ]
+    },
+    {
+      "id": "pll3",
+      "label": "PLL3 480 MHz",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "PLL3 480 MHz", "from": "xtal", "mul": 20, "div": 1}
+      ]
+    },
+    {
+      "id": "coremux",
+      "label": "Cortex-M7 clock source",
+      "kind": "mux",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "rc48", "label": "24 MHz (48 MHz RC / 2)", "from": "rc48", "set": {"CCM_ROOT_M7.MUX": "00000000"}},
+        {"id": "xtal", "label": "24 MHz crystal", "from": "xtal", "set": {"CCM_ROOT_M7.MUX": "00000100"}},
+        {"id": "rc400", "label": "400 MHz RC", "from": "rc400", "set": {"CCM_ROOT_M7.MUX": "00000200"}},
+        {"id": "arm", "label": "Arm PLL", "from": "armpll", "set": {"CCM_ROOT_M7.MUX": "00000400"}},
+        {"id": "pll3", "label": "PLL3 (480 MHz)", "from": "pll3", "set": {"CCM_ROOT_M7.MUX": "00000600"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Cortex-M7 clock",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "range": {"from": "coremux", "op": "div", "min": 1, "max": 16, "field": "CCM_ROOT_M7.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 600000000,
+      "consumer": true
+    },
+    {
+      "id": "pll3x18",
+      "label": "PFD input x 18",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "PFD input x 18", "from": "pll3", "mul": 18, "div": 1}
+      ]
+    },
+    {
+      "id": "pfd3",
+      "label": "PLL3 PFD3 (/ N)",
+      "kind": "divider",
+      "x": 3,
+      "y": 3,
+      "range": {"from": "pll3x18", "op": "div", "min": 12, "max": 35, "field": "ANADIG_PLL_SYS_PLL3_PFD.PFD3_FRAC", "lsb": 24, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "m4mux",
+      "label": "Cortex-M4 clock source",
+      "kind": "mux",
+      "x": 4,
+      "y": 2,
+      "options": [
+        {"id": "rc48", "label": "24 MHz (48 MHz RC / 2)", "from": "rc48", "set": {"CCM_ROOT_M4.MUX": "00000000"}},
+        {"id": "xtal", "label": "24 MHz crystal", "from": "xtal", "set": {"CCM_ROOT_M4.MUX": "00000100"}},
+        {"id": "rc400", "label": "400 MHz RC", "from": "rc400", "set": {"CCM_ROOT_M4.MUX": "00000200"}},
+        {"id": "pfd3", "label": "PLL3 PFD3", "from": "pfd3", "set": {"CCM_ROOT_M4.MUX": "00000400"}},
+        {"id": "pll3", "label": "PLL3 (480 MHz)", "from": "pll3", "set": {"CCM_ROOT_M4.MUX": "00000500"}}
+      ]
+    },
+    {
+      "id": "m4",
+      "label": "Cortex-M4 clock",
+      "kind": "divider",
+      "x": 5,
+      "y": 2,
+      "range": {"from": "m4mux", "op": "div", "min": 1, "max": 16, "field": "CCM_ROOT_M4.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 240000000,
+      "consumer": true
+    },
+    {
+      "id": "busmux",
+      "label": "Bus clock source",
+      "kind": "mux",
+      "x": 4,
+      "y": 4,
+      "options": [
+        {"id": "rc48", "label": "24 MHz (48 MHz RC / 2)", "from": "rc48", "set": {"CCM_ROOT_BUS.MUX": "00000000"}},
+        {"id": "xtal", "label": "24 MHz crystal", "from": "xtal", "set": {"CCM_ROOT_BUS.MUX": "00000100"}},
+        {"id": "rc400", "label": "400 MHz RC", "from": "rc400", "set": {"CCM_ROOT_BUS.MUX": "00000200"}},
+        {"id": "pll3", "label": "PLL3 (480 MHz)", "from": "pll3", "set": {"CCM_ROOT_BUS.MUX": "00000400"}}
+      ]
+    },
+    {
+      "id": "bus",
+      "label": "Bus clock",
+      "kind": "divider",
+      "x": 5,
+      "y": 4,
+      "range": {"from": "busmux", "op": "div", "min": 1, "max": 16, "field": "CCM_ROOT_BUS.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 200000000,
+      "consumer": true
+    },
+    {
+      "id": "lpsrmux",
+      "label": "LPSR bus clock source",
+      "kind": "mux",
+      "x": 4,
+      "y": 6,
+      "options": [
+        {"id": "rc48", "label": "24 MHz (48 MHz RC / 2)", "from": "rc48", "set": {"CCM_ROOT_BUS_LPSR.MUX": "00000000"}},
+        {"id": "xtal", "label": "24 MHz crystal", "from": "xtal", "set": {"CCM_ROOT_BUS_LPSR.MUX": "00000100"}},
+        {"id": "rc400", "label": "400 MHz RC", "from": "rc400", "set": {"CCM_ROOT_BUS_LPSR.MUX": "00000200"}},
+        {"id": "pll3", "label": "PLL3 (480 MHz)", "from": "pll3", "set": {"CCM_ROOT_BUS_LPSR.MUX": "00000500"}}
+      ]
+    },
+    {
+      "id": "lpsr",
+      "label": "LPSR bus clock",
+      "kind": "divider",
+      "x": 5,
+      "y": 6,
+      "range": {"from": "lpsrmux", "op": "div", "min": 1, "max": 16, "field": "CCM_ROOT_BUS_LPSR.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 120000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["The 24 MHz crystal is mandatory in every i.MX RT design: boot ROM and PLL reference.", "The USB1 PLL and the FlexSPI clock stay as the boot ROM configured them, because the code runs from the FlexSPI flash."]
+}

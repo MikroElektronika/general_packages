@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "s32k11x",
+  "title": "NXP S32K116 / S32K118 (SCG, 48 MHz)",
+  "vendor": "NXP",
+  "source": "NXP S32K1xx data sheet (table 26, SPLL and SOSC specifications)",
+  "devices": ["^S32K11[68]L[AFI]T0[VM](FM|LF|LH)$"],
+  "fosc": "core",
+  "inputs": {
+    "sosc": {"label": "SOSC", "default": 8000000, "min": 4000000, "max": 40000000}
+  },
+  "settings": ["SCG_SOSCCFG.EREFS", "SCG_SOSCCFG.HGO"],
+  "nodes": [
+    {
+      "id": "sosc",
+      "label": "SOSC",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "input": "sosc"
+    },
+    {
+      "id": "sirc",
+      "label": "SIRC (8 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "SIRC (8 MHz)", "mul": 8000000}
+      ]
+    },
+    {
+      "id": "firc",
+      "label": "FIRC (48 MHz)",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "FIRC (48 MHz)", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "sys",
+      "label": "System clock (SCS)",
+      "kind": "mux",
+      "x": 4,
+      "y": 1,
+      "options": [
+        {"id": "sosc", "label": "SOSC", "from": "sosc", "set": {"SCG_RCCR.SCS": "01000000"}},
+        {"id": "sirc", "label": "SIRC", "from": "sirc", "set": {"SCG_RCCR.SCS": "02000000"}},
+        {"id": "firc", "label": "FIRC", "from": "firc", "set": {"SCG_RCCR.SCS": "03000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core (DIVCORE)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "range": {"from": "sys", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVCORE", "lsb": 16, "scale": 1, "offset": -1},
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "bus",
+      "label": "Bus (DIVBUS)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 16, "field": "SCG_RCCR.DIVBUS", "lsb": 4, "scale": 1, "offset": -1},
+      "max": 48000000,
+      "consumer": true
+    },
+    {
+      "id": "flash",
+      "label": "Flash (DIVSLOW)",
+      "kind": "divider",
+      "x": 6,
+      "y": 2,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 8, "field": "SCG_RCCR.DIVSLOW", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 24000000,
+      "consumer": true
+    }
+  ],
+  "derive": [
+    {"field": "SCG_SOSCCFG.RANGE", "cases": [{"when": "in.sosc <= 8000000", "value": "00000020"}], "default": "00000030"}
+  ],
+  "notes": ["These MCUs have no SPLL."]
+}

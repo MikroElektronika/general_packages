@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "id": "ezusb_fx",
+  "title": "EZ-USB FX2G3 / FX3G2 clock tree",
+  "vendor": "Infineon",
+  "source": "Infineon mtb-pdl-cat1 (cy_sysclk), CMSIS packs",
+  "devices": ["^CYUSB(2|3|4)[0-9]{3}A?-"],
+  "fosc": "fast",
+  "inputs": {
+    "eco": {"label": "ECO crystal frequency", "default": 16000000, "min": 16000000, "max": 33000000}
+  },
+  "settings": ["CLK_TRIM_ECO_CTL.GTRIM"],
+  "nodes": [
+    {
+      "id": "imo",
+      "label": "IMO 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "IMO 8 MHz", "mul": 8000000}
+      ],
+      "tooltip": "Internal main oscillator."
+    },
+    {
+      "id": "eco",
+      "label": "ECO",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "input": "eco",
+      "tooltip": "External crystal oscillator (ECO_IN / ECO_OUT), 16-33 MHz. Set the crystal trims."
+    },
+    {
+      "id": "path0",
+      "label": "Path 0",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "imo", "label": "IMO", "from": "imo", "set": {"CLK_PATH_SELECT0.PATH_MUX": "00000000"}},
+        {"id": "eco", "label": "ECO", "from": "eco", "set": {"CLK_PATH_SELECT0.PATH_MUX": "00000002"}}
+      ]
+    },
+    {
+      "id": "path1",
+      "label": "Path 1",
+      "kind": "mux",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "imo", "label": "IMO", "from": "imo", "set": {"CLK_PATH_SELECT1.PATH_MUX": "00000000"}},
+        {"id": "eco", "label": "ECO", "from": "eco", "set": {"CLK_PATH_SELECT1.PATH_MUX": "00000002"}}
+      ]
+    },
+    {
+      "id": "pfd",
+      "label": "PLL / Q",
+      "kind": "divider",
+      "x": 2,
+      "y": 2,
+      "range": {"from": "path1", "op": "div", "min": 1, "max": 18, "field": "CLK_PLL_CONFIG0.REFERENCE_DIV", "lsb": 8, "scale": 1, "offset": 0},
+      "min": 4000000,
+      "max": 8000000,
+      "tooltip": "PLL phase detector: 4-8 MHz."
+    },
+    {
+      "id": "vco",
+      "label": "VCO x P",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 2,
+      "range": {"from": "pfd", "op": "mul", "min": 22, "max": 112, "field": "CLK_PLL_CONFIG0.FEEDBACK_DIV", "lsb": 0, "scale": 1, "offset": 0},
+      "min": 200000000,
+      "max": 400000000,
+      "tooltip": "VCO: 200-400 MHz."
+    },
+    {
+      "id": "pll",
+      "label": "PLL output",
+      "kind": "divider",
+      "x": 4,
+      "y": 2,
+      "range": {"from": "vco", "op": "div", "min": 2, "max": 16, "field": "CLK_PLL_CONFIG0.OUTPUT_DIV", "lsb": 16, "scale": 1, "offset": 0},
+      "enable": {"field": "CLK_PLL_CONFIG0.ENABLE", "on": "80000000", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "hfsrc",
+      "label": "CLK_HF0 source",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "path0", "label": "Path 0", "from": "path0", "set": {"CLK_ROOT_SELECT0.ROOT_MUX": "00000000"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"CLK_ROOT_SELECT0.ROOT_MUX": "00000001"}}
+      ]
+    },
+    {
+      "id": "hf0",
+      "label": "CLK_HF0",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "hfsrc", "set": {"CLK_ROOT_SELECT0.ROOT_DIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "hfsrc", "set": {"CLK_ROOT_SELECT0.ROOT_DIV": "00000010"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "hfsrc", "set": {"CLK_ROOT_SELECT0.ROOT_DIV": "00000020"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "hfsrc", "set": {"CLK_ROOT_SELECT0.ROOT_DIV": "00000030"}, "div": 8}
+      ],
+      "max": 150000000,
+      "consumer": true
+    },
+    {
+      "id": "fast",
+      "label": "CLK_FAST (Cortex-M4)",
+      "kind": "divider",
+      "x": 7,
+      "y": 0,
+      "range": {"from": "hf0", "op": "div", "min": 1, "max": 16, "field": "CM4_CLOCK_CTL.FAST_INT_DIV", "lsb": 8, "scale": 1, "offset": -1},
+      "max": 150000000,
+      "consumer": true
+    },
+    {
+      "id": "peri",
+      "label": "CLK_PERI",
+      "kind": "divider",
+      "x": 7,
+      "y": 2,
+      "range": {"from": "hf0", "op": "div", "min": 1, "max": 16, "field": "CM0_CLOCK_CTL.PERI_INT_DIV", "lsb": 24, "scale": 1, "offset": -1},
+      "max": 100000000,
+      "consumer": true,
+      "tooltip": "Peripheral clock."
+    },
+    {
+      "id": "slow",
+      "label": "CLK_SLOW (Cortex-M0+)",
+      "kind": "divider",
+      "x": 8,
+      "y": 2,
+      "range": {"from": "peri", "op": "div", "min": 1, "max": 16, "field": "CM0_CLOCK_CTL.SLOW_INT_DIV", "lsb": 8, "scale": 1, "offset": -1},
+      "max": 100000000,
+      "consumer": true
+    }
+  ],
+  "variants": [
+    {"devices": ["^CYUSB231[5-7]"], "limits": {"hf0": {"max": 100000000}, "fast": {"max": 100000000}, "peri": {"max": 100000000}, "slow": {"max": 100000000}}}
+  ]
+}
