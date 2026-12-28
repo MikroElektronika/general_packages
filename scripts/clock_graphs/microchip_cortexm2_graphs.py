@@ -88,9 +88,11 @@ def derived(base, graph_id, title, source, devices, **changes):
 
 # PIC32CM JH00/JH01 and MC00: OSC48M / OSC48MDIV -> generator 0 -> CPUDIV as on SAM C20/C21. The wait state
 # bounds of SAM C2x (19/38 MHz) are at or below those of both datasheets (20/40 and 20/41 MHz up to 125 C).
-add('microchip_pic32c', derived(SAM_C2X, 'pic32cm_jh_mc', 'PIC32CM JH00/JH01/MC00 clock tree',
+JH = derived(SAM_C2X, 'pic32cm_jh_mc', 'PIC32CM JH00/JH01/MC00 clock tree',
                                 'PIC32CM JH00/JH01 DS60001632, PIC32CM MC00 DS60001638, OSCCTRL/GCLK/MCLK',
-                                ['^PIC32CM[0-9]{4}(JH0[01]|MC00)']))
+                                ['^PIC32CM[0-9]{4}(JH0[01]|MC00)'])
+next(item for item in JH['nodes'] if item['id'] == 'osc48m').pop('enable')  # OSC48M stays on: ENABLE is hidden in the definitions
+add('microchip_pic32c', JH)
 
 
 # ---------------------------------------------------------------------------------------------

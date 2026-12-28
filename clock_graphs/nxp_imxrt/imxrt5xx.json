@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "imxrt5xx",
+  "title": "NXP i.MX RT5xx clock tree (200 MHz)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK fsl_clock.c, clock_config.c of the EVK boards; data sheets IMXRT500EC, RT600",
+  "devices": ["^MIMXRT5(33|55|95)S(FFOC|FAWC|VFFOC)$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "fro",
+      "label": "FRO 192 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "FRO 192 MHz", "mul": 192000000}
+      ]
+    },
+    {
+      "id": "ref",
+      "label": "PLL reference 24 MHz",
+      "kind": "divider",
+      "x": 1,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "PLL reference 24 MHz", "from": "fro", "mul": 1, "div": 8}
+      ]
+    },
+    {
+      "id": "pll",
+      "label": "System PLL (MULT)",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 2,
+      "range": {"from": "ref", "op": "mul", "min": 16, "max": 22, "field": "CLKCTL0_SYSPLL0CTL0.MULT", "lsb": 16, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "pllx18",
+      "label": "PFD input x 18",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "PFD input x 18", "from": "pll", "mul": 18, "div": 1}
+      ]
+    },
+    {
+      "id": "pfd0",
+      "label": "Main PLL clock (PFD0)",
+      "kind": "divider",
+      "x": 4,
+      "y": 2,
+      "range": {"from": "pllx18", "op": "div", "min": 12, "max": 35, "field": "CLKCTL0_SYSPLL0PFD.PFD0", "lsb": 0, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "main",
+      "label": "Main clock",
+      "kind": "mux",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "fro", "label": "FRO 192 MHz", "from": "fro", "set": {"CLKCTL0_MAINCLKSELB.SEL": "00000000"}},
+        {"id": "pll", "label": "Main PLL", "from": "pfd0", "set": {"CLKCTL0_MAINCLKSELB.SEL": "00000001"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "CPU / AHB clock (SYSCPUAHBCLKDIV)",
+      "kind": "divider",
+      "x": 6,
+      "y": 0,
+      "range": {"from": "main", "op": "div", "min": 1, "max": 256, "field": "CLKCTL0_SYSCPUAHBCLKDIV.DIV", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 200000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["The clocks come from the internal oscillators, no crystal is needed.", "The FlexSPI clock is moved to the free running oscillator, so it does not depend on this tree."]
+}

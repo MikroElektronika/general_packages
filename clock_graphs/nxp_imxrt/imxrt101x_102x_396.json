@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "imxrt101x_102x_396",
+  "title": "NXP i.MX RT101x / RT102x clock tree (396 MHz industrial)",
+  "vendor": "NXP",
+  "source": "MCUXpresso SDK fsl_clock.c, clock_config.c of the EVK boards; NXP data sheets of the parts",
+  "devices": ["^MIMXRT10(11|15|21|24)[A-Z]{3}4[AB]$"],
+  "fosc": "core",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "xtal",
+      "label": "Crystal 24 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Crystal 24 MHz", "mul": 24000000}
+      ]
+    },
+    {
+      "id": "pll2",
+      "label": "PLL2 528 MHz",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 1,
+      "options": [
+        {"id": "on", "label": "PLL2 528 MHz", "from": "xtal", "mul": 22, "div": 1}
+      ]
+    },
+    {
+      "id": "pll2x18",
+      "label": "PFD input x 18",
+      "kind": "multiplier",
+      "x": 2,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "PFD input x 18", "from": "pll2", "mul": 18, "div": 1}
+      ]
+    },
+    {
+      "id": "pfd3",
+      "label": "PLL2 PFD3 (x 18 / N)",
+      "kind": "divider",
+      "x": 3,
+      "y": 2,
+      "range": {"from": "pll2x18", "op": "div", "min": 12, "max": 35, "field": "CCM_ANALOG_PFD_528.PFD3_FRAC", "lsb": 24, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "pll6",
+      "label": "PLL6 500 MHz",
+      "kind": "multiplier",
+      "x": 1,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "x 125 / 6", "from": "xtal", "mul": 125, "div": 6}
+      ]
+    },
+    {
+      "id": "pre",
+      "label": "PLL clock (PRE_PERIPH_CLK_SEL)",
+      "kind": "mux",
+      "x": 4,
+      "y": 2,
+      "options": [
+        {"id": "pll2", "label": "PLL2 (528 MHz)", "from": "pll2", "set": {"CCM_CBCMR.PRE_PERIPH_CLK_SEL": "00000000"}},
+        {"id": "pfd3", "label": "PLL2 PFD3", "from": "pfd3", "set": {"CCM_CBCMR.PRE_PERIPH_CLK_SEL": "00080000"}},
+        {"id": "pll6", "label": "PLL6 (500 MHz)", "from": "pll6", "set": {"CCM_CBCMR.PRE_PERIPH_CLK_SEL": "000C0000"}}
+      ]
+    },
+    {
+      "id": "periph",
+      "label": "Core clock source (PERIPH_CLK_SEL)",
+      "kind": "mux",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "pre", "label": "PLL clock", "from": "pre", "set": {"CCM_CBCDR.PERIPH_CLK_SEL": "00000000"}},
+        {"id": "xtal", "label": "24 MHz crystal", "from": "xtal", "set": {"CCM_CBCDR.PERIPH_CLK_SEL": "02000000"}}
+      ]
+    },
+    {
+      "id": "core",
+      "label": "Core clock (AHB_CLK_ROOT)",
+      "kind": "divider",
+      "x": 6,
+      "y": 1,
+      "range": {"from": "periph", "op": "div", "min": 1, "max": 8, "field": "CCM_CBCDR.AHB_PODF", "lsb": 10, "scale": 1, "offset": -1},
+      "max": 396000000,
+      "consumer": true
+    },
+    {
+      "id": "ipg",
+      "label": "Peripheral bus (IPG_CLK_ROOT)",
+      "kind": "divider",
+      "x": 7,
+      "y": 1,
+      "range": {"from": "core", "op": "div", "min": 1, "max": 4, "field": "CCM_CBCDR.IPG_PODF", "lsb": 8, "scale": 1, "offset": -1},
+      "max": 150000000,
+      "consumer": true
+    },
+    {
+      "id": "persel",
+      "label": "Timer clock source (PERCLK_CLK_SEL)",
+      "kind": "mux",
+      "x": 8,
+      "y": 0,
+      "options": [
+        {"id": "ipg", "label": "IPG clock", "from": "ipg", "set": {"CCM_CSCMR1.PERCLK_CLK_SEL": "00000000"}},
+        {"id": "xtal", "label": "24 MHz crystal", "from": "xtal", "set": {"CCM_CSCMR1.PERCLK_CLK_SEL": "00000040"}}
+      ]
+    },
+    {
+      "id": "perclk",
+      "label": "Timer clock (PERCLK_CLK_ROOT)",
+      "kind": "divider",
+      "x": 9,
+      "y": 0,
+      "range": {"from": "persel", "op": "div", "min": 1, "max": 64, "field": "CCM_CSCMR1.PERCLK_PODF", "lsb": 0, "scale": 1, "offset": -1},
+      "max": 75000000,
+      "consumer": true
+    }
+  ],
+  "notes": ["The 24 MHz crystal is mandatory in every i.MX RT design: boot ROM and PLL reference.", "The USB1 PLL and the FlexSPI clock stay as the boot ROM configured them, because the code runs from the FlexSPI flash.", "The core voltage is raised by SystemInit when the core clock needs the overdrive range."]
+}
