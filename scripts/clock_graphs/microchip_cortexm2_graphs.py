@@ -297,7 +297,7 @@ add('microchip_pic32c', derived(PIC32CX_BZ6, 'pic32wm_bz6', 'PIC32WM-BZ6 module 
 
 # MEC17xx embedded controllers: PLL from the 32 kHz clock (internal silicon oscillator, started by the boot ROM), CPU divider.
 def mec(graph_id, title, source, devices, pll, dividers):
-    maximum = 48 if graph_id == 'mec170x' else 96
+    maximum = 48 if graph_id in ('mec170x', 'mec15xx', 'mec155x', 'cec17x2') else 96
     add('microchip_pic32c', sam(graph_id, title, source, devices, 'cpu', {}, [
         pll,
         factors('cpu', 'CPU (PROC_CLK_CTRL)', 1, 0, 'pll', 'PROC_CLK_CTRL.DIV', 0, [(n, n) for n in dividers], max=maximum * MHZ, consumer=True,
@@ -310,6 +310,12 @@ mec('mec172x', 'MEC172x clock tree', 'MEC172x datasheet DS00003583A, PCR chapter
      'options': [{'id': str(hz), 'label': f'PLL {hz} MHz', 'mul': hz * MHZ, 'set': {'TURBO_CLK.FAST_CLK': hexv(value)}} for hz, value in ((48, 0), (96, 4))]},
     (1, 2, 4, 16, 48))
 mec('mec174x_175x', 'MEC174x/MEC175x clock tree', 'hal_microchip mec5 (Apache-2.0), PCR', ['^MEC17(43Q|5[379][BQ])'], fixed('pll', 'PLL 96 MHz', 0, 0, 96 * MHZ), (1, 2, 4, 16, 48))
+
+# MEC15xx embedded controllers and CEC17xx security controllers: same clock system, the PLL output is fixed.
+mec('mec15xx', 'MEC150x/MEC151x/MEC152x/MEC154x clock tree', 'Microchip MEC15xx_DFP 1.5.204 (ATDF), PCR', ['^MEC15(0[137]|15|2[137]|47)[HK]'], fixed('pll', 'PLL 48 MHz', 0, 0, 48 * MHZ), (1, 3, 4, 16, 48))
+mec('mec155x', 'MEC155x clock tree', 'Microchip MEC15xx_DFP 1.5.204 (ATDF), PCR', ['^MEC1551K'], fixed('pll', 'PLL 48 MHz', 0, 0, 48 * MHZ), (1, 2, 4, 16, 48))
+mec('cec17x2', 'CEC1702/CEC1712 clock tree', 'Microchip CEC_DFP 2.0.261 (ATDF), PCR', ['^CEC17(02$|12H)'], fixed('pll', 'PLL 48 MHz', 0, 0, 48 * MHZ), (1, 3, 4, 16, 48))
+mec('cec173x', 'CEC1734/CEC1736 clock tree', 'Microchip CEC_DFP 2.0.261 (ATDF), PCR', ['^CEC173[46]'], fixed('pll', 'PLL 96 MHz', 0, 0, 96 * MHZ), (1, 2, 4, 16, 48))
 
 add('microchip_pic32c', sysctrl_plain('upd301', 'UPD301B/C clock tree', 'SAM D20 datasheet DS60001504, SYSCTRL/GCLK/PM', ['^UPD301[BC]'], [24]))
 

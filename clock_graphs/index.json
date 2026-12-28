@@ -5002,12 +5002,48 @@
       ]
     },
     {
+      "id": "cec173x",
+      "file": "microchip_pic32c/cec173x.json",
+      "vendor": "Microchip",
+      "title": "CEC1734/CEC1736 clock tree",
+      "devices": [
+        "^CEC173[46]"
+      ]
+    },
+    {
+      "id": "cec17x2",
+      "file": "microchip_pic32c/cec17x2.json",
+      "vendor": "Microchip",
+      "title": "CEC1702/CEC1712 clock tree",
+      "devices": [
+        "^CEC17(02$|12H)"
+      ]
+    },
+    {
       "id": "lan9255",
       "file": "microchip_pic32c/lan9255.json",
       "vendor": "Microchip",
       "title": "LAN9255 clock tree",
       "devices": [
         "^LAN9255"
+      ]
+    },
+    {
+      "id": "mec155x",
+      "file": "microchip_pic32c/mec155x.json",
+      "vendor": "Microchip",
+      "title": "MEC155x clock tree",
+      "devices": [
+        "^MEC1551K"
+      ]
+    },
+    {
+      "id": "mec15xx",
+      "file": "microchip_pic32c/mec15xx.json",
+      "vendor": "Microchip",
+      "title": "MEC150x/MEC151x/MEC152x/MEC154x clock tree",
+      "devices": [
+        "^MEC15(0[137]|15|2[137]|47)[HK]"
       ]
     },
     {
