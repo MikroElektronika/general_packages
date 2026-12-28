@@ -2485,6 +2485,14 @@ Möchten Sie die Sicherheitsprüfung überschreiben und fortfahren?   </translat
         <source>LCD display</source>
         <translation>LCD-Display</translation>
     </message>
+    <message>
+        <source>No mikroBUS sockets on this board</source>
+        <translation>Keine mikroBUS-Sockel auf dieser Platine</translation>
+    </message>
+    <message>
+        <source>Click boards need a mikroBUS socket. Choose a setup whose board has one.</source>
+        <translation>Click-Boards benötigen einen mikroBUS-Sockel. Wählen Sie ein Setup, dessen Platine einen besitzt.</translation>
+    </message>
 </context>
 <context>
     <name>ChooseClicksDialog</name>
@@ -3607,8 +3615,16 @@ Möchten Sie die Sicherheitsprüfung überschreiben und fortfahren?   </translat
         <translation>Ausgewählte Elemente…</translation>
     </message>
     <message>
-        <source>Charts and table…</source>
-        <translation>Diagramme und Tabelle…</translation>
+        <source>All</source>
+        <translation>Alle</translation>
+    </message>
+    <message>
+        <source>Select charts</source>
+        <translation>Diagramme auswählen</translation>
+    </message>
+    <message>
+        <source>Export selected…</source>
+        <translation>Ausgewählte exportieren…</translation>
     </message>
 </context>
 <context>
@@ -3779,6 +3795,14 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <source>Save PDF file</source>
         <translation>PDF-Datei speichern</translation>
     </message>
+    <message>
+        <source>PDF Document (*.pdf)</source>
+        <translation>PDF-Dokument (*.pdf)</translation>
+    </message>
+    <message>
+        <source>CSV Spreadsheet (*.csv)</source>
+        <translation>CSV-Tabelle (*.csv)</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartView</name>
@@ -3843,6 +3867,18 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <source>Chart could not be exported</source>
         <translation>Diagramm konnte nicht exportiert werden</translation>
     </message>
+    <message>
+        <source>Over time, in seconds</source>
+        <translation>Im Zeitverlauf, in Sekunden</translation>
+    </message>
+    <message>
+        <source>%1 over time, in seconds</source>
+        <translation>%1 im Zeitverlauf, in Sekunden</translation>
+    </message>
+    <message>
+        <source>PDF Document (*.pdf)</source>
+        <translation>PDF-Dokument (*.pdf)</translation>
+    </message>
 </context>
 <context>
     <name>CmakeBuildSystem</name>
@@ -3873,7 +3909,12 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <source>Configuring…</source>
         <translation>Wird konfiguriert...</translation>
     </message>
-<message><source>CMake configuration is up to date, reusing the previous configure.</source><translation>Die CMake-Konfiguration ist aktuell, die vorherige Konfiguration wird wiederverwendet.</translation></message></context>
+<message><source>CMake configuration is up to date, reusing the previous configure.</source><translation>Die CMake-Konfiguration ist aktuell, die vorherige Konfiguration wird wiederverwendet.</translation></message>
+    <message>
+        <source>Firmware trace turned off for %1: the SDK of this setup has no %2 (toolchain %3). Use a GCC, Clang or XC32 setup, or mikroC for ARM or PIC32, to record the trace.</source>
+        <translation>Firmware-Trace für %1 deaktiviert: Das SDK dieses Setups enthält kein %2 (Toolchain %3). Verwenden Sie ein GCC-, Clang- oder XC32-Setup oder mikroC für ARM oder PIC32, um den Trace aufzuzeichnen.</translation>
+    </message>
+</context>
 <context>
     <name>CmakeProjectTreeHelper</name>
     <message>
@@ -3913,6 +3954,58 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <location filename="../plugins/programers/codegrip/src/codegrip.cpp" line="+709" />
         <source>Error: %1</source>
         <translation>Fehler: %1</translation>
+    </message>
+    <message>
+        <source>GDB server took too long to respond</source>
+        <translation>Der GDB-Server hat nicht rechtzeitig geantwortet</translation>
+    </message>
+    <message>
+        <source>Could not start server.</source>
+        <translation>Der Server konnte nicht gestartet werden.</translation>
+    </message>
+    <message>
+        <source>GDB server error: %1.</source>
+        <translation>GDB-Serverfehler: %1.</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server (%1) will be used.</source>
+        <translation>Der CODEGRIP-GDB-Server (%1) wird verwendet.</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server not found. Please check server path in your configuration.</source>
+        <translation>CODEGRIP-GDB-Server nicht gefunden. Prüfen Sie den Serverpfad in Ihrer Konfiguration.</translation>
+    </message>
+    <message>
+        <source>Install CODEGRIP GDB Server via Package Manager.</source>
+        <translation>Installieren Sie den CODEGRIP-GDB-Server über den Paketmanager.</translation>
+    </message>
+    <message>
+        <source>No free port for the CODEGRIP GDB server.</source>
+        <translation>Kein freier Port für den CODEGRIP-GDB-Server.</translation>
+    </message>
+    <message>
+        <source>Error starting local server. %1</source>
+        <translation>Fehler beim Starten des lokalen Servers. %1</translation>
+    </message>
+    <message>
+        <source>The CODEGRIP GDB server was not started by NECTO Studio and cannot be stopped from here; the operation continues on the probe.</source>
+        <translation>Der CODEGRIP-GDB-Server wurde nicht von NECTO Studio gestartet und kann von hier aus nicht gestoppt werden; der Vorgang läuft auf der Sonde weiter.</translation>
+    </message>
+    <message>
+        <source>Stopped. The target may hold a partly written program; program it again before running it.</source>
+        <translation>Gestoppt. Das Ziel enthält möglicherweise ein nur teilweise geschriebenes Programm; programmieren Sie es erneut, bevor Sie es ausführen.</translation>
+    </message>
+    <message>
+        <source>Bad CODEGRIP response: %1</source>
+        <translation>Ungültige CODEGRIP-Antwort: %1</translation>
+    </message>
+    <message>
+        <source>CODEGRIP response is not an object</source>
+        <translation>Die CODEGRIP-Antwort ist kein Objekt</translation>
+    </message>
+    <message>
+        <source>You are using older version of GDB server. Please update CODEGRIP Suite to the latest version.</source>
+        <translation>Sie verwenden eine ältere Version des GDB-Servers. Aktualisieren Sie die CODEGRIP Suite auf die neueste Version.</translation>
     </message>
 </context>
 <context>
@@ -6283,6 +6376,18 @@ Wählen Sie „Scannen“, um es erneut zu versuchen.</translation>
     <message>
         <source>Export chart as PDF…</source>
         <translation>Diagramm als PDF exportieren…</translation>
+    </message>
+    <message>
+        <source>Export finished</source>
+        <translation>Export abgeschlossen</translation>
+    </message>
+    <message>
+        <source>Open PDF</source>
+        <translation>PDF öffnen</translation>
+    </message>
+    <message>
+        <source>PNG Image (*.png)</source>
+        <translation>PNG-Bild (*.png)</translation>
     </message>
 </context>
 <context>
@@ -8896,6 +9001,10 @@ Diese Einstellungen werden nicht dauerhaft gespeichert</translation>
         <source>Path copied to clipboard</source>
         <translation>Pfad in die Zwischenablage kopiert</translation>
     </message>
+    <message>
+        <source>Can't find source/header for given file</source>
+        <translation>Zu dieser Datei wurde keine Quell- bzw. Header-Datei gefunden</translation>
+    </message>
 </context>
 <context>
     <name>EditorManager</name>
@@ -11456,6 +11565,10 @@ Tick: seit dem Start des Schedulers gezählte Kernel-Ticks.</translation>
         <location line="-2" />
         <source>Open file</source>
         <translation>Datei öffnen</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Alle Dateien (*)</translation>
     </message>
 </context>
 <context>
@@ -18394,6 +18507,14 @@ Tick: seit dem Start des Schedulers gezählte Kernel-Ticks.</translation>
         <source>Enter component name</source>
         <translation>Komponentennamen eingeben</translation>
     </message>
+    <message>
+        <source>Undo</source>
+        <translation>Rückgängig</translation>
+    </message>
+    <message>
+        <source>Redo</source>
+        <translation>Wiederholen</translation>
+    </message>
 </context>
 <context>
     <name>Images</name>
@@ -18975,7 +19096,12 @@ Tick: seit dem Start des Schedulers gezählte Kernel-Ticks.</translation>
         <source>Flashing…</source>
         <translation>Wird geflasht…</translation>
     </message>
-<message><source>SEGGER J-Link: erasing…</source><translation>SEGGER J-Link: Löschen</translation></message><message><source>SEGGER J-Link: programming…</source><translation>SEGGER J-Link: Programmierung</translation></message><message><source>Installing configuration…</source><translation>Konfiguration wird installiert…</translation></message><message><source>SEGGER J-Link: flashing…</source><translation>SEGGER J-Link: wird geflasht…</translation></message></context>
+<message><source>SEGGER J-Link: erasing…</source><translation>SEGGER J-Link: Löschen</translation></message><message><source>SEGGER J-Link: programming…</source><translation>SEGGER J-Link: Programmierung</translation></message><message><source>Installing configuration…</source><translation>Konfiguration wird installiert…</translation></message><message><source>SEGGER J-Link: flashing…</source><translation>SEGGER J-Link: wird geflasht…</translation></message>
+    <message>
+        <source>Cancelled due to previous failure</source>
+        <translation>Wegen eines vorherigen Fehlers abgebrochen</translation>
+    </message>
+</context>
 <context>
     <name>JobProgressWidget</name>
     <message>
@@ -23166,6 +23292,14 @@ Beispiele
         <location line="+5" />
         <source>Libraries selected</source>
         <translation>Bibliotheken ausgewählt</translation>
+    </message>
+    <message>
+        <source>Double-click a function to insert at cursor, or drag it into the editor</source>
+        <translation>Doppelklicken Sie auf eine Funktion, um sie an der Cursorposition einzufügen, oder ziehen Sie sie in den Editor</translation>
+    </message>
+    <message>
+        <source>Copy code</source>
+        <translation>Code kopieren</translation>
     </message>
 </context>
 <context>
@@ -27503,7 +27637,16 @@ Möchten Sie die Sicherheitsprüfung überschreiben und fortfahren?   </translat
         <source>Based on Click board selection, the NECTO Assistant generates code</source>
         <translation>Basierend auf der Click-Board-Auswahl generiert der NECTO Assistant Code</translation>
     </message>
-<message><source>Combination already saved</source><translation>Kombination bereits gespeichert</translation></message><message><source>Save</source><translation>Speichern</translation></message><message><source>Color display</source><translation>Farbdisplay</translation></message><message><source>Delete combination?</source><translation>Kombination löschen?</translation></message><message><source>OK</source><translation>OK</translation></message><message><source>Overwrite combination?</source><translation>Kombination überschreiben?</translation></message><message><source>LCD display</source><translation>LCD-Display</translation></message><message><source>Visual Code Generator</source><translation>Visueller Codegenerator</translation></message><message><source>Name this combination of Click boards.</source><translation>Benennen Sie diese Kombination von Click-Boards.</translation></message><message><source>Assign Click boards to the available mikroBUS sockets.</source><translation>Weisen Sie den verfügbaren mikroBUS-Sockeln Click-Boards zu.</translation></message><message><source>1 combination</source><translation>1 Kombination</translation></message><message><source>Save Click combination</source><translation>Click-Kombination speichern</translation></message><message><source>Reuse a previously saved Click board configuration.</source><translation>Eine zuvor gespeicherte Click-Board-Konfiguration wiederverwenden.</translation></message><message><source>Delete</source><translation>Löschen</translation></message><message><source>Combination "%1" will be deleted. This cannot be undone.</source><translation>Die Kombination „%1“ wird gelöscht. Dies kann nicht rückgängig gemacht werden.</translation></message><message><source>OLED display</source><translation>OLED-Display</translation></message><message><source>Saved combinations</source><translation>Gespeicherte Kombinationen</translation></message><message><source>You can save up to %1 combinations. Delete one, or save under an existing name to overwrite it.</source><translation>Sie können bis zu %1 Kombinationen speichern. Löschen Sie eine oder speichern Sie unter einem vorhandenen Namen, um diese zu überschreiben.</translation></message><message><source>%1 combinations</source><translation>%1 Kombinationen</translation></message><message><source>MIKROBUS %1 - %2</source><translation>MIKROBUS %1 - %2</translation></message><message><source>MyCombination%1</source><translation>MeineKombination%1</translation></message><message><source>Combination "%1" already exists and will be replaced.</source><translation>Die Kombination „%1“ existiert bereits und wird ersetzt.</translation></message><message><source>Click board configuration</source><translation>Click-Board-Konfiguration</translation></message><message><source>Combination name</source><translation>Name der Kombination</translation></message><message><source>%1 of %2 mikroBUS sockets assigned</source><translation>%1 von %2 mikroBUS-Sockeln zugewiesen</translation></message><message><source>Save combination</source><translation>Kombination speichern</translation></message><message><source>Overwrite</source><translation>Überschreiben</translation></message><message><source>Combination limit reached</source><translation>Maximale Anzahl an Kombinationen erreicht</translation></message><message><source>The selected Click boards are saved as "%1".</source><translation>Die ausgewählten Click-Boards sind als „%1“ gespeichert.</translation></message></context>
+<message><source>Combination already saved</source><translation>Kombination bereits gespeichert</translation></message><message><source>Save</source><translation>Speichern</translation></message><message><source>Color display</source><translation>Farbdisplay</translation></message><message><source>Delete combination?</source><translation>Kombination löschen?</translation></message><message><source>OK</source><translation>OK</translation></message><message><source>Overwrite combination?</source><translation>Kombination überschreiben?</translation></message><message><source>LCD display</source><translation>LCD-Display</translation></message><message><source>Visual Code Generator</source><translation>Visueller Codegenerator</translation></message><message><source>Name this combination of Click boards.</source><translation>Benennen Sie diese Kombination von Click-Boards.</translation></message><message><source>Assign Click boards to the available mikroBUS sockets.</source><translation>Weisen Sie den verfügbaren mikroBUS-Sockeln Click-Boards zu.</translation></message><message><source>1 combination</source><translation>1 Kombination</translation></message><message><source>Save Click combination</source><translation>Click-Kombination speichern</translation></message><message><source>Reuse a previously saved Click board configuration.</source><translation>Eine zuvor gespeicherte Click-Board-Konfiguration wiederverwenden.</translation></message><message><source>Delete</source><translation>Löschen</translation></message><message><source>Combination "%1" will be deleted. This cannot be undone.</source><translation>Die Kombination „%1“ wird gelöscht. Dies kann nicht rückgängig gemacht werden.</translation></message><message><source>OLED display</source><translation>OLED-Display</translation></message><message><source>Saved combinations</source><translation>Gespeicherte Kombinationen</translation></message><message><source>You can save up to %1 combinations. Delete one, or save under an existing name to overwrite it.</source><translation>Sie können bis zu %1 Kombinationen speichern. Löschen Sie eine oder speichern Sie unter einem vorhandenen Namen, um diese zu überschreiben.</translation></message><message><source>%1 combinations</source><translation>%1 Kombinationen</translation></message><message><source>MIKROBUS %1 - %2</source><translation>MIKROBUS %1 - %2</translation></message><message><source>MyCombination%1</source><translation>MeineKombination%1</translation></message><message><source>Combination "%1" already exists and will be replaced.</source><translation>Die Kombination „%1“ existiert bereits und wird ersetzt.</translation></message><message><source>Click board configuration</source><translation>Click-Board-Konfiguration</translation></message><message><source>Combination name</source><translation>Name der Kombination</translation></message><message><source>%1 of %2 mikroBUS sockets assigned</source><translation>%1 von %2 mikroBUS-Sockeln zugewiesen</translation></message><message><source>Save combination</source><translation>Kombination speichern</translation></message><message><source>Overwrite</source><translation>Überschreiben</translation></message><message><source>Combination limit reached</source><translation>Maximale Anzahl an Kombinationen erreicht</translation></message><message><source>The selected Click boards are saved as "%1".</source><translation>Die ausgewählten Click-Boards sind als „%1“ gespeichert.</translation></message>
+    <message>
+        <source>No mikroBUS sockets on this board</source>
+        <translation>Keine mikroBUS-Sockel auf dieser Platine</translation>
+    </message>
+    <message>
+        <source>Click boards need a mikroBUS socket. Choose a setup whose board has one.</source>
+        <translation>Click-Boards benötigen einen mikroBUS-Sockel. Wählen Sie ein Setup, dessen Platine einen besitzt.</translation>
+    </message>
+</context>
 <context>
     <name>Necto::ChooseClicksDialog</name>
     <message>
@@ -28156,8 +28299,16 @@ Möchten Sie die Sicherheitsprüfung überschreiben und fortfahren?   </translat
         <translation>Ausgewählte Elemente…</translation>
     </message>
     <message>
-        <source>Charts and table…</source>
-        <translation>Diagramme und Tabelle…</translation>
+        <source>All</source>
+        <translation>Alle</translation>
+    </message>
+    <message>
+        <source>Select charts</source>
+        <translation>Diagramme auswählen</translation>
+    </message>
+    <message>
+        <source>Export selected…</source>
+        <translation>Ausgewählte exportieren…</translation>
     </message>
 </context>
 <context>
@@ -28237,6 +28388,14 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <source>Save PDF file</source>
         <translation>PDF-Datei speichern</translation>
     </message>
+    <message>
+        <source>PDF Document (*.pdf)</source>
+        <translation>PDF-Dokument (*.pdf)</translation>
+    </message>
+    <message>
+        <source>CSV Spreadsheet (*.csv)</source>
+        <translation>CSV-Tabelle (*.csv)</translation>
+    </message>
 </context>
 <context>
     <name>Necto::CloudChartView</name>
@@ -28289,6 +28448,18 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <source>Chart could not be exported</source>
         <translation>Diagramm konnte nicht exportiert werden</translation>
     </message>
+    <message>
+        <source>Over time, in seconds</source>
+        <translation>Im Zeitverlauf, in Sekunden</translation>
+    </message>
+    <message>
+        <source>%1 over time, in seconds</source>
+        <translation>%1 im Zeitverlauf, in Sekunden</translation>
+    </message>
+    <message>
+        <source>PDF Document (*.pdf)</source>
+        <translation>PDF-Dokument (*.pdf)</translation>
+    </message>
 </context>
 <context>
     <name>Necto::CmakeBuildSystem</name>
@@ -28316,6 +28487,10 @@ Das Diagramm erscheint, sobald Daten von der Hardware empfangen werden.</transla
         <location line="+241" />
         <source>CMake configuration is up to date, reusing the previous configure.</source>
         <translation>Die CMake-Konfiguration ist aktuell, die vorherige Konfiguration wird wiederverwendet.</translation>
+    </message>
+    <message>
+        <source>Firmware trace turned off for %1: the SDK of this setup has no %2 (toolchain %3). Use a GCC, Clang or XC32 setup, or mikroC for ARM or PIC32, to record the trace.</source>
+        <translation>Firmware-Trace für %1 deaktiviert: Das SDK dieses Setups enthält kein %2 (Toolchain %3). Verwenden Sie ein GCC-, Clang- oder XC32-Setup oder mikroC für ARM oder PIC32, um den Trace aufzuzeichnen.</translation>
     </message>
 </context>
 <context>
@@ -29364,6 +29539,10 @@ Wählen Sie „Scannen“, um es erneut zu versuchen.</translation></message><me
         <source>Bare metal</source>
         <translation>Bare Metal</translation>
     </message>
+    <message>
+        <source>Ethernet: %1</source>
+        <translation>Ethernet: %1</translation>
+    </message>
 </context>
 <context>
     <name>Necto::ConverterPlugin</name>
@@ -29843,6 +30022,18 @@ Wählen Sie „Scannen“, um es erneut zu versuchen.</translation></message><me
     <message>
         <source>Export chart as PDF…</source>
         <translation>Diagramm als PDF exportieren…</translation>
+    </message>
+    <message>
+        <source>Export finished</source>
+        <translation>Export abgeschlossen</translation>
+    </message>
+    <message>
+        <source>Open PDF</source>
+        <translation>PDF öffnen</translation>
+    </message>
+    <message>
+        <source>PNG Image (*.png)</source>
+        <translation>PNG-Bild (*.png)</translation>
     </message>
 </context>
 <context>
@@ -32864,7 +33055,12 @@ Filter entfernen</translation></message><message><source>Fold groups of filters<
         <source>Open file</source>
         <translation>Datei öffnen</translation>
     </message>
-<message><source>GDB settings</source><translation>GDB-Einstellungen</translation></message><message><source>Server connection</source><translation>Serververbindung</translation></message><message><source>IP address</source><translation>IP-Adresse</translation></message><message><source>Browse…</source><translation>Durchsuchen…</translation></message><message><source>Command line options</source><translation>Befehlszeilenoptionen</translation></message><message><source>Select executable</source><translation>Ausführbare Datei auswählen</translation></message><message><source>Port</source><translation>Port</translation></message><message><source>Server path</source><translation>Serverpfad</translation></message></context>
+<message><source>GDB settings</source><translation>GDB-Einstellungen</translation></message><message><source>Server connection</source><translation>Serververbindung</translation></message><message><source>IP address</source><translation>IP-Adresse</translation></message><message><source>Browse…</source><translation>Durchsuchen…</translation></message><message><source>Command line options</source><translation>Befehlszeilenoptionen</translation></message><message><source>Select executable</source><translation>Ausführbare Datei auswählen</translation></message><message><source>Port</source><translation>Port</translation></message><message><source>Server path</source><translation>Serverpfad</translation></message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Alle Dateien (*)</translation>
+    </message>
+</context>
 <context>
     <name>Necto::GeneralPage</name>
     <message>
@@ -39541,7 +39737,16 @@ Filter entfernen</translation></message><message><source>Fold groups of filters<
         <source>Enter component name</source>
         <translation>Komponentennamen eingeben</translation>
     </message>
-<message><source>Save</source><translation>Speichern</translation></message><message><source>Component name</source><translation>Komponentenname</translation></message><message><source>Could not save screen %1: %2</source><translation>Bildschirm %1 konnte nicht gespeichert werden: %2</translation></message></context>
+<message><source>Save</source><translation>Speichern</translation></message><message><source>Component name</source><translation>Komponentenname</translation></message><message><source>Could not save screen %1: %2</source><translation>Bildschirm %1 konnte nicht gespeichert werden: %2</translation></message>
+    <message>
+        <source>Undo</source>
+        <translation>Rückgängig</translation>
+    </message>
+    <message>
+        <source>Redo</source>
+        <translation>Wiederholen</translation>
+    </message>
+</context>
 <context>
     <name>Necto::Images</name>
     <message>
@@ -39870,7 +40075,12 @@ Filter entfernen</translation></message><message><source>Fold groups of filters<
         <source>Initializing database…</source>
         <translation>Datenbank wird initialisiert...</translation>
     </message>
-<message><source>SEGGER J-Link: Programming</source><translation>SEGGER J-Link: Programmierung</translation></message><message><source>SEGGER J-Link: Erasing</source><translation>SEGGER J-Link: Löschen</translation></message><message><source>Could not start PowerShell to run the mikroProg Suite: %1</source><translation>PowerShell konnte nicht gestartet werden, um die mikroProg Suite auszuführen: %1</translation></message><message><source>The mikroProg Suite process crashed.</source><translation>Der mikroProg-Suite-Prozess ist abgestürzt.</translation></message></context>
+<message><source>SEGGER J-Link: Programming</source><translation>SEGGER J-Link: Programmierung</translation></message><message><source>SEGGER J-Link: Erasing</source><translation>SEGGER J-Link: Löschen</translation></message><message><source>Could not start PowerShell to run the mikroProg Suite: %1</source><translation>PowerShell konnte nicht gestartet werden, um die mikroProg Suite auszuführen: %1</translation></message><message><source>The mikroProg Suite process crashed.</source><translation>Der mikroProg-Suite-Prozess ist abgestürzt.</translation></message>
+    <message>
+        <source>Cancelled due to previous failure</source>
+        <translation>Wegen eines vorherigen Fehlers abgebrochen</translation>
+    </message>
+</context>
 <context>
     <name>Necto::JobProgressWidget</name>
     <message>
@@ -41685,7 +41895,16 @@ Beispiele
         <source>Components</source>
         <translation>Komponenten</translation>
     </message>
-<message><source>Library manager</source><translation>Bibliotheksmanager</translation></message><message><source>Version %1</source><translation>Version %1</translation></message><message><source>Libraries selected</source><translation>Bibliotheken ausgewählt</translation></message><message><source>To use them, add these includes to your code:</source><translation>Um sie zu verwenden, fügen Sie Ihrem Code diese Includes hinzu:</translation></message></context>
+<message><source>Library manager</source><translation>Bibliotheksmanager</translation></message><message><source>Version %1</source><translation>Version %1</translation></message><message><source>Libraries selected</source><translation>Bibliotheken ausgewählt</translation></message><message><source>To use them, add these includes to your code:</source><translation>Um sie zu verwenden, fügen Sie Ihrem Code diese Includes hinzu:</translation></message>
+    <message>
+        <source>Double-click a function to insert at cursor, or drag it into the editor</source>
+        <translation>Doppelklicken Sie auf eine Funktion, um sie an der Cursorposition einzufügen, oder ziehen Sie sie in den Editor</translation>
+    </message>
+    <message>
+        <source>Copy code</source>
+        <translation>Code kopieren</translation>
+    </message>
+</context>
 <context>
     <name>Necto::LicenseAgreementFrame</name>
     <message>
@@ -45440,6 +45659,14 @@ Bitte prüfen Sie Ihre Schreibweise.</translation>
 2. Auf „Schreiben“ klicken 
 3. AVR Flash schließen</translation>
     </message>
+    <message>
+        <source>No HEX file was found. Build the project first, then try again.</source>
+        <translation>Es wurde keine HEX-Datei gefunden. Erstellen Sie zuerst das Projekt und versuchen Sie es dann erneut.</translation>
+    </message>
+    <message>
+        <source>Programming failed.</source>
+        <translation>Programmieren fehlgeschlagen.</translation>
+    </message>
 </context>
 <context>
     <name>Necto::ProgressFrame</name>
@@ -46289,7 +46516,16 @@ Das Projekt wird zuerst gesichert. Bildschirme, die LVGL-Quellen, Ihre lv_conf.h
         <source>Open recent file</source>
         <translation>Zuletzt verwendete Datei öffnen</translation>
     </message>
-<message><source>Copying FreeRTOS kernel</source><translation>FreeRTOS-Kernel wird kopiert</translation></message><message><source> Error parsing project</source><translation> Fehler beim Parsen des Projekts</translation></message><message><source>  No configuration</source><translation>  Keine Konfiguration</translation></message><message><source>Importing project %1</source><translation>Projekt %1 wird importiert</translation></message></context>
+<message><source>Copying FreeRTOS kernel</source><translation>FreeRTOS-Kernel wird kopiert</translation></message><message><source> Error parsing project</source><translation> Fehler beim Parsen des Projekts</translation></message><message><source>  No configuration</source><translation>  Keine Konfiguration</translation></message><message><source>Importing project %1</source><translation>Projekt %1 wird importiert</translation></message>
+    <message>
+        <source>Failed to resolve project template.</source>
+        <translation>Die Projektvorlage konnte nicht ermittelt werden.</translation>
+    </message>
+    <message>
+        <source>Failed to create project template.</source>
+        <translation>Die Projektvorlage konnte nicht erstellt werden.</translation>
+    </message>
+</context>
 <context>
     <name>Necto::ProjectNamePage</name>
     <message>
@@ -46375,6 +46611,22 @@ Das Projekt wird zuerst gesichert. Bildschirme, die LVGL-Quellen, Ihre lv_conf.h
         <location filename="../interfaces/src/project_explorer/project_tree/project_node.cpp" line="+288" />
         <source>Active</source>
         <translation>Aktiv</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Unbekannt</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Keine</translation>
+    </message>
+    <message>
+        <source>Build type:</source>
+        <translation>Build-Typ:</translation>
+    </message>
+    <message>
+        <source>Target:</source>
+        <translation>Ziel:</translation>
     </message>
 </context>
 <context>
@@ -47590,6 +47842,50 @@ Stellen Sie sicher, dass die Variable CMAKE_BUILD_TYPE dem Feld "Build type" ent
         <location line="+50" />
         <source>To %1</source>
         <translation>Nach %1</translation>
+    </message>
+    <message>
+        <source>%1, done.</source>
+        <translation>%1, fertig.</translation>
+    </message>
+    <message>
+        <source>Receiving objects: %1% (%2/%3), %4 | %5/s</source>
+        <translation>Objekte werden empfangen: %1% (%2/%3), %4 | %5/s</translation>
+    </message>
+    <message>
+        <source>Writing objects: %1% (%2/%3), %4 | %5/s</source>
+        <translation>Objekte werden geschrieben: %1% (%2/%3), %4 | %5/s</translation>
+    </message>
+    <message>
+        <source>Resolving deltas: %1% (%2/%3)</source>
+        <translation>Deltas werden aufgelöst: %1% (%2/%3)</translation>
+    </message>
+    <message>
+        <source>[new tag]</source>
+        <translation>[neues Tag]</translation>
+    </message>
+    <message>
+        <source>[new branch]</source>
+        <translation>[neuer Branch]</translation>
+    </message>
+    <message>
+        <source>[deleted]</source>
+        <translation>[gelöscht]</translation>
+    </message>
+    <message>
+        <source>(forced update)</source>
+        <translation>(erzwungene Aktualisierung)</translation>
+    </message>
+    <message>
+        <source>[remote rejected] %1 (%2)</source>
+        <translation>[vom Remote abgelehnt] %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Counting objects: %1</source>
+        <translation>Objekte werden gezählt: %1</translation>
+    </message>
+    <message>
+        <source>Compressing objects: %1% (%2/%3)</source>
+        <translation>Objekte werden komprimiert: %1% (%2/%3)</translation>
     </message>
 </context>
 <context>
@@ -48887,7 +49183,28 @@ Dies reverted den Commit %2.</translation>
         <source>Redirect standard output to:</source>
         <translation>Standardausgabe umleiten an:</translation>
     </message>
-<message><source>Cancel</source><translation>Abbrechen</translation></message><message><source>Save</source><translation>Speichern</translation></message><message><source>Redirecting output through NECTO Studio uses one breakpoint, because NECTO reads MCU memory through GDB. Release builds always redirect standard output to UART.</source><translation>Das Umleiten der Ausgabe über NECTO Studio verwendet einen Breakpoint, da NECTO den MCU-Speicher über GDB liest. Release-Builds leiten die Standardausgabe immer an UART um.</translation></message><message><source>Libraries the project is built with.</source><translation>Bibliotheken, mit denen das Projekt erstellt wird.</translation></message><message><source>Libraries settings</source><translation>Bibliothekseinstellungen</translation></message><message><source>Redirect standard output to</source><translation>Standardausgabe umleiten nach</translation></message><message><source>SDK version</source><translation>SDK-Version</translation></message><message><source>Flatten GPIO</source><translation>GPIO abflachen</translation></message><message><source>How far GPIO access is flattened into direct register code.</source><translation>Wie weit der GPIO-Zugriff auf direkten Registercode abgeflacht wird.</translation></message></context>
+<message><source>Cancel</source><translation>Abbrechen</translation></message><message><source>Save</source><translation>Speichern</translation></message><message><source>Redirecting output through NECTO Studio uses one breakpoint, because NECTO reads MCU memory through GDB. Release builds always redirect standard output to UART.</source><translation>Das Umleiten der Ausgabe über NECTO Studio verwendet einen Breakpoint, da NECTO den MCU-Speicher über GDB liest. Release-Builds leiten die Standardausgabe immer an UART um.</translation></message><message><source>Libraries the project is built with.</source><translation>Bibliotheken, mit denen das Projekt erstellt wird.</translation></message><message><source>Libraries settings</source><translation>Bibliothekseinstellungen</translation></message><message><source>Redirect standard output to</source><translation>Standardausgabe umleiten nach</translation></message><message><source>SDK version</source><translation>SDK-Version</translation></message><message><source>Flatten GPIO</source><translation>GPIO abflachen</translation></message><message><source>How far GPIO access is flattened into direct register code.</source><translation>Wie weit der GPIO-Zugriff auf direkten Registercode abgeflacht wird.</translation></message>
+    <message>
+        <source>Ethernet stack</source>
+        <translation>Ethernet-Stack</translation>
+    </message>
+    <message>
+        <source>The TCP/IP stack mikroSDK's Ethernet libraries are built with.</source>
+        <translation>Der TCP/IP-Stack, mit dem die Ethernet-Bibliotheken von mikroSDK erstellt werden.</translation>
+    </message>
+    <message>
+        <source>LwIP</source>
+        <translation>LwIP</translation>
+    </message>
+    <message>
+        <source>CycloneTCP</source>
+        <translation>CycloneTCP</translation>
+    </message>
+    <message>
+        <source>Bare metal</source>
+        <translation>Bare Metal</translation>
+    </message>
+</context>
 <context>
     <name>Necto::ScmController</name>
     <message>
@@ -51163,7 +51480,12 @@ Dies reverted den Commit %2.</translation>
         <source>Open file</source>
         <translation>Datei öffnen</translation>
     </message>
-<message><source>Server connection</source><translation>Serververbindung</translation></message><message><source>IP address</source><translation>IP-Adresse</translation></message><message><source>SEGGER GDB server path</source><translation>Pfad des SEGGER-GDB-Servers</translation></message><message><source>Browse…</source><translation>Durchsuchen…</translation></message><message><source>Programmer settings</source><translation>Programmiergerät-Einstellungen</translation></message><message><source>Command line options</source><translation>Befehlszeilenoptionen</translation></message><message><source>J-Link GDB server address</source><translation>Adresse des J-Link-GDB-Servers</translation></message><message><source>Select executable</source><translation>Ausführbare Datei auswählen</translation></message><message><source>Port</source><translation>Port</translation></message></context>
+<message><source>Server connection</source><translation>Serververbindung</translation></message><message><source>IP address</source><translation>IP-Adresse</translation></message><message><source>SEGGER GDB server path</source><translation>Pfad des SEGGER-GDB-Servers</translation></message><message><source>Browse…</source><translation>Durchsuchen…</translation></message><message><source>Programmer settings</source><translation>Programmiergerät-Einstellungen</translation></message><message><source>Command line options</source><translation>Befehlszeilenoptionen</translation></message><message><source>J-Link GDB server address</source><translation>Adresse des J-Link-GDB-Servers</translation></message><message><source>Select executable</source><translation>Ausführbare Datei auswählen</translation></message><message><source>Port</source><translation>Port</translation></message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Alle Dateien (*)</translation>
+    </message>
+</context>
 <context>
     <name>Necto::SelectFileWidget</name>
     <message>
@@ -51659,6 +51981,10 @@ Dies reverted den Commit %2.</translation>
     • &lt;strong&gt;Installieren:&lt;/strong&gt; Zum Bearbeiten und Wiederverwenden verfügbar machen.&lt;/p&gt;
 &lt;/html&gt;
 </translation>
+    </message>
+    <message>
+        <source>Ethernet stack</source>
+        <translation>Ethernet-Stack</translation>
     </message>
 </context>
 <context>
@@ -53811,6 +54137,14 @@ Could not start %1: %2<byte value="xd" />
 </source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Could not start %1: %2</source>
+        <translation>%1 konnte nicht gestartet werden: %2</translation>
+    </message>
+    <message>
+        <source>No pseudo-terminal on this system (Windows 10 1809 or newer needed).</source>
+        <translation>Kein Pseudoterminal auf diesem System verfügbar (Windows 10 1809 oder neuer erforderlich).</translation>
+    </message>
 </context>
 <context>
     <name>Necto::TerminalView</name>
@@ -53991,7 +54325,12 @@ Could not start %1: %2<byte value="xd" />
         <source>Kill terminal</source>
         <translation>Terminal beenden</translation>
     </message>
-<message><source>Send the line</source><translation>Die Zeile senden</translation></message><message><source>Loop interval</source><translation>Schleifenintervall</translation></message><message><source>Stop sending in a loop</source><translation>Senden in Schleife stoppen</translation></message><message><source>How the typed text is sent: as ASCII characters or as hex bytes</source><translation>Wie der eingegebene Text gesendet wird: als ASCII-Zeichen oder als Hex-Bytes</translation></message><message><source>Loop</source><translation>Schleife</translation></message><message><source>Clear received data</source><translation>Empfangene Daten leeren</translation></message><message><source>Stop</source><translation>Stoppen</translation></message><message><source>Instant</source><translation>Sofort</translation></message><message><source>Send file…</source><translation>Datei senden…</translation></message><message><source>Send mode</source><translation>Sendemodus</translation></message><message><source>Send the line every loop interval</source><translation>Die Zeile in jedem Schleifenintervall senden</translation></message><message><source>Timestamps</source><translation>Zeitstempel</translation></message><message><source>Line ending</source><translation>Zeilenende</translation></message><message><source>Show the time each chunk of data arrived</source><translation>Die Ankunftszeit jedes Datenblocks anzeigen</translation></message><message><source>Send file</source><translation>Datei senden</translation></message><message><source>Send the contents of a file</source><translation>Den Inhalt einer Datei senden</translation></message><message><source>Display format</source><translation>Anzeigeformat</translation></message><message><source>Manual</source><translation>Manuell</translation></message><message><source>Manual: Send sends the line. Instant: every typed character is sent. Loop: Send repeats the line every interval.</source><translation>Manuell: „Senden“ sendet die Zeile. Sofort: Jedes eingegebene Zeichen wird gesendet. Schleife: „Senden“ wiederholt die Zeile in jedem Intervall.</translation></message><message><source>Received data</source><translation>Empfangene Daten</translation></message><message><source>Send data</source><translation>Daten senden</translation></message><message><source>Could not read %1</source><translation>%1 konnte nicht gelesen werden</translation></message><message><source>How received bytes are shown</source><translation>Wie empfangene Bytes angezeigt werden</translation></message></context>
+<message><source>Send the line</source><translation>Die Zeile senden</translation></message><message><source>Loop interval</source><translation>Schleifenintervall</translation></message><message><source>Stop sending in a loop</source><translation>Senden in Schleife stoppen</translation></message><message><source>How the typed text is sent: as ASCII characters or as hex bytes</source><translation>Wie der eingegebene Text gesendet wird: als ASCII-Zeichen oder als Hex-Bytes</translation></message><message><source>Loop</source><translation>Schleife</translation></message><message><source>Clear received data</source><translation>Empfangene Daten leeren</translation></message><message><source>Stop</source><translation>Stoppen</translation></message><message><source>Instant</source><translation>Sofort</translation></message><message><source>Send file…</source><translation>Datei senden…</translation></message><message><source>Send mode</source><translation>Sendemodus</translation></message><message><source>Send the line every loop interval</source><translation>Die Zeile in jedem Schleifenintervall senden</translation></message><message><source>Timestamps</source><translation>Zeitstempel</translation></message><message><source>Line ending</source><translation>Zeilenende</translation></message><message><source>Show the time each chunk of data arrived</source><translation>Die Ankunftszeit jedes Datenblocks anzeigen</translation></message><message><source>Send file</source><translation>Datei senden</translation></message><message><source>Send the contents of a file</source><translation>Den Inhalt einer Datei senden</translation></message><message><source>Display format</source><translation>Anzeigeformat</translation></message><message><source>Manual</source><translation>Manuell</translation></message><message><source>Manual: Send sends the line. Instant: every typed character is sent. Loop: Send repeats the line every interval.</source><translation>Manuell: „Senden“ sendet die Zeile. Sofort: Jedes eingegebene Zeichen wird gesendet. Schleife: „Senden“ wiederholt die Zeile in jedem Intervall.</translation></message><message><source>Received data</source><translation>Empfangene Daten</translation></message><message><source>Send data</source><translation>Daten senden</translation></message><message><source>Could not read %1</source><translation>%1 konnte nicht gelesen werden</translation></message><message><source>How received bytes are shown</source><translation>Wie empfangene Bytes angezeigt werden</translation></message>
+    <message>
+        <source>Process exited with code %1. Press Enter to restart.</source>
+        <translation>Prozess mit Code %1 beendet. Zum Neustarten Enter drücken.</translation>
+    </message>
+</context>
 <context>
     <name>Necto::TextEdit</name>
     <message>
@@ -55008,6 +55347,30 @@ Could not start %1: %2<byte value="xd" />
         <location line="+1" />
         <source>Monitor I²C, SPI, UART, and GPIO signals on an interactive timeline.</source>
         <translation>I²C-, SPI-, UART- und GPIO-Signale auf einer interaktiven Zeitleiste überwachen.</translation>
+    </message>
+    <message>
+        <source>Truncated trace record at offset %1.</source>
+        <translation>Abgeschnittener Trace-Datensatz bei Offset %1.</translation>
+    </message>
+    <message>
+        <source>Unsupported trace format version %1.</source>
+        <translation>Nicht unterstützte Version des Trace-Formats: %1.</translation>
+    </message>
+    <message>
+        <source>Trace data before the trace header.</source>
+        <translation>Trace-Daten vor dem Trace-Header.</translation>
+    </message>
+    <message>
+        <source>Unknown trace record type 0x%1 at offset %2.</source>
+        <translation>Unbekannter Trace-Datensatztyp 0x%1 bei Offset %2.</translation>
+    </message>
+    <message>
+        <source>The firmware is paused</source>
+        <translation>Die Firmware ist angehalten</translation>
+    </message>
+    <message>
+        <source>Trace captures only while the firmware runs. Press Play (F6) to continue and see activity.</source>
+        <translation>Trace zeichnet nur auf, während die Firmware läuft. Drücken Sie Play (F6), um fortzufahren und die Aktivität zu sehen.</translation>
     </message>
 </context>
 <context>
@@ -61672,6 +62035,14 @@ Bitte prüfen Sie Ihre Schreibweise.</translation>
 2. Click on Write
 3. Schließen AVR Flash</translation>
     </message>
+    <message>
+        <source>No HEX file was found. Build the project first, then try again.</source>
+        <translation>Es wurde keine HEX-Datei gefunden. Erstellen Sie zuerst das Projekt und versuchen Sie es dann erneut.</translation>
+    </message>
+    <message>
+        <source>Programming failed.</source>
+        <translation>Programmieren fehlgeschlagen.</translation>
+    </message>
 </context>
 <context>
     <name>ProgressFrame</name>
@@ -62382,7 +62753,16 @@ Bitte prüfen Sie Ihre Schreibweise.</translation>
 
 The project is backed up first. Screens, the LVGL sources, your lv_conf.h settings and unchanged template files are updated; what needs your attention is listed in LVGL9_MIGRATION.md.</source><translation>„%1“ verwendet LVGL 8, das in NECTO nicht mehr entworfen oder erstellt werden kann.
 
-Das Projekt wird zuerst gesichert. Bildschirme, die LVGL-Quellen, Ihre lv_conf.h-Einstellungen und unveränderte Vorlagendateien werden aktualisiert; was Ihre Aufmerksamkeit erfordert, ist in LVGL9_MIGRATION.md aufgeführt.</translation></message><message><source>Browse and manage the files of your projects.</source><translation>Die Dateien Ihrer Projekte durchsuchen und verwalten.</translation></message><message><source>"%1" is empty or not a valid ZIP archive. Check the file, or choose another archive.</source><translation>„%1“ ist leer oder kein gültiges ZIP-Archiv. Prüfen Sie die Datei oder wählen Sie ein anderes Archiv.</translation></message><message><source>Click to edit configuration</source><translation>Klicken, um die Konfiguration zu bearbeiten</translation></message><message><source>Programmer</source><translation>Programmiergerät</translation></message><message><source>MCU name copied to clipboard</source><translation>MCU-Name in die Zwischenablage kopiert</translation></message><message><source>Compiler</source><translation>Compiler</translation></message><message><source>MCU</source><translation>MCU</translation></message><message><source>Projects</source><translation>Projekte</translation></message><message><source>Install configuration</source><translation>Konfiguration installieren</translation></message><message><source>Choose another configuration</source><translation>Andere Konfiguration auswählen</translation></message><message><source>Overwrite CMake project?</source><translation>CMake-Projekt überschreiben?</translation></message><message><source>New project…</source><translation>Neues Projekt…</translation></message><message><source>"%1" does not contain a project file (CMakeLists.txt). Its contents were extracted to %2.</source><translation>„%1“ enthält keine Projektdatei (CMakeLists.txt). Der Inhalt wurde nach %2 extrahiert.</translation></message><message><source>Standard output</source><translation>Standardausgabe</translation></message><message><source>SDK</source><translation>SDK</translation></message><message><source>Configuration locked. Disconnect from Remote Board Farm to modify.</source><translation>Konfiguration gesperrt. Zum Ändern von Remote Board Farm trennen.</translation></message><message><source>Import and open</source><translation>Importieren und öffnen</translation></message><message><source>Not available in LVGL 9: %1</source><translation>In LVGL 9 nicht verfügbar: %1</translation></message><message><source>Edit code only</source><translation>Nur Code bearbeiten</translation></message><message><source>Display</source><translation>Display</translation></message><message><source>Open an existing project</source><translation>Ein vorhandenes Projekt öffnen</translation></message><message><source>"%1" contains a NECTO project. It will be extracted to %2 and opened.</source><translation>„%1“ enthält ein NECTO-Projekt. Es wird nach %2 extrahiert und geöffnet.</translation></message><message><source>Overwrite</source><translation>Überschreiben</translation></message><message><source>Clock</source><translation>Takt</translation></message></context>
+Das Projekt wird zuerst gesichert. Bildschirme, die LVGL-Quellen, Ihre lv_conf.h-Einstellungen und unveränderte Vorlagendateien werden aktualisiert; was Ihre Aufmerksamkeit erfordert, ist in LVGL9_MIGRATION.md aufgeführt.</translation></message><message><source>Browse and manage the files of your projects.</source><translation>Die Dateien Ihrer Projekte durchsuchen und verwalten.</translation></message><message><source>"%1" is empty or not a valid ZIP archive. Check the file, or choose another archive.</source><translation>„%1“ ist leer oder kein gültiges ZIP-Archiv. Prüfen Sie die Datei oder wählen Sie ein anderes Archiv.</translation></message><message><source>Click to edit configuration</source><translation>Klicken, um die Konfiguration zu bearbeiten</translation></message><message><source>Programmer</source><translation>Programmiergerät</translation></message><message><source>MCU name copied to clipboard</source><translation>MCU-Name in die Zwischenablage kopiert</translation></message><message><source>Compiler</source><translation>Compiler</translation></message><message><source>MCU</source><translation>MCU</translation></message><message><source>Projects</source><translation>Projekte</translation></message><message><source>Install configuration</source><translation>Konfiguration installieren</translation></message><message><source>Choose another configuration</source><translation>Andere Konfiguration auswählen</translation></message><message><source>Overwrite CMake project?</source><translation>CMake-Projekt überschreiben?</translation></message><message><source>New project…</source><translation>Neues Projekt…</translation></message><message><source>"%1" does not contain a project file (CMakeLists.txt). Its contents were extracted to %2.</source><translation>„%1“ enthält keine Projektdatei (CMakeLists.txt). Der Inhalt wurde nach %2 extrahiert.</translation></message><message><source>Standard output</source><translation>Standardausgabe</translation></message><message><source>SDK</source><translation>SDK</translation></message><message><source>Configuration locked. Disconnect from Remote Board Farm to modify.</source><translation>Konfiguration gesperrt. Zum Ändern von Remote Board Farm trennen.</translation></message><message><source>Import and open</source><translation>Importieren und öffnen</translation></message><message><source>Not available in LVGL 9: %1</source><translation>In LVGL 9 nicht verfügbar: %1</translation></message><message><source>Edit code only</source><translation>Nur Code bearbeiten</translation></message><message><source>Display</source><translation>Display</translation></message><message><source>Open an existing project</source><translation>Ein vorhandenes Projekt öffnen</translation></message><message><source>"%1" contains a NECTO project. It will be extracted to %2 and opened.</source><translation>„%1“ enthält ein NECTO-Projekt. Es wird nach %2 extrahiert und geöffnet.</translation></message><message><source>Overwrite</source><translation>Überschreiben</translation></message><message><source>Clock</source><translation>Takt</translation></message>
+    <message>
+        <source>Failed to resolve project template.</source>
+        <translation>Die Projektvorlage konnte nicht ermittelt werden.</translation>
+    </message>
+    <message>
+        <source>Failed to create project template.</source>
+        <translation>Die Projektvorlage konnte nicht erstellt werden.</translation>
+    </message>
+</context>
 <context>
     <name>ProjectNamePage</name>
     <message>
@@ -62888,6 +63268,74 @@ RAM: &gt; 48 kB</translation>
     <message>
         <source>Static library</source>
         <translation>Statische Bibliothek</translation>
+    </message>
+    <message>
+        <source>Create a FreeRTOS project with a single blinking-LED task. Suitable as a starting point for RTOS-based development.</source>
+        <translation>Erstellen Sie ein FreeRTOS-Projekt mit einem einzelnen Task, der eine LED blinken lässt. Geeignet als Ausgangspunkt für die RTOS-basierte Entwicklung.</translation>
+    </message>
+    <message>
+        <source>**CMakeLists.txt:** Configuration file to build your project.
+**main.c:** Entry point that starts the FreeRTOS scheduler.
+**app/app_freertos.c:** Blinky task implementation.
+**app/app_freertos.h:** Task declarations.
+**config/FreeRTOSConfig.h:** FreeRTOS kernel configuration.</source>
+        <translation>**CMakeLists.txt:** Konfigurationsdatei zum Erstellen Ihres Projekts.
+**main.c:** Einstiegspunkt, der den FreeRTOS-Scheduler startet.
+**app/app_freertos.c:** Implementierung des Blinky-Tasks.
+**app/app_freertos.h:** Task-Deklarationen.
+**config/FreeRTOSConfig.h:** Konfiguration des FreeRTOS-Kernels.</translation>
+    </message>
+    <message>
+        <source>FreeRTOS: Add the package via the Library Manager before building.</source>
+        <translation>FreeRTOS: Fügen Sie das Paket vor dem Erstellen über den Bibliotheksmanager hinzu.</translation>
+    </message>
+    <message>
+        <source>Create complex user interfaces for 32-bit microcontrollers with the powerful LVGL library, driven by a FreeRTOS LVGL task.</source>
+        <translation>Erstellen Sie komplexe Benutzeroberflächen für 32-Bit-Mikrocontroller mit der leistungsstarken LVGL-Bibliothek, gesteuert von einem FreeRTOS-LVGL-Task.</translation>
+    </message>
+    <message>
+        <source>**CMakeLists.txt:** Configuration file for building your project.
+**main.c:** Entry point that starts the FreeRTOS scheduler.
+**app/app_freertos.c:** LVGL task driving lv_tick_inc, touch polling and rendering.
+**app/app_freertos.h:** Task declarations.
+**config/FreeRTOSConfig.h:** FreeRTOS kernel configuration.
+**main_screen.mscr:** A blank main screen.
+**main_screen.c:** Source file with code for screen initialization.</source>
+        <translation>**CMakeLists.txt:** Konfigurationsdatei zum Erstellen Ihres Projekts.
+**main.c:** Einstiegspunkt, der den FreeRTOS-Scheduler startet.
+**app/app_freertos.c:** LVGL-Task für lv_tick_inc, Touch-Abfrage und Rendering.
+**app/app_freertos.h:** Task-Deklarationen.
+**config/FreeRTOSConfig.h:** Konfiguration des FreeRTOS-Kernels.
+**main_screen.mscr:** Ein leerer Hauptbildschirm.
+**main_screen.c:** Quelldatei mit Code für die Bildschirminitialisierung.</translation>
+    </message>
+    <message>
+        <source>Create complex LVGL user interfaces for 32-bit microcontrollers, driven by a FreeRTOS task.</source>
+        <translation>Erstellen Sie komplexe LVGL-Benutzeroberflächen für 32-Bit-Mikrocontroller, gesteuert von einem FreeRTOS-Task.</translation>
+    </message>
+    <message>
+        <source>**CMakeLists.txt:** Build setup.
+**main.c:** Starts the scheduler.
+**app/app_freertos.c/.h:** LVGL task: tick, touch and rendering.
+**config/FreeRTOSConfig.h:** Kernel configuration.
+**main_screen.mscr/.c:** Blank main screen and its init code.</source>
+        <translation>**CMakeLists.txt:** Build-Einrichtung.
+**main.c:** Startet den Scheduler.
+**app/app_freertos.c/.h:** LVGL-Task: Tick, Touch und Rendering.
+**config/FreeRTOSConfig.h:** Kernel-Konfiguration.
+**main_screen.mscr/.c:** Leerer Hauptbildschirm und sein Initialisierungscode.</translation>
+    </message>
+    <message>
+        <source>mikroSDK
+Clock: &gt; 64 MHz
+Flash/ROM: &gt; 200 kB
+RAM: &gt; 48 kB
+FreeRTOS: Add the package via the Library Manager before building.</source>
+        <translation>mikroSDK
+Takt: &gt; 64 MHz
+Flash/ROM: &gt; 200 kB
+RAM: &gt; 48 kB
+FreeRTOS: Fügen Sie das Paket vor dem Erstellen über den Bibliotheksmanager hinzu.</translation>
     </message>
 </context>
 <context>
@@ -63523,6 +63971,14 @@ Stellen Sie sicher, dass die Variable CMAKE_BUILD_TYPE dem Feld "Build type" ent
     <message>
         <source>Application output</source>
         <translation>Anwendungsausgabe</translation>
+    </message>
+    <message>
+        <source>OpenGL initialization failed.</source>
+        <translation>OpenGL-Initialisierung fehlgeschlagen.</translation>
+    </message>
+    <message>
+        <source>A hardware OpenGL renderer is unavailable.</source>
+        <translation>Es ist kein Hardware-OpenGL-Renderer verfügbar.</translation>
     </message>
 </context>
 <context>
@@ -64210,7 +64666,52 @@ Stellen Sie sicher, dass die Variable CMAKE_BUILD_TYPE dem Feld "Build type" ent
         <source>To %1</source>
         <translation>Nach %1</translation>
     </message>
-<message><source>Remember credentials in: %1</source><translation>Zugangsdaten speichern in: %1</translation></message><message><source>HTTPS credentials</source><translation>HTTPS-Zugangsdaten</translation></message><message><source>Continue</source><translation>Fortsetzen</translation></message><message><source>The authenticity of host &lt;b&gt;%1&lt;/b&gt; can't be established.&lt;br/&gt;&lt;br/&gt;%2 key fingerprint:&lt;br/&gt;&lt;code&gt;%3&lt;/code&gt;&lt;br/&gt;&lt;br/&gt;Compare it with the fingerprint the host publishes. Connecting adds this host to %4, so you are not asked again.</source><translation>Die Echtheit des Hosts &lt;b&gt;%1&lt;/b&gt; kann nicht bestätigt werden.&lt;br/&gt;&lt;br/&gt;%2-Schlüssel-Fingerabdruck:&lt;br/&gt;&lt;code&gt;%3&lt;/code&gt;&lt;br/&gt;&lt;br/&gt;Vergleichen Sie ihn mit dem Fingerabdruck, den der Host veröffentlicht. Beim Verbinden wird dieser Host zu %4 hinzugefügt, sodass Sie nicht erneut gefragt werden.</translation></message><message><source>Trust and connect</source><translation>Vertrauen und verbinden</translation></message><message><source>&lt;b&gt;Note:&lt;/b&gt; GitHub does not accept account passwords here. Use a &lt;a href='https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens'&gt;personal access token&lt;/a&gt; in the password field instead.</source><translation>&lt;b&gt;Hinweis:&lt;/b&gt; GitHub akzeptiert hier keine Kontopasswörter. Verwenden Sie im Passwortfeld stattdessen ein &lt;a href='https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens'&gt;persönliches Zugriffstoken&lt;/a&gt;.</translation></message><message><source>authentication required</source><translation>Authentifizierung erforderlich</translation></message><message><source>Connect to an unknown SSH host?</source><translation>Mit unbekanntem SSH-Host verbinden?</translation></message><message><source>Sign in</source><translation>Anmelden</translation></message><message><source>No system keyring was found: remembered credentials are stored without encryption. Set up a Git credential helper to keep them safe.</source><translation>Es wurde kein System-Schlüsselbund gefunden: Gespeicherte Zugangsdaten werden unverschlüsselt abgelegt. Richten Sie einen Git-Credential-Helper ein, um sie zu schützen.</translation></message><message><source>SSH interactive authentication</source><translation>Interaktive SSH-Authentifizierung</translation></message><message><source>SSH passphrase</source><translation>SSH-Passphrase</translation></message></context>
+<message><source>Remember credentials in: %1</source><translation>Zugangsdaten speichern in: %1</translation></message><message><source>HTTPS credentials</source><translation>HTTPS-Zugangsdaten</translation></message><message><source>Continue</source><translation>Fortsetzen</translation></message><message><source>The authenticity of host &lt;b&gt;%1&lt;/b&gt; can't be established.&lt;br/&gt;&lt;br/&gt;%2 key fingerprint:&lt;br/&gt;&lt;code&gt;%3&lt;/code&gt;&lt;br/&gt;&lt;br/&gt;Compare it with the fingerprint the host publishes. Connecting adds this host to %4, so you are not asked again.</source><translation>Die Echtheit des Hosts &lt;b&gt;%1&lt;/b&gt; kann nicht bestätigt werden.&lt;br/&gt;&lt;br/&gt;%2-Schlüssel-Fingerabdruck:&lt;br/&gt;&lt;code&gt;%3&lt;/code&gt;&lt;br/&gt;&lt;br/&gt;Vergleichen Sie ihn mit dem Fingerabdruck, den der Host veröffentlicht. Beim Verbinden wird dieser Host zu %4 hinzugefügt, sodass Sie nicht erneut gefragt werden.</translation></message><message><source>Trust and connect</source><translation>Vertrauen und verbinden</translation></message><message><source>&lt;b&gt;Note:&lt;/b&gt; GitHub does not accept account passwords here. Use a &lt;a href='https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens'&gt;personal access token&lt;/a&gt; in the password field instead.</source><translation>&lt;b&gt;Hinweis:&lt;/b&gt; GitHub akzeptiert hier keine Kontopasswörter. Verwenden Sie im Passwortfeld stattdessen ein &lt;a href='https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens'&gt;persönliches Zugriffstoken&lt;/a&gt;.</translation></message><message><source>authentication required</source><translation>Authentifizierung erforderlich</translation></message><message><source>Connect to an unknown SSH host?</source><translation>Mit unbekanntem SSH-Host verbinden?</translation></message><message><source>Sign in</source><translation>Anmelden</translation></message><message><source>No system keyring was found: remembered credentials are stored without encryption. Set up a Git credential helper to keep them safe.</source><translation>Es wurde kein System-Schlüsselbund gefunden: Gespeicherte Zugangsdaten werden unverschlüsselt abgelegt. Richten Sie einen Git-Credential-Helper ein, um sie zu schützen.</translation></message><message><source>SSH interactive authentication</source><translation>Interaktive SSH-Authentifizierung</translation></message><message><source>SSH passphrase</source><translation>SSH-Passphrase</translation></message>
+    <message>
+        <source>%1, done.</source>
+        <translation>%1, fertig.</translation>
+    </message>
+    <message>
+        <source>Receiving objects: %1% (%2/%3), %4 | %5/s</source>
+        <translation>Objekte werden empfangen: %1% (%2/%3), %4 | %5/s</translation>
+    </message>
+    <message>
+        <source>Writing objects: %1% (%2/%3), %4 | %5/s</source>
+        <translation>Objekte werden geschrieben: %1% (%2/%3), %4 | %5/s</translation>
+    </message>
+    <message>
+        <source>Resolving deltas: %1% (%2/%3)</source>
+        <translation>Deltas werden aufgelöst: %1% (%2/%3)</translation>
+    </message>
+    <message>
+        <source>[new tag]</source>
+        <translation>[neues Tag]</translation>
+    </message>
+    <message>
+        <source>[new branch]</source>
+        <translation>[neuer Branch]</translation>
+    </message>
+    <message>
+        <source>[deleted]</source>
+        <translation>[gelöscht]</translation>
+    </message>
+    <message>
+        <source>(forced update)</source>
+        <translation>(erzwungene Aktualisierung)</translation>
+    </message>
+    <message>
+        <source>[remote rejected] %1 (%2)</source>
+        <translation>[vom Remote abgelehnt] %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Counting objects: %1</source>
+        <translation>Objekte werden gezählt: %1</translation>
+    </message>
+    <message>
+        <source>Compressing objects: %1% (%2/%3)</source>
+        <translation>Objekte werden komprimiert: %1% (%2/%3)</translation>
+    </message>
+</context>
 <context>
     <name>RemoteDialog</name>
     <message>
@@ -65583,6 +66084,26 @@ Dies reverted den Commit %2.</translation>
         <source>Save</source>
         <translation>Speichern</translation>
     </message>
+    <message>
+        <source>Ethernet stack</source>
+        <translation>Ethernet-Stack</translation>
+    </message>
+    <message>
+        <source>The TCP/IP stack mikroSDK's Ethernet libraries are built with.</source>
+        <translation>Der TCP/IP-Stack, mit dem die Ethernet-Bibliotheken von mikroSDK erstellt werden.</translation>
+    </message>
+    <message>
+        <source>LwIP</source>
+        <translation>LwIP</translation>
+    </message>
+    <message>
+        <source>CycloneTCP</source>
+        <translation>CycloneTCP</translation>
+    </message>
+    <message>
+        <source>Bare metal</source>
+        <translation>Bare Metal</translation>
+    </message>
 </context>
 <context>
     <name>ScmSettingsDialog</name>
@@ -66075,6 +66596,10 @@ Dies reverted den Commit %2.</translation>
         <location line="-2" />
         <source>Open file</source>
         <translation>Datei öffnen</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Alle Dateien (*)</translation>
     </message>
 </context>
 <context>
@@ -69401,7 +69926,12 @@ x (Anzahl) bestimmt die maximale Anzahl der angezeigten Dateien</translation>
         <source>All files (*)</source>
         <translation>All Dateien (*)</translation>
     </message>
-<message><source>Clear</source><translation>Leeren</translation></message><message><source>Kill terminal</source><translation>Terminal beenden</translation></message><message><source>Paste</source><translation>Einfügen</translation></message><message><source>Restart</source><translation>Neustart</translation></message><message><source>Split terminal</source><translation>Terminal teilen</translation></message><message><source>Copy</source><translation>Kopieren</translation></message></context>
+<message><source>Clear</source><translation>Leeren</translation></message><message><source>Kill terminal</source><translation>Terminal beenden</translation></message><message><source>Paste</source><translation>Einfügen</translation></message><message><source>Restart</source><translation>Neustart</translation></message><message><source>Split terminal</source><translation>Terminal teilen</translation></message><message><source>Copy</source><translation>Kopieren</translation></message>
+    <message>
+        <source>Process exited with code %1. Press Enter to restart.</source>
+        <translation>Prozess mit Code %1 beendet. Zum Neustarten Enter drücken.</translation>
+    </message>
+</context>
 <context>
     <name>TextEdit</name>
     <message>
@@ -70478,7 +71008,32 @@ x (Anzahl) bestimmt die maximale Anzahl der angezeigten Dateien</translation>
         <source>From a recording</source>
         <translation>Aus einer Aufzeichnung</translation>
     </message>
-<message><source>Trace works with %1 MCUs.</source><translation>Trace funktioniert mit %1-MCUs.</translation></message><message><source>Nothing was recorded</source><translation>Es wurde nichts aufgezeichnet</translation></message><message><source>Its libraries were built without the trace. Rebuild the configuration (Configure project, Edit), or update mikroSDK.</source><translation>Die Bibliotheken wurden ohne Trace erstellt. Erstellen Sie die Konfiguration neu (Projekt konfigurieren, Bearbeiten) oder aktualisieren Sie mikroSDK.</translation></message><message><source>Reading the project's libraries…</source><translation>Bibliotheken des Projekts werden gelesen…</translation></message><message><source>Monitor I²C, SPI, UART, and GPIO signals on an interactive timeline.</source><translation>I²C-, SPI-, UART- und GPIO-Signale auf einer interaktiven Zeitleiste überwachen.</translation></message><message><source>The firmware is paused. Continue (F6) to run it and capture its activity.</source><translation>Die Firmware ist angehalten. Fahren Sie fort (F6), um sie auszuführen und ihre Aktivität zu erfassen.</translation></message><message><source>Visualize your firmware activity</source><translation>Visualisieren Sie Ihre Firmware-Aktivität</translation></message><message><source>1 byte not kept</source><translation>1 Byte nicht aufbewahrt</translation></message><message><source>1 change</source><translation>1 Änderung</translation></message><message><source>Open a project to see its I2C, SPI, UART and pin activity on a timeline.</source><translation>Öffnen Sie ein Projekt, um seine I2C-, SPI-, UART- und Pin-Aktivität auf einer Zeitleiste zu sehen.</translation></message><message><source>Trace is on for %1</source><translation>Trace ist für %1 aktiviert</translation></message><message><source>1 transfer</source><translation>1 Übertragung</translation></message><message><source>Trace isn't available with %1</source><translation>Trace ist mit %1 nicht verfügbar</translation></message><message><source>This recording is empty: the session ended before any trace data arrived.</source><translation>Diese Aufzeichnung ist leer: Die Sitzung endete, bevor Trace-Daten eintrafen.</translation></message><message><source>This firmware was built without trace. Stop debugging, then start it again to rebuild it.</source><translation>Diese Firmware wurde ohne Trace erstellt. Beenden Sie das Debuggen und starten Sie es erneut, um sie neu zu erstellen.</translation></message><message><source>Trace needs GCC, Clang or XC32. Choose one in the project's configuration.</source><translation>Trace erfordert GCC, Clang oder XC32. Wählen Sie einen davon in der Konfiguration des Projekts.</translation></message><message><source>Start debugging to capture your firmware's bus and pin activity.</source><translation>Starten Sie das Debuggen, um die Bus- und Pin-Aktivität Ihrer Firmware zu erfassen.</translation></message><message><source>Trace isn't available for %1</source><translation>Trace ist für %1 nicht verfügbar</translation></message><message><source>Trace isn't in this configuration yet</source><translation>Trace ist noch nicht in dieser Konfiguration enthalten</translation></message><message><source>No project open</source><translation>Kein Projekt geöffnet</translation></message><message><source>Starting: building and flashing the board…</source><translation>Start: Erstellen und Platine flashen…</translation></message><message><source>1 record</source><translation>1 Eintrag</translation></message><message><source>Waiting for the first trace data from the firmware…</source><translation>Warten auf die ersten Trace-Daten von der Firmware…</translation></message><message><source>Turn it off so the project builds.</source><translation>Deaktivieren Sie Trace, damit das Projekt erstellt werden kann.</translation></message></context>
+<message><source>Trace works with %1 MCUs.</source><translation>Trace funktioniert mit %1-MCUs.</translation></message><message><source>Nothing was recorded</source><translation>Es wurde nichts aufgezeichnet</translation></message><message><source>Its libraries were built without the trace. Rebuild the configuration (Configure project, Edit), or update mikroSDK.</source><translation>Die Bibliotheken wurden ohne Trace erstellt. Erstellen Sie die Konfiguration neu (Projekt konfigurieren, Bearbeiten) oder aktualisieren Sie mikroSDK.</translation></message><message><source>Reading the project's libraries…</source><translation>Bibliotheken des Projekts werden gelesen…</translation></message><message><source>Monitor I²C, SPI, UART, and GPIO signals on an interactive timeline.</source><translation>I²C-, SPI-, UART- und GPIO-Signale auf einer interaktiven Zeitleiste überwachen.</translation></message><message><source>The firmware is paused. Continue (F6) to run it and capture its activity.</source><translation>Die Firmware ist angehalten. Fahren Sie fort (F6), um sie auszuführen und ihre Aktivität zu erfassen.</translation></message><message><source>Visualize your firmware activity</source><translation>Visualisieren Sie Ihre Firmware-Aktivität</translation></message><message><source>1 byte not kept</source><translation>1 Byte nicht aufbewahrt</translation></message><message><source>1 change</source><translation>1 Änderung</translation></message><message><source>Open a project to see its I2C, SPI, UART and pin activity on a timeline.</source><translation>Öffnen Sie ein Projekt, um seine I2C-, SPI-, UART- und Pin-Aktivität auf einer Zeitleiste zu sehen.</translation></message><message><source>Trace is on for %1</source><translation>Trace ist für %1 aktiviert</translation></message><message><source>1 transfer</source><translation>1 Übertragung</translation></message><message><source>Trace isn't available with %1</source><translation>Trace ist mit %1 nicht verfügbar</translation></message><message><source>This recording is empty: the session ended before any trace data arrived.</source><translation>Diese Aufzeichnung ist leer: Die Sitzung endete, bevor Trace-Daten eintrafen.</translation></message><message><source>This firmware was built without trace. Stop debugging, then start it again to rebuild it.</source><translation>Diese Firmware wurde ohne Trace erstellt. Beenden Sie das Debuggen und starten Sie es erneut, um sie neu zu erstellen.</translation></message><message><source>Trace needs GCC, Clang or XC32. Choose one in the project's configuration.</source><translation>Trace erfordert GCC, Clang oder XC32. Wählen Sie einen davon in der Konfiguration des Projekts.</translation></message><message><source>Start debugging to capture your firmware's bus and pin activity.</source><translation>Starten Sie das Debuggen, um die Bus- und Pin-Aktivität Ihrer Firmware zu erfassen.</translation></message><message><source>Trace isn't available for %1</source><translation>Trace ist für %1 nicht verfügbar</translation></message><message><source>Trace isn't in this configuration yet</source><translation>Trace ist noch nicht in dieser Konfiguration enthalten</translation></message><message><source>No project open</source><translation>Kein Projekt geöffnet</translation></message><message><source>Starting: building and flashing the board…</source><translation>Start: Erstellen und Platine flashen…</translation></message><message><source>1 record</source><translation>1 Eintrag</translation></message><message><source>Waiting for the first trace data from the firmware…</source><translation>Warten auf die ersten Trace-Daten von der Firmware…</translation></message><message><source>Turn it off so the project builds.</source><translation>Deaktivieren Sie Trace, damit das Projekt erstellt werden kann.</translation></message>
+    <message>
+        <source>Truncated trace record at offset %1.</source>
+        <translation>Abgeschnittener Trace-Datensatz bei Offset %1.</translation>
+    </message>
+    <message>
+        <source>Unsupported trace format version %1.</source>
+        <translation>Nicht unterstützte Version des Trace-Formats: %1.</translation>
+    </message>
+    <message>
+        <source>Trace data before the trace header.</source>
+        <translation>Trace-Daten vor dem Trace-Header.</translation>
+    </message>
+    <message>
+        <source>Unknown trace record type 0x%1 at offset %2.</source>
+        <translation>Unbekannter Trace-Datensatztyp 0x%1 bei Offset %2.</translation>
+    </message>
+    <message>
+        <source>The firmware is paused</source>
+        <translation>Die Firmware ist angehalten</translation>
+    </message>
+    <message>
+        <source>Trace captures only while the firmware runs. Press Play (F6) to continue and see activity.</source>
+        <translation>Trace zeichnet nur auf, während die Firmware läuft. Drücken Sie Play (F6), um fortzufahren und die Aktivität zu sehen.</translation>
+    </message>
+</context>
 <context>
     <name>Trace::BusRenderer</name>
     <message>
@@ -75896,6 +76451,22 @@ Möchten Sie die Seite neu laden?</translation>
         <source>Active</source>
         <translation>Aktiv</translation>
     </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Unbekannt</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Keine</translation>
+    </message>
+    <message>
+        <source>Build type:</source>
+        <translation>Build-Typ:</translation>
+    </message>
+    <message>
+        <source>Target:</source>
+        <translation>Ziel:</translation>
+    </message>
 </context>
 <context>
     <name>Necto::NectoInstaller</name>
@@ -76503,6 +77074,14 @@ Could not start %1: %2<byte value="xd" />
 </source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Could not start %1: %2</source>
+        <translation>%1 konnte nicht gestartet werden: %2</translation>
+    </message>
+    <message>
+        <source>No pseudo-terminal on this system (Windows 10 1809 or newer needed).</source>
+        <translation>Kein Pseudoterminal auf diesem System verfügbar (Windows 10 1809 oder neuer erforderlich).</translation>
+    </message>
 </context>
 <context>
     <name>Necto::ItemDelegate</name>
@@ -76841,6 +77420,58 @@ Could not start %1: %2<byte value="xd" />
         <location filename="../plugins/programers/codegrip/src/codegrip.cpp" line="+709" />
         <source>Error: %1</source>
         <translation>Fehler: %1</translation>
+    </message>
+    <message>
+        <source>GDB server took too long to respond</source>
+        <translation>Der GDB-Server hat nicht rechtzeitig geantwortet</translation>
+    </message>
+    <message>
+        <source>Could not start server.</source>
+        <translation>Der Server konnte nicht gestartet werden.</translation>
+    </message>
+    <message>
+        <source>GDB server error: %1.</source>
+        <translation>GDB-Serverfehler: %1.</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server (%1) will be used.</source>
+        <translation>Der CODEGRIP-GDB-Server (%1) wird verwendet.</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server not found. Please check server path in your configuration.</source>
+        <translation>CODEGRIP-GDB-Server nicht gefunden. Prüfen Sie den Serverpfad in Ihrer Konfiguration.</translation>
+    </message>
+    <message>
+        <source>Install CODEGRIP GDB Server via Package Manager.</source>
+        <translation>Installieren Sie den CODEGRIP-GDB-Server über den Paketmanager.</translation>
+    </message>
+    <message>
+        <source>No free port for the CODEGRIP GDB server.</source>
+        <translation>Kein freier Port für den CODEGRIP-GDB-Server.</translation>
+    </message>
+    <message>
+        <source>Error starting local server. %1</source>
+        <translation>Fehler beim Starten des lokalen Servers. %1</translation>
+    </message>
+    <message>
+        <source>The CODEGRIP GDB server was not started by NECTO Studio and cannot be stopped from here; the operation continues on the probe.</source>
+        <translation>Der CODEGRIP-GDB-Server wurde nicht von NECTO Studio gestartet und kann von hier aus nicht gestoppt werden; der Vorgang läuft auf der Sonde weiter.</translation>
+    </message>
+    <message>
+        <source>Stopped. The target may hold a partly written program; program it again before running it.</source>
+        <translation>Gestoppt. Das Ziel enthält möglicherweise ein nur teilweise geschriebenes Programm; programmieren Sie es erneut, bevor Sie es ausführen.</translation>
+    </message>
+    <message>
+        <source>Bad CODEGRIP response: %1</source>
+        <translation>Ungültige CODEGRIP-Antwort: %1</translation>
+    </message>
+    <message>
+        <source>CODEGRIP response is not an object</source>
+        <translation>Die CODEGRIP-Antwort ist kein Objekt</translation>
+    </message>
+    <message>
+        <source>You are using older version of GDB server. Please update CODEGRIP Suite to the latest version.</source>
+        <translation>Sie verwenden eine ältere Version des GDB-Servers. Aktualisieren Sie die CODEGRIP Suite auf die neueste Version.</translation>
     </message>
 </context>
 <context>
@@ -79547,6 +80178,10 @@ Tick: seit dem Start des Schedulers gezählte Kernel-Ticks.</translation>
 &lt;/html&gt;
 </translation>
     </message>
+    <message>
+        <source>Ethernet stack</source>
+        <translation>Ethernet-Stack</translation>
+    </message>
 </context>
 <context>
     <name>Necto::ThemePickerDialog</name>
@@ -80296,6 +80931,10 @@ Doppelklicken, um es im Paketmanager zu öffnen</translation>
         <location line="+4" />
         <source>Bare metal</source>
         <translation>Bare Metal</translation>
+    </message>
+    <message>
+        <source>Ethernet: %1</source>
+        <translation>Ethernet: %1</translation>
     </message>
 </context>
 <context>
@@ -81283,6 +81922,10 @@ Doppelklicken, um es im Paketmanager zu öffnen</translation>
         <location filename="../plugins/editors/monaco_editor/src/editor_bridge.cpp" line="+239" />
         <source>Path copied to clipboard</source>
         <translation>Pfad in die Zwischenablage kopiert</translation>
+    </message>
+    <message>
+        <source>Can't find source/header for given file</source>
+        <translation>Zu dieser Datei wurde keine Quell- bzw. Header-Datei gefunden</translation>
     </message>
 </context>
 <context>
@@ -82589,6 +83232,1722 @@ Deleting them removes their folders and everything in them from disk. This canno
         <translation>Die Tutorials haben diese Übungsprojekte erstellt:
 %1
 Beim Löschen werden ihre Ordner und deren gesamter Inhalt vom Datenträger entfernt. Dies kann nicht rückgängig gemacht werden.</translation>
+    </message>
+</context>
+<context>
+    <name>PlotPdf</name>
+    <message>
+        <source>NECTO Studio plot report</source>
+        <translation>NECTO Studio-Plotbericht</translation>
+    </message>
+    <message>
+        <source>Sources: %1</source>
+        <translation>Quellen: %1</translation>
+    </message>
+    <message>
+        <source>generated %1</source>
+        <translation>erstellt am %1</translation>
+    </message>
+    <message>
+        <source>min %1 · max %2</source>
+        <translation>Min. %1 · Max. %2</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::charts::ChartView</name>
+    <message>
+        <source>Source</source>
+        <translation>Quelle</translation>
+    </message>
+    <message>
+        <source>Share</source>
+        <translation>Anteil</translation>
+    </message>
+    <message>
+        <source>Mean</source>
+        <translation>Mittelwert</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Andere</translation>
+    </message>
+    <message>
+        <source>Other (%1 points)</source>
+        <translation>Andere (%1 Punkte)</translation>
+    </message>
+    <message>
+        <source>Rows %1–%2</source>
+        <translation>Zeilen %1–%2</translation>
+    </message>
+    <message>
+        <source>+%1 series</source>
+        <translation>+%1 weitere</translation>
+    </message>
+    <message>
+        <source>No data yet</source>
+        <translation>Noch keine Daten</translation>
+    </message>
+    <message>
+        <source>Add a series to see it here.</source>
+        <translation>Fügen Sie eine Datenreihe hinzu, um sie hier zu sehen.</translation>
+    </message>
+    <message>
+        <source>Preparing data</source>
+        <translation>Daten werden vorbereitet</translation>
+    </message>
+    <message>
+        <source>The chart will appear when ready.</source>
+        <translation>Das Diagramm erscheint, sobald es bereit ist.</translation>
+    </message>
+    <message>
+        <source>%1 more series</source>
+        <translation>%1 weitere Reihen</translation>
+    </message>
+    <message>
+        <source>%1 series, %2 data points. Left/Right: point; Up/Down: series; Enter: activate.</source>
+        <translation>%1 Reihen, %2 Datenpunkte. Links/Rechts: Punkt; Auf/Ab: Reihe; Enter: aktivieren.</translation>
+    </message>
+    <message>
+        <source>Other (%1 points): %2%</source>
+        <translation>Sonstige (%1 Punkte): %2%</translation>
+    </message>
+    <message>
+        <source>%1–%2: mean %3%4</source>
+        <translation>%1–%2: Mittelwert %3%4</translation>
+    </message>
+    <message>
+        <source>%1–%2</source>
+        <translation>%1–%2</translation>
+    </message>
+</context>
+<context>
+    <name>CMakeCache</name>
+    <message>
+        <source>Flags used by the %1 compiler for all build types.</source>
+        <translation>Flags des %1-Compilers für alle Build-Typen.</translation>
+    </message>
+    <message>
+        <source>Build configuration.</source>
+        <translation>Build-Konfiguration.</translation>
+    </message>
+    <message>
+        <source>Print the full compiler and linker command lines.</source>
+        <translation>Die vollständigen Befehlszeilen von Compiler und Linker ausgeben.</translation>
+    </message>
+    <message>
+        <source>Generate a compilation database (compile_commands.json) in the build directory.</source>
+        <translation>Eine Kompilierungsdatenbank (compile_commands.json) im Build-Verzeichnis erzeugen.</translation>
+    </message>
+    <message>
+        <source>Enable link-time optimization for all targets.</source>
+        <translation>Link-Time-Optimierung für alle Ziele aktivieren.</translation>
+    </message>
+    <message>
+        <source>Colored compiler and build tool output.</source>
+        <translation>Farbige Ausgabe von Compiler und Build-Tool.</translation>
+    </message>
+    <message>
+        <source>Flags used by the assembler for all build types.</source>
+        <translation>Flags des Assemblers für alle Build-Typen.</translation>
+    </message>
+    <message>
+        <source>Flags used by the linker for executables.</source>
+        <translation>Flags des Linkers für ausführbare Dateien.</translation>
+    </message>
+    <message>
+        <source>C standard for all targets.</source>
+        <translation>C-Standard für alle Ziele.</translation>
+    </message>
+    <message>
+        <source>C++ standard for all targets.</source>
+        <translation>C++-Standard für alle Ziele.</translation>
+    </message>
+    <message>
+        <source>Install directory used by the install step.</source>
+        <translation>Vom Installationsschritt verwendetes Installationsverzeichnis.</translation>
+    </message>
+    <message>
+        <source>Toolchain file used on the first configure.</source>
+        <translation>Toolchain-Datei, die bei der ersten Konfiguration verwendet wird.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::CMakeCache</name>
+    <message>
+        <source>Flags used by the %1 compiler for all build types.</source>
+        <translation>Flags des %1-Compilers für alle Build-Typen.</translation>
+    </message>
+    <message>
+        <source>Build configuration.</source>
+        <translation>Build-Konfiguration.</translation>
+    </message>
+    <message>
+        <source>Print the full compiler and linker command lines.</source>
+        <translation>Die vollständigen Befehlszeilen von Compiler und Linker ausgeben.</translation>
+    </message>
+    <message>
+        <source>Generate a compilation database (compile_commands.json) in the build directory.</source>
+        <translation>Eine Kompilierungsdatenbank (compile_commands.json) im Build-Verzeichnis erzeugen.</translation>
+    </message>
+    <message>
+        <source>Enable link-time optimization for all targets.</source>
+        <translation>Link-Time-Optimierung für alle Ziele aktivieren.</translation>
+    </message>
+    <message>
+        <source>Colored compiler and build tool output.</source>
+        <translation>Farbige Ausgabe von Compiler und Build-Tool.</translation>
+    </message>
+    <message>
+        <source>Flags used by the assembler for all build types.</source>
+        <translation>Flags des Assemblers für alle Build-Typen.</translation>
+    </message>
+    <message>
+        <source>Flags used by the linker for executables.</source>
+        <translation>Flags des Linkers für ausführbare Dateien.</translation>
+    </message>
+    <message>
+        <source>C standard for all targets.</source>
+        <translation>C-Standard für alle Ziele.</translation>
+    </message>
+    <message>
+        <source>C++ standard for all targets.</source>
+        <translation>C++-Standard für alle Ziele.</translation>
+    </message>
+    <message>
+        <source>Install directory used by the install step.</source>
+        <translation>Vom Installationsschritt verwendetes Installationsverzeichnis.</translation>
+    </message>
+    <message>
+        <source>Toolchain file used on the first configure.</source>
+        <translation>Toolchain-Datei, die bei der ersten Konfiguration verwendet wird.</translation>
+    </message>
+</context>
+<context>
+    <name>CodegripTcpClient</name>
+    <message>
+        <source>Problem connecting to server</source>
+        <translation>Problem beim Verbinden mit dem Server</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server did not accept a connection on port %1</source>
+        <translation>Der CODEGRIP-GDB-Server hat keine Verbindung auf Port %1 angenommen</translation>
+    </message>
+    <message>
+        <source>Server took too long to respond</source>
+        <translation>Der Server hat nicht rechtzeitig geantwortet</translation>
+    </message>
+    <message>
+        <source>Failed to open %1</source>
+        <translation>%1 konnte nicht geöffnet werden</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::CodegripTcpClient</name>
+    <message>
+        <source>Problem connecting to server</source>
+        <translation>Problem beim Verbinden mit dem Server</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server did not accept a connection on port %1</source>
+        <translation>Der CODEGRIP-GDB-Server hat keine Verbindung auf Port %1 angenommen</translation>
+    </message>
+    <message>
+        <source>Server took too long to respond</source>
+        <translation>Der Server hat nicht rechtzeitig geantwortet</translation>
+    </message>
+    <message>
+        <source>Failed to open %1</source>
+        <translation>%1 konnte nicht geöffnet werden</translation>
+    </message>
+</context>
+<context>
+    <name>EraseJob</name>
+    <message>
+        <source>Erasing failed.</source>
+        <translation>Löschen fehlgeschlagen.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::EraseJob</name>
+    <message>
+        <source>Erasing failed.</source>
+        <translation>Löschen fehlgeschlagen.</translation>
+    </message>
+</context>
+<context>
+    <name>FileListView</name>
+    <message>
+        <source>Ready</source>
+        <translation>Bereit</translation>
+    </message>
+    <message>
+        <source>Uploading, %1 percent</source>
+        <translation>Wird hochgeladen, %1 Prozent</translation>
+    </message>
+    <message>
+        <source>Rejected</source>
+        <translation>Abgelehnt</translation>
+    </message>
+    <message>
+        <source>Remove file</source>
+        <translation>Datei entfernen</translation>
+    </message>
+    <message>
+        <source>Retry file</source>
+        <translation>Datei erneut versuchen</translation>
+    </message>
+    <message>
+        <source>Requests removal of this file</source>
+        <translation>Fordert das Entfernen dieser Datei an</translation>
+    </message>
+    <message>
+        <source>Requests another attempt for this file</source>
+        <translation>Fordert einen weiteren Versuch für diese Datei an</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation>Dateien</translation>
+    </message>
+    <message>
+        <source>Use arrow keys to select a file. Delete removes it; Control+R retries it.</source>
+        <translation>Wählen Sie mit den Pfeiltasten eine Datei aus. Entf entfernt sie; Strg+R versucht es erneut.</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::FileListView</name>
+    <message>
+        <source>Ready</source>
+        <translation>Bereit</translation>
+    </message>
+    <message>
+        <source>Uploading, %1 percent</source>
+        <translation>Wird hochgeladen, %1 Prozent</translation>
+    </message>
+    <message>
+        <source>Rejected</source>
+        <translation>Abgelehnt</translation>
+    </message>
+    <message>
+        <source>Remove file</source>
+        <translation>Datei entfernen</translation>
+    </message>
+    <message>
+        <source>Retry file</source>
+        <translation>Datei erneut versuchen</translation>
+    </message>
+    <message>
+        <source>Requests removal of this file</source>
+        <translation>Fordert das Entfernen dieser Datei an</translation>
+    </message>
+    <message>
+        <source>Requests another attempt for this file</source>
+        <translation>Fordert einen weiteren Versuch für diese Datei an</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation>Dateien</translation>
+    </message>
+    <message>
+        <source>Use arrow keys to select a file. Delete removes it; Control+R retries it.</source>
+        <translation>Wählen Sie mit den Pfeiltasten eine Datei aus. Entf entfernt sie; Strg+R versucht es erneut.</translation>
+    </message>
+</context>
+<context>
+    <name>FormController</name>
+    <message>
+        <source>Checking…</source>
+        <translation>Wird geprüft…</translation>
+    </message>
+    <message>
+        <source>Check this value.</source>
+        <translation>Prüfen Sie diesen Wert.</translation>
+    </message>
+    <message>
+        <source>Unable to save. Try again.</source>
+        <translation>Speichern nicht möglich. Versuchen Sie es erneut.</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::FormController</name>
+    <message>
+        <source>Checking…</source>
+        <translation>Wird geprüft…</translation>
+    </message>
+    <message>
+        <source>Check this value.</source>
+        <translation>Prüfen Sie diesen Wert.</translation>
+    </message>
+    <message>
+        <source>Unable to save. Try again.</source>
+        <translation>Speichern nicht möglich. Versuchen Sie es erneut.</translation>
+    </message>
+</context>
+<context>
+    <name>HidBootloader</name>
+    <message>
+        <source>Device info received from the device is invalid.</source>
+        <translation>Die vom Gerät empfangenen Geräteinformationen sind ungültig.</translation>
+    </message>
+    <message>
+        <source>Error reading HEX file.</source>
+        <translation>Fehler beim Lesen der HEX-Datei.</translation>
+    </message>
+    <message>
+        <source>Upload canceled by user.</source>
+        <translation>Der Upload wurde vom Benutzer abgebrochen.</translation>
+    </message>
+    <message>
+        <source>The device will be restarted automatically.</source>
+        <translation>Das Gerät wird automatisch neu gestartet.</translation>
+    </message>
+    <message>
+        <source>Erase command failed.</source>
+        <translation>Löschbefehl fehlgeschlagen.</translation>
+    </message>
+    <message>
+        <source>Error in writing to device.</source>
+        <translation>Fehler beim Schreiben auf das Gerät.</translation>
+    </message>
+    <message>
+        <source>Selected file is too large for flash memory.</source>
+        <translation>Die ausgewählte Datei ist zu groß für den Flash-Speicher.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::HidBootloader</name>
+    <message>
+        <source>Device info received from the device is invalid.</source>
+        <translation>Die vom Gerät empfangenen Geräteinformationen sind ungültig.</translation>
+    </message>
+    <message>
+        <source>Error reading HEX file.</source>
+        <translation>Fehler beim Lesen der HEX-Datei.</translation>
+    </message>
+    <message>
+        <source>Upload canceled by user.</source>
+        <translation>Der Upload wurde vom Benutzer abgebrochen.</translation>
+    </message>
+    <message>
+        <source>The device will be restarted automatically.</source>
+        <translation>Das Gerät wird automatisch neu gestartet.</translation>
+    </message>
+    <message>
+        <source>Erase command failed.</source>
+        <translation>Löschbefehl fehlgeschlagen.</translation>
+    </message>
+    <message>
+        <source>Error in writing to device.</source>
+        <translation>Fehler beim Schreiben auf das Gerät.</translation>
+    </message>
+    <message>
+        <source>Selected file is too large for flash memory.</source>
+        <translation>Die ausgewählte Datei ist zu groß für den Flash-Speicher.</translation>
+    </message>
+</context>
+<context>
+    <name>HidCommunicator</name>
+    <message>
+        <source>Device info couldn't be received from the device.</source>
+        <translation>Es konnten keine Geräteinformationen vom Gerät empfangen werden.</translation>
+    </message>
+    <message>
+        <source>Write command could not be confirmed.</source>
+        <translation>Der Schreibbefehl konnte nicht bestätigt werden.</translation>
+    </message>
+    <message>
+        <source>Erase command could not be confirmed.</source>
+        <translation>Der Löschbefehl konnte nicht bestätigt werden.</translation>
+    </message>
+    <message>
+        <source>Boot command could not be confirmed.</source>
+        <translation>Der Boot-Befehl konnte nicht bestätigt werden.</translation>
+    </message>
+    <message>
+        <source>Device param info couldn't be received from the device.</source>
+        <translation>Es konnten keine Informationen zu den Geräteparametern vom Gerät empfangen werden.</translation>
+    </message>
+    <message>
+        <source>Device params couldn't be received from the device.</source>
+        <translation>Es konnten keine Geräteparameter vom Gerät empfangen werden.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::HidCommunicator</name>
+    <message>
+        <source>Device info couldn't be received from the device.</source>
+        <translation>Es konnten keine Geräteinformationen vom Gerät empfangen werden.</translation>
+    </message>
+    <message>
+        <source>Write command could not be confirmed.</source>
+        <translation>Der Schreibbefehl konnte nicht bestätigt werden.</translation>
+    </message>
+    <message>
+        <source>Erase command could not be confirmed.</source>
+        <translation>Der Löschbefehl konnte nicht bestätigt werden.</translation>
+    </message>
+    <message>
+        <source>Boot command could not be confirmed.</source>
+        <translation>Der Boot-Befehl konnte nicht bestätigt werden.</translation>
+    </message>
+    <message>
+        <source>Device param info couldn't be received from the device.</source>
+        <translation>Es konnten keine Informationen zu den Geräteparametern vom Gerät empfangen werden.</translation>
+    </message>
+    <message>
+        <source>Device params couldn't be received from the device.</source>
+        <translation>Es konnten keine Geräteparameter vom Gerät empfangen werden.</translation>
+    </message>
+</context>
+<context>
+    <name>LvglMigration</name>
+    <message>
+        <source>Cannot read %1: %2</source>
+        <translation>%1 kann nicht gelesen werden: %2</translation>
+    </message>
+    <message>
+        <source>Cannot parse %1: %2</source>
+        <translation>%1 kann nicht geparst werden: %2</translation>
+    </message>
+    <message>
+        <source>Cannot write %1: %2</source>
+        <translation>%1 kann nicht geschrieben werden: %2</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>%1 konnte nicht geschrieben werden.</translation>
+    </message>
+    <message>
+        <source>%1
+The project before migration is in %2.</source>
+        <translation>%1
+Das Projekt vor der Migration befindet sich in %2.</translation>
+    </message>
+    <message>
+        <source>Project file %1 not found.</source>
+        <translation>Projektdatei %1 nicht gefunden.</translation>
+    </message>
+    <message>
+        <source>The LVGL 9.4.0 package is not installed.</source>
+        <translation>Das Paket LVGL 9.4.0 ist nicht installiert.</translation>
+    </message>
+    <message>
+        <source>Could not create a temporary folder for the backup.</source>
+        <translation>Es konnte kein temporärer Ordner für die Sicherung erstellt werden.</translation>
+    </message>
+    <message>
+        <source>Could not back up the project: %1</source>
+        <translation>Das Projekt konnte nicht gesichert werden: %1</translation>
+    </message>
+    <message>
+        <source>Could not write the backup %1.</source>
+        <translation>Die Sicherung %1 konnte nicht geschrieben werden.</translation>
+    </message>
+    <message>
+        <source>Could not copy LVGL 9.4.0 into the project.</source>
+        <translation>LVGL 9.4.0 konnte nicht in das Projekt kopiert werden.</translation>
+    </message>
+    <message>
+        <source>The LVGL 9 project template was not found; driver files were not updated.</source>
+        <translation>Die LVGL-9-Projektvorlage wurde nicht gefunden; die Treiberdateien wurden nicht aktualisiert.</translation>
+    </message>
+    <message>
+        <source>Could not update %1.</source>
+        <translation>%1 konnte nicht aktualisiert werden.</translation>
+    </message>
+    <message>
+        <source>The LVGL 8 project template is not installed, so unchanged template files could not be recognized; each has its LVGL 9 version next to it.</source>
+        <translation>Die LVGL-8-Projektvorlage ist nicht installiert, daher konnten unveränderte Vorlagendateien nicht erkannt werden; neben jeder liegt ihre LVGL-9-Version.</translation>
+    </message>
+    <message>
+        <source>Could not remove %1; it is no longer used.</source>
+        <translation>%1 konnte nicht entfernt werden; es wird nicht mehr verwendet.</translation>
+    </message>
+    <message>
+        <source>LVGL 9 migration</source>
+        <translation>LVGL-9-Migration</translation>
+    </message>
+    <message>
+        <source>This project was moved from LVGL 8 to LVGL %1.</source>
+        <translation>Dieses Projekt wurde von LVGL 8 auf LVGL %1 umgestellt.</translation>
+    </message>
+    <message>
+        <source>The project as it was before is in `%1`. To undo the migration, restore the files from that archive.</source>
+        <translation>Der vorherige Stand des Projekts liegt in `%1`. Um die Migration rückgängig zu machen, stellen Sie die Dateien aus diesem Archiv wieder her.</translation>
+    </message>
+    <message>
+        <source>Code to update</source>
+        <translation>Zu aktualisierender Code</translation>
+    </message>
+    <message>
+        <source>LVGL 9 has no replacement name for these, so the project will not build until they are rewritten (see the LVGL 9 changes in the LVGL documentation). The LVGL 9 template files show the new driver API.</source>
+        <translation>LVGL 9 bietet hierfür keinen Ersatznamen; das Projekt lässt sich daher erst erstellen, wenn diese Stellen umgeschrieben sind (siehe die Änderungen in LVGL 9 in der LVGL-Dokumentation). Die LVGL-9-Vorlagendateien zeigen die neue Treiber-API.</translation>
+    </message>
+    <message>
+        <source>Files to merge</source>
+        <translation>Zusammenzuführende Dateien</translation>
+    </message>
+    <message>
+        <source>You changed these template files, so they were left as they are. The LVGL 9 version of each is next to it; move your changes into it and replace the original.</source>
+        <translation>Sie haben diese Vorlagendateien geändert, daher wurden sie unverändert gelassen. Die LVGL-9-Version liegt jeweils daneben; übernehmen Sie Ihre Änderungen dorthin und ersetzen Sie das Original.</translation>
+    </message>
+    <message>
+        <source>Removed from screens</source>
+        <translation>Aus Bildschirmen entfernt</translation>
+    </message>
+    <message>
+        <source>LVGL 9 no longer has these widgets.</source>
+        <translation>Diese Widgets gibt es in LVGL 9 nicht mehr.</translation>
+    </message>
+    <message>
+        <source>Removed screen properties</source>
+        <translation>Entfernte Bildschirmeigenschaften</translation>
+    </message>
+    <message>
+        <source>LVGL 9 has no equivalent for these.</source>
+        <translation>LVGL 9 hat hierfür keine Entsprechung.</translation>
+    </message>
+    <message>
+        <source>lv_conf.h settings not carried over</source>
+        <translation>Nicht übernommene Einstellungen aus lv_conf.h</translation>
+    </message>
+    <message>
+        <source>You changed these in the LVGL 8 configuration, but LVGL 9 no longer has them.</source>
+        <translation>Sie haben diese in der LVGL-8-Konfiguration geändert, aber in LVGL 9 gibt es sie nicht mehr.</translation>
+    </message>
+    <message>
+        <source>lv_conf.h settings carried over</source>
+        <translation>Übernommene Einstellungen aus lv_conf.h</translation>
+    </message>
+    <message>
+        <source>Updated template files</source>
+        <translation>Aktualisierte Vorlagendateien</translation>
+    </message>
+    <message>
+        <source>Converted screens</source>
+        <translation>Konvertierte Bildschirme</translation>
+    </message>
+    <message>
+        <source>Updated resource files</source>
+        <translation>Aktualisierte Ressourcendateien</translation>
+    </message>
+    <message>
+        <source>Notes</source>
+        <translation>Hinweise</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::LvglMigration</name>
+    <message>
+        <source>Cannot read %1: %2</source>
+        <translation>%1 kann nicht gelesen werden: %2</translation>
+    </message>
+    <message>
+        <source>Cannot parse %1: %2</source>
+        <translation>%1 kann nicht geparst werden: %2</translation>
+    </message>
+    <message>
+        <source>Cannot write %1: %2</source>
+        <translation>%1 kann nicht geschrieben werden: %2</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>%1 konnte nicht geschrieben werden.</translation>
+    </message>
+    <message>
+        <source>%1
+The project before migration is in %2.</source>
+        <translation>%1
+Das Projekt vor der Migration befindet sich in %2.</translation>
+    </message>
+    <message>
+        <source>Project file %1 not found.</source>
+        <translation>Projektdatei %1 nicht gefunden.</translation>
+    </message>
+    <message>
+        <source>The LVGL 9.4.0 package is not installed.</source>
+        <translation>Das Paket LVGL 9.4.0 ist nicht installiert.</translation>
+    </message>
+    <message>
+        <source>Could not create a temporary folder for the backup.</source>
+        <translation>Es konnte kein temporärer Ordner für die Sicherung erstellt werden.</translation>
+    </message>
+    <message>
+        <source>Could not back up the project: %1</source>
+        <translation>Das Projekt konnte nicht gesichert werden: %1</translation>
+    </message>
+    <message>
+        <source>Could not write the backup %1.</source>
+        <translation>Die Sicherung %1 konnte nicht geschrieben werden.</translation>
+    </message>
+    <message>
+        <source>Could not copy LVGL 9.4.0 into the project.</source>
+        <translation>LVGL 9.4.0 konnte nicht in das Projekt kopiert werden.</translation>
+    </message>
+    <message>
+        <source>The LVGL 9 project template was not found; driver files were not updated.</source>
+        <translation>Die LVGL-9-Projektvorlage wurde nicht gefunden; die Treiberdateien wurden nicht aktualisiert.</translation>
+    </message>
+    <message>
+        <source>Could not update %1.</source>
+        <translation>%1 konnte nicht aktualisiert werden.</translation>
+    </message>
+    <message>
+        <source>The LVGL 8 project template is not installed, so unchanged template files could not be recognized; each has its LVGL 9 version next to it.</source>
+        <translation>Die LVGL-8-Projektvorlage ist nicht installiert, daher konnten unveränderte Vorlagendateien nicht erkannt werden; neben jeder liegt ihre LVGL-9-Version.</translation>
+    </message>
+    <message>
+        <source>Could not remove %1; it is no longer used.</source>
+        <translation>%1 konnte nicht entfernt werden; es wird nicht mehr verwendet.</translation>
+    </message>
+    <message>
+        <source>LVGL 9 migration</source>
+        <translation>LVGL-9-Migration</translation>
+    </message>
+    <message>
+        <source>This project was moved from LVGL 8 to LVGL %1.</source>
+        <translation>Dieses Projekt wurde von LVGL 8 auf LVGL %1 umgestellt.</translation>
+    </message>
+    <message>
+        <source>The project as it was before is in `%1`. To undo the migration, restore the files from that archive.</source>
+        <translation>Der vorherige Stand des Projekts liegt in `%1`. Um die Migration rückgängig zu machen, stellen Sie die Dateien aus diesem Archiv wieder her.</translation>
+    </message>
+    <message>
+        <source>Code to update</source>
+        <translation>Zu aktualisierender Code</translation>
+    </message>
+    <message>
+        <source>LVGL 9 has no replacement name for these, so the project will not build until they are rewritten (see the LVGL 9 changes in the LVGL documentation). The LVGL 9 template files show the new driver API.</source>
+        <translation>LVGL 9 bietet hierfür keinen Ersatznamen; das Projekt lässt sich daher erst erstellen, wenn diese Stellen umgeschrieben sind (siehe die Änderungen in LVGL 9 in der LVGL-Dokumentation). Die LVGL-9-Vorlagendateien zeigen die neue Treiber-API.</translation>
+    </message>
+    <message>
+        <source>Files to merge</source>
+        <translation>Zusammenzuführende Dateien</translation>
+    </message>
+    <message>
+        <source>You changed these template files, so they were left as they are. The LVGL 9 version of each is next to it; move your changes into it and replace the original.</source>
+        <translation>Sie haben diese Vorlagendateien geändert, daher wurden sie unverändert gelassen. Die LVGL-9-Version liegt jeweils daneben; übernehmen Sie Ihre Änderungen dorthin und ersetzen Sie das Original.</translation>
+    </message>
+    <message>
+        <source>Removed from screens</source>
+        <translation>Aus Bildschirmen entfernt</translation>
+    </message>
+    <message>
+        <source>LVGL 9 no longer has these widgets.</source>
+        <translation>Diese Widgets gibt es in LVGL 9 nicht mehr.</translation>
+    </message>
+    <message>
+        <source>Removed screen properties</source>
+        <translation>Entfernte Bildschirmeigenschaften</translation>
+    </message>
+    <message>
+        <source>LVGL 9 has no equivalent for these.</source>
+        <translation>LVGL 9 hat hierfür keine Entsprechung.</translation>
+    </message>
+    <message>
+        <source>lv_conf.h settings not carried over</source>
+        <translation>Nicht übernommene Einstellungen aus lv_conf.h</translation>
+    </message>
+    <message>
+        <source>You changed these in the LVGL 8 configuration, but LVGL 9 no longer has them.</source>
+        <translation>Sie haben diese in der LVGL-8-Konfiguration geändert, aber in LVGL 9 gibt es sie nicht mehr.</translation>
+    </message>
+    <message>
+        <source>lv_conf.h settings carried over</source>
+        <translation>Übernommene Einstellungen aus lv_conf.h</translation>
+    </message>
+    <message>
+        <source>Updated template files</source>
+        <translation>Aktualisierte Vorlagendateien</translation>
+    </message>
+    <message>
+        <source>Converted screens</source>
+        <translation>Konvertierte Bildschirme</translation>
+    </message>
+    <message>
+        <source>Updated resource files</source>
+        <translation>Aktualisierte Ressourcendateien</translation>
+    </message>
+    <message>
+        <source>Notes</source>
+        <translation>Hinweise</translation>
+    </message>
+</context>
+<context>
+    <name>MikroProgArm</name>
+    <message>
+        <source>ST-LINK firmware upgrade required</source>
+        <translation>ST-LINK-Firmware-Upgrade erforderlich</translation>
+    </message>
+    <message>
+        <source>Run update tool: %1</source>
+        <translation>Führen Sie das Update-Tool aus: %1</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MikroProgArm</name>
+    <message>
+        <source>ST-LINK firmware upgrade required</source>
+        <translation>ST-LINK-Firmware-Upgrade erforderlich</translation>
+    </message>
+    <message>
+        <source>Run update tool: %1</source>
+        <translation>Führen Sie das Update-Tool aus: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MikroProgAvr</name>
+    <message>
+        <source>Debugging is not supported by AVRFLASH.</source>
+        <translation>AVRFLASH unterstützt kein Debugging.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MikroProgAvr</name>
+    <message>
+        <source>Debugging is not supported by AVRFLASH.</source>
+        <translation>AVRFLASH unterstützt kein Debugging.</translation>
+    </message>
+</context>
+<context>
+    <name>MikroprogGdbServer</name>
+    <message>
+        <source>GDB server process error: %1.</source>
+        <translation>Fehler im GDB-Serverprozess: %1.</translation>
+    </message>
+    <message>
+        <source>GDB server exited with code: %1. Check output for more details.</source>
+        <translation>GDB-Server mit Code %1 beendet. Weitere Details finden Sie in der Ausgabe.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MikroprogGdbServer</name>
+    <message>
+        <source>GDB server process error: %1.</source>
+        <translation>Fehler im GDB-Serverprozess: %1.</translation>
+    </message>
+    <message>
+        <source>GDB server exited with code: %1. Check output for more details.</source>
+        <translation>GDB-Server mit Code %1 beendet. Weitere Details finden Sie in der Ausgabe.</translation>
+    </message>
+</context>
+<context>
+    <name>MplabCommJob</name>
+    <message>
+        <source>Installing MPLAB drivers…</source>
+        <translation>MPLAB-Treiber werden installiert…</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MplabCommJob</name>
+    <message>
+        <source>Installing MPLAB drivers…</source>
+        <translation>MPLAB-Treiber werden installiert…</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::InstallerJob</name>
+    <message>
+        <source>Preparing images…</source>
+        <translation>Bilder werden vorbereitet…</translation>
+    </message>
+</context>
+<context>
+    <name>InstallerJob</name>
+    <message>
+        <source>Preparing images…</source>
+        <translation>Bilder werden vorbereitet…</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MikroprogSuite</name>
+    <message>
+        <source>%1 not installed. Go to https://www.mikroe.com to download installer.</source>
+        <translation>%1 ist nicht installiert. Laden Sie das Installationsprogramm von https://www.mikroe.com herunter.</translation>
+    </message>
+</context>
+<context>
+    <name>MikroprogSuite</name>
+    <message>
+        <source>%1 not installed. Go to https://www.mikroe.com to download installer.</source>
+        <translation>%1 ist nicht installiert. Laden Sie das Installationsprogramm von https://www.mikroe.com herunter.</translation>
+    </message>
+</context>
+<context>
+    <name>PackageOperationGuard</name>
+    <message>
+        <source>A package installation is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>Ein Paket wird gerade installiert. Warten Sie, bis der Vorgang abgeschlossen ist, und schließen Sie dann NECTO Studio.</translation>
+    </message>
+    <message>
+        <source>A package removal is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>Ein Paket wird gerade entfernt. Warten Sie, bis der Vorgang abgeschlossen ist, und schließen Sie dann NECTO Studio.</translation>
+    </message>
+    <message>
+        <source>A package update is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>Ein Paket wird gerade aktualisiert. Warten Sie, bis der Vorgang abgeschlossen ist, und schließen Sie dann NECTO Studio.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::PackageOperationGuard</name>
+    <message>
+        <source>A package installation is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>Ein Paket wird gerade installiert. Warten Sie, bis der Vorgang abgeschlossen ist, und schließen Sie dann NECTO Studio.</translation>
+    </message>
+    <message>
+        <source>A package removal is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>Ein Paket wird gerade entfernt. Warten Sie, bis der Vorgang abgeschlossen ist, und schließen Sie dann NECTO Studio.</translation>
+    </message>
+    <message>
+        <source>A package update is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>Ein Paket wird gerade aktualisiert. Warten Sie, bis der Vorgang abgeschlossen ist, und schließen Sie dann NECTO Studio.</translation>
+    </message>
+</context>
+<context>
+    <name>PickerAccessibility</name>
+    <message>
+        <source>Month</source>
+        <translation>Monat</translation>
+    </message>
+    <message>
+        <source>Day</source>
+        <translation>Tag</translation>
+    </message>
+    <message>
+        <source>Year</source>
+        <translation>Jahr</translation>
+    </message>
+    <message>
+        <source>Confirm date</source>
+        <translation>Datum bestätigen</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Abbrechen</translation>
+    </message>
+    <message>
+        <source>Hour</source>
+        <translation>Stunde</translation>
+    </message>
+    <message>
+        <source>Minute</source>
+        <translation>Minute</translation>
+    </message>
+    <message>
+        <source>Period</source>
+        <translation>Tageshälfte</translation>
+    </message>
+    <message>
+        <source>Confirm time</source>
+        <translation>Uhrzeit bestätigen</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::PlotPdf</name>
+    <message>
+        <source>NECTO Studio plot report</source>
+        <translation>NECTO Studio-Plotbericht</translation>
+    </message>
+    <message>
+        <source>Sources: %1</source>
+        <translation>Quellen: %1</translation>
+    </message>
+    <message>
+        <source>generated %1</source>
+        <translation>erstellt am %1</translation>
+    </message>
+    <message>
+        <source>min %1 · max %2</source>
+        <translation>Min. %1 · Max. %2</translation>
+    </message>
+</context>
+<context>
+    <name>ProcessJob</name>
+    <message>
+        <source>Process crashed.</source>
+        <translation>Der Prozess ist abgestürzt.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::ProcessJob</name>
+    <message>
+        <source>Process crashed.</source>
+        <translation>Der Prozess ist abgestürzt.</translation>
+    </message>
+</context>
+<context>
+    <name>QLineEdit</name>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>&amp;Kopieren</translation>
+    </message>
+    <message>
+        <source>Select All</source>
+        <translation>Alles auswählen</translation>
+    </message>
+</context>
+<context>
+    <name>Remote</name>
+    <message>
+        <source>the SSH host key could not be read</source>
+        <translation>Der SSH-Hostschlüssel konnte nicht gelesen werden</translation>
+    </message>
+    <message>
+        <source>The SSH host key of '%1' has changed (now %2 %3). Someone may be intercepting the connection. If the change is expected, remove the old key of '%1' from %4.</source>
+        <translation>Der SSH-Hostschlüssel von '%1' hat sich geändert (jetzt %2 %3). Möglicherweise fängt jemand die Verbindung ab. Wenn die Änderung erwartet ist, entfernen Sie den alten Schlüssel von '%1' aus %4.</translation>
+    </message>
+    <message>
+        <source>The authenticity of host '%1' could not be established (%2 key fingerprint %3).</source>
+        <translation>Die Echtheit des Hosts '%1' konnte nicht bestätigt werden (%2-Schlüssel-Fingerabdruck %3).</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::Remote</name>
+    <message>
+        <source>the SSH host key could not be read</source>
+        <translation>Der SSH-Hostschlüssel konnte nicht gelesen werden</translation>
+    </message>
+    <message>
+        <source>The SSH host key of '%1' has changed (now %2 %3). Someone may be intercepting the connection. If the change is expected, remove the old key of '%1' from %4.</source>
+        <translation>Der SSH-Hostschlüssel von '%1' hat sich geändert (jetzt %2 %3). Möglicherweise fängt jemand die Verbindung ab. Wenn die Änderung erwartet ist, entfernen Sie den alten Schlüssel von '%1' aus %4.</translation>
+    </message>
+    <message>
+        <source>The authenticity of host '%1' could not be established (%2 key fingerprint %3).</source>
+        <translation>Die Echtheit des Hosts '%1' konnte nicht bestätigt werden (%2-Schlüssel-Fingerabdruck %3).</translation>
+    </message>
+</context>
+<context>
+    <name>RenesasE2Hex</name>
+    <message>
+        <source>Cannot open %1</source>
+        <translation>%1 kann nicht geöffnet werden</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::RenesasE2Hex</name>
+    <message>
+        <source>Cannot open %1</source>
+        <translation>%1 kann nicht geöffnet werden</translation>
+    </message>
+</context>
+<context>
+    <name>SdkPageDelegate</name>
+    <message>
+        <source>Bare metal provides maximum control and performance by running code directly on hardware, but is tied to a specific MCU and less portable</source>
+        <translation>Bare Metal bietet maximale Kontrolle und Leistung, da der Code direkt auf der Hardware läuft, ist jedoch an eine bestimmte MCU gebunden und weniger portabel</translation>
+    </message>
+    <message>
+        <source>An open-source embedded software framework that lets you write portable, reusable code across different hardware architectures.</source>
+        <translation>Ein Open-Source-Framework für Embedded-Software, mit dem Sie portablen, wiederverwendbaren Code für verschiedene Hardwarearchitekturen schreiben.</translation>
+    </message>
+    <message>
+        <source>Legacy mikroC libraries provide backward compatibility with existing projects developed using mikroC compilers, ensuring older codebases can still be built and maintained.</source>
+        <translation>Die Legacy-mikroC-Bibliotheken bieten Abwärtskompatibilität mit bestehenden Projekten, die mit mikroC-Compilern entwickelt wurden, sodass ältere Codebasen weiterhin erstellt und gepflegt werden können.</translation>
+    </message>
+    <message>
+        <source>Bare metal</source>
+        <translation>Bare Metal</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::SdkPageDelegate</name>
+    <message>
+        <source>Bare metal provides maximum control and performance by running code directly on hardware, but is tied to a specific MCU and less portable</source>
+        <translation>Bare Metal bietet maximale Kontrolle und Leistung, da der Code direkt auf der Hardware läuft, ist jedoch an eine bestimmte MCU gebunden und weniger portabel</translation>
+    </message>
+    <message>
+        <source>An open-source embedded software framework that lets you write portable, reusable code across different hardware architectures.</source>
+        <translation>Ein Open-Source-Framework für Embedded-Software, mit dem Sie portablen, wiederverwendbaren Code für verschiedene Hardwarearchitekturen schreiben.</translation>
+    </message>
+    <message>
+        <source>Legacy mikroC libraries provide backward compatibility with existing projects developed using mikroC compilers, ensuring older codebases can still be built and maintained.</source>
+        <translation>Die Legacy-mikroC-Bibliotheken bieten Abwärtskompatibilität mit bestehenden Projekten, die mit mikroC-Compilern entwickelt wurden, sodass ältere Codebasen weiterhin erstellt und gepflegt werden können.</translation>
+    </message>
+    <message>
+        <source>Bare metal</source>
+        <translation>Bare Metal</translation>
+    </message>
+</context>
+<context>
+    <name>SeggerJlink</name>
+    <message>
+        <source>SEGGER GDB server path is not configured.</source>
+        <translation>Der Pfad zum SEGGER-GDB-Server ist nicht konfiguriert.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::SeggerJlink</name>
+    <message>
+        <source>SEGGER GDB server path is not configured.</source>
+        <translation>Der Pfad zum SEGGER-GDB-Server ist nicht konfiguriert.</translation>
+    </message>
+</context>
+<context>
+    <name>SeggerJlinkJob</name>
+    <message>
+        <source>Connecting to J-Link via USB failed</source>
+        <translation>Verbindung zum J-Link über USB fehlgeschlagen</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::SeggerJlinkJob</name>
+    <message>
+        <source>Connecting to J-Link via USB failed</source>
+        <translation>Verbindung zum J-Link über USB fehlgeschlagen</translation>
+    </message>
+</context>
+<context>
+    <name>Toast</name>
+    <message>
+        <source>Dismiss notification</source>
+        <translation>Benachrichtigung schließen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::status_info::Toast</name>
+    <message>
+        <source>Dismiss notification</source>
+        <translation>Benachrichtigung schließen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::ColorPicker</name>
+    <message>
+        <source>Hex:</source>
+        <translation>Hex:</translation>
+    </message>
+    <message>
+        <source>Red:</source>
+        <translation>Rot:</translation>
+    </message>
+    <message>
+        <source>Green:</source>
+        <translation>Grün:</translation>
+    </message>
+    <message>
+        <source>Blue:</source>
+        <translation>Blau:</translation>
+    </message>
+    <message>
+        <source>Alpha:</source>
+        <translation>Alpha:</translation>
+    </message>
+    <message>
+        <source>Alpha</source>
+        <translation>Alpha</translation>
+    </message>
+    <message>
+        <source>Value:</source>
+        <translation>Helligkeit:</translation>
+    </message>
+    <message>
+        <source>Brightness</source>
+        <translation>Helligkeit</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::ComboBox</name>
+    <message>
+        <source>Options</source>
+        <translation>Optionen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::FileDropZone</name>
+    <message>
+        <source>Drop files here</source>
+        <translation>Dateien hier ablegen</translation>
+    </message>
+    <message>
+        <source>or choose files from your computer</source>
+        <translation>oder Dateien von Ihrem Computer auswählen</translation>
+    </message>
+    <message>
+        <source>Choose files</source>
+        <translation>Dateien auswählen</translation>
+    </message>
+    <message>
+        <source>Release to add 1 file</source>
+        <translation>Loslassen, um 1 Datei hinzuzufügen</translation>
+    </message>
+    <message>
+        <source>Release to add %1 files</source>
+        <translation>Loslassen, um %1 Dateien hinzuzufügen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::MultiSelectComboBox</name>
+    <message>
+        <source>Search</source>
+        <translation>Suchen</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n selected</source>
+        <translation><numerusform>%n ausgewählt</numerusform><numerusform>%n ausgewählt</numerusform></translation>
+    </message>
+    <message>
+        <source>, </source>
+        <translation>, </translation>
+    </message>
+    <message>
+        <source>Search options</source>
+        <translation>Optionen durchsuchen</translation>
+    </message>
+    <message>
+        <source>Options</source>
+        <translation>Optionen</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Alles auswählen</translation>
+    </message>
+    <message>
+        <source>No results</source>
+        <translation>Keine Ergebnisse</translation>
+    </message>
+    <message>
+        <source>No options</source>
+        <translation>Keine Optionen</translation>
+    </message>
+    <message>
+        <source>Open options</source>
+        <translation>Optionen öffnen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::MultiSelectComboBoxPopup</name>
+    <message>
+        <source>Search options</source>
+        <translation>Optionen durchsuchen</translation>
+    </message>
+    <message>
+        <source>Options</source>
+        <translation>Optionen</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Alles auswählen</translation>
+    </message>
+    <message>
+        <source>No results</source>
+        <translation>Keine Ergebnisse</translation>
+    </message>
+    <message>
+        <source>No options</source>
+        <translation>Keine Optionen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::MultiSelectComboBoxTrigger</name>
+    <message>
+        <source>Open options</source>
+        <translation>Optionen öffnen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::TreeSelect</name>
+    <message>
+        <source>Select an item</source>
+        <translation>Element auswählen</translation>
+    </message>
+    <message>
+        <source>No matching items</source>
+        <translation>Keine passenden Elemente</translation>
+    </message>
+    <message>
+        <source>Options</source>
+        <translation>Optionen</translation>
+    </message>
+    <message>
+        <source>Type to search. Up and Down browse; Enter selects; Escape closes.</source>
+        <translation>Zum Suchen tippen. Auf/Ab blättert; Enter wählt aus; Escape schließt.</translation>
+    </message>
+    <message>
+        <source>%1 options</source>
+        <translation>%1-Optionen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::DataGrid</name>
+    <message>
+        <source>Pinned columns</source>
+        <translation>Angeheftete Spalten</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::Timeline</name>
+    <message>
+        <source>Active</source>
+        <translation>Aktiv</translation>
+    </message>
+    <message>
+        <source>Success</source>
+        <translation>Erfolg</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Warnung</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Fehler</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::Transfer</name>
+    <message>
+        <source>Search %1</source>
+        <translation>%1 durchsuchen</translation>
+    </message>
+    <message>
+        <source>No available items</source>
+        <translation>Keine verfügbaren Elemente</translation>
+    </message>
+    <message>
+        <source>No matching items</source>
+        <translation>Keine passenden Elemente</translation>
+    </message>
+    <message>
+        <source>No selected items</source>
+        <translation>Keine ausgewählten Elemente</translation>
+    </message>
+    <message>
+        <source>%1 / %2</source>
+        <translation>%1 / %2</translation>
+    </message>
+    <message>
+        <source>Move 1 selected item to %1</source>
+        <translation>1 ausgewähltes Element nach %1 verschieben</translation>
+    </message>
+    <message>
+        <source>Move %1 selected items to %2</source>
+        <translation>%1 ausgewählte Elemente nach %2 verschieben</translation>
+    </message>
+    <message>
+        <source>Move selected items to %1</source>
+        <translation>Ausgewählte Elemente nach %1 verschieben</translation>
+    </message>
+    <message>
+        <source>Available</source>
+        <translation>Verfügbar</translation>
+    </message>
+    <message>
+        <source>Selected</source>
+        <translation>Ausgewählt</translation>
+    </message>
+    <message>
+        <source>Search items</source>
+        <translation>Elemente durchsuchen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::detail::DataGridCellDelegate</name>
+    <message>
+        <source>Cell value</source>
+        <translation>Zellenwert</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::date_time::DateTimeRangePicker</name>
+    <message>
+        <source>Today</source>
+        <translation>Heute</translation>
+    </message>
+    <message>
+        <source>Yesterday</source>
+        <translation>Gestern</translation>
+    </message>
+    <message>
+        <source>Last week</source>
+        <translation>Letzte Woche</translation>
+    </message>
+    <message>
+        <source>Last month</source>
+        <translation>Letzter Monat</translation>
+    </message>
+    <message>
+        <source>Last six months</source>
+        <translation>Letzte sechs Monate</translation>
+    </message>
+    <message>
+        <source>Last year</source>
+        <translation>Letztes Jahr</translation>
+    </message>
+    <message>
+        <source>Type a time, or use Up and Down to adjust it</source>
+        <translation>Geben Sie eine Uhrzeit ein oder passen Sie sie mit Auf und Ab an</translation>
+    </message>
+    <message>
+        <source>Range bounds</source>
+        <translation>Bereichsgrenzen</translation>
+    </message>
+    <message>
+        <source>Date range calendar</source>
+        <translation>Kalender für den Datumsbereich</translation>
+    </message>
+    <message>
+        <source>Choose a start date, then an end date. Either endpoint can be cleared.</source>
+        <translation>Wählen Sie ein Startdatum und dann ein Enddatum. Beide Grenzen können geleert werden.</translation>
+    </message>
+    <message>
+        <source>Clear all</source>
+        <translation>Alles leeren</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>Fertig</translation>
+    </message>
+    <message>
+        <source>Date range</source>
+        <translation>Datumsbereich</translation>
+    </message>
+    <message>
+        <source>End must not precede start</source>
+        <translation>Das Ende darf nicht vor dem Beginn liegen</translation>
+    </message>
+    <message>
+        <source>Select date range</source>
+        <translation>Datumsbereich auswählen</translation>
+    </message>
+    <message>
+        <source>Choose date range</source>
+        <translation>Datumsbereich wählen</translation>
+    </message>
+    <message>
+        <source>Start date</source>
+        <translation>Startdatum</translation>
+    </message>
+    <message>
+        <source>End date</source>
+        <translation>Enddatum</translation>
+    </message>
+    <message>
+        <source>Start time</source>
+        <translation>Startzeit</translation>
+    </message>
+    <message>
+        <source>End time</source>
+        <translation>Endzeit</translation>
+    </message>
+    <message>
+        <source>Accept time</source>
+        <translation>Uhrzeit übernehmen</translation>
+    </message>
+    <message>
+        <source>Cancel time</source>
+        <translation>Uhrzeit verwerfen</translation>
+    </message>
+    <message>
+        <source>Clear start</source>
+        <translation>Beginn leeren</translation>
+    </message>
+    <message>
+        <source>Clear end</source>
+        <translation>Ende leeren</translation>
+    </message>
+    <message>
+        <source>Choose the start date</source>
+        <translation>Startdatum wählen</translation>
+    </message>
+    <message>
+        <source>Choose the end date</source>
+        <translation>Enddatum wählen</translation>
+    </message>
+    <message>
+        <source>Until %1</source>
+        <translation>Bis %1</translation>
+    </message>
+    <message>
+        <source>From %1</source>
+        <translation>Ab %1</translation>
+    </message>
+    <message>
+        <source>%1 – %2</source>
+        <translation>%1 – %2</translation>
+    </message>
+    <message>
+        <source>Unbounded</source>
+        <translation>Unbegrenzt</translation>
+    </message>
+    <message>
+        <source>%1: %2; %3: %4</source>
+        <translation>%1: %2; %3: %4</translation>
+    </message>
+    <message>
+        <source>Start</source>
+        <translation>Beginn</translation>
+    </message>
+    <message>
+        <source>End</source>
+        <translation>Ende</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::layout::DataGridToolBar</name>
+    <message>
+        <source>Visible columns: %1. Pinned columns: %2.</source>
+        <translation>Sichtbare Spalten: %1. Angeheftete Spalten: %2.</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Keine</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>Suchen</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation>Leeren</translation>
+    </message>
+    <message>
+        <source>Clear filters</source>
+        <translation>Filter löschen</translation>
+    </message>
+    <message>
+        <source>Columns</source>
+        <translation>Spalten</translation>
+    </message>
+    <message>
+        <source>Search options</source>
+        <translation>Optionen durchsuchen</translation>
+    </message>
+    <message>
+        <source>Visible</source>
+        <translation>Sichtbar</translation>
+    </message>
+    <message>
+        <source>Pin to start</source>
+        <translation>Am Anfang anheften</translation>
+    </message>
+    <message>
+        <source>Move earlier</source>
+        <translation>Nach vorn verschieben</translation>
+    </message>
+    <message>
+        <source>Move later</source>
+        <translation>Nach hinten verschieben</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::layout::PropertyPanel</name>
+    <message>
+        <source>Search properties</source>
+        <translation>Eigenschaften suchen</translation>
+    </message>
+    <message>
+        <source>Reset %1</source>
+        <translation>%1 zurücksetzen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::CommandBar</name>
+    <message>
+        <source>More commands</source>
+        <translation>Weitere Befehle</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::CommandBarFlyout</name>
+    <message>
+        <source>Command bar flyout</source>
+        <translation>Flyout der Befehlsleiste</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::CommandBarOverflowPopup</name>
+    <message>
+        <source>More commands</source>
+        <translation>Weitere Befehle</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::CommandPalette</name>
+    <message>
+        <source>Command palette</source>
+        <translation>Befehlspalette</translation>
+    </message>
+    <message>
+        <source>Search commands</source>
+        <translation>Befehle suchen</translation>
+    </message>
+    <message>
+        <source>Type a command or search…</source>
+        <translation>Befehl eingeben oder suchen…</translation>
+    </message>
+    <message>
+        <source>Up and Down select a command. Enter runs it. Escape closes the palette.</source>
+        <translation>Auf und Ab wählen einen Befehl. Enter führt ihn aus. Escape schließt die Palette.</translation>
+    </message>
+    <message>
+        <source>Commands</source>
+        <translation>Befehle</translation>
+    </message>
+    <message>
+        <source>No matching commands</source>
+        <translation>Keine passenden Befehle</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::FluentMenuBar</name>
+    <message>
+        <source>More menus</source>
+        <translation>Weitere Menüs</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::navigation::Stepper</name>
+    <message>
+        <source>Completed</source>
+        <translation>Abgeschlossen</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Fehler</translation>
+    </message>
+    <message>
+        <source>Pending</source>
+        <translation>Ausstehend</translation>
+    </message>
+    <message>
+        <source>Current step</source>
+        <translation>Aktueller Schritt</translation>
+    </message>
+    <message>
+        <source>Unavailable</source>
+        <translation>Nicht verfügbar</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>Schritt %1 von %2</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::navigation::TabStrip</name>
+    <message>
+        <source>Add tab</source>
+        <translation>Tab hinzufügen</translation>
+    </message>
+    <message>
+        <source>Scroll tabs backward</source>
+        <translation>Tabs zurückscrollen</translation>
+    </message>
+    <message>
+        <source>Scroll tabs forward</source>
+        <translation>Tabs vorwärtsscrollen</translation>
+    </message>
+    <message>
+        <source>Close %1</source>
+        <translation>%1 schließen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::spatial::SpatialView</name>
+    <message>
+        <source>OpenGL initialization failed.</source>
+        <translation>OpenGL-Initialisierung fehlgeschlagen.</translation>
+    </message>
+    <message>
+        <source>A hardware OpenGL renderer is unavailable.</source>
+        <translation>Es ist kein Hardware-OpenGL-Renderer verfügbar.</translation>
+    </message>
+    <message>
+        <source>This Qt platform uses software drawing.</source>
+        <translation>Diese Qt-Plattform verwendet Software-Rendering.</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::AutoSuggestBox</name>
+    <message>
+        <source>Suggestions</source>
+        <translation>Vorschläge</translation>
+    </message>
+    <message>
+        <source>Loading suggestions…</source>
+        <translation>Vorschläge werden geladen…</translation>
+    </message>
+    <message>
+        <source>Loading more…</source>
+        <translation>Weitere werden geladen…</translation>
+    </message>
+    <message>
+        <source>More results available</source>
+        <translation>Weitere Ergebnisse verfügbar</translation>
+    </message>
+    <message>
+        <source>Retry</source>
+        <translation>Erneut versuchen</translation>
+    </message>
+    <message>
+        <source>Load more</source>
+        <translation>Mehr laden</translation>
+    </message>
+    <message>
+        <source>No suggestions found</source>
+        <translation>Keine Vorschläge gefunden</translation>
+    </message>
+    <message>
+        <source>Try a different search.</source>
+        <translation>Versuchen Sie eine andere Suche.</translation>
+    </message>
+    <message>
+        <source>Submit query</source>
+        <translation>Anfrage senden</translation>
+    </message>
+    <message>
+        <source>Clear text</source>
+        <translation>Text löschen</translation>
+    </message>
+    <message>
+        <source>Loading suggestions</source>
+        <translation>Vorschläge werden geladen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::CodeBlock</name>
+    <message>
+        <source>Plain text</source>
+        <translation>Nur Text</translation>
+    </message>
+    <message>
+        <source>Copy code</source>
+        <translation>Code kopieren</translation>
+    </message>
+    <message>
+        <source>Copied</source>
+        <translation>Kopiert</translation>
+    </message>
+    <message>
+        <source>Copy failed. Try again.</source>
+        <translation>Kopieren fehlgeschlagen. Versuchen Sie es erneut.</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::LineEdit</name>
+    <message>
+        <source>Clear text</source>
+        <translation>Text löschen</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::NumberBox</name>
+    <message>
+        <source>Increase value</source>
+        <translation>Wert erhöhen</translation>
+    </message>
+    <message>
+        <source>Decrease value</source>
+        <translation>Wert verringern</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::TagInput</name>
+    <message>
+        <source>Add items</source>
+        <translation>Elemente hinzufügen</translation>
+    </message>
+    <message>
+        <source>Remove %1</source>
+        <translation>%1 entfernen</translation>
     </message>
 </context>
 </TS>
