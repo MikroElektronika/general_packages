@@ -2485,6 +2485,14 @@ Do you wish to override the security check and continue ?   </source>
         <source>LCD display</source>
         <translation>LCD 显示屏</translation>
     </message>
+    <message>
+        <source>No mikroBUS sockets on this board</source>
+        <translation>此开发板没有 mikroBUS 插座</translation>
+    </message>
+    <message>
+        <source>Click boards need a mikroBUS socket. Choose a setup whose board has one.</source>
+        <translation>Click 板需要 mikroBUS 插座。请选择开发板带有该插座的设置。</translation>
+    </message>
 </context>
 <context>
     <name>ChooseClicksDialog</name>
@@ -3607,8 +3615,16 @@ Do you wish to override the security check and continue ?   </source>
         <translation>所选项…</translation>
     </message>
     <message>
-        <source>Charts and table…</source>
-        <translation>图表和表格…</translation>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Select charts</source>
+        <translation>选择图表</translation>
+    </message>
+    <message>
+        <source>Export selected…</source>
+        <translation>导出所选…</translation>
     </message>
 </context>
 <context>
@@ -3779,6 +3795,14 @@ The chart appears once data is received from the hardware.</source>
         <source>Save PDF file</source>
         <translation>保存 PDF 文件</translation>
     </message>
+    <message>
+        <source>PDF Document (*.pdf)</source>
+        <translation>PDF 文档 (*.pdf)</translation>
+    </message>
+    <message>
+        <source>CSV Spreadsheet (*.csv)</source>
+        <translation>CSV 电子表格 (*.csv)</translation>
+    </message>
 </context>
 <context>
     <name>CloudChartView</name>
@@ -3843,6 +3867,18 @@ The chart appears once data is received from the hardware.</source>
         <source>Chart could not be exported</source>
         <translation>无法导出图表</translation>
     </message>
+    <message>
+        <source>Over time, in seconds</source>
+        <translation>随时间变化（秒）</translation>
+    </message>
+    <message>
+        <source>%1 over time, in seconds</source>
+        <translation>%1 随时间变化（秒）</translation>
+    </message>
+    <message>
+        <source>PDF Document (*.pdf)</source>
+        <translation>PDF 文档 (*.pdf)</translation>
+    </message>
 </context>
 <context>
     <name>CmakeBuildSystem</name>
@@ -3873,7 +3909,12 @@ The chart appears once data is received from the hardware.</source>
         <source>Configuring…</source>
         <translation>正在配置...</translation>
     </message>
-<message><source>CMake configuration is up to date, reusing the previous configure.</source><translation>CMake 配置已是最新，将沿用上一次的配置结果。</translation></message></context>
+<message><source>CMake configuration is up to date, reusing the previous configure.</source><translation>CMake 配置已是最新，将沿用上一次的配置结果。</translation></message>
+    <message>
+        <source>Firmware trace turned off for %1: the SDK of this setup has no %2 (toolchain %3). Use a GCC, Clang or XC32 setup, or mikroC for ARM or PIC32, to record the trace.</source>
+        <translation>已为 %1 关闭固件跟踪：此设置的 SDK 不包含 %2（工具链 %3）。要录制跟踪，请使用 GCC、Clang 或 XC32 设置，或适用于 ARM 或 PIC32 的 mikroC。</translation>
+    </message>
+</context>
 <context>
     <name>CmakeProjectTreeHelper</name>
     <message>
@@ -3913,6 +3954,58 @@ The chart appears once data is received from the hardware.</source>
         <location filename="../plugins/programers/codegrip/src/codegrip.cpp" line="+709" />
         <source>Error: %1</source>
         <translation>错误：%1</translation>
+    </message>
+    <message>
+        <source>GDB server took too long to respond</source>
+        <translation>GDB 服务器响应超时</translation>
+    </message>
+    <message>
+        <source>Could not start server.</source>
+        <translation>无法启动服务器。</translation>
+    </message>
+    <message>
+        <source>GDB server error: %1.</source>
+        <translation>GDB 服务器错误：%1。</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server (%1) will be used.</source>
+        <translation>将使用 CODEGRIP GDB 服务器 (%1)。</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server not found. Please check server path in your configuration.</source>
+        <translation>未找到 CODEGRIP GDB 服务器。请检查配置中的服务器路径。</translation>
+    </message>
+    <message>
+        <source>Install CODEGRIP GDB Server via Package Manager.</source>
+        <translation>请通过包管理器安装 CODEGRIP GDB 服务器。</translation>
+    </message>
+    <message>
+        <source>No free port for the CODEGRIP GDB server.</source>
+        <translation>没有可供 CODEGRIP GDB 服务器使用的空闲端口。</translation>
+    </message>
+    <message>
+        <source>Error starting local server. %1</source>
+        <translation>启动本地服务器时出错。%1</translation>
+    </message>
+    <message>
+        <source>The CODEGRIP GDB server was not started by NECTO Studio and cannot be stopped from here; the operation continues on the probe.</source>
+        <translation>CODEGRIP GDB 服务器不是由 NECTO Studio 启动的，无法在此停止；操作将在探针上继续进行。</translation>
+    </message>
+    <message>
+        <source>Stopped. The target may hold a partly written program; program it again before running it.</source>
+        <translation>已停止。目标中的程序可能只写入了一部分；请重新编程后再运行。</translation>
+    </message>
+    <message>
+        <source>Bad CODEGRIP response: %1</source>
+        <translation>CODEGRIP 响应无效：%1</translation>
+    </message>
+    <message>
+        <source>CODEGRIP response is not an object</source>
+        <translation>CODEGRIP 响应不是对象</translation>
+    </message>
+    <message>
+        <source>You are using older version of GDB server. Please update CODEGRIP Suite to the latest version.</source>
+        <translation>您使用的 GDB 服务器版本较旧。请将 CODEGRIP Suite 更新到最新版本。</translation>
     </message>
 </context>
 <context>
@@ -6307,6 +6400,18 @@ Select Scan to try again.</source>
     <message>
         <source>Export chart as PDF…</source>
         <translation>将图表导出为 PDF…</translation>
+    </message>
+    <message>
+        <source>Export finished</source>
+        <translation>导出完成</translation>
+    </message>
+    <message>
+        <source>Open PDF</source>
+        <translation>打开 PDF</translation>
+    </message>
+    <message>
+        <source>PNG Image (*.png)</source>
+        <translation>PNG 图像 (*.png)</translation>
     </message>
 </context>
 <context>
@@ -8920,6 +9025,10 @@ These settings will not be saved permanently</source>
         <source>Path copied to clipboard</source>
         <translation>路径已复制到剪贴板</translation>
     </message>
+    <message>
+        <source>Can't find source/header for given file</source>
+        <translation>找不到该文件对应的源文件或头文件</translation>
+    </message>
 </context>
 <context>
     <name>EditorManager</name>
@@ -11484,6 +11593,10 @@ Tick: kernel ticks counted since the scheduler started.</source>
         <location line="-2" />
         <source>Open file</source>
         <translation>打开文件</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>所有文件 (*)</translation>
     </message>
 </context>
 <context>
@@ -18426,6 +18539,14 @@ Tick: kernel ticks counted since the scheduler started.</source>
         <source>Enter component name</source>
         <translation>输入组件名称</translation>
     </message>
+    <message>
+        <source>Undo</source>
+        <translation>撤销</translation>
+    </message>
+    <message>
+        <source>Redo</source>
+        <translation>重做</translation>
+    </message>
 </context>
 <context>
     <name>Images</name>
@@ -19007,7 +19128,12 @@ Tick: kernel ticks counted since the scheduler started.</source>
         <source>Flashing…</source>
         <translation>正在烧录…</translation>
     </message>
-<message><source>SEGGER J-Link: erasing…</source><translation>SEGGER J-Link：正在擦除</translation></message><message><source>SEGGER J-Link: programming…</source><translation>SEGGER J-Link：正在烧录</translation></message><message><source>SEGGER J-Link: flashing…</source><translation>SEGGER J-Link：正在烧录…</translation></message><message><source>Installing configuration…</source><translation>正在安装配置…</translation></message></context>
+<message><source>SEGGER J-Link: erasing…</source><translation>SEGGER J-Link：正在擦除</translation></message><message><source>SEGGER J-Link: programming…</source><translation>SEGGER J-Link：正在烧录</translation></message><message><source>SEGGER J-Link: flashing…</source><translation>SEGGER J-Link：正在烧录…</translation></message><message><source>Installing configuration…</source><translation>正在安装配置…</translation></message>
+    <message>
+        <source>Cancelled due to previous failure</source>
+        <translation>因先前的失败而取消</translation>
+    </message>
+</context>
 <context>
     <name>JobProgressWidget</name>
     <message>
@@ -23206,6 +23332,14 @@ Examples
         <location line="+5" />
         <source>Libraries selected</source>
         <translation>已选择库</translation>
+    </message>
+    <message>
+        <source>Double-click a function to insert at cursor, or drag it into the editor</source>
+        <translation>双击函数可在光标处插入，或将其拖入编辑器</translation>
+    </message>
+    <message>
+        <source>Copy code</source>
+        <translation>复制代码</translation>
     </message>
 </context>
 <context>
@@ -27543,7 +27677,16 @@ Do you wish to override the security check and continue ?   </source>
         <source>Based on Click board selection, the NECTO Assistant generates code</source>
         <translation>NECTO 助手会根据 Click 板选择生成代码</translation>
     </message>
-<message><source>%1 combinations</source><translation>%1 个组合</translation></message><message><source>Name this combination of Click boards.</source><translation>为此 Click 板组合命名。</translation></message><message><source>Color display</source><translation>彩色显示屏</translation></message><message><source>%1 of %2 mikroBUS sockets assigned</source><translation>已分配 %1/%2 个 mikroBUS 插座</translation></message><message><source>Combination "%1" will be deleted. This cannot be undone.</source><translation>组合“%1”将被删除。此操作无法撤销。</translation></message><message><source>Delete combination?</source><translation>删除组合？</translation></message><message><source>Save combination</source><translation>保存组合</translation></message><message><source>Overwrite</source><translation>覆盖</translation></message><message><source>Combination name</source><translation>组合名称</translation></message><message><source>OLED display</source><translation>OLED 显示屏</translation></message><message><source>Combination already saved</source><translation>组合已保存过</translation></message><message><source>1 combination</source><translation>1 个组合</translation></message><message><source>Click board configuration</source><translation>Click 板配置</translation></message><message><source>Reuse a previously saved Click board configuration.</source><translation>重复使用之前保存的 Click 板配置。</translation></message><message><source>Overwrite combination?</source><translation>覆盖组合？</translation></message><message><source>LCD display</source><translation>LCD 显示屏</translation></message><message><source>MIKROBUS %1 - %2</source><translation>MIKROBUS %1 - %2</translation></message><message><source>Save</source><translation>保存</translation></message><message><source>Visual Code Generator</source><translation>可视化代码生成器</translation></message><message><source>Assign Click boards to the available mikroBUS sockets.</source><translation>将 Click 板分配到可用的 mikroBUS 插座。</translation></message><message><source>MyCombination%1</source><translation>MyCombination%1</translation></message><message><source>Delete</source><translation>删除</translation></message><message><source>Combination limit reached</source><translation>已达到组合数量上限</translation></message><message><source>Saved combinations</source><translation>已保存的组合</translation></message><message><source>The selected Click boards are saved as "%1".</source><translation>所选 Click 板已保存为“%1”。</translation></message><message><source>OK</source><translation>确定</translation></message><message><source>Save Click combination</source><translation>保存 Click 组合</translation></message><message><source>Combination "%1" already exists and will be replaced.</source><translation>组合“%1”已存在，将被替换。</translation></message><message><source>You can save up to %1 combinations. Delete one, or save under an existing name to overwrite it.</source><translation>最多可以保存 %1 个组合。请删除一个组合，或使用现有名称保存以将其覆盖。</translation></message></context>
+<message><source>%1 combinations</source><translation>%1 个组合</translation></message><message><source>Name this combination of Click boards.</source><translation>为此 Click 板组合命名。</translation></message><message><source>Color display</source><translation>彩色显示屏</translation></message><message><source>%1 of %2 mikroBUS sockets assigned</source><translation>已分配 %1/%2 个 mikroBUS 插座</translation></message><message><source>Combination "%1" will be deleted. This cannot be undone.</source><translation>组合“%1”将被删除。此操作无法撤销。</translation></message><message><source>Delete combination?</source><translation>删除组合？</translation></message><message><source>Save combination</source><translation>保存组合</translation></message><message><source>Overwrite</source><translation>覆盖</translation></message><message><source>Combination name</source><translation>组合名称</translation></message><message><source>OLED display</source><translation>OLED 显示屏</translation></message><message><source>Combination already saved</source><translation>组合已保存过</translation></message><message><source>1 combination</source><translation>1 个组合</translation></message><message><source>Click board configuration</source><translation>Click 板配置</translation></message><message><source>Reuse a previously saved Click board configuration.</source><translation>重复使用之前保存的 Click 板配置。</translation></message><message><source>Overwrite combination?</source><translation>覆盖组合？</translation></message><message><source>LCD display</source><translation>LCD 显示屏</translation></message><message><source>MIKROBUS %1 - %2</source><translation>MIKROBUS %1 - %2</translation></message><message><source>Save</source><translation>保存</translation></message><message><source>Visual Code Generator</source><translation>可视化代码生成器</translation></message><message><source>Assign Click boards to the available mikroBUS sockets.</source><translation>将 Click 板分配到可用的 mikroBUS 插座。</translation></message><message><source>MyCombination%1</source><translation>MyCombination%1</translation></message><message><source>Delete</source><translation>删除</translation></message><message><source>Combination limit reached</source><translation>已达到组合数量上限</translation></message><message><source>Saved combinations</source><translation>已保存的组合</translation></message><message><source>The selected Click boards are saved as "%1".</source><translation>所选 Click 板已保存为“%1”。</translation></message><message><source>OK</source><translation>确定</translation></message><message><source>Save Click combination</source><translation>保存 Click 组合</translation></message><message><source>Combination "%1" already exists and will be replaced.</source><translation>组合“%1”已存在，将被替换。</translation></message><message><source>You can save up to %1 combinations. Delete one, or save under an existing name to overwrite it.</source><translation>最多可以保存 %1 个组合。请删除一个组合，或使用现有名称保存以将其覆盖。</translation></message>
+    <message>
+        <source>No mikroBUS sockets on this board</source>
+        <translation>此开发板没有 mikroBUS 插座</translation>
+    </message>
+    <message>
+        <source>Click boards need a mikroBUS socket. Choose a setup whose board has one.</source>
+        <translation>Click 板需要 mikroBUS 插座。请选择开发板带有该插座的设置。</translation>
+    </message>
+</context>
 <context>
     <name>Necto::ChooseClicksDialog</name>
     <message>
@@ -28196,8 +28339,16 @@ Do you wish to override the security check and continue ?   </source>
         <translation>所选项…</translation>
     </message>
     <message>
-        <source>Charts and table…</source>
-        <translation>图表和表格…</translation>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Select charts</source>
+        <translation>选择图表</translation>
+    </message>
+    <message>
+        <source>Export selected…</source>
+        <translation>导出所选…</translation>
     </message>
 </context>
 <context>
@@ -28277,6 +28428,14 @@ The chart appears once data is received from the hardware.</source><translation>
         <source>Save PDF file</source>
         <translation>保存 PDF 文件</translation>
     </message>
+    <message>
+        <source>PDF Document (*.pdf)</source>
+        <translation>PDF 文档 (*.pdf)</translation>
+    </message>
+    <message>
+        <source>CSV Spreadsheet (*.csv)</source>
+        <translation>CSV 电子表格 (*.csv)</translation>
+    </message>
 </context>
 <context>
     <name>Necto::CloudChartView</name>
@@ -28329,6 +28488,18 @@ The chart appears once data is received from the hardware.</source><translation>
         <source>Chart could not be exported</source>
         <translation>无法导出图表</translation>
     </message>
+    <message>
+        <source>Over time, in seconds</source>
+        <translation>随时间变化（秒）</translation>
+    </message>
+    <message>
+        <source>%1 over time, in seconds</source>
+        <translation>%1 随时间变化（秒）</translation>
+    </message>
+    <message>
+        <source>PDF Document (*.pdf)</source>
+        <translation>PDF 文档 (*.pdf)</translation>
+    </message>
 </context>
 <context>
     <name>Necto::CmakeBuildSystem</name>
@@ -28356,6 +28527,10 @@ The chart appears once data is received from the hardware.</source><translation>
         <location line="+241" />
         <source>CMake configuration is up to date, reusing the previous configure.</source>
         <translation>CMake 配置已是最新，将沿用上一次的配置结果。</translation>
+    </message>
+    <message>
+        <source>Firmware trace turned off for %1: the SDK of this setup has no %2 (toolchain %3). Use a GCC, Clang or XC32 setup, or mikroC for ARM or PIC32, to record the trace.</source>
+        <translation>已为 %1 关闭固件跟踪：此设置的 SDK 不包含 %2（工具链 %3）。要录制跟踪，请使用 GCC、Clang 或 XC32 设置，或适用于 ARM 或 PIC32 的 mikroC。</translation>
     </message>
 </context>
 <context>
@@ -29428,6 +29603,10 @@ Select Scan to try again.</source><translation>无法扫描设备。%1
         <source>Bare metal</source>
         <translation>裸机</translation>
     </message>
+    <message>
+        <source>Ethernet: %1</source>
+        <translation>以太网：%1</translation>
+    </message>
 </context>
 <context>
     <name>Necto::ConverterPlugin</name>
@@ -29907,6 +30086,18 @@ Select Scan to try again.</source><translation>无法扫描设备。%1
     <message>
         <source>Export chart as PDF…</source>
         <translation>将图表导出为 PDF…</translation>
+    </message>
+    <message>
+        <source>Export finished</source>
+        <translation>导出完成</translation>
+    </message>
+    <message>
+        <source>Open PDF</source>
+        <translation>打开 PDF</translation>
+    </message>
+    <message>
+        <source>PNG Image (*.png)</source>
+        <translation>PNG 图像 (*.png)</translation>
     </message>
 </context>
 <context>
@@ -32932,7 +33123,12 @@ Click to show all filters; the cross removes these</source><translation>%1
         <source>Open file</source>
         <translation>打开文件</translation>
     </message>
-<message><source>GDB settings</source><translation>GDB 设置</translation></message><message><source>Port</source><translation>端口</translation></message><message><source>IP address</source><translation>IP 地址</translation></message><message><source>Browse…</source><translation>浏览…</translation></message><message><source>Server connection</source><translation>服务器连接</translation></message><message><source>Server path</source><translation>服务器路径</translation></message><message><source>Select executable</source><translation>选择可执行文件</translation></message><message><source>Command line options</source><translation>命令行选项</translation></message></context>
+<message><source>GDB settings</source><translation>GDB 设置</translation></message><message><source>Port</source><translation>端口</translation></message><message><source>IP address</source><translation>IP 地址</translation></message><message><source>Browse…</source><translation>浏览…</translation></message><message><source>Server connection</source><translation>服务器连接</translation></message><message><source>Server path</source><translation>服务器路径</translation></message><message><source>Select executable</source><translation>选择可执行文件</translation></message><message><source>Command line options</source><translation>命令行选项</translation></message>
+    <message>
+        <source>All files (*)</source>
+        <translation>所有文件 (*)</translation>
+    </message>
+</context>
 <context>
     <name>Necto::GeneralPage</name>
     <message>
@@ -39613,7 +39809,16 @@ Click to show all filters; the cross removes these</source><translation>%1
         <source>Enter component name</source>
         <translation>输入组件名称</translation>
     </message>
-<message><source>Save</source><translation>保存</translation></message><message><source>Could not save screen %1: %2</source><translation>无法保存屏幕 %1：%2</translation></message><message><source>Component name</source><translation>组件名称</translation></message></context>
+<message><source>Save</source><translation>保存</translation></message><message><source>Could not save screen %1: %2</source><translation>无法保存屏幕 %1：%2</translation></message><message><source>Component name</source><translation>组件名称</translation></message>
+    <message>
+        <source>Undo</source>
+        <translation>撤销</translation>
+    </message>
+    <message>
+        <source>Redo</source>
+        <translation>重做</translation>
+    </message>
+</context>
 <context>
     <name>Necto::Images</name>
     <message>
@@ -39942,7 +40147,12 @@ Click to show all filters; the cross removes these</source><translation>%1
         <source>Initializing database…</source>
         <translation>正在初始化数据库...</translation>
     </message>
-<message><source>SEGGER J-Link: Erasing</source><translation>SEGGER J-Link：正在擦除</translation></message><message><source>SEGGER J-Link: Programming</source><translation>SEGGER J-Link：正在烧录</translation></message><message><source>Could not start PowerShell to run the mikroProg Suite: %1</source><translation>无法启动 PowerShell 以运行 mikroProg Suite：%1</translation></message><message><source>The mikroProg Suite process crashed.</source><translation>mikroProg Suite 进程已崩溃。</translation></message></context>
+<message><source>SEGGER J-Link: Erasing</source><translation>SEGGER J-Link：正在擦除</translation></message><message><source>SEGGER J-Link: Programming</source><translation>SEGGER J-Link：正在烧录</translation></message><message><source>Could not start PowerShell to run the mikroProg Suite: %1</source><translation>无法启动 PowerShell 以运行 mikroProg Suite：%1</translation></message><message><source>The mikroProg Suite process crashed.</source><translation>mikroProg Suite 进程已崩溃。</translation></message>
+    <message>
+        <source>Cancelled due to previous failure</source>
+        <translation>因先前的失败而取消</translation>
+    </message>
+</context>
 <context>
     <name>Necto::JobProgressWidget</name>
     <message>
@@ -41764,7 +41974,16 @@ Examples
         <source>Components</source>
         <translation>组件</translation>
     </message>
-<message><source>Libraries selected</source><translation>已选择库</translation></message><message><source>Library manager</source><translation>库管理器</translation></message><message><source>To use them, add these includes to your code:</source><translation>要使用这些库，请将以下 include 添加到您的代码中：</translation></message><message><source>Version %1</source><translation>版本 %1</translation></message></context>
+<message><source>Libraries selected</source><translation>已选择库</translation></message><message><source>Library manager</source><translation>库管理器</translation></message><message><source>To use them, add these includes to your code:</source><translation>要使用这些库，请将以下 include 添加到您的代码中：</translation></message><message><source>Version %1</source><translation>版本 %1</translation></message>
+    <message>
+        <source>Double-click a function to insert at cursor, or drag it into the editor</source>
+        <translation>双击函数可在光标处插入，或将其拖入编辑器</translation>
+    </message>
+    <message>
+        <source>Copy code</source>
+        <translation>复制代码</translation>
+    </message>
+</context>
 <context>
     <name>Necto::LicenseAgreementFrame</name>
     <message>
@@ -45519,6 +45738,14 @@ Please, check your spelling.</source>
 2. 点击“写入”
 3. 关闭 AVR Flash</translation>
     </message>
+    <message>
+        <source>No HEX file was found. Build the project first, then try again.</source>
+        <translation>未找到 HEX 文件。请先构建项目，然后重试。</translation>
+    </message>
+    <message>
+        <source>Programming failed.</source>
+        <translation>编程失败。</translation>
+    </message>
 </context>
 <context>
     <name>Necto::ProgressFrame</name>
@@ -46368,7 +46595,16 @@ The project is backed up first. Screens, the LVGL sources, your lv_conf.h settin
         <source>Open recent file</source>
         <translation>打开最近文件</translation>
     </message>
-<message><source> Error parsing project</source><translation> 解析项目时出错</translation></message><message><source>  No configuration</source><translation>  无配置</translation></message><message><source>Importing project %1</source><translation>正在导入项目 %1</translation></message><message><source>Copying FreeRTOS kernel</source><translation>正在复制 FreeRTOS 内核</translation></message></context>
+<message><source> Error parsing project</source><translation> 解析项目时出错</translation></message><message><source>  No configuration</source><translation>  无配置</translation></message><message><source>Importing project %1</source><translation>正在导入项目 %1</translation></message><message><source>Copying FreeRTOS kernel</source><translation>正在复制 FreeRTOS 内核</translation></message>
+    <message>
+        <source>Failed to resolve project template.</source>
+        <translation>无法确定项目模板。</translation>
+    </message>
+    <message>
+        <source>Failed to create project template.</source>
+        <translation>无法创建项目模板。</translation>
+    </message>
+</context>
 <context>
     <name>Necto::ProjectNamePage</name>
     <message>
@@ -46454,6 +46690,22 @@ The project is backed up first. Screens, the LVGL sources, your lv_conf.h settin
         <location filename="../interfaces/src/project_explorer/project_tree/project_node.cpp" line="+288" />
         <source>Active</source>
         <translation>活动</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>未知</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
+    </message>
+    <message>
+        <source>Build type:</source>
+        <translation>构建类型：</translation>
+    </message>
+    <message>
+        <source>Target:</source>
+        <translation>目标：</translation>
     </message>
 </context>
 <context>
@@ -47669,6 +47921,50 @@ NECTO Studio 现在将运行 CODEGRIP Suite 安装程序。</translation>
         <location line="+50" />
         <source>To %1</source>
         <translation>至%1</translation>
+    </message>
+    <message>
+        <source>%1, done.</source>
+        <translation>%1，完成。</translation>
+    </message>
+    <message>
+        <source>Receiving objects: %1% (%2/%3), %4 | %5/s</source>
+        <translation>正在接收对象：%1% (%2/%3)，%4 | %5/s</translation>
+    </message>
+    <message>
+        <source>Writing objects: %1% (%2/%3), %4 | %5/s</source>
+        <translation>正在写入对象：%1% (%2/%3)，%4 | %5/s</translation>
+    </message>
+    <message>
+        <source>Resolving deltas: %1% (%2/%3)</source>
+        <translation>正在解析增量：%1% (%2/%3)</translation>
+    </message>
+    <message>
+        <source>[new tag]</source>
+        <translation>[新标签]</translation>
+    </message>
+    <message>
+        <source>[new branch]</source>
+        <translation>[新分支]</translation>
+    </message>
+    <message>
+        <source>[deleted]</source>
+        <translation>[已删除]</translation>
+    </message>
+    <message>
+        <source>(forced update)</source>
+        <translation>(强制更新)</translation>
+    </message>
+    <message>
+        <source>[remote rejected] %1 (%2)</source>
+        <translation>[远程已拒绝] %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Counting objects: %1</source>
+        <translation>正在计数对象：%1</translation>
+    </message>
+    <message>
+        <source>Compressing objects: %1% (%2/%3)</source>
+        <translation>正在压缩对象：%1% (%2/%3)</translation>
     </message>
 </context>
 <context>
@@ -48986,7 +49282,28 @@ This reverts commit %2.</source>
         <source>Redirect standard output to:</source>
         <translation>将标准输出重定向到：</translation>
     </message>
-<message><source>Save</source><translation>保存</translation></message><message><source>How far GPIO access is flattened into direct register code.</source><translation>将 GPIO 访问扁平化为直接寄存器代码的程度。</translation></message><message><source>Libraries the project is built with.</source><translation>构建项目时使用的库。</translation></message><message><source>Libraries settings</source><translation>库设置</translation></message><message><source>Redirecting output through NECTO Studio uses one breakpoint, because NECTO reads MCU memory through GDB. Release builds always redirect standard output to UART.</source><translation>通过 NECTO Studio 重定向输出会占用一个断点，因为 NECTO 通过 GDB 读取 MCU 内存。发布版本始终将标准输出重定向到 UART。</translation></message><message><source>SDK version</source><translation>SDK 版本</translation></message><message><source>Cancel</source><translation>取消</translation></message><message><source>Redirect standard output to</source><translation>将标准输出重定向到</translation></message><message><source>Flatten GPIO</source><translation>扁平化 GPIO</translation></message></context>
+<message><source>Save</source><translation>保存</translation></message><message><source>How far GPIO access is flattened into direct register code.</source><translation>将 GPIO 访问扁平化为直接寄存器代码的程度。</translation></message><message><source>Libraries the project is built with.</source><translation>构建项目时使用的库。</translation></message><message><source>Libraries settings</source><translation>库设置</translation></message><message><source>Redirecting output through NECTO Studio uses one breakpoint, because NECTO reads MCU memory through GDB. Release builds always redirect standard output to UART.</source><translation>通过 NECTO Studio 重定向输出会占用一个断点，因为 NECTO 通过 GDB 读取 MCU 内存。发布版本始终将标准输出重定向到 UART。</translation></message><message><source>SDK version</source><translation>SDK 版本</translation></message><message><source>Cancel</source><translation>取消</translation></message><message><source>Redirect standard output to</source><translation>将标准输出重定向到</translation></message><message><source>Flatten GPIO</source><translation>扁平化 GPIO</translation></message>
+    <message>
+        <source>Ethernet stack</source>
+        <translation>以太网协议栈</translation>
+    </message>
+    <message>
+        <source>The TCP/IP stack mikroSDK's Ethernet libraries are built with.</source>
+        <translation>构建 mikroSDK 以太网库时使用的 TCP/IP 协议栈。</translation>
+    </message>
+    <message>
+        <source>LwIP</source>
+        <translation>LwIP</translation>
+    </message>
+    <message>
+        <source>CycloneTCP</source>
+        <translation>CycloneTCP</translation>
+    </message>
+    <message>
+        <source>Bare metal</source>
+        <translation>裸机</translation>
+    </message>
+</context>
 <context>
     <name>Necto::ScmController</name>
     <message>
@@ -51262,7 +51579,12 @@ This reverts commit %2.</source>
         <source>Open file</source>
         <translation>打开文件</translation>
     </message>
-<message><source>Programmer settings</source><translation>编程器设置</translation></message><message><source>J-Link GDB server address</source><translation>J-Link GDB 服务器地址</translation></message><message><source>Port</source><translation>端口</translation></message><message><source>IP address</source><translation>IP 地址</translation></message><message><source>Browse…</source><translation>浏览…</translation></message><message><source>SEGGER GDB server path</source><translation>SEGGER GDB 服务器路径</translation></message><message><source>Server connection</source><translation>服务器连接</translation></message><message><source>Select executable</source><translation>选择可执行文件</translation></message><message><source>Command line options</source><translation>命令行选项</translation></message></context>
+<message><source>Programmer settings</source><translation>编程器设置</translation></message><message><source>J-Link GDB server address</source><translation>J-Link GDB 服务器地址</translation></message><message><source>Port</source><translation>端口</translation></message><message><source>IP address</source><translation>IP 地址</translation></message><message><source>Browse…</source><translation>浏览…</translation></message><message><source>SEGGER GDB server path</source><translation>SEGGER GDB 服务器路径</translation></message><message><source>Server connection</source><translation>服务器连接</translation></message><message><source>Select executable</source><translation>选择可执行文件</translation></message><message><source>Command line options</source><translation>命令行选项</translation></message>
+    <message>
+        <source>All files (*)</source>
+        <translation>所有文件 (*)</translation>
+    </message>
+</context>
 <context>
     <name>Necto::SelectFileWidget</name>
     <message>
@@ -51762,6 +52084,10 @@ This reverts commit %2.</source>
     • &lt;strong&gt;安装：&lt;/strong&gt;使其可供编辑和重复使用。&lt;/p&gt;
 &lt;/html&gt;
 </translation>
+    </message>
+    <message>
+        <source>Ethernet stack</source>
+        <translation>以太网协议栈</translation>
     </message>
 </context>
 <context>
@@ -53926,6 +54252,14 @@ Could not start %1: %2<byte value="xd" />
 </source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Could not start %1: %2</source>
+        <translation>无法启动 %1：%2</translation>
+    </message>
+    <message>
+        <source>No pseudo-terminal on this system (Windows 10 1809 or newer needed).</source>
+        <translation>此系统没有伪终端（需要 Windows 10 1809 或更高版本）。</translation>
+    </message>
 </context>
 <context>
     <name>Necto::TerminalView</name>
@@ -54106,7 +54440,12 @@ Could not start %1: %2<byte value="xd" />
         <source>Kill terminal</source>
         <translation>终止终端</translation>
     </message>
-<message><source>Send the contents of a file</source><translation>发送文件内容</translation></message><message><source>Stop</source><translation>停止</translation></message><message><source>Line ending</source><translation>行尾</translation></message><message><source>Could not read %1</source><translation>无法读取 %1</translation></message><message><source>Stop sending in a loop</source><translation>停止循环发送</translation></message><message><source>How the typed text is sent: as ASCII characters or as hex bytes</source><translation>输入文本的发送方式：作为 ASCII 字符或十六进制字节</translation></message><message><source>Received data</source><translation>接收的数据</translation></message><message><source>Show the time each chunk of data arrived</source><translation>显示每个数据块到达的时间</translation></message><message><source>Send the line every loop interval</source><translation>按循环间隔重复发送该行</translation></message><message><source>Instant</source><translation>即时</translation></message><message><source>Manual</source><translation>手动</translation></message><message><source>Send file…</source><translation>发送文件…</translation></message><message><source>Manual: Send sends the line. Instant: every typed character is sent. Loop: Send repeats the line every interval.</source><translation>手动：点击“发送”时发送该行。即时：输入的每个字符都会立即发送。循环：点击“发送”后，按间隔重复发送该行。</translation></message><message><source>Clear received data</source><translation>清除接收的数据</translation></message><message><source>Send the line</source><translation>发送该行</translation></message><message><source>How received bytes are shown</source><translation>接收字节的显示方式</translation></message><message><source>Loop</source><translation>循环</translation></message><message><source>Send data</source><translation>发送数据</translation></message><message><source>Send file</source><translation>发送文件</translation></message><message><source>Timestamps</source><translation>时间戳</translation></message><message><source>Display format</source><translation>显示格式</translation></message><message><source>Send mode</source><translation>发送模式</translation></message><message><source>Loop interval</source><translation>循环间隔</translation></message></context>
+<message><source>Send the contents of a file</source><translation>发送文件内容</translation></message><message><source>Stop</source><translation>停止</translation></message><message><source>Line ending</source><translation>行尾</translation></message><message><source>Could not read %1</source><translation>无法读取 %1</translation></message><message><source>Stop sending in a loop</source><translation>停止循环发送</translation></message><message><source>How the typed text is sent: as ASCII characters or as hex bytes</source><translation>输入文本的发送方式：作为 ASCII 字符或十六进制字节</translation></message><message><source>Received data</source><translation>接收的数据</translation></message><message><source>Show the time each chunk of data arrived</source><translation>显示每个数据块到达的时间</translation></message><message><source>Send the line every loop interval</source><translation>按循环间隔重复发送该行</translation></message><message><source>Instant</source><translation>即时</translation></message><message><source>Manual</source><translation>手动</translation></message><message><source>Send file…</source><translation>发送文件…</translation></message><message><source>Manual: Send sends the line. Instant: every typed character is sent. Loop: Send repeats the line every interval.</source><translation>手动：点击“发送”时发送该行。即时：输入的每个字符都会立即发送。循环：点击“发送”后，按间隔重复发送该行。</translation></message><message><source>Clear received data</source><translation>清除接收的数据</translation></message><message><source>Send the line</source><translation>发送该行</translation></message><message><source>How received bytes are shown</source><translation>接收字节的显示方式</translation></message><message><source>Loop</source><translation>循环</translation></message><message><source>Send data</source><translation>发送数据</translation></message><message><source>Send file</source><translation>发送文件</translation></message><message><source>Timestamps</source><translation>时间戳</translation></message><message><source>Display format</source><translation>显示格式</translation></message><message><source>Send mode</source><translation>发送模式</translation></message><message><source>Loop interval</source><translation>循环间隔</translation></message>
+    <message>
+        <source>Process exited with code %1. Press Enter to restart.</source>
+        <translation>进程已退出，代码为 %1。按 Enter 键重新启动。</translation>
+    </message>
+</context>
 <context>
     <name>Necto::TextEdit</name>
     <message>
@@ -55137,6 +55476,30 @@ Could not start %1: %2<byte value="xd" />
         <location line="+1" />
         <source>Monitor I²C, SPI, UART, and GPIO signals on an interactive timeline.</source>
         <translation>在交互式时间轴上监视 I²C、SPI、UART 和 GPIO 信号。</translation>
+    </message>
+    <message>
+        <source>Truncated trace record at offset %1.</source>
+        <translation>偏移量 %1 处的跟踪记录被截断。</translation>
+    </message>
+    <message>
+        <source>Unsupported trace format version %1.</source>
+        <translation>不支持的跟踪格式版本 %1。</translation>
+    </message>
+    <message>
+        <source>Trace data before the trace header.</source>
+        <translation>跟踪数据出现在跟踪头之前。</translation>
+    </message>
+    <message>
+        <source>Unknown trace record type 0x%1 at offset %2.</source>
+        <translation>偏移量 %2 处有未知的跟踪记录类型 0x%1。</translation>
+    </message>
+    <message>
+        <source>The firmware is paused</source>
+        <translation>固件已暂停</translation>
+    </message>
+    <message>
+        <source>Trace captures only while the firmware runs. Press Play (F6) to continue and see activity.</source>
+        <translation>仅在固件运行时才会捕获跟踪。按 Play (F6) 继续运行并查看活动。</translation>
     </message>
 </context>
 <context>
@@ -61797,6 +62160,14 @@ Please, check your spelling.</source>
 2. 点击写入
 3. 关闭 AVR Flash</translation>
     </message>
+    <message>
+        <source>No HEX file was found. Build the project first, then try again.</source>
+        <translation>未找到 HEX 文件。请先构建项目，然后重试。</translation>
+    </message>
+    <message>
+        <source>Programming failed.</source>
+        <translation>编程失败。</translation>
+    </message>
 </context>
 <context>
     <name>ProgressFrame</name>
@@ -62507,7 +62878,16 @@ Please, check your spelling.</source>
 
 The project is backed up first. Screens, the LVGL sources, your lv_conf.h settings and unchanged template files are updated; what needs your attention is listed in LVGL9_MIGRATION.md.</source><translation>“%1”使用 LVGL 8，NECTO 已不再支持对其进行设计或构建。
 
-将首先备份项目。屏幕、LVGL 源文件、您的 lv_conf.h 设置以及未更改的模板文件会被更新；需要您注意的内容会列在 LVGL9_MIGRATION.md 中。</translation></message><message><source>"%1" does not contain a project file (CMakeLists.txt). Its contents were extracted to %2.</source><translation>“%1”不包含项目文件 (CMakeLists.txt)。其内容已解压到 %2。</translation></message><message><source>Projects</source><translation>项目</translation></message><message><source>SDK</source><translation>SDK</translation></message><message><source>Programmer</source><translation>编程器</translation></message><message><source>MCU name copied to clipboard</source><translation>MCU 名称已复制到剪贴板</translation></message><message><source>Configuration locked. Disconnect from Remote Board Farm to modify.</source><translation>配置已锁定。请断开与远程板卡农场的连接以进行修改。</translation></message><message><source>Open project…</source><translation>打开项目…</translation></message><message><source>Browse and manage the files of your projects.</source><translation>浏览和管理您的项目文件。</translation></message><message><source>Click to edit configuration</source><translation>点击以编辑配置</translation></message><message><source>Import and open</source><translation>导入并打开</translation></message><message><source>Active configuration</source><translation>活动配置</translation></message><message><source>New project…</source><translation>新建项目…</translation></message><message><source>Not available in LVGL 9: %1</source><translation>在 LVGL 9 中不可用：%1</translation></message><message><source>"%1" is empty or not a valid ZIP archive. Check the file, or choose another archive.</source><translation>“%1”为空或不是有效的 ZIP 压缩包。请检查该文件，或选择其他压缩包。</translation></message><message><source>%2 already contains a folder named "%1". Import the project as "%3" instead?</source><translation>%2 中已包含名为“%1”的文件夹。是否改以“%3”导入项目？</translation></message><message><source>Overwrite</source><translation>覆盖</translation></message><message><source>Keep project configuration</source><translation>保留项目配置</translation></message><message><source>This folder already contains CMakeLists.txt. Converting the project overwrites it and replaces its build configuration.</source><translation>此文件夹已包含 CMakeLists.txt。转换项目会将其覆盖，并替换其构建配置。</translation></message><message><source>Install configuration</source><translation>安装配置</translation></message><message><source>Could not extract "%1".</source><translation>无法解压“%1”。</translation></message><message><source>Save and rebuild SDK</source><translation>保存并重新构建 SDK</translation></message><message><source>Could not import project</source><translation>无法导入项目</translation></message><message><source>Use updated configuration</source><translation>使用更新后的配置</translation></message><message><source>Folder already exists</source><translation>文件夹已存在</translation></message><message><source>Configuration applied</source><translation>已应用配置</translation></message><message><source>Choose another configuration</source><translation>选择其他配置</translation></message><message><source>Display</source><translation>显示屏</translation></message><message><source>Migrating project to LVGL 9…</source><translation>正在将项目迁移到 LVGL 9…</translation></message><message><source>Board</source><translation>开发板</translation></message><message><source>Open NECTO project?</source><translation>打开 NECTO 项目？</translation></message><message><source>Could not read archive</source><translation>无法读取压缩包</translation></message><message><source>Migrate to LVGL 9</source><translation>迁移到 LVGL 9</translation></message><message><source>Standard output</source><translation>标准输出</translation></message><message><source>Compiler</source><translation>编译器</translation></message><message><source>Open an existing project</source><translation>打开现有项目</translation></message><message><source>Libraries</source><translation>库</translation></message><message><source>%1 MHz</source><translation>%1 MHz</translation></message><message><source>No NECTO project found</source><translation>未找到 NECTO 项目</translation></message><message><source>Edit code only</source><translation>仅编辑代码</translation></message></context>
+将首先备份项目。屏幕、LVGL 源文件、您的 lv_conf.h 设置以及未更改的模板文件会被更新；需要您注意的内容会列在 LVGL9_MIGRATION.md 中。</translation></message><message><source>"%1" does not contain a project file (CMakeLists.txt). Its contents were extracted to %2.</source><translation>“%1”不包含项目文件 (CMakeLists.txt)。其内容已解压到 %2。</translation></message><message><source>Projects</source><translation>项目</translation></message><message><source>SDK</source><translation>SDK</translation></message><message><source>Programmer</source><translation>编程器</translation></message><message><source>MCU name copied to clipboard</source><translation>MCU 名称已复制到剪贴板</translation></message><message><source>Configuration locked. Disconnect from Remote Board Farm to modify.</source><translation>配置已锁定。请断开与远程板卡农场的连接以进行修改。</translation></message><message><source>Open project…</source><translation>打开项目…</translation></message><message><source>Browse and manage the files of your projects.</source><translation>浏览和管理您的项目文件。</translation></message><message><source>Click to edit configuration</source><translation>点击以编辑配置</translation></message><message><source>Import and open</source><translation>导入并打开</translation></message><message><source>Active configuration</source><translation>活动配置</translation></message><message><source>New project…</source><translation>新建项目…</translation></message><message><source>Not available in LVGL 9: %1</source><translation>在 LVGL 9 中不可用：%1</translation></message><message><source>"%1" is empty or not a valid ZIP archive. Check the file, or choose another archive.</source><translation>“%1”为空或不是有效的 ZIP 压缩包。请检查该文件，或选择其他压缩包。</translation></message><message><source>%2 already contains a folder named "%1". Import the project as "%3" instead?</source><translation>%2 中已包含名为“%1”的文件夹。是否改以“%3”导入项目？</translation></message><message><source>Overwrite</source><translation>覆盖</translation></message><message><source>Keep project configuration</source><translation>保留项目配置</translation></message><message><source>This folder already contains CMakeLists.txt. Converting the project overwrites it and replaces its build configuration.</source><translation>此文件夹已包含 CMakeLists.txt。转换项目会将其覆盖，并替换其构建配置。</translation></message><message><source>Install configuration</source><translation>安装配置</translation></message><message><source>Could not extract "%1".</source><translation>无法解压“%1”。</translation></message><message><source>Save and rebuild SDK</source><translation>保存并重新构建 SDK</translation></message><message><source>Could not import project</source><translation>无法导入项目</translation></message><message><source>Use updated configuration</source><translation>使用更新后的配置</translation></message><message><source>Folder already exists</source><translation>文件夹已存在</translation></message><message><source>Configuration applied</source><translation>已应用配置</translation></message><message><source>Choose another configuration</source><translation>选择其他配置</translation></message><message><source>Display</source><translation>显示屏</translation></message><message><source>Migrating project to LVGL 9…</source><translation>正在将项目迁移到 LVGL 9…</translation></message><message><source>Board</source><translation>开发板</translation></message><message><source>Open NECTO project?</source><translation>打开 NECTO 项目？</translation></message><message><source>Could not read archive</source><translation>无法读取压缩包</translation></message><message><source>Migrate to LVGL 9</source><translation>迁移到 LVGL 9</translation></message><message><source>Standard output</source><translation>标准输出</translation></message><message><source>Compiler</source><translation>编译器</translation></message><message><source>Open an existing project</source><translation>打开现有项目</translation></message><message><source>Libraries</source><translation>库</translation></message><message><source>%1 MHz</source><translation>%1 MHz</translation></message><message><source>No NECTO project found</source><translation>未找到 NECTO 项目</translation></message><message><source>Edit code only</source><translation>仅编辑代码</translation></message>
+    <message>
+        <source>Failed to resolve project template.</source>
+        <translation>无法确定项目模板。</translation>
+    </message>
+    <message>
+        <source>Failed to create project template.</source>
+        <translation>无法创建项目模板。</translation>
+    </message>
+</context>
 <context>
     <name>ProjectNamePage</name>
     <message>
@@ -63013,6 +63393,74 @@ RAM: &gt; 48 kB</translation>
     <message>
         <source>Static library</source>
         <translation>静态库</translation>
+    </message>
+    <message>
+        <source>Create a FreeRTOS project with a single blinking-LED task. Suitable as a starting point for RTOS-based development.</source>
+        <translation>创建仅包含一个 LED 闪烁任务的 FreeRTOS 项目。适合作为基于 RTOS 开发的起点。</translation>
+    </message>
+    <message>
+        <source>**CMakeLists.txt:** Configuration file to build your project.
+**main.c:** Entry point that starts the FreeRTOS scheduler.
+**app/app_freertos.c:** Blinky task implementation.
+**app/app_freertos.h:** Task declarations.
+**config/FreeRTOSConfig.h:** FreeRTOS kernel configuration.</source>
+        <translation>**CMakeLists.txt:** 用于构建项目的配置文件。
+**main.c:** 启动 FreeRTOS 调度器的入口点。
+**app/app_freertos.c:** 闪灯任务的实现。
+**app/app_freertos.h:** 任务声明。
+**config/FreeRTOSConfig.h:** FreeRTOS 内核配置。</translation>
+    </message>
+    <message>
+        <source>FreeRTOS: Add the package via the Library Manager before building.</source>
+        <translation>FreeRTOS: 构建前请通过库管理器添加软件包。</translation>
+    </message>
+    <message>
+        <source>Create complex user interfaces for 32-bit microcontrollers with the powerful LVGL library, driven by a FreeRTOS LVGL task.</source>
+        <translation>使用强大的 LVGL 库为 32 位微控制器创建复杂的用户界面，由 FreeRTOS LVGL 任务驱动。</translation>
+    </message>
+    <message>
+        <source>**CMakeLists.txt:** Configuration file for building your project.
+**main.c:** Entry point that starts the FreeRTOS scheduler.
+**app/app_freertos.c:** LVGL task driving lv_tick_inc, touch polling and rendering.
+**app/app_freertos.h:** Task declarations.
+**config/FreeRTOSConfig.h:** FreeRTOS kernel configuration.
+**main_screen.mscr:** A blank main screen.
+**main_screen.c:** Source file with code for screen initialization.</source>
+        <translation>**CMakeLists.txt:** 用于构建项目的配置文件。
+**main.c:** 启动 FreeRTOS 调度器的入口点。
+**app/app_freertos.c:** LVGL 任务，负责 lv_tick_inc、触摸轮询和渲染。
+**app/app_freertos.h:** 任务声明。
+**config/FreeRTOSConfig.h:** FreeRTOS 内核配置。
+**main_screen.mscr:** 空白的主屏幕。
+**main_screen.c:** 带有屏幕初始化代码的源文件。</translation>
+    </message>
+    <message>
+        <source>Create complex LVGL user interfaces for 32-bit microcontrollers, driven by a FreeRTOS task.</source>
+        <translation>为 32 位微控制器创建复杂的 LVGL 用户界面，由 FreeRTOS 任务驱动。</translation>
+    </message>
+    <message>
+        <source>**CMakeLists.txt:** Build setup.
+**main.c:** Starts the scheduler.
+**app/app_freertos.c/.h:** LVGL task: tick, touch and rendering.
+**config/FreeRTOSConfig.h:** Kernel configuration.
+**main_screen.mscr/.c:** Blank main screen and its init code.</source>
+        <translation>**CMakeLists.txt:** 构建设置。
+**main.c:** 启动调度器。
+**app/app_freertos.c/.h:** LVGL 任务：滴答、触摸和渲染。
+**config/FreeRTOSConfig.h:** 内核配置。
+**main_screen.mscr/.c:** 空白的主屏幕及其初始化代码。</translation>
+    </message>
+    <message>
+        <source>mikroSDK
+Clock: &gt; 64 MHz
+Flash/ROM: &gt; 200 kB
+RAM: &gt; 48 kB
+FreeRTOS: Add the package via the Library Manager before building.</source>
+        <translation>mikroSDK
+时钟: &gt; 64 MHz
+Flash/ROM: &gt; 200 kB
+RAM: &gt; 48 kB
+FreeRTOS: 构建前请通过库管理器添加软件包。</translation>
     </message>
 </context>
 <context>
@@ -63648,6 +64096,14 @@ Make sure that CMAKE_BUILD_TYPE variable matches the "Build type" field.</source
     <message>
         <source>Application output</source>
         <translation>应用程序输出</translation>
+    </message>
+    <message>
+        <source>OpenGL initialization failed.</source>
+        <translation>OpenGL 初始化失败。</translation>
+    </message>
+    <message>
+        <source>A hardware OpenGL renderer is unavailable.</source>
+        <translation>硬件 OpenGL 渲染器不可用。</translation>
     </message>
 </context>
 <context>
@@ -64335,7 +64791,52 @@ Make sure that CMAKE_BUILD_TYPE variable matches the "Build type" field.</source
         <source>To %1</source>
         <translation>至%1</translation>
     </message>
-<message><source>Sign in</source><translation>登录</translation></message><message><source>Remember credentials in: %1</source><translation>将凭证保存在：%1</translation></message><message><source>authentication required</source><translation>需要身份验证</translation></message><message><source>Connect to an unknown SSH host?</source><translation>连接到未知的 SSH 主机？</translation></message><message><source>No system keyring was found: remembered credentials are stored without encryption. Set up a Git credential helper to keep them safe.</source><translation>未找到系统密钥环：保存的凭证将不加密存储。请设置 Git 凭证助手以确保其安全。</translation></message><message><source>SSH passphrase</source><translation>SSH 密码短语</translation></message><message><source>Trust and connect</source><translation>信任并连接</translation></message><message><source>The authenticity of host &lt;b&gt;%1&lt;/b&gt; can't be established.&lt;br/&gt;&lt;br/&gt;%2 key fingerprint:&lt;br/&gt;&lt;code&gt;%3&lt;/code&gt;&lt;br/&gt;&lt;br/&gt;Compare it with the fingerprint the host publishes. Connecting adds this host to %4, so you are not asked again.</source><translation>无法确认主机 &lt;b&gt;%1&lt;/b&gt; 的真实性。&lt;br/&gt;&lt;br/&gt;%2 密钥指纹：&lt;br/&gt;&lt;code&gt;%3&lt;/code&gt;&lt;br/&gt;&lt;br/&gt;请将其与该主机公布的指纹进行比对。连接后会将此主机添加到 %4，以后不会再询问。</translation></message><message><source>HTTPS credentials</source><translation>HTTPS 凭证</translation></message><message><source>&lt;b&gt;Note:&lt;/b&gt; GitHub does not accept account passwords here. Use a &lt;a href='https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens'&gt;personal access token&lt;/a&gt; in the password field instead.</source><translation>&lt;b&gt;注意：&lt;/b&gt;GitHub 在此处不接受账户密码。请改为在密码字段中使用&lt;a href='https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens'&gt;个人访问令牌&lt;/a&gt;。</translation></message><message><source>SSH interactive authentication</source><translation>SSH 交互式身份验证</translation></message><message><source>Continue</source><translation>继续</translation></message></context>
+<message><source>Sign in</source><translation>登录</translation></message><message><source>Remember credentials in: %1</source><translation>将凭证保存在：%1</translation></message><message><source>authentication required</source><translation>需要身份验证</translation></message><message><source>Connect to an unknown SSH host?</source><translation>连接到未知的 SSH 主机？</translation></message><message><source>No system keyring was found: remembered credentials are stored without encryption. Set up a Git credential helper to keep them safe.</source><translation>未找到系统密钥环：保存的凭证将不加密存储。请设置 Git 凭证助手以确保其安全。</translation></message><message><source>SSH passphrase</source><translation>SSH 密码短语</translation></message><message><source>Trust and connect</source><translation>信任并连接</translation></message><message><source>The authenticity of host &lt;b&gt;%1&lt;/b&gt; can't be established.&lt;br/&gt;&lt;br/&gt;%2 key fingerprint:&lt;br/&gt;&lt;code&gt;%3&lt;/code&gt;&lt;br/&gt;&lt;br/&gt;Compare it with the fingerprint the host publishes. Connecting adds this host to %4, so you are not asked again.</source><translation>无法确认主机 &lt;b&gt;%1&lt;/b&gt; 的真实性。&lt;br/&gt;&lt;br/&gt;%2 密钥指纹：&lt;br/&gt;&lt;code&gt;%3&lt;/code&gt;&lt;br/&gt;&lt;br/&gt;请将其与该主机公布的指纹进行比对。连接后会将此主机添加到 %4，以后不会再询问。</translation></message><message><source>HTTPS credentials</source><translation>HTTPS 凭证</translation></message><message><source>&lt;b&gt;Note:&lt;/b&gt; GitHub does not accept account passwords here. Use a &lt;a href='https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens'&gt;personal access token&lt;/a&gt; in the password field instead.</source><translation>&lt;b&gt;注意：&lt;/b&gt;GitHub 在此处不接受账户密码。请改为在密码字段中使用&lt;a href='https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens'&gt;个人访问令牌&lt;/a&gt;。</translation></message><message><source>SSH interactive authentication</source><translation>SSH 交互式身份验证</translation></message><message><source>Continue</source><translation>继续</translation></message>
+    <message>
+        <source>%1, done.</source>
+        <translation>%1，完成。</translation>
+    </message>
+    <message>
+        <source>Receiving objects: %1% (%2/%3), %4 | %5/s</source>
+        <translation>正在接收对象：%1% (%2/%3)，%4 | %5/s</translation>
+    </message>
+    <message>
+        <source>Writing objects: %1% (%2/%3), %4 | %5/s</source>
+        <translation>正在写入对象：%1% (%2/%3)，%4 | %5/s</translation>
+    </message>
+    <message>
+        <source>Resolving deltas: %1% (%2/%3)</source>
+        <translation>正在解析增量：%1% (%2/%3)</translation>
+    </message>
+    <message>
+        <source>[new tag]</source>
+        <translation>[新标签]</translation>
+    </message>
+    <message>
+        <source>[new branch]</source>
+        <translation>[新分支]</translation>
+    </message>
+    <message>
+        <source>[deleted]</source>
+        <translation>[已删除]</translation>
+    </message>
+    <message>
+        <source>(forced update)</source>
+        <translation>(强制更新)</translation>
+    </message>
+    <message>
+        <source>[remote rejected] %1 (%2)</source>
+        <translation>[远程已拒绝] %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Counting objects: %1</source>
+        <translation>正在计数对象：%1</translation>
+    </message>
+    <message>
+        <source>Compressing objects: %1% (%2/%3)</source>
+        <translation>正在压缩对象：%1% (%2/%3)</translation>
+    </message>
+</context>
 <context>
     <name>RemoteDialog</name>
     <message>
@@ -65728,6 +66229,26 @@ This reverts commit %2.</source>
         <source>Save</source>
         <translation>保存</translation>
     </message>
+    <message>
+        <source>Ethernet stack</source>
+        <translation>以太网协议栈</translation>
+    </message>
+    <message>
+        <source>The TCP/IP stack mikroSDK's Ethernet libraries are built with.</source>
+        <translation>构建 mikroSDK 以太网库时使用的 TCP/IP 协议栈。</translation>
+    </message>
+    <message>
+        <source>LwIP</source>
+        <translation>LwIP</translation>
+    </message>
+    <message>
+        <source>CycloneTCP</source>
+        <translation>CycloneTCP</translation>
+    </message>
+    <message>
+        <source>Bare metal</source>
+        <translation>裸机</translation>
+    </message>
 </context>
 <context>
     <name>ScmSettingsDialog</name>
@@ -66220,6 +66741,10 @@ This reverts commit %2.</source>
         <location line="-2" />
         <source>Open file</source>
         <translation>打开文件</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>所有文件 (*)</translation>
     </message>
 </context>
 <context>
@@ -69562,7 +70087,12 @@ x（数字）决定显示的最大文件数</translation>
         <source>All files (*)</source>
         <translation>所有文件 (*)</translation>
     </message>
-<message><source>Split terminal</source><translation>拆分终端</translation></message><message><source>Copy</source><translation>复制</translation></message><message><source>Paste</source><translation>粘贴</translation></message><message><source>Restart</source><translation>重启</translation></message><message><source>Kill terminal</source><translation>终止终端</translation></message><message><source>Clear</source><translation>清除</translation></message></context>
+<message><source>Split terminal</source><translation>拆分终端</translation></message><message><source>Copy</source><translation>复制</translation></message><message><source>Paste</source><translation>粘贴</translation></message><message><source>Restart</source><translation>重启</translation></message><message><source>Kill terminal</source><translation>终止终端</translation></message><message><source>Clear</source><translation>清除</translation></message>
+    <message>
+        <source>Process exited with code %1. Press Enter to restart.</source>
+        <translation>进程已退出，代码为 %1。按 Enter 键重新启动。</translation>
+    </message>
+</context>
 <context>
     <name>TextEdit</name>
     <message>
@@ -70653,7 +71183,32 @@ x（数字）决定显示的最大文件数</translation>
         <source>From a recording</source>
         <translation>来自录制</translation>
     </message>
-<message><source>1 record</source><translation>1 条记录</translation></message><message><source>Its libraries were built without the trace. Rebuild the configuration (Configure project, Edit), or update mikroSDK.</source><translation>其库在构建时未包含跟踪。请重新构建配置（配置项目 &gt; 编辑），或更新 mikroSDK。</translation></message><message><source>Trace is on for %1</source><translation>%1 已启用跟踪</translation></message><message><source>Start debugging to capture your firmware's bus and pin activity.</source><translation>开始调试以采集固件的总线和引脚活动。</translation></message><message><source>Open a project to see its I2C, SPI, UART and pin activity on a timeline.</source><translation>打开项目，即可在时间轴上查看其 I2C、SPI、UART 和引脚活动。</translation></message><message><source>Trace isn't available for %1</source><translation>%1 不支持跟踪</translation></message><message><source>Reading the project's libraries…</source><translation>正在读取项目的库…</translation></message><message><source>1 transfer</source><translation>1 次传输</translation></message><message><source>The firmware is paused. Continue (F6) to run it and capture its activity.</source><translation>固件已暂停。按“继续”（F6）运行固件并采集其活动。</translation></message><message><source>Monitor I²C, SPI, UART, and GPIO signals on an interactive timeline.</source><translation>在交互式时间轴上监视 I²C、SPI、UART 和 GPIO 信号。</translation></message><message><source>Trace isn't available with %1</source><translation>使用 %1 时无法使用跟踪</translation></message><message><source>Trace needs GCC, Clang or XC32. Choose one in the project's configuration.</source><translation>跟踪需要 GCC、Clang 或 XC32。请在项目配置中选择其一。</translation></message><message><source>This recording is empty: the session ended before any trace data arrived.</source><translation>此录制为空：会话在收到任何跟踪数据之前已结束。</translation></message><message><source>Trace works with %1 MCUs.</source><translation>跟踪适用于 %1 MCU。</translation></message><message><source>Trace isn't in this configuration yet</source><translation>此配置尚未包含跟踪</translation></message><message><source>Nothing was recorded</source><translation>未录制任何内容</translation></message><message><source>Turn it off so the project builds.</source><translation>关闭跟踪，以便项目能够构建。</translation></message><message><source>This firmware was built without trace. Stop debugging, then start it again to rebuild it.</source><translation>此固件在构建时未包含跟踪。请停止调试，然后重新启动以重新构建固件。</translation></message><message><source>Visualize your firmware activity</source><translation>可视化您的固件活动</translation></message><message><source>Starting: building and flashing the board…</source><translation>正在启动：正在构建并烧录开发板…</translation></message><message><source>1 byte not kept</source><translation>1 字节未保留</translation></message><message><source>Waiting for the first trace data from the firmware…</source><translation>正在等待来自固件的首批跟踪数据…</translation></message><message><source>1 change</source><translation>1 次变化</translation></message><message><source>No project open</source><translation>未打开项目</translation></message></context>
+<message><source>1 record</source><translation>1 条记录</translation></message><message><source>Its libraries were built without the trace. Rebuild the configuration (Configure project, Edit), or update mikroSDK.</source><translation>其库在构建时未包含跟踪。请重新构建配置（配置项目 &gt; 编辑），或更新 mikroSDK。</translation></message><message><source>Trace is on for %1</source><translation>%1 已启用跟踪</translation></message><message><source>Start debugging to capture your firmware's bus and pin activity.</source><translation>开始调试以采集固件的总线和引脚活动。</translation></message><message><source>Open a project to see its I2C, SPI, UART and pin activity on a timeline.</source><translation>打开项目，即可在时间轴上查看其 I2C、SPI、UART 和引脚活动。</translation></message><message><source>Trace isn't available for %1</source><translation>%1 不支持跟踪</translation></message><message><source>Reading the project's libraries…</source><translation>正在读取项目的库…</translation></message><message><source>1 transfer</source><translation>1 次传输</translation></message><message><source>The firmware is paused. Continue (F6) to run it and capture its activity.</source><translation>固件已暂停。按“继续”（F6）运行固件并采集其活动。</translation></message><message><source>Monitor I²C, SPI, UART, and GPIO signals on an interactive timeline.</source><translation>在交互式时间轴上监视 I²C、SPI、UART 和 GPIO 信号。</translation></message><message><source>Trace isn't available with %1</source><translation>使用 %1 时无法使用跟踪</translation></message><message><source>Trace needs GCC, Clang or XC32. Choose one in the project's configuration.</source><translation>跟踪需要 GCC、Clang 或 XC32。请在项目配置中选择其一。</translation></message><message><source>This recording is empty: the session ended before any trace data arrived.</source><translation>此录制为空：会话在收到任何跟踪数据之前已结束。</translation></message><message><source>Trace works with %1 MCUs.</source><translation>跟踪适用于 %1 MCU。</translation></message><message><source>Trace isn't in this configuration yet</source><translation>此配置尚未包含跟踪</translation></message><message><source>Nothing was recorded</source><translation>未录制任何内容</translation></message><message><source>Turn it off so the project builds.</source><translation>关闭跟踪，以便项目能够构建。</translation></message><message><source>This firmware was built without trace. Stop debugging, then start it again to rebuild it.</source><translation>此固件在构建时未包含跟踪。请停止调试，然后重新启动以重新构建固件。</translation></message><message><source>Visualize your firmware activity</source><translation>可视化您的固件活动</translation></message><message><source>Starting: building and flashing the board…</source><translation>正在启动：正在构建并烧录开发板…</translation></message><message><source>1 byte not kept</source><translation>1 字节未保留</translation></message><message><source>Waiting for the first trace data from the firmware…</source><translation>正在等待来自固件的首批跟踪数据…</translation></message><message><source>1 change</source><translation>1 次变化</translation></message><message><source>No project open</source><translation>未打开项目</translation></message>
+    <message>
+        <source>Truncated trace record at offset %1.</source>
+        <translation>偏移量 %1 处的跟踪记录被截断。</translation>
+    </message>
+    <message>
+        <source>Unsupported trace format version %1.</source>
+        <translation>不支持的跟踪格式版本 %1。</translation>
+    </message>
+    <message>
+        <source>Trace data before the trace header.</source>
+        <translation>跟踪数据出现在跟踪头之前。</translation>
+    </message>
+    <message>
+        <source>Unknown trace record type 0x%1 at offset %2.</source>
+        <translation>偏移量 %2 处有未知的跟踪记录类型 0x%1。</translation>
+    </message>
+    <message>
+        <source>The firmware is paused</source>
+        <translation>固件已暂停</translation>
+    </message>
+    <message>
+        <source>Trace captures only while the firmware runs. Press Play (F6) to continue and see activity.</source>
+        <translation>仅在固件运行时才会捕获跟踪。按 Play (F6) 继续运行并查看活动。</translation>
+    </message>
+</context>
 <context>
     <name>Trace::BusRenderer</name>
     <message>
@@ -76166,6 +76721,10 @@ Do you want to reload the page ?</source>
 &lt;/html&gt;
 </translation>
     </message>
+    <message>
+        <source>Ethernet stack</source>
+        <translation>以太网协议栈</translation>
+    </message>
 </context>
 <context>
     <name>Necto::StatisticsOverview</name>
@@ -78384,6 +78943,58 @@ Click to edit</source>
         <source>Error: %1</source>
         <translation>错误：%1</translation>
     </message>
+    <message>
+        <source>GDB server took too long to respond</source>
+        <translation>GDB 服务器响应超时</translation>
+    </message>
+    <message>
+        <source>Could not start server.</source>
+        <translation>无法启动服务器。</translation>
+    </message>
+    <message>
+        <source>GDB server error: %1.</source>
+        <translation>GDB 服务器错误：%1。</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server (%1) will be used.</source>
+        <translation>将使用 CODEGRIP GDB 服务器 (%1)。</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server not found. Please check server path in your configuration.</source>
+        <translation>未找到 CODEGRIP GDB 服务器。请检查配置中的服务器路径。</translation>
+    </message>
+    <message>
+        <source>Install CODEGRIP GDB Server via Package Manager.</source>
+        <translation>请通过包管理器安装 CODEGRIP GDB 服务器。</translation>
+    </message>
+    <message>
+        <source>No free port for the CODEGRIP GDB server.</source>
+        <translation>没有可供 CODEGRIP GDB 服务器使用的空闲端口。</translation>
+    </message>
+    <message>
+        <source>Error starting local server. %1</source>
+        <translation>启动本地服务器时出错。%1</translation>
+    </message>
+    <message>
+        <source>The CODEGRIP GDB server was not started by NECTO Studio and cannot be stopped from here; the operation continues on the probe.</source>
+        <translation>CODEGRIP GDB 服务器不是由 NECTO Studio 启动的，无法在此停止；操作将在探针上继续进行。</translation>
+    </message>
+    <message>
+        <source>Stopped. The target may hold a partly written program; program it again before running it.</source>
+        <translation>已停止。目标中的程序可能只写入了一部分；请重新编程后再运行。</translation>
+    </message>
+    <message>
+        <source>Bad CODEGRIP response: %1</source>
+        <translation>CODEGRIP 响应无效：%1</translation>
+    </message>
+    <message>
+        <source>CODEGRIP response is not an object</source>
+        <translation>CODEGRIP 响应不是对象</translation>
+    </message>
+    <message>
+        <source>You are using older version of GDB server. Please update CODEGRIP Suite to the latest version.</source>
+        <translation>您使用的 GDB 服务器版本较旧。请将 CODEGRIP Suite 更新到最新版本。</translation>
+    </message>
 </context>
 <context>
     <name>Necto::EditorBridge</name>
@@ -78391,6 +79002,10 @@ Click to edit</source>
         <location filename="../plugins/editors/monaco_editor/src/editor_bridge.cpp" line="+239" />
         <source>Path copied to clipboard</source>
         <translation>路径已复制到剪贴板</translation>
+    </message>
+    <message>
+        <source>Can't find source/header for given file</source>
+        <translation>找不到该文件对应的源文件或头文件</translation>
     </message>
 </context>
 <context>
@@ -78527,6 +79142,14 @@ Could not start %1: %2<byte value="xd" />
 </source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Could not start %1: %2</source>
+        <translation>无法启动 %1：%2</translation>
+    </message>
+    <message>
+        <source>No pseudo-terminal on this system (Windows 10 1809 or newer needed).</source>
+        <translation>此系统没有伪终端（需要 Windows 10 1809 或更高版本）。</translation>
+    </message>
 </context>
 <context>
     <name>UiController</name>
@@ -78562,6 +79185,22 @@ Could not start %1: %2<byte value="xd" />
         <location filename="../interfaces/src/project_explorer/project_tree/project_node.cpp" line="+288" />
         <source>Active</source>
         <translation>活动</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>未知</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
+    </message>
+    <message>
+        <source>Build type:</source>
+        <translation>构建类型：</translation>
+    </message>
+    <message>
+        <source>Target:</source>
+        <translation>目标：</translation>
     </message>
 </context>
 <context>
@@ -79832,6 +80471,10 @@ This reverts commit %2.</source>
         <location line="+4" />
         <source>Bare metal</source>
         <translation>裸机</translation>
+    </message>
+    <message>
+        <source>Ethernet: %1</source>
+        <translation>以太网：%1</translation>
     </message>
 </context>
 <context>
@@ -82759,6 +83402,1722 @@ Deleting them removes their folders and everything in them from disk. This canno
         <translation>教程创建了以下练习项目：
 %1
 删除它们会从磁盘上移除其文件夹及其中的所有内容。此操作无法撤消。</translation>
+    </message>
+</context>
+<context>
+    <name>PlotPdf</name>
+    <message>
+        <source>NECTO Studio plot report</source>
+        <translation>NECTO Studio 绘图报告</translation>
+    </message>
+    <message>
+        <source>Sources: %1</source>
+        <translation>数据源：%1</translation>
+    </message>
+    <message>
+        <source>generated %1</source>
+        <translation>生成于 %1</translation>
+    </message>
+    <message>
+        <source>min %1 · max %2</source>
+        <translation>最小 %1 · 最大 %2</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::charts::ChartView</name>
+    <message>
+        <source>Source</source>
+        <translation>数据源</translation>
+    </message>
+    <message>
+        <source>Share</source>
+        <translation>占比</translation>
+    </message>
+    <message>
+        <source>Mean</source>
+        <translation>平均值</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>其他</translation>
+    </message>
+    <message>
+        <source>Other (%1 points)</source>
+        <translation>其他（%1 个点）</translation>
+    </message>
+    <message>
+        <source>Rows %1–%2</source>
+        <translation>第 %1–%2 行</translation>
+    </message>
+    <message>
+        <source>+%1 series</source>
+        <translation>另有 %1 个序列</translation>
+    </message>
+    <message>
+        <source>No data yet</source>
+        <translation>暂无数据</translation>
+    </message>
+    <message>
+        <source>Add a series to see it here.</source>
+        <translation>添加序列后将在此处显示。</translation>
+    </message>
+    <message>
+        <source>Preparing data</source>
+        <translation>正在准备数据</translation>
+    </message>
+    <message>
+        <source>The chart will appear when ready.</source>
+        <translation>准备就绪后将显示图表。</translation>
+    </message>
+    <message>
+        <source>%1 more series</source>
+        <translation>另外 %1 个系列</translation>
+    </message>
+    <message>
+        <source>%1 series, %2 data points. Left/Right: point; Up/Down: series; Enter: activate.</source>
+        <translation>%1 个系列，%2 个数据点。左/右：数据点；上/下：系列；Enter：激活。</translation>
+    </message>
+    <message>
+        <source>Other (%1 points): %2%</source>
+        <translation>其他（%1 个点）：%2%</translation>
+    </message>
+    <message>
+        <source>%1–%2: mean %3%4</source>
+        <translation>%1–%2：平均值 %3%4</translation>
+    </message>
+    <message>
+        <source>%1–%2</source>
+        <translation>%1–%2</translation>
+    </message>
+</context>
+<context>
+    <name>CMakeCache</name>
+    <message>
+        <source>Flags used by the %1 compiler for all build types.</source>
+        <translation>%1 编译器在所有构建类型中使用的标志。</translation>
+    </message>
+    <message>
+        <source>Build configuration.</source>
+        <translation>构建配置。</translation>
+    </message>
+    <message>
+        <source>Print the full compiler and linker command lines.</source>
+        <translation>输出编译器和链接器的完整命令行。</translation>
+    </message>
+    <message>
+        <source>Generate a compilation database (compile_commands.json) in the build directory.</source>
+        <translation>在构建目录中生成编译数据库 (compile_commands.json)。</translation>
+    </message>
+    <message>
+        <source>Enable link-time optimization for all targets.</source>
+        <translation>为所有目标启用链接时优化。</translation>
+    </message>
+    <message>
+        <source>Colored compiler and build tool output.</source>
+        <translation>编译器和构建工具的彩色输出。</translation>
+    </message>
+    <message>
+        <source>Flags used by the assembler for all build types.</source>
+        <translation>汇编器在所有构建类型中使用的标志。</translation>
+    </message>
+    <message>
+        <source>Flags used by the linker for executables.</source>
+        <translation>链接器用于可执行文件的标志。</translation>
+    </message>
+    <message>
+        <source>C standard for all targets.</source>
+        <translation>所有目标使用的 C 标准。</translation>
+    </message>
+    <message>
+        <source>C++ standard for all targets.</source>
+        <translation>所有目标使用的 C++ 标准。</translation>
+    </message>
+    <message>
+        <source>Install directory used by the install step.</source>
+        <translation>安装步骤使用的安装目录。</translation>
+    </message>
+    <message>
+        <source>Toolchain file used on the first configure.</source>
+        <translation>首次配置时使用的工具链文件。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::CMakeCache</name>
+    <message>
+        <source>Flags used by the %1 compiler for all build types.</source>
+        <translation>%1 编译器在所有构建类型中使用的标志。</translation>
+    </message>
+    <message>
+        <source>Build configuration.</source>
+        <translation>构建配置。</translation>
+    </message>
+    <message>
+        <source>Print the full compiler and linker command lines.</source>
+        <translation>输出编译器和链接器的完整命令行。</translation>
+    </message>
+    <message>
+        <source>Generate a compilation database (compile_commands.json) in the build directory.</source>
+        <translation>在构建目录中生成编译数据库 (compile_commands.json)。</translation>
+    </message>
+    <message>
+        <source>Enable link-time optimization for all targets.</source>
+        <translation>为所有目标启用链接时优化。</translation>
+    </message>
+    <message>
+        <source>Colored compiler and build tool output.</source>
+        <translation>编译器和构建工具的彩色输出。</translation>
+    </message>
+    <message>
+        <source>Flags used by the assembler for all build types.</source>
+        <translation>汇编器在所有构建类型中使用的标志。</translation>
+    </message>
+    <message>
+        <source>Flags used by the linker for executables.</source>
+        <translation>链接器用于可执行文件的标志。</translation>
+    </message>
+    <message>
+        <source>C standard for all targets.</source>
+        <translation>所有目标使用的 C 标准。</translation>
+    </message>
+    <message>
+        <source>C++ standard for all targets.</source>
+        <translation>所有目标使用的 C++ 标准。</translation>
+    </message>
+    <message>
+        <source>Install directory used by the install step.</source>
+        <translation>安装步骤使用的安装目录。</translation>
+    </message>
+    <message>
+        <source>Toolchain file used on the first configure.</source>
+        <translation>首次配置时使用的工具链文件。</translation>
+    </message>
+</context>
+<context>
+    <name>CodegripTcpClient</name>
+    <message>
+        <source>Problem connecting to server</source>
+        <translation>连接服务器时出现问题</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server did not accept a connection on port %1</source>
+        <translation>CODEGRIP GDB 服务器未接受端口 %1 上的连接</translation>
+    </message>
+    <message>
+        <source>Server took too long to respond</source>
+        <translation>服务器响应超时</translation>
+    </message>
+    <message>
+        <source>Failed to open %1</source>
+        <translation>无法打开 %1</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::CodegripTcpClient</name>
+    <message>
+        <source>Problem connecting to server</source>
+        <translation>连接服务器时出现问题</translation>
+    </message>
+    <message>
+        <source>CODEGRIP GDB server did not accept a connection on port %1</source>
+        <translation>CODEGRIP GDB 服务器未接受端口 %1 上的连接</translation>
+    </message>
+    <message>
+        <source>Server took too long to respond</source>
+        <translation>服务器响应超时</translation>
+    </message>
+    <message>
+        <source>Failed to open %1</source>
+        <translation>无法打开 %1</translation>
+    </message>
+</context>
+<context>
+    <name>EraseJob</name>
+    <message>
+        <source>Erasing failed.</source>
+        <translation>擦除失败。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::EraseJob</name>
+    <message>
+        <source>Erasing failed.</source>
+        <translation>擦除失败。</translation>
+    </message>
+</context>
+<context>
+    <name>FileListView</name>
+    <message>
+        <source>Ready</source>
+        <translation>就绪</translation>
+    </message>
+    <message>
+        <source>Uploading, %1 percent</source>
+        <translation>正在上传，百分之 %1</translation>
+    </message>
+    <message>
+        <source>Rejected</source>
+        <translation>已拒绝</translation>
+    </message>
+    <message>
+        <source>Remove file</source>
+        <translation>移除文件</translation>
+    </message>
+    <message>
+        <source>Retry file</source>
+        <translation>重试文件</translation>
+    </message>
+    <message>
+        <source>Requests removal of this file</source>
+        <translation>请求移除此文件</translation>
+    </message>
+    <message>
+        <source>Requests another attempt for this file</source>
+        <translation>请求重试此文件</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation>文件</translation>
+    </message>
+    <message>
+        <source>Use arrow keys to select a file. Delete removes it; Control+R retries it.</source>
+        <translation>使用箭头键选择文件。Delete 移除文件；Control+R 重试。</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::FileListView</name>
+    <message>
+        <source>Ready</source>
+        <translation>就绪</translation>
+    </message>
+    <message>
+        <source>Uploading, %1 percent</source>
+        <translation>正在上传，百分之 %1</translation>
+    </message>
+    <message>
+        <source>Rejected</source>
+        <translation>已拒绝</translation>
+    </message>
+    <message>
+        <source>Remove file</source>
+        <translation>移除文件</translation>
+    </message>
+    <message>
+        <source>Retry file</source>
+        <translation>重试文件</translation>
+    </message>
+    <message>
+        <source>Requests removal of this file</source>
+        <translation>请求移除此文件</translation>
+    </message>
+    <message>
+        <source>Requests another attempt for this file</source>
+        <translation>请求重试此文件</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation>文件</translation>
+    </message>
+    <message>
+        <source>Use arrow keys to select a file. Delete removes it; Control+R retries it.</source>
+        <translation>使用箭头键选择文件。Delete 移除文件；Control+R 重试。</translation>
+    </message>
+</context>
+<context>
+    <name>FormController</name>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Check this value.</source>
+        <translation>请检查此值。</translation>
+    </message>
+    <message>
+        <source>Unable to save. Try again.</source>
+        <translation>无法保存。请重试。</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::FormController</name>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Check this value.</source>
+        <translation>请检查此值。</translation>
+    </message>
+    <message>
+        <source>Unable to save. Try again.</source>
+        <translation>无法保存。请重试。</translation>
+    </message>
+</context>
+<context>
+    <name>HidBootloader</name>
+    <message>
+        <source>Device info received from the device is invalid.</source>
+        <translation>从设备接收到的设备信息无效。</translation>
+    </message>
+    <message>
+        <source>Error reading HEX file.</source>
+        <translation>读取 HEX 文件时出错。</translation>
+    </message>
+    <message>
+        <source>Upload canceled by user.</source>
+        <translation>用户已取消上传。</translation>
+    </message>
+    <message>
+        <source>The device will be restarted automatically.</source>
+        <translation>设备将自动重启。</translation>
+    </message>
+    <message>
+        <source>Erase command failed.</source>
+        <translation>擦除命令失败。</translation>
+    </message>
+    <message>
+        <source>Error in writing to device.</source>
+        <translation>写入设备时出错。</translation>
+    </message>
+    <message>
+        <source>Selected file is too large for flash memory.</source>
+        <translation>所选文件超出闪存容量。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::HidBootloader</name>
+    <message>
+        <source>Device info received from the device is invalid.</source>
+        <translation>从设备接收到的设备信息无效。</translation>
+    </message>
+    <message>
+        <source>Error reading HEX file.</source>
+        <translation>读取 HEX 文件时出错。</translation>
+    </message>
+    <message>
+        <source>Upload canceled by user.</source>
+        <translation>用户已取消上传。</translation>
+    </message>
+    <message>
+        <source>The device will be restarted automatically.</source>
+        <translation>设备将自动重启。</translation>
+    </message>
+    <message>
+        <source>Erase command failed.</source>
+        <translation>擦除命令失败。</translation>
+    </message>
+    <message>
+        <source>Error in writing to device.</source>
+        <translation>写入设备时出错。</translation>
+    </message>
+    <message>
+        <source>Selected file is too large for flash memory.</source>
+        <translation>所选文件超出闪存容量。</translation>
+    </message>
+</context>
+<context>
+    <name>HidCommunicator</name>
+    <message>
+        <source>Device info couldn't be received from the device.</source>
+        <translation>无法从设备接收设备信息。</translation>
+    </message>
+    <message>
+        <source>Write command could not be confirmed.</source>
+        <translation>无法确认写入命令。</translation>
+    </message>
+    <message>
+        <source>Erase command could not be confirmed.</source>
+        <translation>无法确认擦除命令。</translation>
+    </message>
+    <message>
+        <source>Boot command could not be confirmed.</source>
+        <translation>无法确认引导命令。</translation>
+    </message>
+    <message>
+        <source>Device param info couldn't be received from the device.</source>
+        <translation>无法从设备接收设备参数信息。</translation>
+    </message>
+    <message>
+        <source>Device params couldn't be received from the device.</source>
+        <translation>无法从设备接收设备参数。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::HidCommunicator</name>
+    <message>
+        <source>Device info couldn't be received from the device.</source>
+        <translation>无法从设备接收设备信息。</translation>
+    </message>
+    <message>
+        <source>Write command could not be confirmed.</source>
+        <translation>无法确认写入命令。</translation>
+    </message>
+    <message>
+        <source>Erase command could not be confirmed.</source>
+        <translation>无法确认擦除命令。</translation>
+    </message>
+    <message>
+        <source>Boot command could not be confirmed.</source>
+        <translation>无法确认引导命令。</translation>
+    </message>
+    <message>
+        <source>Device param info couldn't be received from the device.</source>
+        <translation>无法从设备接收设备参数信息。</translation>
+    </message>
+    <message>
+        <source>Device params couldn't be received from the device.</source>
+        <translation>无法从设备接收设备参数。</translation>
+    </message>
+</context>
+<context>
+    <name>LvglMigration</name>
+    <message>
+        <source>Cannot read %1: %2</source>
+        <translation>无法读取 %1：%2</translation>
+    </message>
+    <message>
+        <source>Cannot parse %1: %2</source>
+        <translation>无法解析 %1：%2</translation>
+    </message>
+    <message>
+        <source>Cannot write %1: %2</source>
+        <translation>无法写入 %1：%2</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>无法写入 %1。</translation>
+    </message>
+    <message>
+        <source>%1
+The project before migration is in %2.</source>
+        <translation>%1
+迁移前的项目位于 %2。</translation>
+    </message>
+    <message>
+        <source>Project file %1 not found.</source>
+        <translation>未找到项目文件 %1。</translation>
+    </message>
+    <message>
+        <source>The LVGL 9.4.0 package is not installed.</source>
+        <translation>未安装 LVGL 9.4.0 软件包。</translation>
+    </message>
+    <message>
+        <source>Could not create a temporary folder for the backup.</source>
+        <translation>无法为备份创建临时文件夹。</translation>
+    </message>
+    <message>
+        <source>Could not back up the project: %1</source>
+        <translation>无法备份项目：%1</translation>
+    </message>
+    <message>
+        <source>Could not write the backup %1.</source>
+        <translation>无法写入备份 %1。</translation>
+    </message>
+    <message>
+        <source>Could not copy LVGL 9.4.0 into the project.</source>
+        <translation>无法将 LVGL 9.4.0 复制到项目中。</translation>
+    </message>
+    <message>
+        <source>The LVGL 9 project template was not found; driver files were not updated.</source>
+        <translation>未找到 LVGL 9 项目模板；驱动文件未更新。</translation>
+    </message>
+    <message>
+        <source>Could not update %1.</source>
+        <translation>无法更新 %1。</translation>
+    </message>
+    <message>
+        <source>The LVGL 8 project template is not installed, so unchanged template files could not be recognized; each has its LVGL 9 version next to it.</source>
+        <translation>未安装 LVGL 8 项目模板，因此无法识别未更改的模板文件；每个文件旁边都有其 LVGL 9 版本。</translation>
+    </message>
+    <message>
+        <source>Could not remove %1; it is no longer used.</source>
+        <translation>无法移除 %1；它已不再使用。</translation>
+    </message>
+    <message>
+        <source>LVGL 9 migration</source>
+        <translation>LVGL 9 迁移</translation>
+    </message>
+    <message>
+        <source>This project was moved from LVGL 8 to LVGL %1.</source>
+        <translation>此项目已从 LVGL 8 迁移到 LVGL %1。</translation>
+    </message>
+    <message>
+        <source>The project as it was before is in `%1`. To undo the migration, restore the files from that archive.</source>
+        <translation>迁移前的项目保存在 `%1` 中。要撤销迁移，请从该压缩包恢复文件。</translation>
+    </message>
+    <message>
+        <source>Code to update</source>
+        <translation>需要更新的代码</translation>
+    </message>
+    <message>
+        <source>LVGL 9 has no replacement name for these, so the project will not build until they are rewritten (see the LVGL 9 changes in the LVGL documentation). The LVGL 9 template files show the new driver API.</source>
+        <translation>LVGL 9 没有这些名称的替代项，因此在重写之前项目将无法构建（请参阅 LVGL 文档中的 LVGL 9 变更）。LVGL 9 模板文件展示了新的驱动 API。</translation>
+    </message>
+    <message>
+        <source>Files to merge</source>
+        <translation>待合并的文件</translation>
+    </message>
+    <message>
+        <source>You changed these template files, so they were left as they are. The LVGL 9 version of each is next to it; move your changes into it and replace the original.</source>
+        <translation>您修改过这些模板文件，因此它们保持原样。每个文件旁边都有其 LVGL 9 版本；请将您的更改移入其中并替换原文件。</translation>
+    </message>
+    <message>
+        <source>Removed from screens</source>
+        <translation>已从屏幕中移除</translation>
+    </message>
+    <message>
+        <source>LVGL 9 no longer has these widgets.</source>
+        <translation>LVGL 9 不再提供这些控件。</translation>
+    </message>
+    <message>
+        <source>Removed screen properties</source>
+        <translation>已移除的屏幕属性</translation>
+    </message>
+    <message>
+        <source>LVGL 9 has no equivalent for these.</source>
+        <translation>LVGL 9 没有与这些属性对应的项。</translation>
+    </message>
+    <message>
+        <source>lv_conf.h settings not carried over</source>
+        <translation>未沿用的 lv_conf.h 设置</translation>
+    </message>
+    <message>
+        <source>You changed these in the LVGL 8 configuration, but LVGL 9 no longer has them.</source>
+        <translation>您在 LVGL 8 配置中更改过这些设置，但 LVGL 9 已不再提供。</translation>
+    </message>
+    <message>
+        <source>lv_conf.h settings carried over</source>
+        <translation>已沿用的 lv_conf.h 设置</translation>
+    </message>
+    <message>
+        <source>Updated template files</source>
+        <translation>已更新的模板文件</translation>
+    </message>
+    <message>
+        <source>Converted screens</source>
+        <translation>已转换的屏幕</translation>
+    </message>
+    <message>
+        <source>Updated resource files</source>
+        <translation>已更新的资源文件</translation>
+    </message>
+    <message>
+        <source>Notes</source>
+        <translation>备注</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::LvglMigration</name>
+    <message>
+        <source>Cannot read %1: %2</source>
+        <translation>无法读取 %1：%2</translation>
+    </message>
+    <message>
+        <source>Cannot parse %1: %2</source>
+        <translation>无法解析 %1：%2</translation>
+    </message>
+    <message>
+        <source>Cannot write %1: %2</source>
+        <translation>无法写入 %1：%2</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>无法写入 %1。</translation>
+    </message>
+    <message>
+        <source>%1
+The project before migration is in %2.</source>
+        <translation>%1
+迁移前的项目位于 %2。</translation>
+    </message>
+    <message>
+        <source>Project file %1 not found.</source>
+        <translation>未找到项目文件 %1。</translation>
+    </message>
+    <message>
+        <source>The LVGL 9.4.0 package is not installed.</source>
+        <translation>未安装 LVGL 9.4.0 软件包。</translation>
+    </message>
+    <message>
+        <source>Could not create a temporary folder for the backup.</source>
+        <translation>无法为备份创建临时文件夹。</translation>
+    </message>
+    <message>
+        <source>Could not back up the project: %1</source>
+        <translation>无法备份项目：%1</translation>
+    </message>
+    <message>
+        <source>Could not write the backup %1.</source>
+        <translation>无法写入备份 %1。</translation>
+    </message>
+    <message>
+        <source>Could not copy LVGL 9.4.0 into the project.</source>
+        <translation>无法将 LVGL 9.4.0 复制到项目中。</translation>
+    </message>
+    <message>
+        <source>The LVGL 9 project template was not found; driver files were not updated.</source>
+        <translation>未找到 LVGL 9 项目模板；驱动文件未更新。</translation>
+    </message>
+    <message>
+        <source>Could not update %1.</source>
+        <translation>无法更新 %1。</translation>
+    </message>
+    <message>
+        <source>The LVGL 8 project template is not installed, so unchanged template files could not be recognized; each has its LVGL 9 version next to it.</source>
+        <translation>未安装 LVGL 8 项目模板，因此无法识别未更改的模板文件；每个文件旁边都有其 LVGL 9 版本。</translation>
+    </message>
+    <message>
+        <source>Could not remove %1; it is no longer used.</source>
+        <translation>无法移除 %1；它已不再使用。</translation>
+    </message>
+    <message>
+        <source>LVGL 9 migration</source>
+        <translation>LVGL 9 迁移</translation>
+    </message>
+    <message>
+        <source>This project was moved from LVGL 8 to LVGL %1.</source>
+        <translation>此项目已从 LVGL 8 迁移到 LVGL %1。</translation>
+    </message>
+    <message>
+        <source>The project as it was before is in `%1`. To undo the migration, restore the files from that archive.</source>
+        <translation>迁移前的项目保存在 `%1` 中。要撤销迁移，请从该压缩包恢复文件。</translation>
+    </message>
+    <message>
+        <source>Code to update</source>
+        <translation>需要更新的代码</translation>
+    </message>
+    <message>
+        <source>LVGL 9 has no replacement name for these, so the project will not build until they are rewritten (see the LVGL 9 changes in the LVGL documentation). The LVGL 9 template files show the new driver API.</source>
+        <translation>LVGL 9 没有这些名称的替代项，因此在重写之前项目将无法构建（请参阅 LVGL 文档中的 LVGL 9 变更）。LVGL 9 模板文件展示了新的驱动 API。</translation>
+    </message>
+    <message>
+        <source>Files to merge</source>
+        <translation>待合并的文件</translation>
+    </message>
+    <message>
+        <source>You changed these template files, so they were left as they are. The LVGL 9 version of each is next to it; move your changes into it and replace the original.</source>
+        <translation>您修改过这些模板文件，因此它们保持原样。每个文件旁边都有其 LVGL 9 版本；请将您的更改移入其中并替换原文件。</translation>
+    </message>
+    <message>
+        <source>Removed from screens</source>
+        <translation>已从屏幕中移除</translation>
+    </message>
+    <message>
+        <source>LVGL 9 no longer has these widgets.</source>
+        <translation>LVGL 9 不再提供这些控件。</translation>
+    </message>
+    <message>
+        <source>Removed screen properties</source>
+        <translation>已移除的屏幕属性</translation>
+    </message>
+    <message>
+        <source>LVGL 9 has no equivalent for these.</source>
+        <translation>LVGL 9 没有与这些属性对应的项。</translation>
+    </message>
+    <message>
+        <source>lv_conf.h settings not carried over</source>
+        <translation>未沿用的 lv_conf.h 设置</translation>
+    </message>
+    <message>
+        <source>You changed these in the LVGL 8 configuration, but LVGL 9 no longer has them.</source>
+        <translation>您在 LVGL 8 配置中更改过这些设置，但 LVGL 9 已不再提供。</translation>
+    </message>
+    <message>
+        <source>lv_conf.h settings carried over</source>
+        <translation>已沿用的 lv_conf.h 设置</translation>
+    </message>
+    <message>
+        <source>Updated template files</source>
+        <translation>已更新的模板文件</translation>
+    </message>
+    <message>
+        <source>Converted screens</source>
+        <translation>已转换的屏幕</translation>
+    </message>
+    <message>
+        <source>Updated resource files</source>
+        <translation>已更新的资源文件</translation>
+    </message>
+    <message>
+        <source>Notes</source>
+        <translation>备注</translation>
+    </message>
+</context>
+<context>
+    <name>MikroProgArm</name>
+    <message>
+        <source>ST-LINK firmware upgrade required</source>
+        <translation>需要升级 ST-LINK 固件</translation>
+    </message>
+    <message>
+        <source>Run update tool: %1</source>
+        <translation>请运行更新工具：%1</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MikroProgArm</name>
+    <message>
+        <source>ST-LINK firmware upgrade required</source>
+        <translation>需要升级 ST-LINK 固件</translation>
+    </message>
+    <message>
+        <source>Run update tool: %1</source>
+        <translation>请运行更新工具：%1</translation>
+    </message>
+</context>
+<context>
+    <name>MikroProgAvr</name>
+    <message>
+        <source>Debugging is not supported by AVRFLASH.</source>
+        <translation>AVRFLASH 不支持调试。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MikroProgAvr</name>
+    <message>
+        <source>Debugging is not supported by AVRFLASH.</source>
+        <translation>AVRFLASH 不支持调试。</translation>
+    </message>
+</context>
+<context>
+    <name>MikroprogGdbServer</name>
+    <message>
+        <source>GDB server process error: %1.</source>
+        <translation>GDB 服务器进程错误：%1。</translation>
+    </message>
+    <message>
+        <source>GDB server exited with code: %1. Check output for more details.</source>
+        <translation>GDB 服务器已退出，代码：%1。请查看输出了解详情。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MikroprogGdbServer</name>
+    <message>
+        <source>GDB server process error: %1.</source>
+        <translation>GDB 服务器进程错误：%1。</translation>
+    </message>
+    <message>
+        <source>GDB server exited with code: %1. Check output for more details.</source>
+        <translation>GDB 服务器已退出，代码：%1。请查看输出了解详情。</translation>
+    </message>
+</context>
+<context>
+    <name>MplabCommJob</name>
+    <message>
+        <source>Installing MPLAB drivers…</source>
+        <translation>正在安装 MPLAB 驱动程序…</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MplabCommJob</name>
+    <message>
+        <source>Installing MPLAB drivers…</source>
+        <translation>正在安装 MPLAB 驱动程序…</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::InstallerJob</name>
+    <message>
+        <source>Preparing images…</source>
+        <translation>正在准备图像…</translation>
+    </message>
+</context>
+<context>
+    <name>InstallerJob</name>
+    <message>
+        <source>Preparing images…</source>
+        <translation>正在准备图像…</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::MikroprogSuite</name>
+    <message>
+        <source>%1 not installed. Go to https://www.mikroe.com to download installer.</source>
+        <translation>未安装 %1。请前往 https://www.mikroe.com 下载安装程序。</translation>
+    </message>
+</context>
+<context>
+    <name>MikroprogSuite</name>
+    <message>
+        <source>%1 not installed. Go to https://www.mikroe.com to download installer.</source>
+        <translation>未安装 %1。请前往 https://www.mikroe.com 下载安装程序。</translation>
+    </message>
+</context>
+<context>
+    <name>PackageOperationGuard</name>
+    <message>
+        <source>A package installation is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>正在安装软件包。请等待其完成，然后关闭 NECTO Studio。</translation>
+    </message>
+    <message>
+        <source>A package removal is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>正在移除软件包。请等待其完成，然后关闭 NECTO Studio。</translation>
+    </message>
+    <message>
+        <source>A package update is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>正在更新软件包。请等待其完成，然后关闭 NECTO Studio。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::PackageOperationGuard</name>
+    <message>
+        <source>A package installation is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>正在安装软件包。请等待其完成，然后关闭 NECTO Studio。</translation>
+    </message>
+    <message>
+        <source>A package removal is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>正在移除软件包。请等待其完成，然后关闭 NECTO Studio。</translation>
+    </message>
+    <message>
+        <source>A package update is in progress. Wait until it finishes, then close NECTO Studio.</source>
+        <translation>正在更新软件包。请等待其完成，然后关闭 NECTO Studio。</translation>
+    </message>
+</context>
+<context>
+    <name>PickerAccessibility</name>
+    <message>
+        <source>Month</source>
+        <translation>月</translation>
+    </message>
+    <message>
+        <source>Day</source>
+        <translation>日</translation>
+    </message>
+    <message>
+        <source>Year</source>
+        <translation>年</translation>
+    </message>
+    <message>
+        <source>Confirm date</source>
+        <translation>确认日期</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>Hour</source>
+        <translation>小时</translation>
+    </message>
+    <message>
+        <source>Minute</source>
+        <translation>分钟</translation>
+    </message>
+    <message>
+        <source>Period</source>
+        <translation>上午/下午</translation>
+    </message>
+    <message>
+        <source>Confirm time</source>
+        <translation>确认时间</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::PlotPdf</name>
+    <message>
+        <source>NECTO Studio plot report</source>
+        <translation>NECTO Studio 绘图报告</translation>
+    </message>
+    <message>
+        <source>Sources: %1</source>
+        <translation>数据源：%1</translation>
+    </message>
+    <message>
+        <source>generated %1</source>
+        <translation>生成于 %1</translation>
+    </message>
+    <message>
+        <source>min %1 · max %2</source>
+        <translation>最小 %1 · 最大 %2</translation>
+    </message>
+</context>
+<context>
+    <name>ProcessJob</name>
+    <message>
+        <source>Process crashed.</source>
+        <translation>进程已崩溃。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::ProcessJob</name>
+    <message>
+        <source>Process crashed.</source>
+        <translation>进程已崩溃。</translation>
+    </message>
+</context>
+<context>
+    <name>QLineEdit</name>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>复制(&amp;C)</translation>
+    </message>
+    <message>
+        <source>Select All</source>
+        <translation>全选</translation>
+    </message>
+</context>
+<context>
+    <name>Remote</name>
+    <message>
+        <source>the SSH host key could not be read</source>
+        <translation>无法读取 SSH 主机密钥</translation>
+    </message>
+    <message>
+        <source>The SSH host key of '%1' has changed (now %2 %3). Someone may be intercepting the connection. If the change is expected, remove the old key of '%1' from %4.</source>
+        <translation>“%1”的 SSH 主机密钥已更改（现为 %2 %3）。可能有人正在拦截连接。如果此更改在预期之内，请从 %4 中删除“%1”的旧密钥。</translation>
+    </message>
+    <message>
+        <source>The authenticity of host '%1' could not be established (%2 key fingerprint %3).</source>
+        <translation>无法确认主机“%1”的真实性（%2 密钥指纹 %3）。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::Remote</name>
+    <message>
+        <source>the SSH host key could not be read</source>
+        <translation>无法读取 SSH 主机密钥</translation>
+    </message>
+    <message>
+        <source>The SSH host key of '%1' has changed (now %2 %3). Someone may be intercepting the connection. If the change is expected, remove the old key of '%1' from %4.</source>
+        <translation>“%1”的 SSH 主机密钥已更改（现为 %2 %3）。可能有人正在拦截连接。如果此更改在预期之内，请从 %4 中删除“%1”的旧密钥。</translation>
+    </message>
+    <message>
+        <source>The authenticity of host '%1' could not be established (%2 key fingerprint %3).</source>
+        <translation>无法确认主机“%1”的真实性（%2 密钥指纹 %3）。</translation>
+    </message>
+</context>
+<context>
+    <name>RenesasE2Hex</name>
+    <message>
+        <source>Cannot open %1</source>
+        <translation>无法打开 %1</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::RenesasE2Hex</name>
+    <message>
+        <source>Cannot open %1</source>
+        <translation>无法打开 %1</translation>
+    </message>
+</context>
+<context>
+    <name>SdkPageDelegate</name>
+    <message>
+        <source>Bare metal provides maximum control and performance by running code directly on hardware, but is tied to a specific MCU and less portable</source>
+        <translation>裸机直接在硬件上运行代码，可提供最大的控制力和性能，但绑定于特定 MCU，可移植性较差</translation>
+    </message>
+    <message>
+        <source>An open-source embedded software framework that lets you write portable, reusable code across different hardware architectures.</source>
+        <translation>开源嵌入式软件框架，可让您编写适用于不同硬件架构的可移植、可重用代码。</translation>
+    </message>
+    <message>
+        <source>Legacy mikroC libraries provide backward compatibility with existing projects developed using mikroC compilers, ensuring older codebases can still be built and maintained.</source>
+        <translation>旧版 mikroC 库向后兼容使用 mikroC 编译器开发的现有项目，确保旧代码库仍可构建和维护。</translation>
+    </message>
+    <message>
+        <source>Bare metal</source>
+        <translation>裸机</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::SdkPageDelegate</name>
+    <message>
+        <source>Bare metal provides maximum control and performance by running code directly on hardware, but is tied to a specific MCU and less portable</source>
+        <translation>裸机直接在硬件上运行代码，可提供最大的控制力和性能，但绑定于特定 MCU，可移植性较差</translation>
+    </message>
+    <message>
+        <source>An open-source embedded software framework that lets you write portable, reusable code across different hardware architectures.</source>
+        <translation>开源嵌入式软件框架，可让您编写适用于不同硬件架构的可移植、可重用代码。</translation>
+    </message>
+    <message>
+        <source>Legacy mikroC libraries provide backward compatibility with existing projects developed using mikroC compilers, ensuring older codebases can still be built and maintained.</source>
+        <translation>旧版 mikroC 库向后兼容使用 mikroC 编译器开发的现有项目，确保旧代码库仍可构建和维护。</translation>
+    </message>
+    <message>
+        <source>Bare metal</source>
+        <translation>裸机</translation>
+    </message>
+</context>
+<context>
+    <name>SeggerJlink</name>
+    <message>
+        <source>SEGGER GDB server path is not configured.</source>
+        <translation>未配置 SEGGER GDB 服务器路径。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::SeggerJlink</name>
+    <message>
+        <source>SEGGER GDB server path is not configured.</source>
+        <translation>未配置 SEGGER GDB 服务器路径。</translation>
+    </message>
+</context>
+<context>
+    <name>SeggerJlinkJob</name>
+    <message>
+        <source>Connecting to J-Link via USB failed</source>
+        <translation>通过 USB 连接 J-Link 失败</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::SeggerJlinkJob</name>
+    <message>
+        <source>Connecting to J-Link via USB failed</source>
+        <translation>通过 USB 连接 J-Link 失败</translation>
+    </message>
+</context>
+<context>
+    <name>Toast</name>
+    <message>
+        <source>Dismiss notification</source>
+        <translation>关闭通知</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::status_info::Toast</name>
+    <message>
+        <source>Dismiss notification</source>
+        <translation>关闭通知</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::ColorPicker</name>
+    <message>
+        <source>Hex:</source>
+        <translation>十六进制：</translation>
+    </message>
+    <message>
+        <source>Red:</source>
+        <translation>红：</translation>
+    </message>
+    <message>
+        <source>Green:</source>
+        <translation>绿：</translation>
+    </message>
+    <message>
+        <source>Blue:</source>
+        <translation>蓝：</translation>
+    </message>
+    <message>
+        <source>Alpha:</source>
+        <translation>透明度：</translation>
+    </message>
+    <message>
+        <source>Alpha</source>
+        <translation>透明度</translation>
+    </message>
+    <message>
+        <source>Value:</source>
+        <translation>明度：</translation>
+    </message>
+    <message>
+        <source>Brightness</source>
+        <translation>亮度</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::ComboBox</name>
+    <message>
+        <source>Options</source>
+        <translation>选项</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::FileDropZone</name>
+    <message>
+        <source>Drop files here</source>
+        <translation>将文件拖放到此处</translation>
+    </message>
+    <message>
+        <source>or choose files from your computer</source>
+        <translation>或从计算机中选择文件</translation>
+    </message>
+    <message>
+        <source>Choose files</source>
+        <translation>选择文件</translation>
+    </message>
+    <message>
+        <source>Release to add 1 file</source>
+        <translation>松开以添加 1 个文件</translation>
+    </message>
+    <message>
+        <source>Release to add %1 files</source>
+        <translation>松开以添加 %1 个文件</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::MultiSelectComboBox</name>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n selected</source>
+        <translation><numerusform>已选择 %n 项</numerusform></translation>
+    </message>
+    <message>
+        <source>, </source>
+        <translation>、</translation>
+    </message>
+    <message>
+        <source>Search options</source>
+        <translation>搜索选项</translation>
+    </message>
+    <message>
+        <source>Options</source>
+        <translation>选项</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>全选</translation>
+    </message>
+    <message>
+        <source>No results</source>
+        <translation>无结果</translation>
+    </message>
+    <message>
+        <source>No options</source>
+        <translation>无选项</translation>
+    </message>
+    <message>
+        <source>Open options</source>
+        <translation>打开选项</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::MultiSelectComboBoxPopup</name>
+    <message>
+        <source>Search options</source>
+        <translation>搜索选项</translation>
+    </message>
+    <message>
+        <source>Options</source>
+        <translation>选项</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>全选</translation>
+    </message>
+    <message>
+        <source>No results</source>
+        <translation>无结果</translation>
+    </message>
+    <message>
+        <source>No options</source>
+        <translation>无选项</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::MultiSelectComboBoxTrigger</name>
+    <message>
+        <source>Open options</source>
+        <translation>打开选项</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::basicinput::TreeSelect</name>
+    <message>
+        <source>Select an item</source>
+        <translation>选择一项</translation>
+    </message>
+    <message>
+        <source>No matching items</source>
+        <translation>没有匹配的项</translation>
+    </message>
+    <message>
+        <source>Options</source>
+        <translation>选项</translation>
+    </message>
+    <message>
+        <source>Type to search. Up and Down browse; Enter selects; Escape closes.</source>
+        <translation>键入以搜索。上下键浏览；Enter 选择；Esc 关闭。</translation>
+    </message>
+    <message>
+        <source>%1 options</source>
+        <translation>%1 选项</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::DataGrid</name>
+    <message>
+        <source>Pinned columns</source>
+        <translation>固定的列</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::Timeline</name>
+    <message>
+        <source>Active</source>
+        <translation>进行中</translation>
+    </message>
+    <message>
+        <source>Success</source>
+        <translation>成功</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>错误</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::Transfer</name>
+    <message>
+        <source>Search %1</source>
+        <translation>搜索%1</translation>
+    </message>
+    <message>
+        <source>No available items</source>
+        <translation>没有可用的项</translation>
+    </message>
+    <message>
+        <source>No matching items</source>
+        <translation>没有匹配的项</translation>
+    </message>
+    <message>
+        <source>No selected items</source>
+        <translation>没有选定的项</translation>
+    </message>
+    <message>
+        <source>%1 / %2</source>
+        <translation>%1 / %2</translation>
+    </message>
+    <message>
+        <source>Move 1 selected item to %1</source>
+        <translation>将 1 个选定项移至%1</translation>
+    </message>
+    <message>
+        <source>Move %1 selected items to %2</source>
+        <translation>将 %1 个选定项移至%2</translation>
+    </message>
+    <message>
+        <source>Move selected items to %1</source>
+        <translation>将选定项移至%1</translation>
+    </message>
+    <message>
+        <source>Available</source>
+        <translation>可用</translation>
+    </message>
+    <message>
+        <source>Selected</source>
+        <translation>所选</translation>
+    </message>
+    <message>
+        <source>Search items</source>
+        <translation>搜索项</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::collections::detail::DataGridCellDelegate</name>
+    <message>
+        <source>Cell value</source>
+        <translation>单元格值</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::date_time::DateTimeRangePicker</name>
+    <message>
+        <source>Today</source>
+        <translation>今天</translation>
+    </message>
+    <message>
+        <source>Yesterday</source>
+        <translation>昨天</translation>
+    </message>
+    <message>
+        <source>Last week</source>
+        <translation>上周</translation>
+    </message>
+    <message>
+        <source>Last month</source>
+        <translation>上个月</translation>
+    </message>
+    <message>
+        <source>Last six months</source>
+        <translation>最近六个月</translation>
+    </message>
+    <message>
+        <source>Last year</source>
+        <translation>去年</translation>
+    </message>
+    <message>
+        <source>Type a time, or use Up and Down to adjust it</source>
+        <translation>输入时间，或使用上下键调整</translation>
+    </message>
+    <message>
+        <source>Range bounds</source>
+        <translation>范围边界</translation>
+    </message>
+    <message>
+        <source>Date range calendar</source>
+        <translation>日期范围日历</translation>
+    </message>
+    <message>
+        <source>Choose a start date, then an end date. Either endpoint can be cleared.</source>
+        <translation>先选择开始日期，再选择结束日期。两端均可清除。</translation>
+    </message>
+    <message>
+        <source>Clear all</source>
+        <translation>全部清除</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Date range</source>
+        <translation>日期范围</translation>
+    </message>
+    <message>
+        <source>End must not precede start</source>
+        <translation>结束时间不能早于开始时间</translation>
+    </message>
+    <message>
+        <source>Select date range</source>
+        <translation>选择日期范围</translation>
+    </message>
+    <message>
+        <source>Choose date range</source>
+        <translation>选择日期范围</translation>
+    </message>
+    <message>
+        <source>Start date</source>
+        <translation>开始日期</translation>
+    </message>
+    <message>
+        <source>End date</source>
+        <translation>结束日期</translation>
+    </message>
+    <message>
+        <source>Start time</source>
+        <translation>开始时间</translation>
+    </message>
+    <message>
+        <source>End time</source>
+        <translation>结束时间</translation>
+    </message>
+    <message>
+        <source>Accept time</source>
+        <translation>接受时间</translation>
+    </message>
+    <message>
+        <source>Cancel time</source>
+        <translation>取消时间</translation>
+    </message>
+    <message>
+        <source>Clear start</source>
+        <translation>清除开始</translation>
+    </message>
+    <message>
+        <source>Clear end</source>
+        <translation>清除结束</translation>
+    </message>
+    <message>
+        <source>Choose the start date</source>
+        <translation>选择开始日期</translation>
+    </message>
+    <message>
+        <source>Choose the end date</source>
+        <translation>选择结束日期</translation>
+    </message>
+    <message>
+        <source>Until %1</source>
+        <translation>截至 %1</translation>
+    </message>
+    <message>
+        <source>From %1</source>
+        <translation>自 %1 起</translation>
+    </message>
+    <message>
+        <source>%1 – %2</source>
+        <translation>%1 – %2</translation>
+    </message>
+    <message>
+        <source>Unbounded</source>
+        <translation>无限制</translation>
+    </message>
+    <message>
+        <source>%1: %2; %3: %4</source>
+        <translation>%1：%2；%3：%4</translation>
+    </message>
+    <message>
+        <source>Start</source>
+        <translation>开始</translation>
+    </message>
+    <message>
+        <source>End</source>
+        <translation>结束</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::layout::DataGridToolBar</name>
+    <message>
+        <source>Visible columns: %1. Pinned columns: %2.</source>
+        <translation>可见列：%1。固定列：%2。</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation>清除</translation>
+    </message>
+    <message>
+        <source>Clear filters</source>
+        <translation>清除筛选器</translation>
+    </message>
+    <message>
+        <source>Columns</source>
+        <translation>列</translation>
+    </message>
+    <message>
+        <source>Search options</source>
+        <translation>搜索选项</translation>
+    </message>
+    <message>
+        <source>Visible</source>
+        <translation>可见</translation>
+    </message>
+    <message>
+        <source>Pin to start</source>
+        <translation>固定到开头</translation>
+    </message>
+    <message>
+        <source>Move earlier</source>
+        <translation>前移</translation>
+    </message>
+    <message>
+        <source>Move later</source>
+        <translation>后移</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::layout::PropertyPanel</name>
+    <message>
+        <source>Search properties</source>
+        <translation>搜索属性</translation>
+    </message>
+    <message>
+        <source>Reset %1</source>
+        <translation>重置%1</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::CommandBar</name>
+    <message>
+        <source>More commands</source>
+        <translation>更多命令</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::CommandBarFlyout</name>
+    <message>
+        <source>Command bar flyout</source>
+        <translation>命令栏浮出控件</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::CommandBarOverflowPopup</name>
+    <message>
+        <source>More commands</source>
+        <translation>更多命令</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::CommandPalette</name>
+    <message>
+        <source>Command palette</source>
+        <translation>命令面板</translation>
+    </message>
+    <message>
+        <source>Search commands</source>
+        <translation>搜索命令</translation>
+    </message>
+    <message>
+        <source>Type a command or search…</source>
+        <translation>键入命令或搜索…</translation>
+    </message>
+    <message>
+        <source>Up and Down select a command. Enter runs it. Escape closes the palette.</source>
+        <translation>上下键选择命令。Enter 运行命令。Esc 关闭面板。</translation>
+    </message>
+    <message>
+        <source>Commands</source>
+        <translation>命令</translation>
+    </message>
+    <message>
+        <source>No matching commands</source>
+        <translation>没有匹配的命令</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::menus_toolbars::FluentMenuBar</name>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::navigation::Stepper</name>
+    <message>
+        <source>Completed</source>
+        <translation>已完成</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>错误</translation>
+    </message>
+    <message>
+        <source>Pending</source>
+        <translation>待处理</translation>
+    </message>
+    <message>
+        <source>Current step</source>
+        <translation>当前步骤</translation>
+    </message>
+    <message>
+        <source>Unavailable</source>
+        <translation>不可用</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::navigation::TabStrip</name>
+    <message>
+        <source>Add tab</source>
+        <translation>添加标签页</translation>
+    </message>
+    <message>
+        <source>Scroll tabs backward</source>
+        <translation>向后滚动标签页</translation>
+    </message>
+    <message>
+        <source>Scroll tabs forward</source>
+        <translation>向前滚动标签页</translation>
+    </message>
+    <message>
+        <source>Close %1</source>
+        <translation>关闭 %1</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::spatial::SpatialView</name>
+    <message>
+        <source>OpenGL initialization failed.</source>
+        <translation>OpenGL 初始化失败。</translation>
+    </message>
+    <message>
+        <source>A hardware OpenGL renderer is unavailable.</source>
+        <translation>硬件 OpenGL 渲染器不可用。</translation>
+    </message>
+    <message>
+        <source>This Qt platform uses software drawing.</source>
+        <translation>此 Qt 平台使用软件绘制。</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::AutoSuggestBox</name>
+    <message>
+        <source>Suggestions</source>
+        <translation>建议</translation>
+    </message>
+    <message>
+        <source>Loading suggestions…</source>
+        <translation>正在加载建议…</translation>
+    </message>
+    <message>
+        <source>Loading more…</source>
+        <translation>正在加载更多…</translation>
+    </message>
+    <message>
+        <source>More results available</source>
+        <translation>有更多结果</translation>
+    </message>
+    <message>
+        <source>Retry</source>
+        <translation>重试</translation>
+    </message>
+    <message>
+        <source>Load more</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>No suggestions found</source>
+        <translation>未找到建议</translation>
+    </message>
+    <message>
+        <source>Try a different search.</source>
+        <translation>请尝试其他搜索。</translation>
+    </message>
+    <message>
+        <source>Submit query</source>
+        <translation>提交查询</translation>
+    </message>
+    <message>
+        <source>Clear text</source>
+        <translation>清除文本</translation>
+    </message>
+    <message>
+        <source>Loading suggestions</source>
+        <translation>正在加载建议</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::CodeBlock</name>
+    <message>
+        <source>Plain text</source>
+        <translation>纯文本</translation>
+    </message>
+    <message>
+        <source>Copy code</source>
+        <translation>复制代码</translation>
+    </message>
+    <message>
+        <source>Copied</source>
+        <translation>已复制</translation>
+    </message>
+    <message>
+        <source>Copy failed. Try again.</source>
+        <translation>复制失败。请重试。</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::LineEdit</name>
+    <message>
+        <source>Clear text</source>
+        <translation>清除文本</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::NumberBox</name>
+    <message>
+        <source>Increase value</source>
+        <translation>增大值</translation>
+    </message>
+    <message>
+        <source>Decrease value</source>
+        <translation>减小值</translation>
+    </message>
+</context>
+<context>
+    <name>fluent::textfields::TagInput</name>
+    <message>
+        <source>Add items</source>
+        <translation>添加项</translation>
+    </message>
+    <message>
+        <source>Remove %1</source>
+        <translation>移除 %1</translation>
     </message>
 </context>
 </TS>
