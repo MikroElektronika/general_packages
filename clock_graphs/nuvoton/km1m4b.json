@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "km1m4b",
+  "title": "Nuvoton KM1M4BF0x / BF5x clock tree (120 MHz)",
+  "vendor": "Nuvoton",
+  "source": "NuMicroKM1M4_DFP 1.1.3, data sheet KM1M4BF02-54",
+  "devices": ["^KM1M4BF[05]"],
+  "fosc": "cpuclk",
+  "inputs": {
+    "hxo": {"label": "HXO", "default": 10000000, "min": 4000000, "max": 20000000}
+  },
+  "settings": ["CLK_CHIPCKWAIT.HXOWAIT"],
+  "nodes": [
+    {
+      "id": "hrc",
+      "label": "HRCCLK",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "hrc", "label": "5 MHz", "mul": 5000000, "div": 1}
+      ]
+    },
+    {
+      "id": "hxo",
+      "label": "HXOCLK",
+      "kind": "source",
+      "x": 0,
+      "y": 5,
+      "input": "hxo",
+      "tooltip": "4-20 MHz crystal",
+      "enable": {"field": "CLK_CHIPCKCTR.HXOEN", "on": "00000002", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "pllin",
+      "label": "PLLIDIV",
+      "kind": "divider",
+      "x": 2,
+      "y": 5,
+      "min": 4000000,
+      "max": 20000000,
+      "tooltip": "PLL input 4-20 MHz",
+      "options": [
+        {"id": "1", "label": "/1", "from": "hxo", "mul": 1, "div": 1, "set": {"CLK_CHIPPLLCTR2.PLLIDIV": "00000100"}},
+        {"id": "2", "label": "/2", "from": "hxo", "mul": 1, "div": 2, "set": {"CLK_CHIPPLLCTR2.PLLIDIV": "00000200"}},
+        {"id": "3", "label": "/3", "from": "hxo", "mul": 1, "div": 3, "set": {"CLK_CHIPPLLCTR2.PLLIDIV": "00000300"}}
+      ]
+    },
+    {
+      "id": "vco_x2",
+      "label": "PLLMUL",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 5,
+      "range": {"from": "pllin", "op": "mul", "min": 10, "max": 80, "field": "CLK_CHIPPLLCTR2.PLLMUL", "lsb": 0, "scale": 1, "offset": 0}
+    },
+    {
+      "id": "pllout",
+      "label": "/2",
+      "kind": "divider",
+      "x": 4,
+      "y": 5,
+      "min": 120000000,
+      "max": 240000000,
+      "tooltip": "PLL output 120-240 MHz",
+      "options": [
+        {"id": "2", "label": "/2", "from": "vco_x2", "mul": 1, "div": 2}
+      ],
+      "default": "2"
+    },
+    {
+      "id": "pllclk",
+      "label": "PLLCLK",
+      "kind": "divider",
+      "x": 5,
+      "y": 5,
+      "min": 60000000,
+      "max": 120000000,
+      "options": [
+        {"id": "2", "label": "/2", "from": "pllout", "mul": 1, "div": 2}
+      ],
+      "default": "2",
+      "enable": {"field": "CLK_CHIPPLLCTR1.PLLEN", "on": "00000001", "off": "00000000", "auto": "both"}
+    },
+    {
+      "id": "baseclk",
+      "label": "BASECLK",
+      "kind": "mux",
+      "x": 6,
+      "y": 2,
+      "options": [
+        {"id": "hrc", "label": "HRCCLK", "from": "hrc", "mul": 1, "div": 1, "set": {"CLK_CHIPCKSEL.BASESEL": "00000000"}},
+        {"id": "hxo", "label": "HXOCLK", "from": "hxo", "mul": 1, "div": 1, "set": {"CLK_CHIPCKSEL.BASESEL": "00000001"}},
+        {"id": "pll", "label": "PLLCLK", "from": "pllclk", "mul": 1, "div": 1, "set": {"CLK_CHIPCKSEL.BASESEL": "00000002"}}
+      ]
+    },
+    {
+      "id": "cpuclk",
+      "label": "CPUCLK",
+      "kind": "divider",
+      "x": 7,
+      "y": 2,
+      "max": 120000000,
+      "consumer": true,
+      "options": [
+        {"id": "1", "label": "/1", "from": "baseclk", "mul": 1, "div": 1, "set": {"CLK_CHIPCPUCKCTR.CPUCKDIV": "00000000"}},
+        {"id": "2", "label": "/2", "from": "baseclk", "mul": 1, "div": 2, "set": {"CLK_CHIPCPUCKCTR.CPUCKDIV": "00000001"}},
+        {"id": "4", "label": "/4", "from": "baseclk", "mul": 1, "div": 4, "set": {"CLK_CHIPCPUCKCTR.CPUCKDIV": "00000002"}},
+        {"id": "8", "label": "/8", "from": "baseclk", "mul": 1, "div": 8, "set": {"CLK_CHIPCPUCKCTR.CPUCKDIV": "00000003"}}
+      ]
+    },
+    {
+      "id": "ioclk",
+      "label": "IOCLK",
+      "kind": "divider",
+      "x": 8,
+      "y": 3,
+      "max": 60000000,
+      "consumer": true,
+      "options": [
+        {"id": "2", "label": "/2", "from": "cpuclk", "mul": 1, "div": 2, "set": {"CLK_CHIPCPUCKCTR.IOCKDIV": "00000000"}},
+        {"id": "4", "label": "/4", "from": "cpuclk", "mul": 1, "div": 4, "set": {"CLK_CHIPCPUCKCTR.IOCKDIV": "00000010"}},
+        {"id": "8", "label": "/8", "from": "cpuclk", "mul": 1, "div": 8, "set": {"CLK_CHIPCPUCKCTR.IOCKDIV": "00000020"}},
+        {"id": "16", "label": "/16", "from": "cpuclk", "mul": 1, "div": 16, "set": {"CLK_CHIPCPUCKCTR.IOCKDIV": "00000030"}}
+      ]
+    }
+  ]
+}

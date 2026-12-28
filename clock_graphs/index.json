@@ -1299,6 +1299,24 @@
       ]
     },
     {
+      "id": "apm32a003",
+      "file": "geehy/apm32a003.json",
+      "vendor": "Geehy",
+      "title": "APM32A003 clock tree",
+      "devices": [
+        "^APM32A003"
+      ]
+    },
+    {
+      "id": "apm32a072",
+      "file": "geehy/apm32a072.json",
+      "vendor": "Geehy",
+      "title": "APM32A072 clock tree",
+      "devices": [
+        "^APM32A072"
+      ]
+    },
+    {
       "id": "apm32a091",
       "file": "geehy/apm32a091.json",
       "vendor": "Geehy",
@@ -1500,6 +1518,15 @@
       ]
     },
     {
+      "id": "g32f002",
+      "file": "geehy/g32f002.json",
+      "vendor": "Geehy",
+      "title": "G32F002 clock tree",
+      "devices": [
+        "^G32F002"
+      ]
+    },
+    {
       "id": "g32f031",
       "file": "geehy/g32f031.json",
       "vendor": "Geehy",
@@ -1508,6 +1535,25 @@
         "^G32F031",
         "^G32M311[45]",
         "^G32M3122"
+      ]
+    },
+    {
+      "id": "g32f037",
+      "file": "geehy/g32f037.json",
+      "vendor": "Geehy",
+      "title": "G32F037 clock tree",
+      "devices": [
+        "^G32F037"
+      ]
+    },
+    {
+      "id": "g32f401",
+      "file": "geehy/g32f401.json",
+      "vendor": "Geehy",
+      "title": "G32F401/G32M4115 clock tree",
+      "devices": [
+        "^G32F401",
+        "^G32M4115"
       ]
     },
     {
@@ -1603,6 +1649,33 @@
         "^GD32E50[578]",
         "^GD32E51[78]",
         "^GD32A508"
+      ]
+    },
+    {
+      "id": "gd32e533",
+      "file": "gigadevice/gd32e533.json",
+      "vendor": "GigaDevice",
+      "title": "GD32E533 clock tree",
+      "devices": [
+        "^GD32E533"
+      ]
+    },
+    {
+      "id": "gd32e535",
+      "file": "gigadevice/gd32e535.json",
+      "vendor": "GigaDevice",
+      "title": "GD32E535/E53P clock tree",
+      "devices": [
+        "^GD32E53[5P]"
+      ]
+    },
+    {
+      "id": "gd32e537",
+      "file": "gigadevice/gd32e537.json",
+      "vendor": "GigaDevice",
+      "title": "GD32E537 clock tree",
+      "devices": [
+        "^GD32E537"
       ]
     },
     {
@@ -1825,6 +1898,24 @@
       ]
     },
     {
+      "id": "gd32h77x",
+      "file": "gigadevice/gd32h77x.json",
+      "vendor": "GigaDevice",
+      "title": "GD32H77R/H77E/H77D/H779 clock tree",
+      "devices": [
+        "^GD32H77"
+      ]
+    },
+    {
+      "id": "gd32h78x",
+      "file": "gigadevice/gd32h78x.json",
+      "vendor": "GigaDevice",
+      "title": "GD32H78E/H78D/H789 clock tree",
+      "devices": [
+        "^GD32H78"
+      ]
+    },
+    {
       "id": "gd32h7xx",
       "file": "gigadevice/gd32h7xx.json",
       "vendor": "GigaDevice",
@@ -1876,6 +1967,24 @@
       "title": "GD32W515 clock tree",
       "devices": [
         "^GD32W515"
+      ]
+    },
+    {
+      "id": "hc32a136",
+      "file": "hdsc/hc32a136.json",
+      "vendor": "HDSC",
+      "title": "HC32A136 clock tree",
+      "devices": [
+        "^HC32A136"
+      ]
+    },
+    {
+      "id": "hc32a4a0",
+      "file": "hdsc/hc32a4a0.json",
+      "vendor": "HDSC",
+      "title": "HC32A4A0 clock tree",
+      "devices": [
+        "^HC32A4A0"
       ]
     },
     {
@@ -2090,6 +2199,15 @@
       ]
     },
     {
+      "id": "hc32f467",
+      "file": "hdsc/hc32f467.json",
+      "vendor": "HDSC",
+      "title": "HC32F467 clock tree",
+      "devices": [
+        "^HC32F467"
+      ]
+    },
+    {
       "id": "hc32f472",
       "file": "hdsc/hc32f472.json",
       "vendor": "HDSC",
@@ -2120,6 +2238,24 @@
         "^HC32F4A0SIHB$",
         "^HC32F4A0SITB$",
         "^HC32F4A0TIHB$"
+      ]
+    },
+    {
+      "id": "hc32f4a2",
+      "file": "hdsc/hc32f4a2.json",
+      "vendor": "HDSC",
+      "title": "HC32F4A2 clock tree",
+      "devices": [
+        "^HC32F4A2"
+      ]
+    },
+    {
+      "id": "hc32f4a8",
+      "file": "hdsc/hc32f4a8.json",
+      "vendor": "HDSC",
+      "title": "HC32F4A8 clock tree",
+      "devices": [
+        "^HC32F4A8"
       ]
     },
     {
@@ -2261,6 +2397,15 @@
         "^HC32M140F8$",
         "^HC32M140J8$",
         "^HC32M140KA$"
+      ]
+    },
+    {
+      "id": "hc32m423",
+      "file": "hdsc/hc32m423.json",
+      "vendor": "HDSC",
+      "title": "HC32M423 clock tree",
+      "devices": [
+        "^HC32M423"
       ]
     },
     {
@@ -5591,6 +5736,15 @@
       ]
     },
     {
+      "id": "mm32f0020",
+      "file": "mindmotion/mm32f0020.json",
+      "vendor": "MindMotion",
+      "title": "MM32F0020 clock tree",
+      "devices": [
+        "^MM32F0020"
+      ]
+    },
+    {
       "id": "mm32f003",
       "file": "mindmotion/mm32f003.json",
       "vendor": "MindMotion",
@@ -5764,6 +5918,17 @@
       ]
     },
     {
+      "id": "mm32spin023c",
+      "file": "mindmotion/mm32spin023c.json",
+      "vendor": "MindMotion",
+      "title": "MM32SPIN023C / 030C / 080C / 080G clock tree",
+      "devices": [
+        "^MM32SPIN023C$",
+        "^MM32SPIN030CN?$",
+        "^MM32SPIN080[CG]N?$"
+      ]
+    },
+    {
       "id": "mm32spin0280",
       "file": "mindmotion/mm32spin0280.json",
       "vendor": "MindMotion",
@@ -5774,12 +5939,48 @@
       ]
     },
     {
+      "id": "mm32spin040",
+      "file": "mindmotion/mm32spin040.json",
+      "vendor": "MindMotion",
+      "title": "MM32SPIN040C clock tree",
+      "devices": [
+        "^MM32SPIN040C$"
+      ]
+    },
+    {
       "id": "mm32spin05",
       "file": "mindmotion/mm32spin05.json",
       "vendor": "MindMotion",
       "title": "MM32SPIN05 clock tree",
       "devices": [
         "^MM32SPIN05"
+      ]
+    },
+    {
+      "id": "mm32spin160",
+      "file": "mindmotion/mm32spin160.json",
+      "vendor": "MindMotion",
+      "title": "MM32SPIN160C clock tree",
+      "devices": [
+        "^MM32SPIN160C$"
+      ]
+    },
+    {
+      "id": "mm32spin360",
+      "file": "mindmotion/mm32spin360.json",
+      "vendor": "MindMotion",
+      "title": "MM32SPIN360C clock tree",
+      "devices": [
+        "^MM32SPIN360C$"
+      ]
+    },
+    {
+      "id": "mm32spin560",
+      "file": "mindmotion/mm32spin560.json",
+      "vendor": "MindMotion",
+      "title": "MM32SPIN560C / 580C clock tree",
+      "devices": [
+        "^MM32SPIN5[68]0C$"
       ]
     },
     {
@@ -5843,6 +6044,43 @@
       "title": "CM3031 (CM3033/CM3034) clock tree",
       "devices": [
         "^CM303[34]"
+      ]
+    },
+    {
+      "id": "km1m4b",
+      "file": "nuvoton/km1m4b.json",
+      "vendor": "Nuvoton",
+      "title": "Nuvoton KM1M4BF0x / BF5x clock tree (120 MHz)",
+      "devices": [
+        "^KM1M4BF[05]"
+      ]
+    },
+    {
+      "id": "km1m7a",
+      "file": "nuvoton/km1m7a.json",
+      "vendor": "Nuvoton",
+      "title": "Nuvoton KM1M7AF / KM1M7BF clock tree (160 MHz)",
+      "devices": [
+        "^KM1M7AF[05]",
+        "^KM1M7BF0"
+      ]
+    },
+    {
+      "id": "km1m7cf0",
+      "file": "nuvoton/km1m7cf0.json",
+      "vendor": "Nuvoton",
+      "title": "Nuvoton KM1M7CF0x / CF1x clock tree (160 MHz)",
+      "devices": [
+        "^KM1M7CF[01]"
+      ]
+    },
+    {
+      "id": "km1m7cf4",
+      "file": "nuvoton/km1m7cf4.json",
+      "vendor": "Nuvoton",
+      "title": "Nuvoton KM1M7CF4x / CF5x clock tree (160 MHz)",
+      "devices": [
+        "^KM1M7CF[45]"
       ]
     },
     {
@@ -7913,6 +8151,114 @@
       ]
     },
     {
+      "id": "da1453x",
+      "file": "renesas_smartbond/da1453x.json",
+      "vendor": "Renesas",
+      "title": "Renesas SmartBond DA14530, DA14531, DA14533, DA14535 (16 MHz)",
+      "devices": [
+        "^DA1453"
+      ]
+    },
+    {
+      "id": "da1458x",
+      "file": "renesas_smartbond/da1458x.json",
+      "vendor": "Renesas",
+      "title": "Renesas SmartBond DA14585, DA14586 (16 MHz)",
+      "devices": [
+        "^DA1458"
+      ]
+    },
+    {
+      "id": "da1459x",
+      "file": "renesas_smartbond/da1459x.json",
+      "vendor": "Renesas",
+      "title": "Renesas SmartBond DA14592, DA14594 (64 MHz)",
+      "devices": [
+        "^DA1459"
+      ]
+    },
+    {
+      "id": "da1469x",
+      "file": "renesas_smartbond/da1469x.json",
+      "vendor": "Renesas",
+      "title": "Renesas SmartBond DA1469x (96 MHz)",
+      "devices": [
+        "^DA1469"
+      ]
+    },
+    {
+      "id": "da1470x",
+      "file": "renesas_smartbond/da1470x.json",
+      "vendor": "Renesas",
+      "title": "Renesas SmartBond DA1470x (96 MHz)",
+      "devices": [
+        "^DA1470"
+      ]
+    },
+    {
+      "id": "s124_s128",
+      "file": "renesas_synergy/s124_s128.json",
+      "vendor": "Renesas",
+      "title": "Renesas Synergy S124, S128 (32 MHz)",
+      "devices": [
+        "^R7FS12[48]"
+      ]
+    },
+    {
+      "id": "s1ja",
+      "file": "renesas_synergy/s1ja.json",
+      "vendor": "Renesas",
+      "title": "Renesas Synergy S1JA (48 MHz)",
+      "devices": [
+        "^R7FS1JA"
+      ]
+    },
+    {
+      "id": "s3a1_s3a3",
+      "file": "renesas_synergy/s3a1_s3a3.json",
+      "vendor": "Renesas",
+      "title": "Renesas Synergy S3A1, S3A3 (48 MHz)",
+      "devices": [
+        "^R7FS3A[13]"
+      ]
+    },
+    {
+      "id": "s3a6",
+      "file": "renesas_synergy/s3a6.json",
+      "vendor": "Renesas",
+      "title": "Renesas Synergy S3A6 (48 MHz)",
+      "devices": [
+        "^R7FS3A6"
+      ]
+    },
+    {
+      "id": "s3a7",
+      "file": "renesas_synergy/s3a7.json",
+      "vendor": "Renesas",
+      "title": "Renesas Synergy S3A7 (48 MHz)",
+      "devices": [
+        "^R7FS3A7"
+      ]
+    },
+    {
+      "id": "s5",
+      "file": "renesas_synergy/s5.json",
+      "vendor": "Renesas",
+      "title": "Renesas Synergy S5D3, S5D5, S5D9 (120 MHz)",
+      "devices": [
+        "^R7FS5D[359]"
+      ]
+    },
+    {
+      "id": "s7g2",
+      "file": "renesas_synergy/s7g2.json",
+      "vendor": "Renesas",
+      "title": "Renesas Synergy S7G2 (240 MHz)",
+      "devices": [
+        "^R7FS7G2"
+      ]
+    },
+    {
       "id": "efm32g",
       "file": "silabs/efm32g.json",
       "vendor": "Silicon Labs",
@@ -8133,6 +8479,15 @@
       ]
     },
     {
+      "id": "sn32f220",
+      "file": "sonix/sn32f220.json",
+      "vendor": "SONiX",
+      "title": "SN32F220 clock tree",
+      "devices": [
+        "^SN32F22[5-9][FJ]$"
+      ]
+    },
+    {
       "id": "sn32f230",
       "file": "sonix/sn32f230.json",
       "vendor": "SONiX",
@@ -8261,6 +8616,33 @@
         "^SN32F705BJ$",
         "^SN32F706BJ$",
         "^SN32F707BF$"
+      ]
+    },
+    {
+      "id": "sn32f710",
+      "file": "sonix/sn32f710.json",
+      "vendor": "SONiX",
+      "title": "SN32F710/SN32F720 clock tree",
+      "devices": [
+        "^SN32F7[12][5-7][FJ]$"
+      ]
+    },
+    {
+      "id": "sn32f710b",
+      "file": "sonix/sn32f710b.json",
+      "vendor": "SONiX",
+      "title": "SN32F710B clock tree",
+      "devices": [
+        "^SN32F71[5-7]B[FJ]$"
+      ]
+    },
+    {
+      "id": "sn32f730",
+      "file": "sonix/sn32f730.json",
+      "vendor": "SONiX",
+      "title": "SN32F730/SN32F740 clock tree",
+      "devices": [
+        "^SN32F7[34][5-7][FJ]$"
       ]
     },
     {

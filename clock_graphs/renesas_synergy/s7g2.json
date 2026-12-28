@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "id": "s7g2",
+  "title": "Renesas Synergy S7G2 (240 MHz)",
+  "vendor": "Renesas",
+  "source": "Renesas Synergy user's manual R01UM0001EU0150",
+  "devices": ["^R7FS7G2"],
+  "fosc": "iclk",
+  "inputs": {
+    "mosc": {"label": "Main clock oscillator frequency", "default": 24000000, "min": 8000000, "max": 24000000}
+  },
+  "settings": [],
+  "nodes": [
+    {
+      "id": "hoco",
+      "label": "High-speed on-chip oscillator (HOCO)",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "enable": {"field": "SYSTEM_HOCOCR.HCSTP", "on": "00000000", "off": "00000001", "auto": "on"},
+      "options": [
+        {"id": "16m", "label": "16 MHz", "mul": 16000000, "set": {"SYSTEM_OFS1.HOCOFRQ": "00000000"}},
+        {"id": "18m", "label": "18 MHz", "mul": 18000000, "set": {"SYSTEM_OFS1.HOCOFRQ": "00000200"}},
+        {"id": "20m", "label": "20 MHz", "mul": 20000000, "set": {"SYSTEM_OFS1.HOCOFRQ": "00000400"}}
+      ]
+    },
+    {
+      "id": "mosc",
+      "label": "Main clock oscillator",
+      "kind": "source",
+      "x": 0,
+      "y": 1,
+      "input": "mosc",
+      "enable": {"field": "SYSTEM_MOSCCR.MOSTP", "on": "00000000", "off": "00000001", "auto": "both"}
+    },
+    {
+      "id": "moco",
+      "label": "Middle-speed on-chip oscillator (MOCO) 8 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 2,
+      "options": [
+        {"id": "on", "label": "Middle-speed on-chip oscillator (MOCO) 8 MHz", "mul": 8000000}
+      ],
+      "enable": {"field": "SYSTEM_MOCOCR.MCSTP", "on": "00000000", "off": "00000001", "auto": "on"}
+    },
+    {
+      "id": "loco",
+      "label": "Low-speed on-chip oscillator (LOCO) 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 3,
+      "options": [
+        {"id": "on", "label": "Low-speed on-chip oscillator (LOCO) 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "SYSTEM_LOCOCR.LCSTP", "on": "00000000", "off": "00000001", "auto": "on"}
+    },
+    {
+      "id": "sosc",
+      "label": "Sub-clock oscillator 32.768 kHz",
+      "kind": "source",
+      "x": 0,
+      "y": 4,
+      "options": [
+        {"id": "on", "label": "Sub-clock oscillator 32.768 kHz", "mul": 32768}
+      ],
+      "enable": {"field": "SYSTEM_SOSCCR.SOSTP", "on": "00000000", "off": "00000001", "auto": "on"}
+    },
+    {
+      "id": "pllsrc",
+      "label": "PLL source",
+      "kind": "mux",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "mosc", "label": "Main clock oscillator", "from": "mosc", "set": {"SYSTEM_PLLCCR.PLSRCSEL": "00000000"}},
+        {"id": "hoco", "label": "HOCO", "from": "hoco", "set": {"SYSTEM_PLLCCR.PLSRCSEL": "00000010"}}
+      ]
+    },
+    {
+      "id": "pllin",
+      "label": "PLL input divider",
+      "kind": "divider",
+      "x": 2,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pllsrc", "set": {"SYSTEM_PLLCCR.PLIDIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "pllsrc", "set": {"SYSTEM_PLLCCR.PLIDIV": "00000001"}, "div": 2},
+        {"id": "3", "label": "/3", "from": "pllsrc", "set": {"SYSTEM_PLLCCR.PLIDIV": "00000002"}, "div": 3}
+      ],
+      "min": 8000000,
+      "max": 24000000
+    },
+    {
+      "id": "pll",
+      "label": "PLL",
+      "kind": "multiplier",
+      "x": 3,
+      "y": 0,
+      "min": 120000000,
+      "max": 240000000,
+      "enable": {"field": "SYSTEM_PLLCR.PLLSTP", "on": "00000000", "off": "00000001", "auto": "both"},
+      "options": [
+        {"id": "100", "label": "x10.0", "from": "pllin", "mul": 20, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001300"}},
+        {"id": "105", "label": "x10.5", "from": "pllin", "mul": 21, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001400"}},
+        {"id": "110", "label": "x11.0", "from": "pllin", "mul": 22, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001500"}},
+        {"id": "115", "label": "x11.5", "from": "pllin", "mul": 23, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001600"}},
+        {"id": "120", "label": "x12.0", "from": "pllin", "mul": 24, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001700"}},
+        {"id": "125", "label": "x12.5", "from": "pllin", "mul": 25, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001800"}},
+        {"id": "130", "label": "x13.0", "from": "pllin", "mul": 26, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001900"}},
+        {"id": "135", "label": "x13.5", "from": "pllin", "mul": 27, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001A00"}},
+        {"id": "140", "label": "x14.0", "from": "pllin", "mul": 28, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001B00"}},
+        {"id": "145", "label": "x14.5", "from": "pllin", "mul": 29, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001C00"}},
+        {"id": "150", "label": "x15.0", "from": "pllin", "mul": 30, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001D00"}},
+        {"id": "155", "label": "x15.5", "from": "pllin", "mul": 31, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001E00"}},
+        {"id": "160", "label": "x16.0", "from": "pllin", "mul": 32, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00001F00"}},
+        {"id": "165", "label": "x16.5", "from": "pllin", "mul": 33, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002000"}},
+        {"id": "170", "label": "x17.0", "from": "pllin", "mul": 34, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002100"}},
+        {"id": "175", "label": "x17.5", "from": "pllin", "mul": 35, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002200"}},
+        {"id": "180", "label": "x18.0", "from": "pllin", "mul": 36, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002300"}},
+        {"id": "185", "label": "x18.5", "from": "pllin", "mul": 37, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002400"}},
+        {"id": "190", "label": "x19.0", "from": "pllin", "mul": 38, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002500"}},
+        {"id": "195", "label": "x19.5", "from": "pllin", "mul": 39, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002600"}},
+        {"id": "200", "label": "x20.0", "from": "pllin", "mul": 40, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002700"}},
+        {"id": "205", "label": "x20.5", "from": "pllin", "mul": 41, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002800"}},
+        {"id": "210", "label": "x21.0", "from": "pllin", "mul": 42, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002900"}},
+        {"id": "215", "label": "x21.5", "from": "pllin", "mul": 43, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002A00"}},
+        {"id": "220", "label": "x22.0", "from": "pllin", "mul": 44, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002B00"}},
+        {"id": "225", "label": "x22.5", "from": "pllin", "mul": 45, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002C00"}},
+        {"id": "230", "label": "x23.0", "from": "pllin", "mul": 46, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002D00"}},
+        {"id": "235", "label": "x23.5", "from": "pllin", "mul": 47, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002E00"}},
+        {"id": "240", "label": "x24.0", "from": "pllin", "mul": 48, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00002F00"}},
+        {"id": "245", "label": "x24.5", "from": "pllin", "mul": 49, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003000"}},
+        {"id": "250", "label": "x25.0", "from": "pllin", "mul": 50, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003100"}},
+        {"id": "255", "label": "x25.5", "from": "pllin", "mul": 51, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003200"}},
+        {"id": "260", "label": "x26.0", "from": "pllin", "mul": 52, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003300"}},
+        {"id": "265", "label": "x26.5", "from": "pllin", "mul": 53, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003400"}},
+        {"id": "270", "label": "x27.0", "from": "pllin", "mul": 54, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003500"}},
+        {"id": "275", "label": "x27.5", "from": "pllin", "mul": 55, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003600"}},
+        {"id": "280", "label": "x28.0", "from": "pllin", "mul": 56, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003700"}},
+        {"id": "285", "label": "x28.5", "from": "pllin", "mul": 57, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003800"}},
+        {"id": "290", "label": "x29.0", "from": "pllin", "mul": 58, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003900"}},
+        {"id": "295", "label": "x29.5", "from": "pllin", "mul": 59, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003A00"}},
+        {"id": "300", "label": "x30.0", "from": "pllin", "mul": 60, "div": 2, "set": {"SYSTEM_PLLCCR.PLLMUL": "00003B00"}}
+      ]
+    },
+    {
+      "id": "sys",
+      "label": "Clock source",
+      "kind": "mux",
+      "x": 4,
+      "y": 0,
+      "options": [
+        {"id": "hoco", "label": "HOCO", "from": "hoco", "set": {"SYSTEM_SCKSCR.CKSEL": "00000000"}},
+        {"id": "moco", "label": "MOCO", "from": "moco", "set": {"SYSTEM_SCKSCR.CKSEL": "00000001"}},
+        {"id": "loco", "label": "LOCO", "from": "loco", "set": {"SYSTEM_SCKSCR.CKSEL": "00000002"}},
+        {"id": "mosc", "label": "Main clock oscillator", "from": "mosc", "set": {"SYSTEM_SCKSCR.CKSEL": "00000003"}},
+        {"id": "sosc", "label": "Sub-clock oscillator", "from": "sosc", "set": {"SYSTEM_SCKSCR.CKSEL": "00000004"}},
+        {"id": "pll", "label": "PLL", "from": "pll", "set": {"SYSTEM_SCKSCR.CKSEL": "00000005"}}
+      ]
+    },
+    {
+      "id": "iclk",
+      "label": "System clock (ICLK)",
+      "kind": "divider",
+      "x": 5,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"SYSTEM_SCKDIVCR.ICK": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"SYSTEM_SCKDIVCR.ICK": "01000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"SYSTEM_SCKDIVCR.ICK": "02000000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"SYSTEM_SCKDIVCR.ICK": "03000000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys", "set": {"SYSTEM_SCKDIVCR.ICK": "04000000"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sys", "set": {"SYSTEM_SCKDIVCR.ICK": "05000000"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sys", "set": {"SYSTEM_SCKDIVCR.ICK": "06000000"}, "div": 64}
+      ],
+      "max": 240000000,
+      "consumer": true
+    },
+    {
+      "id": "pclka",
+      "label": "Peripheral clock A (PCLKA)",
+      "kind": "divider",
+      "x": 5,
+      "y": 1,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKA": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKA": "00001000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKA": "00002000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKA": "00003000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKA": "00004000"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKA": "00005000"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKA": "00006000"}, "div": 64}
+      ],
+      "max": 120000000,
+      "consumer": true
+    },
+    {
+      "id": "pclkb",
+      "label": "Peripheral clock B (PCLKB)",
+      "kind": "divider",
+      "x": 5,
+      "y": 2,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKB": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKB": "00000100"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKB": "00000200"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKB": "00000300"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKB": "00000400"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKB": "00000500"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKB": "00000600"}, "div": 64}
+      ],
+      "max": 60000000,
+      "consumer": true
+    },
+    {
+      "id": "pclkc",
+      "label": "Peripheral clock C (PCLKC)",
+      "kind": "divider",
+      "x": 5,
+      "y": 3,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKC": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKC": "00000010"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKC": "00000020"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKC": "00000030"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKC": "00000040"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKC": "00000050"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKC": "00000060"}, "div": 64}
+      ],
+      "max": 60000000,
+      "consumer": true
+    },
+    {
+      "id": "pclkd",
+      "label": "Peripheral clock D (PCLKD)",
+      "kind": "divider",
+      "x": 5,
+      "y": 4,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKD": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKD": "00000001"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKD": "00000002"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKD": "00000003"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKD": "00000004"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKD": "00000005"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sys", "set": {"SYSTEM_SCKDIVCR.PCKD": "00000006"}, "div": 64}
+      ],
+      "max": 120000000,
+      "consumer": true
+    },
+    {
+      "id": "bclk",
+      "label": "External bus clock (BCLK)",
+      "kind": "divider",
+      "x": 5,
+      "y": 5,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"SYSTEM_SCKDIVCR.BCK": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"SYSTEM_SCKDIVCR.BCK": "00010000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"SYSTEM_SCKDIVCR.BCK": "00020000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"SYSTEM_SCKDIVCR.BCK": "00030000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys", "set": {"SYSTEM_SCKDIVCR.BCK": "00040000"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sys", "set": {"SYSTEM_SCKDIVCR.BCK": "00050000"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sys", "set": {"SYSTEM_SCKDIVCR.BCK": "00060000"}, "div": 64}
+      ],
+      "max": 120000000,
+      "consumer": true
+    },
+    {
+      "id": "fclk",
+      "label": "Flash interface clock (FCLK)",
+      "kind": "divider",
+      "x": 5,
+      "y": 6,
+      "options": [
+        {"id": "1", "label": "/1", "from": "sys", "set": {"SYSTEM_SCKDIVCR.FCK": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "sys", "set": {"SYSTEM_SCKDIVCR.FCK": "10000000"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "sys", "set": {"SYSTEM_SCKDIVCR.FCK": "20000000"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "sys", "set": {"SYSTEM_SCKDIVCR.FCK": "30000000"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "sys", "set": {"SYSTEM_SCKDIVCR.FCK": "40000000"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "sys", "set": {"SYSTEM_SCKDIVCR.FCK": "50000000"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "sys", "set": {"SYSTEM_SCKDIVCR.FCK": "60000000"}, "div": 64}
+      ],
+      "max": 60000000,
+      "consumer": true
+    },
+    {
+      "id": "uclk",
+      "label": "USB clock (UCLK), 48 MHz when the USB is used",
+      "kind": "divider",
+      "x": 5,
+      "y": 7,
+      "options": [
+        {"id": "3", "label": "/3", "from": "pll", "set": {"SYSTEM_SCKDIVCR2.UCK": "00000020"}, "div": 3},
+        {"id": "4", "label": "/4", "from": "pll", "set": {"SYSTEM_SCKDIVCR2.UCK": "00000030"}, "div": 4},
+        {"id": "5", "label": "/5", "from": "pll", "set": {"SYSTEM_SCKDIVCR2.UCK": "00000040"}, "div": 5}
+      ],
+      "consumer": true
+    },
+    {
+      "id": "clkoutsrc",
+      "label": "Clock output source",
+      "kind": "mux",
+      "x": 4,
+      "y": 8,
+      "options": [
+        {"id": "off", "label": "Disabled", "mul": 0, "set": {"SYSTEM_CKOCR.CKOEN": "00000000"}},
+        {"id": "hoco", "label": "HOCO", "from": "hoco", "set": {"SYSTEM_CKOCR.CKOSEL": "00000000", "SYSTEM_CKOCR.CKOEN": "00000080"}},
+        {"id": "moco", "label": "MOCO", "from": "moco", "set": {"SYSTEM_CKOCR.CKOSEL": "00000001", "SYSTEM_CKOCR.CKOEN": "00000080"}},
+        {"id": "loco", "label": "LOCO", "from": "loco", "set": {"SYSTEM_CKOCR.CKOSEL": "00000002", "SYSTEM_CKOCR.CKOEN": "00000080"}},
+        {"id": "mosc", "label": "Main clock oscillator", "from": "mosc", "set": {"SYSTEM_CKOCR.CKOSEL": "00000003", "SYSTEM_CKOCR.CKOEN": "00000080"}},
+        {"id": "sosc", "label": "Sub-clock oscillator", "from": "sosc", "set": {"SYSTEM_CKOCR.CKOSEL": "00000004", "SYSTEM_CKOCR.CKOEN": "00000080"}}
+      ]
+    },
+    {
+      "id": "clkout",
+      "label": "Clock output (CLKOUT)",
+      "kind": "divider",
+      "x": 5,
+      "y": 8,
+      "options": [
+        {"id": "1", "label": "/1", "from": "clkoutsrc", "set": {"SYSTEM_CKOCR.CKODIV": "00000000"}, "div": 1},
+        {"id": "2", "label": "/2", "from": "clkoutsrc", "set": {"SYSTEM_CKOCR.CKODIV": "00000010"}, "div": 2},
+        {"id": "4", "label": "/4", "from": "clkoutsrc", "set": {"SYSTEM_CKOCR.CKODIV": "00000020"}, "div": 4},
+        {"id": "8", "label": "/8", "from": "clkoutsrc", "set": {"SYSTEM_CKOCR.CKODIV": "00000030"}, "div": 8},
+        {"id": "16", "label": "/16", "from": "clkoutsrc", "set": {"SYSTEM_CKOCR.CKODIV": "00000040"}, "div": 16},
+        {"id": "32", "label": "/32", "from": "clkoutsrc", "set": {"SYSTEM_CKOCR.CKODIV": "00000050"}, "div": 32},
+        {"id": "64", "label": "/64", "from": "clkoutsrc", "set": {"SYSTEM_CKOCR.CKODIV": "00000060"}, "div": 64},
+        {"id": "128", "label": "/128", "from": "clkoutsrc", "set": {"SYSTEM_CKOCR.CKODIV": "00000070"}, "div": 128}
+      ],
+      "consumer": true,
+      "max": 24000000
+    }
+  ]
+}
