@@ -296,11 +296,11 @@ add('microchip_pic32c', derived(PIC32CX_BZ3, 'pic32cx_bz36_wbz35', 'PIC32CX-BZ36
 add('microchip_pic32c', derived(PIC32CX_BZ6, 'pic32wm_bz6', 'PIC32WM-BZ6 module clock tree', PIC32CX_BZ6['source'], ['^PIC32WM_BZ6[26]']))
 
 # MEC17xx embedded controllers: PLL from the 32 kHz clock (internal silicon oscillator, started by the boot ROM), CPU divider.
-def mec(graph_id, title, source, devices, pll, dividers):
-    maximum = 48 if graph_id in ('mec170x', 'mec15xx', 'mec155x', 'cec17x2') else 96
+def mec(graph_id, title, source, devices, pll, dividers, field='PROC_CLK_CTRL.DIV'):
+    maximum = 48 if graph_id in ('mec170x', 'mec15xx', 'mec155x', 'cec17x2', 'cec1302') else 96
     add('microchip_pic32c', sam(graph_id, title, source, devices, 'cpu', {}, [
         pll,
-        factors('cpu', 'CPU (PROC_CLK_CTRL)', 1, 0, 'pll', 'PROC_CLK_CTRL.DIV', 0, [(n, n) for n in dividers], max=maximum * MHZ, consumer=True,
+        factors('cpu', f'CPU ({field.split(".")[0]})', 1, 0, 'pll', field, 0, [(n, n) for n in dividers], max=maximum * MHZ, consumer=True,
                 tooltip=f'Processor clock: at most {maximum} MHz.')]))
 
 
@@ -316,6 +316,9 @@ mec('mec15xx', 'MEC150x/MEC151x/MEC152x/MEC154x clock tree', 'Microchip MEC15xx_
 mec('mec155x', 'MEC155x clock tree', 'Microchip MEC15xx_DFP 1.5.204 (ATDF), PCR', ['^MEC1551K'], fixed('pll', 'PLL 48 MHz', 0, 0, 48 * MHZ), (1, 2, 4, 16, 48))
 mec('cec17x2', 'CEC1702/CEC1712 clock tree', 'Microchip CEC_DFP 2.0.261 (ATDF), PCR', ['^CEC17(02$|12H)'], fixed('pll', 'PLL 48 MHz', 0, 0, 48 * MHZ), (1, 3, 4, 16, 48))
 mec('cec173x', 'CEC1734/CEC1736 clock tree', 'Microchip CEC_DFP 2.0.261 (ATDF), PCR', ['^CEC173[46]'], fixed('pll', 'PLL 96 MHz', 0, 0, 96 * MHZ), (1, 2, 4, 16, 48))
+# The same field in the mikroC and GCC & Clang definitions. Clock dividers of the datasheet: 1, 4, 16 and 48.
+mec('cec1302', 'CEC1302 clock tree', 'CEC1302 datasheet DS00002022B, PCR chapter', ['^CEC1302$'], fixed('pll', 'Ring oscillator 48 MHz', 0, 0, 48 * MHZ), (1, 4, 16, 48),
+    'PROC_CLK_CNTRL.Clock_Divide')
 
 add('microchip_pic32c', sysctrl_plain('upd301', 'UPD301B/C clock tree', 'SAM D20 datasheet DS60001504, SYSCTRL/GCLK/PM', ['^UPD301[BC]'], [24]))
 
