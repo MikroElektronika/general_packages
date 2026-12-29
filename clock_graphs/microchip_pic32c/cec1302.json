@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "cec1302",
+  "title": "CEC1302 clock tree",
+  "vendor": "Microchip",
+  "source": "CEC1302 datasheet DS00002022B, PCR chapter",
+  "devices": ["^CEC1302$"],
+  "fosc": "cpu",
+  "inputs": {},
+  "settings": [],
+  "nodes": [
+    {
+      "id": "pll",
+      "label": "Ring oscillator 48 MHz",
+      "kind": "source",
+      "x": 0,
+      "y": 0,
+      "options": [
+        {"id": "on", "label": "Ring oscillator 48 MHz", "mul": 48000000}
+      ]
+    },
+    {
+      "id": "cpu",
+      "label": "CPU (PROC_CLK_CNTRL)",
+      "kind": "divider",
+      "x": 1,
+      "y": 0,
+      "options": [
+        {"id": "1", "label": "/1", "from": "pll", "set": {"PROC_CLK_CNTRL.Clock_Divide": "00000001"}, "div": 1},
+        {"id": "4", "label": "/4", "from": "pll", "set": {"PROC_CLK_CNTRL.Clock_Divide": "00000004"}, "div": 4},
+        {"id": "16", "label": "/16", "from": "pll", "set": {"PROC_CLK_CNTRL.Clock_Divide": "00000010"}, "div": 16},
+        {"id": "48", "label": "/48", "from": "pll", "set": {"PROC_CLK_CNTRL.Clock_Divide": "00000030"}, "div": 48}
+      ],
+      "max": 48000000,
+      "consumer": true,
+      "tooltip": "Processor clock: at most 48 MHz."
+    }
+  ]
+}

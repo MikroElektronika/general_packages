@@ -5147,6 +5147,15 @@
       ]
     },
     {
+      "id": "cec1302",
+      "file": "microchip_pic32c/cec1302.json",
+      "vendor": "Microchip",
+      "title": "CEC1302 clock tree",
+      "devices": [
+        "^CEC1302$"
+      ]
+    },
+    {
       "id": "cec173x",
       "file": "microchip_pic32c/cec173x.json",
       "vendor": "Microchip",
