@@ -6552,6 +6552,10 @@ Wählen Sie „Scannen“, um es erneut zu versuchen.</translation>
         <source>No active debug session</source>
         <translation>Keine aktive Debug-Sitzung</translation>
     </message>
+    <message>
+        <source>The debugger did not start: no response from the debug adapter.</source>
+        <translation>Der Debugger wurde nicht gestartet: keine Antwort vom Debug-Adapter.</translation>
+    </message>
 </context>
 <context>
     <name>DebugView</name>
@@ -30144,6 +30148,10 @@ Wählen Sie „Scannen“, um es erneut zu versuchen.</translation></message><me
         <source>No active debug session</source>
         <translation>Keine aktive Debug-Sitzung</translation>
     </message>
+    <message>
+        <source>The debugger did not start: no response from the debug adapter.</source>
+        <translation>Der Debugger wurde nicht gestartet: keine Antwort vom Debug-Adapter.</translation>
+    </message>
 <message><source>Stop</source><translation>Stoppen</translation></message><message><source>=== Flashing finished ===</source><translation>=== Flashen abgeschlossen ===</translation></message><message><source>=== Flashing failed: %1 ===</source><translation>=== Flashen fehlgeschlagen: %1 ===</translation></message><message><source>Debug</source><translation>Debuggen</translation></message><message><source>Debugger error: %1</source><translation>Debugger-Fehler: %1</translation></message><message><source>=== Flashing %1 to %2 with %3 for debugging ===</source><translation>=== %1 wird zum Debuggen mit %3 auf %2 geflasht ===</translation></message></context>
 <context>
     <name>Necto::DebugView</name>
@@ -46525,6 +46533,110 @@ Das Projekt wird zuerst gesichert. Bildschirme, die LVGL-Quellen, Ihre lv_conf.h
         <source>Failed to create project template.</source>
         <translation>Die Projektvorlage konnte nicht erstellt werden.</translation>
     </message>
+    <message>
+        <source>File not found: %1</source>
+        <translation>Datei nicht gefunden: %1</translation>
+    </message>
+    <message>
+        <source>Folder not found: %1</source>
+        <translation>Ordner nicht gefunden: %1</translation>
+    </message>
+    <message>
+        <source>The EEPROM data is not imported.</source>
+        <translation>Die EEPROM-Daten werden nicht importiert.</translation>
+    </message>
+    <message>
+        <source>The memory model (%1) is not imported.</source>
+        <translation>Das Speichermodell (%1) wird nicht importiert.</translation>
+    </message>
+    <message>
+        <source>No configuration bits were found next to the project. The MCU's defaults are used.</source>
+        <translation>Neben dem Projekt wurden keine Konfigurationsbits gefunden. Es werden die Standardwerte der MCU verwendet.</translation>
+    </message>
+    <message>
+        <source>Libraries not found, and not linked: %1</source>
+        <translation>Nicht gefundene und nicht verknüpfte Bibliotheken: %1</translation>
+    </message>
+    <message>
+        <source>"%1" is damaged, or not a mikroC PRO library package.</source>
+        <translation>„%1“ ist beschädigt oder kein mikroC PRO-Bibliothekspaket.</translation>
+    </message>
+    <message>
+        <source>"%1" has no example projects that NECTO can open. To use its libraries, open a mikroC PRO project that needs them.</source>
+        <translation>„%1“ enthält keine Beispielprojekte, die NECTO öffnen kann. Um die enthaltenen Bibliotheken zu verwenden, öffnen Sie ein mikroC PRO-Projekt, das sie benötigt.</translation>
+    </message>
+    <message>
+        <source>Project files (CMakeLists.txt *.mcpar *.mcppi *.mcp32 *.mcpds *.mcpav *.mpkg)</source>
+        <translation>Projektdateien (CMakeLists.txt *.mcpar *.mcppi *.mcp32 *.mcpds *.mcpav *.mpkg)</translation>
+    </message>
+    <message>
+        <source>Extracting %1…</source>
+        <translation>%1 wird entpackt…</translation>
+    </message>
+    <message>
+        <source>Could not open package</source>
+        <translation>Paket konnte nicht geöffnet werden</translation>
+    </message>
+    <message>
+        <source>Open example</source>
+        <translation>Beispiel öffnen</translation>
+    </message>
+    <message>
+        <source>Could not read %1.</source>
+        <translation>%1 konnte nicht gelesen werden.</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>%1 konnte nicht geschrieben werden.</translation>
+    </message>
+    <message>
+        <source>Project imported</source>
+        <translation>Projekt importiert</translation>
+    </message>
+    <message>
+        <source>%1 was converted, with its MCU, clock and configuration bits.</source>
+        <translation>%1 wurde mit MCU, Takt und Konfigurationsbits konvertiert.</translation>
+    </message>
+    <message>
+        <source>Check the imported project</source>
+        <translation>Importiertes Projekt prüfen</translation>
+    </message>
+    <message>
+        <source>%1 was converted, but not everything was carried over:</source>
+        <translation>%1 wurde konvertiert, aber nicht alles wurde übernommen:</translation>
+    </message>
+    <message>
+        <source>Choose package</source>
+        <translation>Paket auswählen</translation>
+    </message>
+    <message>
+        <source>Continue without</source>
+        <translation>Ohne fortfahren</translation>
+    </message>
+    <message>
+        <source>Do you have the package of these libraries?</source>
+        <translation>Haben Sie das Paket mit diesen Bibliotheken?</translation>
+    </message>
+    <message>
+        <source>The project lists libraries that are not in the legacy SDK: %1. If they were installed with packages (.mpkg), choose all of them. Without them, the project builds only if it does not use them.</source>
+        <translation>Das Projekt führt Bibliotheken auf, die nicht im Legacy-SDK enthalten sind: %1. Wenn sie mit Paketen (.mpkg) installiert wurden, wählen Sie alle diese Pakete aus. Ohne sie lässt sich das Projekt nur erstellen, wenn es diese Bibliotheken nicht verwendet.</translation>
+    </message>
+    <message>
+        <source>mikroC PRO library packages (*.mpkg)</source>
+        <translation>mikroC PRO-Bibliothekspakete (*.mpkg)</translation>
+    </message>
+    <message>
+        <source>%1 is not a library package for the project's compiler.</source>
+        <translation>%1 ist kein Bibliothekspaket für den Compiler des Projekts.</translation>
+    </message>
+    <message>
+        <source>Could not write the project's libraries to %1.</source>
+        <translation>Die Bibliotheken des Projekts konnten nicht nach %1 geschrieben werden.</translation>
+    </message>
+    <message>
+        <source>Choose a configuration with the legacy SDK for %1 at %2 MHz, and set its configuration bits as in the old project.</source>
+        <translation>Wählen Sie eine Konfiguration mit dem Legacy-SDK für %1 mit %2 MHz und stellen Sie ihre Konfigurationsbits wie im alten Projekt ein.</translation>
+    </message>
 </context>
 <context>
     <name>Necto::ProjectNamePage</name>
@@ -52853,6 +52965,26 @@ Dies reverted den Commit %2.</translation>
     <message>
         <source>I can not clone a &lt;strong&gt;%1 &lt;/strong&gt;. Configuration folder does not exists on a disk</source>
         <translation>&lt;strong&gt;%1 &lt;/strong&gt; kann nicht geklont werden. Der Konfigurationsordner existiert nicht auf dem Datenträger</translation>
+    </message>
+    <message>
+        <source>%1 was not found in the local database.</source>
+        <translation>%1 wurde in der lokalen Datenbank nicht gefunden.</translation>
+    </message>
+    <message>
+        <source>The mikroC compiler plugin is not available.</source>
+        <translation>Das Plugin für den mikroC-Compiler ist nicht verfügbar.</translation>
+    </message>
+    <message>
+        <source>The programmer plugin is not available.</source>
+        <translation>Das Plugin für das Programmiergerät ist nicht verfügbar.</translation>
+    </message>
+    <message>
+        <source>The configuration was not created.</source>
+        <translation>Die Konfiguration wurde nicht erstellt.</translation>
+    </message>
+    <message>
+        <source>The programmer could not be set up.</source>
+        <translation>Das Programmiergerät konnte nicht eingerichtet werden.</translation>
     </message>
 </context>
 <context>
@@ -62042,6 +62174,10 @@ Bitte prüfen Sie Ihre Schreibweise.</translation>
     <message>
         <source>Programming failed.</source>
         <translation>Programmieren fehlgeschlagen.</translation>
+    </message>
+    <message>
+        <source>The board did not accept the connection. Trying again…</source>
+        <translation>Die Platine hat die Verbindung nicht angenommen. Neuer Versuch…</translation>
     </message>
 </context>
 <context>
@@ -84948,6 +85084,68 @@ Das Projekt vor der Migration befindet sich in %2.</translation>
     <message>
         <source>Remove %1</source>
         <translation>%1 entfernen</translation>
+    </message>
+</context>
+<context>
+    <name>LegacySetup</name>
+    <message>
+        <source>The project does not name its MCU.</source>
+        <translation>Im Projekt ist keine MCU angegeben.</translation>
+    </message>
+    <message>
+        <source>NECTO's mikroC compiler does not support %1.</source>
+        <translation>Der mikroC-Compiler von NECTO unterstützt %1 nicht.</translation>
+    </message>
+    <message>
+        <source>There is no legacy SDK for %1.</source>
+        <translation>Für %1 gibt es kein Legacy-SDK.</translation>
+    </message>
+    <message>
+        <source>No installed programmer supports %1.</source>
+        <translation>Kein installiertes Programmiergerät unterstützt %1.</translation>
+    </message>
+    <message>
+        <source>The project does not name its clock. %1 MHz is used.</source>
+        <translation>Im Projekt ist kein Takt angegeben. Es werden %1 MHz verwendet.</translation>
+    </message>
+    <message>
+        <source>Configuration register %1 is %2 in the project, but %3 here.</source>
+        <translation>Das Konfigurationsregister %1 hat im Projekt den Wert %2, hier jedoch %3.</translation>
+    </message>
+    <message>
+        <source>Configuration word %1 at %2 is not known for this MCU.</source>
+        <translation>Das Konfigurationswort %1 an Adresse %2 ist für diese MCU nicht bekannt.</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::LegacySetup</name>
+    <message>
+        <source>The project does not name its MCU.</source>
+        <translation>Im Projekt ist keine MCU angegeben.</translation>
+    </message>
+    <message>
+        <source>NECTO's mikroC compiler does not support %1.</source>
+        <translation>Der mikroC-Compiler von NECTO unterstützt %1 nicht.</translation>
+    </message>
+    <message>
+        <source>There is no legacy SDK for %1.</source>
+        <translation>Für %1 gibt es kein Legacy-SDK.</translation>
+    </message>
+    <message>
+        <source>No installed programmer supports %1.</source>
+        <translation>Kein installiertes Programmiergerät unterstützt %1.</translation>
+    </message>
+    <message>
+        <source>The project does not name its clock. %1 MHz is used.</source>
+        <translation>Im Projekt ist kein Takt angegeben. Es werden %1 MHz verwendet.</translation>
+    </message>
+    <message>
+        <source>Configuration register %1 is %2 in the project, but %3 here.</source>
+        <translation>Das Konfigurationsregister %1 hat im Projekt den Wert %2, hier jedoch %3.</translation>
+    </message>
+    <message>
+        <source>Configuration word %1 at %2 is not known for this MCU.</source>
+        <translation>Das Konfigurationswort %1 an Adresse %2 ist für diese MCU nicht bekannt.</translation>
     </message>
 </context>
 </TS>

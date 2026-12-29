@@ -6576,6 +6576,10 @@ Select Scan to try again.</source>
         <source>No active debug session</source>
         <translation>没有活动的调试会话</translation>
     </message>
+    <message>
+        <source>The debugger did not start: no response from the debug adapter.</source>
+        <translation>调试器未启动：调试适配器无响应。</translation>
+    </message>
 </context>
 <context>
     <name>DebugView</name>
@@ -30208,6 +30212,10 @@ Select Scan to try again.</source><translation>无法扫描设备。%1
         <source>No active debug session</source>
         <translation>没有活动的调试会话</translation>
     </message>
+    <message>
+        <source>The debugger did not start: no response from the debug adapter.</source>
+        <translation>调试器未启动：调试适配器无响应。</translation>
+    </message>
 <message><source>Stop</source><translation>停止</translation></message><message><source>Debugger error: %1</source><translation>调试器错误：%1</translation></message><message><source>Debug</source><translation>调试</translation></message><message><source>=== Flashing failed: %1 ===</source><translation>=== 烧录失败：%1 ===</translation></message><message><source>=== Flashing %1 to %2 with %3 for debugging ===</source><translation>=== 正在使用 %3 将 %1 烧录到 %2 以进行调试 ===</translation></message><message><source>=== Flashing finished ===</source><translation>=== 烧录完成 ===</translation></message></context>
 <context>
     <name>Necto::DebugView</name>
@@ -46604,6 +46612,110 @@ The project is backed up first. Screens, the LVGL sources, your lv_conf.h settin
         <source>Failed to create project template.</source>
         <translation>无法创建项目模板。</translation>
     </message>
+    <message>
+        <source>File not found: %1</source>
+        <translation>未找到文件：%1</translation>
+    </message>
+    <message>
+        <source>Folder not found: %1</source>
+        <translation>未找到文件夹：%1</translation>
+    </message>
+    <message>
+        <source>The EEPROM data is not imported.</source>
+        <translation>EEPROM 数据不会导入。</translation>
+    </message>
+    <message>
+        <source>The memory model (%1) is not imported.</source>
+        <translation>内存模型 (%1) 不会导入。</translation>
+    </message>
+    <message>
+        <source>No configuration bits were found next to the project. The MCU's defaults are used.</source>
+        <translation>在项目所在位置未找到配置位，将使用 MCU 的默认值。</translation>
+    </message>
+    <message>
+        <source>Libraries not found, and not linked: %1</source>
+        <translation>未找到且未链接的库：%1</translation>
+    </message>
+    <message>
+        <source>"%1" is damaged, or not a mikroC PRO library package.</source>
+        <translation>“%1”已损坏，或不是 mikroC PRO 库软件包。</translation>
+    </message>
+    <message>
+        <source>"%1" has no example projects that NECTO can open. To use its libraries, open a mikroC PRO project that needs them.</source>
+        <translation>“%1”中没有 NECTO 可以打开的示例项目。要使用其中的库，请打开需要这些库的 mikroC PRO 项目。</translation>
+    </message>
+    <message>
+        <source>Project files (CMakeLists.txt *.mcpar *.mcppi *.mcp32 *.mcpds *.mcpav *.mpkg)</source>
+        <translation>项目文件 (CMakeLists.txt *.mcpar *.mcppi *.mcp32 *.mcpds *.mcpav *.mpkg)</translation>
+    </message>
+    <message>
+        <source>Extracting %1…</source>
+        <translation>正在解压 %1…</translation>
+    </message>
+    <message>
+        <source>Could not open package</source>
+        <translation>无法打开软件包</translation>
+    </message>
+    <message>
+        <source>Open example</source>
+        <translation>打开示例</translation>
+    </message>
+    <message>
+        <source>Could not read %1.</source>
+        <translation>无法读取 %1。</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>无法写入 %1。</translation>
+    </message>
+    <message>
+        <source>Project imported</source>
+        <translation>项目已导入</translation>
+    </message>
+    <message>
+        <source>%1 was converted, with its MCU, clock and configuration bits.</source>
+        <translation>%1 已转换，包括其 MCU、时钟和配置位。</translation>
+    </message>
+    <message>
+        <source>Check the imported project</source>
+        <translation>请检查导入的项目</translation>
+    </message>
+    <message>
+        <source>%1 was converted, but not everything was carried over:</source>
+        <translation>%1 已转换，但并非所有内容都已保留：</translation>
+    </message>
+    <message>
+        <source>Choose package</source>
+        <translation>选择软件包</translation>
+    </message>
+    <message>
+        <source>Continue without</source>
+        <translation>不选择并继续</translation>
+    </message>
+    <message>
+        <source>Do you have the package of these libraries?</source>
+        <translation>您有这些库的软件包吗？</translation>
+    </message>
+    <message>
+        <source>The project lists libraries that are not in the legacy SDK: %1. If they were installed with packages (.mpkg), choose all of them. Without them, the project builds only if it does not use them.</source>
+        <translation>项目列出了旧版 SDK 中没有的库：%1。如果这些库是通过软件包 (.mpkg) 安装的，请选择所有相关软件包。如果不选择，则只有在项目未使用这些库时才能构建成功。</translation>
+    </message>
+    <message>
+        <source>mikroC PRO library packages (*.mpkg)</source>
+        <translation>mikroC PRO 库软件包 (*.mpkg)</translation>
+    </message>
+    <message>
+        <source>%1 is not a library package for the project's compiler.</source>
+        <translation>%1 不是适用于该项目编译器的库软件包。</translation>
+    </message>
+    <message>
+        <source>Could not write the project's libraries to %1.</source>
+        <translation>无法将项目的库写入 %1。</translation>
+    </message>
+    <message>
+        <source>Choose a configuration with the legacy SDK for %1 at %2 MHz, and set its configuration bits as in the old project.</source>
+        <translation>请选择适用于 %1（%2 MHz）且使用旧版 SDK 的配置，并按照旧项目设置其配置位。</translation>
+    </message>
 </context>
 <context>
     <name>Necto::ProjectNamePage</name>
@@ -52956,6 +53068,26 @@ This reverts commit %2.</source>
     <message>
         <source>I can not clone a &lt;strong&gt;%1 &lt;/strong&gt;. Configuration folder does not exists on a disk</source>
         <translation>无法克隆 &lt;strong&gt;%1 &lt;/strong&gt;。磁盘上不存在配置文件夹</translation>
+    </message>
+    <message>
+        <source>%1 was not found in the local database.</source>
+        <translation>在本地数据库中未找到 %1。</translation>
+    </message>
+    <message>
+        <source>The mikroC compiler plugin is not available.</source>
+        <translation>mikroC 编译器插件不可用。</translation>
+    </message>
+    <message>
+        <source>The programmer plugin is not available.</source>
+        <translation>编程器插件不可用。</translation>
+    </message>
+    <message>
+        <source>The configuration was not created.</source>
+        <translation>未创建配置。</translation>
+    </message>
+    <message>
+        <source>The programmer could not be set up.</source>
+        <translation>无法设置编程器。</translation>
     </message>
 </context>
 <context>
@@ -62167,6 +62299,10 @@ Please, check your spelling.</source>
     <message>
         <source>Programming failed.</source>
         <translation>编程失败。</translation>
+    </message>
+    <message>
+        <source>The board did not accept the connection. Trying again…</source>
+        <translation>开发板未接受连接。正在重试…</translation>
     </message>
 </context>
 <context>
@@ -85118,6 +85254,68 @@ The project before migration is in %2.</source>
     <message>
         <source>Remove %1</source>
         <translation>移除 %1</translation>
+    </message>
+</context>
+<context>
+    <name>LegacySetup</name>
+    <message>
+        <source>The project does not name its MCU.</source>
+        <translation>项目未指定其 MCU。</translation>
+    </message>
+    <message>
+        <source>NECTO's mikroC compiler does not support %1.</source>
+        <translation>NECTO 的 mikroC 编译器不支持 %1。</translation>
+    </message>
+    <message>
+        <source>There is no legacy SDK for %1.</source>
+        <translation>没有适用于 %1 的旧版 SDK。</translation>
+    </message>
+    <message>
+        <source>No installed programmer supports %1.</source>
+        <translation>已安装的编程器均不支持 %1。</translation>
+    </message>
+    <message>
+        <source>The project does not name its clock. %1 MHz is used.</source>
+        <translation>项目未指定时钟，将使用 %1 MHz。</translation>
+    </message>
+    <message>
+        <source>Configuration register %1 is %2 in the project, but %3 here.</source>
+        <translation>配置寄存器 %1 在项目中为 %2，但在此处为 %3。</translation>
+    </message>
+    <message>
+        <source>Configuration word %1 at %2 is not known for this MCU.</source>
+        <translation>此 MCU 没有位于 %2 的已知配置字 %1。</translation>
+    </message>
+</context>
+<context>
+    <name>Necto::LegacySetup</name>
+    <message>
+        <source>The project does not name its MCU.</source>
+        <translation>项目未指定其 MCU。</translation>
+    </message>
+    <message>
+        <source>NECTO's mikroC compiler does not support %1.</source>
+        <translation>NECTO 的 mikroC 编译器不支持 %1。</translation>
+    </message>
+    <message>
+        <source>There is no legacy SDK for %1.</source>
+        <translation>没有适用于 %1 的旧版 SDK。</translation>
+    </message>
+    <message>
+        <source>No installed programmer supports %1.</source>
+        <translation>已安装的编程器均不支持 %1。</translation>
+    </message>
+    <message>
+        <source>The project does not name its clock. %1 MHz is used.</source>
+        <translation>项目未指定时钟，将使用 %1 MHz。</translation>
+    </message>
+    <message>
+        <source>Configuration register %1 is %2 in the project, but %3 here.</source>
+        <translation>配置寄存器 %1 在项目中为 %2，但在此处为 %3。</translation>
+    </message>
+    <message>
+        <source>Configuration word %1 at %2 is not known for this MCU.</source>
+        <translation>此 MCU 没有位于 %2 的已知配置字 %1。</translation>
     </message>
 </context>
 </TS>
