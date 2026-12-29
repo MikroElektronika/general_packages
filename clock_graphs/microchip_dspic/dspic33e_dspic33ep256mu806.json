@@ -141,7 +141,7 @@
     {"expr": "sel.sysclk != 'pripll' || in.posc >= 1600000", "message": "The PLL needs at least 1.6 MHz at its input (0.8 MHz after N1 = 2)."}
   ],
   "variants": [
-    {"devices": ["^DSPIC33EP256MU806$", "^DSPIC33EP256MU810$", "^DSPIC33EP256MU814$", "^DSPIC33EP512GP806$", "^DSPIC33EP512MC806$", "^DSPIC33EP512MU810$", "^DSPIC33EP512MU814$", "^PIC24EP256GU810$", "^PIC24EP256GU814$", "^PIC24EP512GP806$", "^PIC24EP512GU810$", "^PIC24EP512GU814$"], "limits": {"sysclk": {"max": 120000000}, "pll": {"max": 120000000}}}
+    {"devices": ["^DSPIC33EP256MU806$", "^DSPIC33EP256MU810$", "^DSPIC33EP256MU814$", "^DSPIC33EP512GP806$", "^DSPIC33EP512MC806$", "^DSPIC33EP512MU810$", "^DSPIC33EP512MU814$", "^PIC24EP256GU810$", "^PIC24EP256GU814$", "^PIC24EP512GP806$", "^PIC24EP512GU810$", "^PIC24EP512GU814$"], "limits": {"sysclk": {"max": 120000000}, "pll": {"max": 120000000}}, "inputs": {"pll": {"default": 120000000, "max": 120000000}}}
   ],
   "symbols": {
     "FOSC.POSCMD": {"EC": "00000000", "HS": "00000002", "NONE": "00000003", "XT": "00000001"},
