@@ -382,7 +382,8 @@ def main():
         if name == 'dspic33e':
             slow = [mcu for mcu in mcus if SLOW_E.match(mcu)]
             if slow:
-                variants.append({'devices': [f'^{re.escape(mcu)}$' for mcu in slow], 'limits': {'sysclk': {'max': 120 * MHZ}, 'pll': {'max': 120 * MHZ}}})
+                variants.append({'devices': [f'^{re.escape(mcu)}$' for mcu in slow], 'limits': {'sysclk': {'max': 120 * MHZ}, 'pll': {'max': 120 * MHZ}},
+                                 'inputs': {'pll': {'default': 120 * MHZ, 'max': 120 * MHZ}}})
         item = graph(graph_id, f'{spec[1].replace(" (configuration fuses)", "")} ({shown})', SOURCE, [f'^{re.escape(mcu)}$' for mcu in mcus],
                      'sysclk', inputs, nodes, settings=settings, constraints=constraints, variants=variants, derive=derive)
         item['vendor'] = 'Microchip'
